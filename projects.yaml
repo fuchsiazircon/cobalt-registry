@@ -1,6 +1,6 @@
 ##
 ## Note about project IDs: Previously Cobalt used project_ids hashed from the project name
-## which is why some of the project IDs are many digits long. From now own Cobalt is using
+## which is why some of the project IDs are many digits long. From now on Cobalt is using
 ## manually specified project IDs and so all newly specified project IDs should be small
 ## positive integers chosen successively.
 ##
