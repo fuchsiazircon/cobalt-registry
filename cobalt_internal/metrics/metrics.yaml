@@ -212,7 +212,7 @@ metric_definitions:
 # event will be <customer_name>/<project_name>.
 # If the envelope was sent successfully, another event will be logged for each
 # project in the Envelope recording the size of the ObservationBatch proto and
-# status |Succeeded| . The component string of the  event will be
+# status |Succeeded|. The component string of the event will be
 # <customer_name>/<project_name>.
 #####################################################################
 - id: 8
