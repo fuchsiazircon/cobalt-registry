@@ -16,7 +16,7 @@
 ################################################################################
     - project_name:    metrics
       project_id:      205836624 # legacy long project_id
-      project_contact: tq-cobalt-core@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
 
 - customer_name:      fuchsia
   customer_id:        1
@@ -28,56 +28,56 @@
 ################################################################################
     - project_name:    prober
       project_id:      929352809 # legacy long project_id
-      project_contact: tq-cobalt-core@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    test_app2
       project_id:      657579885 # legacy long project_id
-      project_contact: tq-cobalt-core@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
 
 ################################################################################
 # Fuchsia Projects
 ################################################################################
     - project_name:    bluetooth
       project_id:      2322225253 # legacy long project_id
-      project_contact: tq-sapphire@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    connectivity_wlan
       project_id:      3708719327 # legacy long project_id
-      project_contact: tq-connectivity-eng@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    feedback
       project_id:      4228153068 # legacy long project_id
-      project_contact: tq-feedback-eng@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    frame_metrics
       project_id:      2820332838 # legacy long project_id
-      project_contact: tq-performance@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    fuchsia_ledger
       project_id:      1672220376 # legacy long project_id
-      project_contact: tq-ledger-team@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    fuchsia_system_metrics
-      project_contact: tq-cobalt-core@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
       project_id:      1334068210 # legacy long project_id
     - project_name:    local_storage
       project_id:      3676913920 # legacy long project_id
-      project_contact: tq-local-storage@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    managed_os
       project_id:      285903809 # legacy long project_id
-      project_contact: tq-mos-team@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    media
       project_id:      3142410971 # legacy long project_id
-      project_contact: tq-media@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    memory
       project_id:      3509424520 # legacy long project_id
-      project_contact: davemoore@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    modular
       project_id:      2165403525 # legacy long project_id
-      project_contact: tq-modular-team@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    networking
       project_id:      1
-      project_contact: tq-netstack-eng@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    session_framework
       project_id:      2550112954 # legacy long project_id
-      project_contact: tq-sfw-team@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    software_delivery
       project_id:      4247972873 # legacy long project_id
-      project_contact: tq-sw-delivery-team@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    flash_ts
       project_id:      2
-      project_contact: mdb.tq-devices-team@google.com
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
