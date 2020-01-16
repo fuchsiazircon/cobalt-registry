@@ -162,3 +162,41 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/01/21"
+
+#####################################################################
+# parse_warning
+#
+# Count of times we encountered warnings parsing FTS data. This metric
+# is primarily intended to help prioritize potential enhancements to
+# the parser.
+#
+# Reporting frequency
+# * For most devices, this event should never be reported.
+# * For devices that encounter warnings, every time flash_ts
+#   starts, the program will report a single event enumerating all
+#   of the kinds of parse warnings encountered.
+#####################################################################
+- id: 5
+  metric_name: parse_warning
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: NonUtf8Key
+        1: NonUtf8Value
+        2: DuplicateTableVersion
+      max_event_code: 2
+  reports:
+      #####################################################################
+      # parse_warning_counts
+      #
+      # Count of each of the types of parse_warning occurrences.
+      #####################################################################
+    - report_name: parse_warning_counts
+      id: 1
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/01/21"
