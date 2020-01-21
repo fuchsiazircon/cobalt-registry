@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9fa8c0a1_cee4d933",
+        "filename": "fuchsia/flash_ts/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-01-21T23:54:43Z",
+      "side": 1,
+      "message": "(copy/paste from fxr/356452)\n\nTiny nit: how about \"the program will log each observed parse warning once\" or something like that? (Because of the way the Cobalt API looks, this will turn out to produce multiple Cobalt events.)",
+      "range": {
+        "startLine": 130,
+        "startChar": 12,
+        "endLine": 131,
+        "endChar": 45
+      },
+      "revId": "408d4231d16b259077122f61259b363be1d31c00",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
