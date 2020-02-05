@@ -34,7 +34,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 1000
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
@@ -68,7 +68,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 1000000
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
@@ -103,7 +103,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 10000000
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
@@ -137,7 +137,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 10000000
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
@@ -170,7 +170,7 @@ metric_definitions:
       id: 14257767 # legacy long report_id
       report_type: SIMPLE_OCCURRENCE_COUNT
       local_privacy_noise_level: NONE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
@@ -203,7 +203,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
@@ -236,7 +236,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
@@ -271,7 +271,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 1000000
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
@@ -305,7 +305,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
