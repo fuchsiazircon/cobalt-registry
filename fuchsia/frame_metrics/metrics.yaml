@@ -68,3 +68,28 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/10/17"
+
+#####################################################################
+# Records the occurrence of rare events.  The expected frequencies vary
+# per event type, see below.
+#####################################################################
+- id: 3
+  metric_name: scenic_rare_event
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: event
+      event_codes:
+         # This event is expected to never occur.  If it does, this is a
+         # sign that Scenic is not properly warming the Vulkan pipeline
+         # cache at startup; a bug should be filed.
+         0: LazyPipelineCreation
+      max_event_code: 127
+  reports:
+    - report_name: scenic_rare_event_counts
+      id: 1
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/02/06"
