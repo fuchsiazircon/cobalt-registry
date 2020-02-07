@@ -68,3 +68,24 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/10/17"
+
+#####################################################################
+# Records the occurrence of rare events
+#####################################################################
+- id: 3
+  metric_name: scenic_rare_event
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: event
+      event_codes:
+         0: LazyPipelineCreation
+      max_event_code: 127
+  reports:
+    - report_name: scenic_rare_event_counts
+      id: 2034434513 # legacy long report_id
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/02/06"
