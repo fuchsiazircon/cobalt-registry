@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e8cfd08b_acccd2c8",
+        "filename": "fuchsia/frame_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-07T01:42:51Z",
+      "side": 1,
+      "message": "Please say more explicitly what is the trigger for the logging. Also please give an estimate of the expected frequency.\nSomething along the lines of:\n\n\"Each time a rare event occurs in Scenic, we log the code for the rare event.\nWe expect to log less than one event per hour per device.\"\n\nassuming something like that is accurate.",
+      "range": {
+        "startLine": 73,
+        "startChar": 2,
+        "endLine": 73,
+        "endChar": 9
+      },
+      "revId": "03fa0cde6ceafe9e6d147d45bcbef3563f9076a6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b8241566_a22a89e7",
+        "filename": "fuchsia/frame_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 85,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-07T01:42:51Z",
+      "side": 1,
+      "message": "This is a new report. You can give it report ID \u003d 1.",
+      "range": {
+        "startLine": 85,
+        "startChar": 10,
+        "endLine": 85,
+        "endChar": 44
+      },
+      "revId": "03fa0cde6ceafe9e6d147d45bcbef3563f9076a6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
