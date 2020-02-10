@@ -16,9 +16,12 @@ metric_definitions:
 # Unit: 0.1 millisec
 # Bucket size: 0.5 millisec
 #####################################################################
-- id: 1
-  metric_name: scenic_latch_to_actual_presentation
-  metric_type: INT_HISTOGRAM
+- id: 101
+  metric_name: scenic_latch_to_actual_presentation_v1p1
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: MILLISECONDS
+  metric_units_multiplier: 100
+  metric_semantics: [FRAME_RENDERING, LATENCY]
   metric_dimensions:
     - dimension: frame_status # Whether the frame is presented ontime / delayed / dropped.
       event_codes:
@@ -32,12 +35,12 @@ metric_definitions:
       step_size: 5     # 0.5 millisec
   reports:
     - report_name: scenic_latch_to_actual_presentation_histogram
-      id: 399182032 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/10/17"
+    expiration_date: "2021/2/10"
 
 
 #####################################################################
