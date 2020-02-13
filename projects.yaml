@@ -20,7 +20,7 @@
 
 - customer_name:      fuchsia
   customer_id:        1
-  # Next project ID:  3
+  # Next project ID:  4
   projects:
 
 ################################################################################
@@ -80,4 +80,7 @@
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    flash_ts
       project_id:      2
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    power
+      project_id:      3
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
