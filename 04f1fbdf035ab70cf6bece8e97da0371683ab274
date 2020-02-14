@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "7a7200bc_921afa61",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-14T00:40:17Z",
+      "side": 1,
+      "message": "I\u0027ve tried not to think too much about implementation details within the PowerManager for getting the metrics logged. Instead, I wanted to focus on the metrics themselves, and what we really want/need. Implementation can always be worked out.\n\nRe: audio...The `max_thermal_load` dimension will report the highest thermal load. We can correlate that with whatever trip points Audio has set (this should be fixed, at least on a per-product basis).",
+      "parentUuid": "0ec3f072_3f794b6b",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 69
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bab12d38_2a388438",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
@@ -87,6 +111,24 @@
       "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5b4e4b27_aaece23a",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-14T00:40:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bab12d38_2a388438",
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
@@ -154,6 +196,24 @@
     },
     {
       "key": {
+        "uuid": "0b3f285a_462ccf92",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-14T00:40:17Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "7744c3cf_e4bbd037",
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "c4234722_415f67c6",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
@@ -177,6 +237,30 @@
     },
     {
       "key": {
+        "uuid": "5fe1cdff_2e7d842f",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-14T00:40:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4234722_415f67c6",
+      "range": {
+        "startLine": 122,
+        "startChar": 0,
+        "endLine": 124,
+        "endChar": 18
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b261a91c_959361d4",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
@@ -191,6 +275,24 @@
       "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "045d0176_d429ac4f",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-14T00:40:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b261a91c_959361d4",
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
