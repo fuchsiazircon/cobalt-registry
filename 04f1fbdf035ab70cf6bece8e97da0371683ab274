@@ -25,6 +25,47 @@
     },
     {
       "key": {
+        "uuid": "57f922c4_04946789",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-14T00:05:56Z",
+      "side": 1,
+      "message": "Agreed. Will add.",
+      "parentUuid": "82ec5d1d_a745dd0b",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 69
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bab12d38_2a388438",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-14T00:05:56Z",
+      "side": 1,
+      "message": "Maybe want to include CHANNEL for each report in this file",
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "adff7d20_245d5c2a",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
@@ -36,6 +77,30 @@
       "writtenOn": "2020-02-14T00:00:18Z",
       "side": 1,
       "message": "This gets into the implementation, but do you know if we\u0027ll be able to guarantee a flush of metrics before the shutdown occurs?",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 26
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "89b7307a_6e525623",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-14T00:05:56Z",
+      "side": 1,
+      "message": "It shouldn\u0027t be an issue from the PowerManager side, but I\u0027m not sure what guarantees Cobalt can make. Hopefully this is something that the Cobalt team can answer. I\u0027ll be sure to find out. If it turns out that we can\u0027t guarantee that shutdown events would be recorded, may the next best thing would be to add an event \"ThermalLimitEnd\", then we can try to infer shutdown events by a mismatch in Begin/End events.",
+      "parentUuid": "adff7d20_245d5c2a",
       "range": {
         "startLine": 72,
         "startChar": 8,
