@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "82ec5d1d_a745dd0b",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 36293
+      },
+      "writtenOn": "2020-02-14T00:00:18Z",
+      "side": 1,
+      "message": "This is great!\n\nIt would also be interesting to see the maximum P-state reached during the event.",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 69
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "adff7d20_245d5c2a",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 36293
+      },
+      "writtenOn": "2020-02-14T00:00:18Z",
+      "side": 1,
+      "message": "This gets into the implementation, but do you know if we\u0027ll be able to guarantee a flush of metrics before the shutdown occurs?",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 26
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c4234722_415f67c6",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 36293
+      },
+      "writtenOn": "2020-02-14T00:00:18Z",
+      "side": 1,
+      "message": "It\u0027d be nice to have the resolution down to a degree, at least close to the thermal limiting thresholds.",
+      "range": {
+        "startLine": 122,
+        "startChar": 0,
+        "endLine": 124,
+        "endChar": 18
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
