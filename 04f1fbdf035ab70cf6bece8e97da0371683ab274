@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "0ec3f072_3f794b6b",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 36293
+      },
+      "writtenOn": "2020-02-14T00:18:27Z",
+      "side": 1,
+      "message": "It just occurred to me, adding that dimension would require that knowledge of the P-state make it out of the CPU control handler and into the thermal policy. I\u0027m not sure whether we want to do that. Or maybe SetMaxPowerConsumption should provide a way of passing that state back only for logging purposes? I wonder how we\u0027d want to report the most-restricted state reached by the audio subsystem.",
+      "parentUuid": "57f922c4_04946789",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 69
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bab12d38_2a388438",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
