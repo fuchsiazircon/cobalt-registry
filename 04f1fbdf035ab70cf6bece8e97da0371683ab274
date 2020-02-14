@@ -97,6 +97,30 @@
     },
     {
       "key": {
+        "uuid": "8b9d09b0_ebf1b871",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-14T00:41:32Z",
+      "side": 1,
+      "message": "I actually found that adding a 4th dimension with 16 event_codes to log P-state caused an error. I\u0027ll check w/ the Cobalt folks to see if theres a better way to accomplish what we want.",
+      "parentUuid": "7a7200bc_921afa61",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 69
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "bab12d38_2a388438",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
