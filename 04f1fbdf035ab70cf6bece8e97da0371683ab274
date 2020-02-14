@@ -133,6 +133,23 @@
       "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b261a91c_959361d4",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 129,
+      "author": {
+        "id": 35832
+      },
+      "writtenOn": "2020-02-14T00:11:21Z",
+      "side": 1,
+      "message": "Recommend having the full list of system profile field:\n[BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]",
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
