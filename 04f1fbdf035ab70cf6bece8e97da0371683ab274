@@ -121,6 +121,30 @@
     },
     {
       "key": {
+        "uuid": "31590dca_288bd0d8",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-18T18:58:17Z",
+      "side": 1,
+      "message": "I\u0027ve added a max_cpu_p_state dimension and removed exit_mode (which isn\u0027t quite as interesting, and also can be observed from the thermal_event_occurred metric.",
+      "parentUuid": "8b9d09b0_ebf1b871",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 69
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bab12d38_2a388438",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
@@ -200,6 +224,30 @@
       "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1dcf7da5_078c6339",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-18T18:58:17Z",
+      "side": 1,
+      "message": "Based on Mitch\u0027s reply in this CL, it sounds like it isn\u0027t an issue with the current implementation, but they make no guarantees. I\u0027ve gone ahead and added the ThermalLimitEnd event_code that I proposed in the previous reply.",
+      "parentUuid": "89b7307a_6e525623",
+      "range": {
+        "startLine": 72,
+        "startChar": 8,
+        "endLine": 72,
+        "endChar": 26
+      },
+      "revId": "04f1fbdf035ab70cf6bece8e97da0371683ab274",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
