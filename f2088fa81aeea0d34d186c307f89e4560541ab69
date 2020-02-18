@@ -96,6 +96,30 @@
     },
     {
       "key": {
+        "uuid": "07ad5f05_74d95825",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-18T22:21:47Z",
+      "side": 1,
+      "message": "That comment is not accurate for metrics of type EVENT_OCCURRED, sorry.",
+      "parentUuid": "076500a9_7b57dca7",
+      "range": {
+        "startLine": 73,
+        "startChar": 22,
+        "endLine": 73,
+        "endChar": 23
+      },
+      "revId": "f2088fa81aeea0d34d186c307f89e4560541ab69",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "30207f16_b00c1568",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 2
