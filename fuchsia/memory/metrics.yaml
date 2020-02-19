@@ -39,6 +39,8 @@ metric_definitions:
         21: "Fshost"
         22: "Archivist"
         23: "Cobalt"
+        24: "Audio"
+        25: "Context"
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/11/01"
