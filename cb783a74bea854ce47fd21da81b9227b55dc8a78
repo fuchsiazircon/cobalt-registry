@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "90069ed8_c924bad4",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-20T23:44:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80d42911_bc2817b7",
+      "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "72a28181_3f415806",
         "filename": "fuchsia/feedback/metrics.yaml",
         "patchSetId": 2
@@ -62,6 +80,54 @@
       "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03302c59_a0265bff",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-20T23:44:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "72a28181_3f415806",
+      "range": {
+        "startLine": 203,
+        "startChar": 48,
+        "endLine": 203,
+        "endChar": 49
+      },
+      "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c8fbdcb7_05034d47",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-20T23:44:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "87befb22_b6ecc642",
+      "range": {
+        "startLine": 203,
+        "startChar": 15,
+        "endLine": 203,
+        "endChar": 49
+      },
+      "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
@@ -112,6 +178,30 @@
     },
     {
       "key": {
+        "uuid": "0217fc0e_62c89f2a",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-20T23:44:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4218d50e_cbb90e78",
+      "range": {
+        "startLine": 206,
+        "startChar": 17,
+        "endLine": 206,
+        "endChar": 23
+      },
+      "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "31032f57_2c88b2b0",
         "filename": "fuchsia/feedback/metrics.yaml",
         "patchSetId": 2
@@ -123,6 +213,30 @@
       "writtenOn": "2020-02-20T20:24:58Z",
       "side": 1,
       "message": "60 or 90?",
+      "range": {
+        "startLine": 225,
+        "startChar": 23,
+        "endLine": 225,
+        "endChar": 25
+      },
+      "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b70ca92a_79280c71",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 225,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-20T23:44:07Z",
+      "side": 1,
+      "message": "I think 60. I had 90 originally, but figured 60 was better since: \n1) our timeout is 30 seconds and 2x higher should be enough room for growth. Do you think we\u0027ll ever have the timeout go above 60 seconds?\n2) With 1 second wide buckets, 90 seconds would result in a dashboard on Plx that would be too large to fit on the screen and require scrolling to view entirely.",
+      "parentUuid": "31032f57_2c88b2b0",
       "range": {
         "startLine": 225,
         "startChar": 23,
@@ -155,6 +269,30 @@
       "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bcd59b7d_e0c7d167",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 226,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-20T23:44:07Z",
+      "side": 1,
+      "message": "Cobalt takes uses microseconds to measure elapsed time so this is 1 second buckets.",
+      "parentUuid": "4de0ff1b_051fa2ed",
+      "range": {
+        "startLine": 226,
+        "startChar": 21,
+        "endLine": 226,
+        "endChar": 28
+      },
+      "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
