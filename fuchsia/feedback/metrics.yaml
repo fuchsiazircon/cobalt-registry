@@ -192,3 +192,43 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/08/27"
 
+#####################################################################
+# bugreport_generation_duration_usecs
+#
+# Whenever a bugreport is generated we log the elapsed time in
+# microseconds from when the burreport collection is started  to when
+# the bugreport is ready to be sent. Bugreports are primarily requested
+# in response to user feedback and program crashes, so we expect this
+# metric to be recorded at minute level frequency, with the potential
+# for faster bursts in the circumstance where programs crash
+# repeatedly.
+# #####################################################################
+- id: 6
+  metric_name: bugreport_generation_duration_usecs
+  metric_type: ELAPSED_TIME
+  metric_dimensions:
+    - dimension: flow
+      event_codes:
+        0: Unknown
+        1: Success
+        2: Failure
+  reports:
+      #####################################################################
+      # histogram
+      #
+      # Determine the distribution of bugreport generation durations
+      # between 0 and 120 seconds, using 1 second wide buckets.
+      #####################################################################
+    - report_name: histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 120
+          step_size: 1000000 # 1 second
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/08/27"
