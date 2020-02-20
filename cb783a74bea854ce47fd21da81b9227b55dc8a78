@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "72a28181_3f415806",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-20T19:18:23Z",
+      "side": 1,
+      "message": "remove the \u0027s\u0027",
+      "range": {
+        "startLine": 203,
+        "startChar": 48,
+        "endLine": 203,
+        "endChar": 49
+      },
+      "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "81eb1a04_1e814198",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-20T19:18:23Z",
+      "side": 1,
+      "message": "Thoughts on result vs status?",
+      "range": {
+        "startLine": 206,
+        "startChar": 17,
+        "endLine": 206,
+        "endChar": 23
+      },
+      "revId": "cb783a74bea854ce47fd21da81b9227b55dc8a78",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
