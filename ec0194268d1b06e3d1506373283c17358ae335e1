@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ebd02004_71d8eae8",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-21T17:07:43Z",
+      "side": 1,
+      "message": "Is there a document on how Cobalt registry comments should be written for different metric types?",
+      "parentUuid": "829127ae_58ca2098",
+      "range": {
+        "startLine": 198,
+        "startChar": 2,
+        "endLine": 198,
+        "endChar": 8
+      },
+      "revId": "ec0194268d1b06e3d1506373283c17358ae335e1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2741fef6_12617d73",
         "filename": "fuchsia/feedback/metrics.yaml",
         "patchSetId": 5
@@ -45,6 +69,30 @@
       "revId": "ec0194268d1b06e3d1506373283c17358ae335e1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fbf2c646_09258381",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-02-21T17:07:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2741fef6_12617d73",
+      "range": {
+        "startLine": 209,
+        "startChar": 22,
+        "endLine": 209,
+        "endChar": 23
+      },
+      "revId": "ec0194268d1b06e3d1506373283c17358ae335e1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
