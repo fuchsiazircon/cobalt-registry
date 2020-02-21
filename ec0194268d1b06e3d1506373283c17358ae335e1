@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "829127ae_58ca2098",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-21T01:48:13Z",
+      "side": 1,
+      "message": "Please phrase the comment in terms of the trigger. So something like, \"Whenever a bug report is generated we log the elapsed time from ... to ...\". Also please give an estimate of the frequency. This is something triggered by humans? So the frequency will be at human scale I guess.",
+      "range": {
+        "startLine": 198,
+        "startChar": 2,
+        "endLine": 198,
+        "endChar": 8
+      },
+      "revId": "ec0194268d1b06e3d1506373283c17358ae335e1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2741fef6_12617d73",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-21T01:48:13Z",
+      "side": 1,
+      "message": "FYI this hack is not necessary for this necessary for the ELAPSED_TIME metric type (because of the fact that we currently do not use any privacy encoding with this type.) You can just omit the \"max_event_code\" line.",
+      "range": {
+        "startLine": 209,
+        "startChar": 22,
+        "endLine": 209,
+        "endChar": 23
+      },
+      "revId": "ec0194268d1b06e3d1506373283c17358ae335e1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
