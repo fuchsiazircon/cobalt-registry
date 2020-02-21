@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "eea2d9a2_8ef4f7a9",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 198,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-21T19:41:40Z",
+      "side": 1,
+      "message": "I don\u0027t think so. I say the same thing in every code review so I should write it down:\n(1) Say what the trigger is\n(2) Say precisely what value gets logged when the trigger fires\n(3) Give an estimate of how often the trigger fires.\n\nThis applies to all metric types.",
+      "parentUuid": "ebd02004_71d8eae8",
+      "range": {
+        "startLine": 198,
+        "startChar": 2,
+        "endLine": 198,
+        "endChar": 8
+      },
+      "revId": "ec0194268d1b06e3d1506373283c17358ae335e1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "2741fef6_12617d73",
         "filename": "fuchsia/feedback/metrics.yaml",
         "patchSetId": 5
