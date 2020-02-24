@@ -2,6 +2,75 @@
   "comments": [
     {
       "key": {
+        "uuid": "e9decc3e_0784b83d",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-24T23:41:40Z",
+      "side": 1,
+      "message": "Please either link to something that explains what this is or else use a few more words to explain to a non-expert what this is. Over IM you mentioned a nand chip.",
+      "range": {
+        "startLine": 412,
+        "startChar": 7,
+        "endLine": 412,
+        "endChar": 17
+      },
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "be77c806_b877053a",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-24T23:41:40Z",
+      "side": 1,
+      "message": "Please phrase this in terms of a trigger and what is logged when the trigger fires and the expected frequency of the trigger. Also please mention exactly what the value is and its units. So something like:\n\nAfter each machine boot we measure and log the FTL driver wear count in nanometers.",
+      "range": {
+        "startLine": 414,
+        "startChar": 4,
+        "endLine": 414,
+        "endChar": 24
+      },
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "acb9c825_b6275154",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-24T23:41:40Z",
+      "side": 1,
+      "message": "I presume this is referring to the time at which the measurement is taken? Please add that to the metric description.",
+      "range": {
+        "startLine": 420,
+        "startChar": 18,
+        "endLine": 420,
+        "endChar": 29
+      },
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "40f79be5_ee7ac3c8",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 2
@@ -13,6 +82,47 @@
       "writtenOn": "2020-02-24T23:10:50Z",
       "side": 1,
       "message": "Could you tell me what the three types of reports here mean?",
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "65e9b841_68633fc3",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-24T23:41:40Z",
+      "side": 1,
+      "message": "The best source of documentation for the report type is here:\nhttps://cs.corp.google.com/fuchsia/third_party/cobalt/src/registry/report_definition.proto?l\u003d98\n\nIn brief:\nEVENT_COMPONENT_OCCURRENCE_COUNT will give the sum of all of the measurements over all of the devices (Probably not useful).\n\nPER_DEVICE_NUMERIC_STATS will give you the mean, median etc over all devices of the sum on each device of the measurements taken on that device during the course of a day. (This is probably not useful either since a device can be rebooted mutliple times during one day in which case you will be collecting the sum of those which is not what you want.)\n\nINT_RANGE_HISTOGRAM. This is probably the one you want. It will create a histogram of all of the logged values.",
+      "parentUuid": "40f79be5_ee7ac3c8",
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "932781ec_e79fb470",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-24T23:41:40Z",
+      "side": 1,
+      "message": "Do you need this on .*_user products or only .*_user_debug? (You mentioned to me over IM that this was only needed for dogfood.) If you only need it for .*_user_debug you could change this to DEBUG.",
+      "range": {
+        "startLine": 443,
+        "startChar": 23,
+        "endLine": 443,
+        "endChar": 25
+      },
       "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
