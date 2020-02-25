@@ -15,9 +15,10 @@ metric_definitions:
 # thermal load is greater than 0). The duration is reported after
 # a device exits a period of thermal limiting. The `average_cpu_load`
 # dimension provides a hint about the CPU load during the period.
-# The `exit_mode` dimension indicates the mode in which the device
-# exited thermal limiting. The `max_thermal_load` dimension reports
-# the highest thermal load that was experienced during the period.
+# The `max_thermal_load` dimension reports the highest thermal load
+# that was experienced during the period. The `max_cpu_p_state`
+# dimension reports the highest CPU P-state that was experienced
+# during the period.
 #####################################################################
 - id: 1
   metric_name: thermal_limiting_elapsed_time
@@ -62,7 +63,10 @@ metric_definitions:
   reports:
     - report_name: thermal_limiting_elapsed_time
       id: 1
-      report_type: INT_RANGE_HISTOGRAM
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: MAX
+      window_size:
+        - 1
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
