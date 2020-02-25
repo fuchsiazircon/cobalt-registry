@@ -214,6 +214,24 @@
     },
     {
       "key": {
+        "uuid": "e5ad0168_242b7c4f",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-25T20:07:19Z",
+      "side": 1,
+      "message": "Ah, in that case I think you want the report type PER_DEVICE_HISTOGRAM with a local aggregation of max.\nThen each device would report only its maximum value.",
+      "parentUuid": "00c50554_e1576d15",
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "932781ec_e79fb470",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 2
