@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8fe1fdac_7d5fd064",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-02-25T23:29:42Z",
+      "side": 1,
+      "message": "Can you bump this ID number to 2?  In general when changing report types its necessary to change the ID number.  I *think* that since this metric was new and the previous report definition caused errors in our back end to not process this report definition it might not be necessary, but it would be safer to bump the ID number just in case.",
+      "range": {
+        "startLine": 65,
+        "startChar": 10,
+        "endLine": 65,
+        "endChar": 11
+      },
+      "revId": "0c377de9afdec870c11622bd0e91ee8dd4a1d076",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
