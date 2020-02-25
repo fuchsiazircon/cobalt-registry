@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5426b874_22943fa1",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-25T01:47:10Z",
+      "side": 1,
+      "message": "spelling",
+      "range": {
+        "startLine": 414,
+        "startChar": 29,
+        "endLine": 414,
+        "endChar": 35
+      },
+      "revId": "10fcfee8120429e44f187550fcf58976b81ff1be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5835c7e2_8f0fe399",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 416,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-25T01:47:10Z",
+      "side": 1,
+      "message": "an expected",
+      "range": {
+        "startLine": 416,
+        "startChar": 19,
+        "endLine": 416,
+        "endChar": 29
+      },
+      "revId": "10fcfee8120429e44f187550fcf58976b81ff1be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3e361aee_d3e9df8d",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 419,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-25T01:47:10Z",
+      "side": 1,
+      "message": "No comma needed here.",
+      "range": {
+        "startLine": 419,
+        "startChar": 22,
+        "endLine": 419,
+        "endChar": 24
+      },
+      "revId": "10fcfee8120429e44f187550fcf58976b81ff1be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4f073a3e_1f7204f8",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-25T01:47:10Z",
+      "side": 1,
+      "message": ", or more succinctly, the",
+      "range": {
+        "startLine": 420,
+        "startChar": 8,
+        "endLine": 420,
+        "endChar": 29
+      },
+      "revId": "10fcfee8120429e44f187550fcf58976b81ff1be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c0491333_29e9fddc",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-25T01:47:10Z",
+      "side": 1,
+      "message": "NAND (to be consistent with your previous spelling)",
+      "range": {
+        "startLine": 420,
+        "startChar": 69,
+        "endLine": 420,
+        "endChar": 73
+      },
+      "revId": "10fcfee8120429e44f187550fcf58976b81ff1be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0420e810_e7890513",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-25T01:47:10Z",
+      "side": 1,
+      "message": "spelling",
+      "range": {
+        "startLine": 424,
+        "startChar": 35,
+        "endLine": 424,
+        "endChar": 42
+      },
+      "revId": "10fcfee8120429e44f187550fcf58976b81ff1be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8f81be71_a8a092d2",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 425,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-25T01:47:10Z",
+      "side": 1,
+      "message": "Gianfranco, thank you for writing all of those words. I still think you need to say that you log once per boot just after boot.",
+      "range": {
+        "startLine": 425,
+        "startChar": 41,
+        "endLine": 425,
+        "endChar": 46
+      },
+      "revId": "10fcfee8120429e44f187550fcf58976b81ff1be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
