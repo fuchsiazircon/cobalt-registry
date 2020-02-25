@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "a2550fcd_f57eeb42",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 412,
+      "author": {
+        "id": 28850
+      },
+      "writtenOn": "2020-02-25T00:03:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9decc3e_0784b83d",
+      "range": {
+        "startLine": 412,
+        "startChar": 7,
+        "endLine": 412,
+        "endChar": 17
+      },
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "be77c806_b877053a",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ffe6978_5e7c6e41",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 28850
+      },
+      "writtenOn": "2020-02-25T00:03:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be77c806_b877053a",
+      "range": {
+        "startLine": 414,
+        "startChar": 4,
+        "endLine": 414,
+        "endChar": 24
+      },
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
@@ -117,6 +165,30 @@
       "writtenOn": "2020-02-24T23:41:40Z",
       "side": 1,
       "message": "Do you need this on .*_user products or only .*_user_debug? (You mentioned to me over IM that this was only needed for dogfood.) If you only need it for .*_user_debug you could change this to DEBUG.",
+      "range": {
+        "startLine": 443,
+        "startChar": 23,
+        "endLine": 443,
+        "endChar": 25
+      },
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "939e82ff_347ff524",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 28850
+      },
+      "writtenOn": "2020-02-25T00:03:06Z",
+      "side": 1,
+      "message": "It useful for both. Let me update the metric comments, so it makes more sense for everyone.",
+      "parentUuid": "932781ec_e79fb470",
       "range": {
         "startLine": 443,
         "startChar": 23,
