@@ -196,6 +196,24 @@
     },
     {
       "key": {
+        "uuid": "00c50554_e1576d15",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 430,
+      "author": {
+        "id": 18696
+      },
+      "writtenOn": "2020-02-25T20:04:08Z",
+      "side": 1,
+      "message": "Just checking... would we be able to get a trustworthy distribution over devices? In other words, if a device is booted 10 times in a given day, it would be bad if that device skews the distribution by voting 10 times more than the rest of devices.",
+      "parentUuid": "443bb2d8_a38db3c2",
+      "revId": "b993bd3be58e147db28592d0a9819f66ea279f27",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "932781ec_e79fb470",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 2
