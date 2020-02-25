@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "e4a65851_0177d196",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 18696
+      },
+      "writtenOn": "2020-02-25T02:02:25Z",
+      "side": 1,
+      "message": "Add Bug: 46970",
+      "revId": "10fcfee8120429e44f187550fcf58976b81ff1be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "5426b874_22943fa1",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 4
