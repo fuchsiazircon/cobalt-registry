@@ -22,6 +22,30 @@
       "revId": "0c377de9afdec870c11622bd0e91ee8dd4a1d076",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b4383bc8_577d7613",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-02-26T00:02:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8fe1fdac_7d5fd064",
+      "range": {
+        "startLine": 65,
+        "startChar": 10,
+        "endLine": 65,
+        "endChar": 11
+      },
+      "revId": "0c377de9afdec870c11622bd0e91ee8dd4a1d076",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
