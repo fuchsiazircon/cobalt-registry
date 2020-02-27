@@ -124,9 +124,13 @@ metric_definitions:
         4: LogFrameRate
         5: LogMemoryUsage
         6: LogIntHistogram
+        199: LogCobaltEvents
+        9: LogOccurrence
+        10: LogInteger
+        11: LogIntegerHistogram
         7: LogString
         8: LogCustomEvent
-        199: LogCobaltEvents
+        198: LogMetricEvents
       max_event_code: 200
   reports:
     - report_name: per_project_logger_calls_made_histogram
