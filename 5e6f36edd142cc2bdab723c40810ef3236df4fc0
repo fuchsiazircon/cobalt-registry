@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "31ddb3b8_b3a0b069",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 127,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-28T02:49:22Z",
+      "side": 1,
+      "message": "Worth visually demarcated Cobalt 1.1?",
+      "range": {
+        "startLine": 127,
+        "startChar": 12,
+        "endLine": 127,
+        "endChar": 28
+      },
+      "revId": "5e6f36edd142cc2bdab723c40810ef3236df4fc0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
