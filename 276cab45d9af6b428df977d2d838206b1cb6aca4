@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3f463d91_09b926b3",
+        "filename": "fuchsia/test_app2/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-29T00:15:08Z",
+      "side": 1,
+      "message": "FYI, when it comes time to translate real customer metrics, feel free to invent new values for the MetricSemantics enum as needed.",
+      "range": {
+        "startLine": 52,
+        "startChar": 21,
+        "endLine": 52,
+        "endChar": 35
+      },
+      "revId": "276cab45d9af6b428df977d2d838206b1cb6aca4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "93dd39f9_a049c234",
+        "filename": "fuchsia/test_app2/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-02-29T00:15:08Z",
+      "side": 1,
+      "message": "Use id: 1\nAnd below.",
+      "range": {
+        "startLine": 72,
+        "startChar": 9,
+        "endLine": 72,
+        "endChar": 42
+      },
+      "revId": "276cab45d9af6b428df977d2d838206b1cb6aca4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
