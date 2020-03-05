@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "e39c80e3_a6ba0659",
+        "filename": "fuchsia/test_app2/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-05T22:58:49Z",
+      "side": 1,
+      "message": "string_candidate_file should be a required field for metrics of type STRING.\nstring_buffer_max should be a required field for metrics of type STRING.",
+      "range": {
+        "startLine": 91,
+        "startChar": 2,
+        "endLine": 91,
+        "endChar": 8
+      },
+      "revId": "0f0ae0871adc61ce898ca4791aead93507dc9f44",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f2730592_9e877336",
+        "filename": "fuchsia/test_app2/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-05T22:58:49Z",
+      "side": 1,
+      "message": "int_buckets are not used for STRING_HISTOGRAMS. The registry parser should reject this.",
+      "range": {
+        "startLine": 112,
+        "startChar": 6,
+        "endLine": 112,
+        "endChar": 17
+      },
+      "revId": "0f0ae0871adc61ce898ca4791aead93507dc9f44",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
