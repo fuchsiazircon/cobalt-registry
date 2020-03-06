@@ -70,6 +70,30 @@
       "revId": "b47e945fc00095448c94cfbe6c534e32bc786efe",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48b9dab6_b69c0d37",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-06T02:45:53Z",
+      "side": 1,
+      "message": "No this is fine, you just need to add an int_buckets stanza.",
+      "parentUuid": "aac6d080_d298c451",
+      "range": {
+        "startLine": 452,
+        "startChar": 16,
+        "endLine": 452,
+        "endChar": 38
+      },
+      "revId": "b47e945fc00095448c94cfbe6c534e32bc786efe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
