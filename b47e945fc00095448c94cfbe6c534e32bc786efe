@@ -46,6 +46,30 @@
       "revId": "b47e945fc00095448c94cfbe6c534e32bc786efe",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "aac6d080_d298c451",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 28850
+      },
+      "writtenOn": "2020-03-06T01:50:28Z",
+      "side": 1,
+      "message": "What would be the alternative then?",
+      "parentUuid": "37c107b8_fd82341c",
+      "range": {
+        "startLine": 452,
+        "startChar": 16,
+        "endLine": 452,
+        "endChar": 38
+      },
+      "revId": "b47e945fc00095448c94cfbe6c534e32bc786efe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
