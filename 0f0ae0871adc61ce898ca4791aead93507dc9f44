@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "3b25bd83_aa820532",
+        "filename": "fuchsia/test_app2/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-03-06T00:05:32Z",
+      "side": 1,
+      "message": "Done and sent fxr/370079 to add the missing validation.",
+      "parentUuid": "e39c80e3_a6ba0659",
+      "range": {
+        "startLine": 91,
+        "startChar": 2,
+        "endLine": 91,
+        "endChar": 8
+      },
+      "revId": "0f0ae0871adc61ce898ca4791aead93507dc9f44",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "f2730592_9e877336",
         "filename": "fuchsia/test_app2/metrics.yaml",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "0f0ae0871adc61ce898ca4791aead93507dc9f44",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b9025443_5727e066",
+        "filename": "fuchsia/test_app2/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 112,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-03-06T00:05:32Z",
+      "side": 1,
+      "message": "Done and sent fxr/370079 to add the missing validation.",
+      "parentUuid": "f2730592_9e877336",
+      "range": {
+        "startLine": 112,
+        "startChar": 6,
+        "endLine": 112,
+        "endChar": 17
+      },
+      "revId": "0f0ae0871adc61ce898ca4791aead93507dc9f44",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
