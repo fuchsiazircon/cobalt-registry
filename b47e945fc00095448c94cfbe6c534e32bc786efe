@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "965a6109_7a559d78",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-03-06T01:21:21Z",
+      "side": 1,
+      "message": "INT_RANGE_HISTOGRAM reports need an int_buckets defined (this unfortunately isn\u0027t checked yet in the validator: http://fxb/46984)",
+      "range": {
+        "startLine": 452,
+        "startChar": 16,
+        "endLine": 452,
+        "endChar": 38
+      },
+      "revId": "b47e945fc00095448c94cfbe6c534e32bc786efe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
