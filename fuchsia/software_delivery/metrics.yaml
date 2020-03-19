@@ -202,3 +202,381 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/04/15"
+
+################################################################################
+# Fetch Blob Success
+#
+# Used to log everytime fetch_blob fails or succeeds. This statistic does not
+# dedup retries
+################################################################################
+- id: 6
+  metric_name: fetch_blob
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: success
+        1: CreateBlob
+        2: BadHttpStatus
+        3: NoMirrors
+        4: ContentLengthMismatch
+        5: UnknownLength
+        6: BlobTooSmall
+        7: BlobTooLarge
+        8: Truncate
+        9: Write
+        10: Hyper
+        11: Http
+        12: BlobUrl
+  reports:
+    - report_name: fetch_blob_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+################################################################################
+# Is Font Package Check
+#
+# Tracks each time the font resolver is asked to resolve a non-font package.
+################################################################################
+- id: 7
+  metric_name: is_font_package_check
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: not_font
+        1: font
+  reports:
+    - report_name: is_font_package_check_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+################################################################################
+# Is Font Package Check
+#
+# Tracks each time the font resolver is asked to resolve a non-font package.
+################################################################################
+- id: 8
+  metric_name: font_manager_load_static_registry
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: success
+        1: Io
+        2: Parse
+        3: PkgUrl
+  reports:
+    - report_name: is_font_package_check_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+################################################################################
+# Package Resolver Startup Duration
+#
+# Tracks the time it takes the package resolver to startup.
+################################################################################
+- id: 9
+  metric_name: pkg_resolver_startup_duration
+  metric_type: ELAPSED_TIME
+  reports:
+    - report_name: pkg_resolver_startup_duration_stats
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 250
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      aggregation_type: MAX
+      window_size:
+        - 1 
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+
+################################################################################
+# Repository Manager Load Static Configs
+#
+# Tracks when RepositoryManager fails to load its static repo configs.
+################################################################################
+- id: 10
+  metric_name: repository_manager_load_static_configs
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: success
+        1: Io
+        2: Parse
+        3: Overridden
+  reports:
+    - report_name: repository_manager_load_static_configs_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+################################################################################
+# Repository Manager Load Repository for Channel
+#
+# Tracks when RepositoryManager fails to find repo config for a channel.
+################################################################################
+- id: 11
+  metric_name: repository_manager_load_repository_for_channel
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: failure
+        1: success
+  reports:
+    - report_name: repository_manager_load_repository_for_channel_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+################################################################################
+# Create TUF Client
+#
+# Tracks when Repository fails to create a tuf client.
+################################################################################
+- id: 12
+  metric_name: create_tuf_client
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: success
+        1: BadSignature
+        2: Encoding
+        3: ExpiredMetadata
+        4: IllegalArgument
+        5: MissingMetadata
+        6: NoSupportedHashAlgorithm
+        7: NotFound
+        8: Opaque
+        9: Programming
+        10: TargetUnavaliable
+        11: UnknownKeyType
+        12: VerificationFailure
+  reports:
+    - report_name: create_tuf_client_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+################################################################################
+# Update TUF Client
+#
+# Tracks when UpdatingTufClient fails to update.
+################################################################################
+- id: 13
+  metric_name: update_tuf_client
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: success
+        1: BadSignature
+        2: Encoding
+        3: ExpiredMetadata
+        4: IllegalArgument
+        5: MissingMetadata
+        6: NoSupportedHashAlgorithm
+        7: NotFound
+        8: Opaque
+        9: Programming
+        10: TargetUnavaliable
+        11: UnknownKeyType
+        12: VerificationFailure
+  reports:
+    - report_name: update_tuf_client_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+################################################################################
+# Resolve
+#
+# Tracks the results of resolving a package.
+################################################################################
+- id: 14
+  metric_name: resolve
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: ZX_OK
+        1: ZX_ERR_INTERNAL
+        2: ZX_ERR_NOT_SUPPORTED
+        3: ZX_ERR_NO_RESOURCES
+        4: ZX_ERR_NO_MEMORY
+        6: ZX_ERR_INTERNAL_INTR_RETRY
+        10: ZX_ERR_INVALID
+        11: ZX_ERR_BAD_HANDLE
+        12: ZX_ERR_WRONG_TYPE
+        13: ZX_ERR_BAD_SYSCALL
+        14: ZX_ERR_OUT_OF_RANGE
+        15: ZX_ERR_BUFFER_TOO_SMALL
+        20: ZX_ERR_BAD_STATE
+        21: ZX_ERR_TIMED_OUT
+        22: ZX_ERR_SHOULD_WAIT
+        23: ZX_ERR_CANCLED
+        24: ZX_ERR_PEER_CLOSED
+        25: ZX_ERR_NOT_FOUND
+        26: ZX_ERR_ALREADY_EXISTS
+        27: ZX_ERR_ALREADY_BOUND
+        28: ZX_ERR_UNAVAILABLE
+        30: ZX_ERR_ACCESS_DENIED
+        40: ZX_ERR_IO
+        41: ZX_ERR_IO_REFUSED
+        42: ZX_ERR_IO_DATA_INTEGRITY
+        43: ZX_ERR_IO_DATA_LOSS
+        44: ZX_ERR_IO_NOT_PRESENT
+        45: ZX_ERR_IO_OVERRUN
+        46: ZX_ERR_IO_MISSED_DEADLINE
+        47: ZX_ERR_IO_INVALID
+        50: ZX_ERR_BAD_PATH
+        51: ZX_ERR_NOT_DIR
+        52: ZX_ERR_NOT_FILE
+        53: ZX_ERR_FILE_BIG
+        54: ZX_ERR_NO_SPACE
+        55: ZX_ERR_NOT_EMPTY
+        60: ZX_ERR_STOP
+        61: ZX_ERR_NEXT
+        62: ZX_ERR_ASYNC
+        70: ZX_ERR_PROTOCOL_NOT_SUPPORTED
+        71: ZX_ERR_ADDRESS_UNREACHABLE
+        72: ZX_ERR_ADDRESS_IN_USE
+        73: ZX_ERR_NOT_CONNECTED
+        74: ZX_ERR_CONNECTION_REFUSED
+        75: ZX_ERR_CONNECTION_RESET
+        76: ZX_ERR_CONNECTION_ABORTED
+    - dimension: resolver_type
+      event_codes:
+        0: font
+        1: regular
+  reports:
+    - report_name: resolve_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+################################################################################
+# Resolve Duration
+#
+# Tracks the time it takes to resolve a package.
+################################################################################
+- id: 15
+  metric_name: resolve_duration
+  metric_type: ELAPSED_TIME
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: failure
+        1: success
+    - dimension: resolver_type
+      event_codes:
+        0: font
+        1: regular
+  reports:
+    - report_name: resolve_duration_stats
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 600
+          step_size: 1000
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      aggregation_type: MAX
+      window_size:
+        - 1 
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+################################################################################
+# Package Cache Open
+#
+# Tracks when a blob is opened in pkg-cache.
+################################################################################
+- id: 16
+  metric_name: pkg_cache_open
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: success
+        1: NotFound
+        2: Io
+  reports:
+    - report_name: pkg_cache_open_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      candidate_file: fuchsia/software_delivery/build_versions.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+
