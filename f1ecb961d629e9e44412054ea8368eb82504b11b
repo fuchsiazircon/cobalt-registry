@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "179db202_249ab963",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-19T23:34:26Z",
+      "side": 1,
+      "message": "nit: \"every time\"",
+      "range": {
+        "startLine": 209,
+        "startChar": 14,
+        "endLine": 209,
+        "endChar": 23
+      },
+      "revId": "f1ecb961d629e9e44412054ea8368eb82504b11b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ec812da4_da26db4c",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-19T23:34:26Z",
+      "side": 1,
+      "message": "Our documentation for the report types is lacking. Let me tell you about the different report types.\n\nIf you want the total number of times \"CreateBlob\" was logged across all devices (with a given System Profile) each day then use NUMERIC_AGGREGATION. (i.e \"CreateBlob\" was logged 3000 times yesterday across all devices)\n\nIf you want the the mean and median and 95%-ile across all devices of the number of times \"CreateBlob\" was logged on each device during the day, then use PER_DEVICE_NUMERIC_STATS. (i.e. The median device logged \"CreateBlob\" twice yesterday)\n\nIf you want a histogram of the number of times that \"CreateBlob\" was logged on each device during the day, then use PER_DEVICE_HISTOGRAM. (i.e. There were 100 devices that logged \"CreateBlob\" between 20 and 30 times yesterday)\n\nIf you want all of these then create three reports.",
+      "range": {
+        "startLine": 234,
+        "startChar": 20,
+        "endLine": 234,
+        "endChar": 43
+      },
+      "revId": "f1ecb961d629e9e44412054ea8368eb82504b11b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
