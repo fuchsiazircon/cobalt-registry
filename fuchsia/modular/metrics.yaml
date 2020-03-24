@@ -11,7 +11,9 @@ metric_definitions:
 #####################################################################
 # modular_lifetime_events
 #
-# We log each time one of the following events occurs.
+# We log each time one of the following events occurs. A maximum of
+# one Booted* event is expected per power cycle and a maximum of one
+# CreateSession* event is expected per user session.
 #####################################################################
 - id: 1
   metric_name: modular_lifetime_events
@@ -22,6 +24,12 @@ metric_definitions:
       event_codes:
         0: BootedToBaseMgr
         1: BootedToSessionMgr
+        2: CreateSessionNewPersistentAccount
+        3: CreateSessionExistingPersistentAccount
+        # A session was created where the account ID could not be
+        # confirmed using the set of existing account directories.
+        4: CreateSessionUnverifiablePersistentAccount
+        5: CreateSessionNewEphemeralAccount
       max_event_code: 10
   reports:
     #####################################################################
@@ -38,7 +46,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/26"
+    expiration_date: "2021/03/24"
 
 #####################################################################
 # module_launch_time
@@ -73,7 +81,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/26"
+    expiration_date: "2021/03/24"
 
 #####################################################################
 # story_launch_time
@@ -103,7 +111,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/26"
+    expiration_date: "2021/03/24"
 
 #####################################################################
 # session_agent_events
@@ -137,4 +145,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/26"
+    expiration_date: "2021/03/24"
