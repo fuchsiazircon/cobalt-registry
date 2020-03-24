@@ -4,17 +4,17 @@
 
 metric_definitions:
 
-#####################################################################
+###############################################################################
 # fuchsia networking
 #
-#####################################################################
+###############################################################################
 
-#####################################################################
+###############################################################################
 # socket_count_max
 #
-# Every minute we log the maximum number of open sockets observed on
-# the system during the previous minute-long period.
-#####################################################################
+# Every minute we log the maximum number of open sockets observed on the system
+# during the previous minute-long period.
+###############################################################################
 - id: 1
   metric_name: socket_count_max
   metric_type: EVENT_COUNT
@@ -46,13 +46,11 @@ metric_definitions:
           initial_step: 25
           step_multiplier: 2
 
-#####################################################################
+###############################################################################
 # sockets_created
 #
-# The number of sockets created in the last period.
-# This will be logged with the same periodicity as the
-# socket_count_max metric.
-#####################################################################
+# Every minute we log the number of sockets created in the last minute.
+###############################################################################
 - id: 2
   metric_name: sockets_created
   metric_type: EVENT_COUNT
@@ -84,13 +82,11 @@ metric_definitions:
           initial_step: 25
           step_multiplier: 2
 
-#####################################################################
+################################################################################
 # sockets_destroyed
 #
-# Count of the number of sockets destroyed in the last period.
-# This will be logged with the same periodicity as the
-# socket_count_max metric.
-#####################################################################
+# Every minute we log the number of sockets destroyed in the last minute.
+################################################################################
 - id: 3
   metric_name: sockets_destroyed
   metric_type: EVENT_COUNT
@@ -122,13 +118,11 @@ metric_definitions:
           initial_step: 25
           step_multiplier: 2
 
-#####################################################################
+################################################################################
 # packets_sent
 #
-# Count of the number of packets sent in the last period.
-# This will be logged with the same periodicity as the
-# socket_count_max metric.
-#####################################################################
+# Every minute we log the number of packets sent in the last minute.
+################################################################################
 - id: 4
   metric_name: packets_sent
   metric_type: EVENT_COUNT
@@ -150,13 +144,11 @@ metric_definitions:
           initial_step: 10
           step_multiplier: 2
 
-#####################################################################
+################################################################################
 # packets_received
 #
-# Count of the number of packets received in the last period.
-# This will be logged with the same periodicity as the
-# socket_count_max metric.
-#####################################################################
+# Every minute we log the number of packets received in the last period.
+################################################################################
 - id: 5
   metric_name: packets_received
   metric_type: EVENT_COUNT
@@ -178,13 +170,11 @@ metric_definitions:
           initial_step: 10
           step_multiplier: 2
 
-#####################################################################
+################################################################################
 # bytes_sent
 #
-# Count of the number of bytes sent in the last period.
-# This will be logged with the same periodicity as the
-# socket_count_max metric.
-#####################################################################
+# Every minute we log the number of bytes sent in the last period.
+################################################################################
 - id: 6
   metric_name: bytes_sent
   metric_type: EVENT_COUNT
@@ -206,13 +196,11 @@ metric_definitions:
           initial_step: 100
           step_multiplier: 10
 
-#####################################################################
+################################################################################
 # bytes_received
 #
-# Count of the number of bytes received in the last period.
-# This will be logged with the same periodicity as the
-# socket_count_max metric.
-#####################################################################
+# Every minute we log the number of bytes received in the last period.
+################################################################################
 - id: 7
   metric_name: bytes_received
   metric_type: EVENT_COUNT
@@ -234,12 +222,13 @@ metric_definitions:
           initial_step: 10
           step_multiplier: 2
 
-#####################################################################
+################################################################################
 # tcp_connections_established_total
 #
-# Log the number of TCP connections established at the end of last period.
-# This will be logged with the same periodicity as the socket_count_max metric.
-# Such a metric when viewed over-time, would help understand the number of
+# Every minute we log the number of TCP connections established at the end of
+# the last period.
+#
+# Such a metric, when viewed over time, would help us understand the number of
 # TCP connections that are building up in the system. A build-up can occur
 # due to many long-lived sessions and/or TCP connections waiting to be
 # purged by the stack. Such a wait occurs on passive close, waiting for
@@ -247,9 +236,9 @@ metric_definitions:
 # timeouts to trigger.
 #
 # This is different from the socket_count metric above as the socket close
-# and destruction triggered by the application is independent of the time the
-# TCP connections would actually linger in the stack.
-#####################################################################
+# and destruction triggered by the application is independent of the time TCP
+# connections actually linger in the stack.
+################################################################################
 - id: 8
   metric_name: tcp_connections_established_total
   metric_type: EVENT_COUNT
@@ -281,12 +270,12 @@ metric_definitions:
           initial_step: 25
           step_multiplier: 2
 
-#####################################################################
+################################################################################
 # tcp_connections_closed
 #
-# Count the number of established TCP connections that got closed because
-# of passive or active TCP close by the applications in the last period.
-#####################################################################
+# Every minute we log the number of established TCP connections that got closed
+# because of passive or active TCP close by applications in the last minute.
+################################################################################
 - id: 9
   metric_name: tcp_connections_closed
   metric_type: EVENT_COUNT
@@ -318,12 +307,12 @@ metric_definitions:
           initial_step: 25
           step_multiplier: 2
 
-#####################################################################
+################################################################################
 # tcp_connections_reset
 #
-# Count the number of established TCP connections that got aborted
-# whenever a TCP RST is sent/received by the stack in the last period.
-#####################################################################
+# Every minute we log the number of established TCP connections that got aborted
+# whenever a TCP RST was sent/received by the stack in the last period.
+################################################################################
 - id: 10
   metric_name: tcp_connections_reset
   metric_type: EVENT_COUNT
@@ -355,12 +344,12 @@ metric_definitions:
           initial_step: 25
           step_multiplier: 2
 
-#####################################################################
+################################################################################
 # tcp_connections_timed_out
 #
-# Count the number of established TCP connections that got closed
+# Every minute we log the number of established TCP connections that got closed
 # because of TCP keepalive timeout expiry in the last period.
-#####################################################################
+################################################################################
 - id: 11
   metric_name: tcp_connections_timed_out
   metric_type: EVENT_COUNT
@@ -391,3 +380,32 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+
+###############################################################################
+# dhcp_v6_configuration
+#
+# Every minute, if a device's DHCPv6 configuration has changed, we log the
+# unique DHCPv6 configurations we've observed in the last minute (at most, this
+# will be the cardinality of configuration_from_ndpra).
+###############################################################################
+- id: 12
+  metric_name: dhcp_v6_configuration
+  metric_type: EVENT_OCCURRED
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/12/10"
+  metric_dimensions:
+    - dimension: configuration_from_ndpra
+      event_codes:
+        0: no_configuration
+        1: managed_address
+        2: other_configurations
+      max_event_code: 7
+  reports:
+    - report_name: dhcp_v6_configuration
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
