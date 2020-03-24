@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "c1ba6c9c_ddaa65c4",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 12200
+      },
+      "writtenOn": "2020-03-24T01:11:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a2fdd67f_e7b63a1b",
+      "range": {
+        "startLine": 209,
+        "startChar": 10,
+        "endLine": 209,
+        "endChar": 24
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "7a4f2bd6_ef826168",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 2
@@ -36,6 +60,30 @@
       "writtenOn": "2020-03-24T00:45:40Z",
       "side": 1,
       "message": "Consider a second report of type PER_DEVICE_HISTOGRAM",
+      "range": {
+        "startLine": 237,
+        "startChar": 18,
+        "endLine": 237,
+        "endChar": 43
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e361fbe9_1311e97f",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 12200
+      },
+      "writtenOn": "2020-03-24T01:11:19Z",
+      "side": 1,
+      "message": "I\u0027m not sure what the buckets would look like for this. Can you elaborate?\n\nAlso is there any harm in just adding this later?",
+      "parentUuid": "7a4f2bd6_ef826168",
       "range": {
         "startLine": 237,
         "startChar": 18,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "3d8a258e_837fd0df",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 12200
+      },
+      "writtenOn": "2020-03-24T01:11:19Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8d9271ce_f6936ed9",
+      "range": {
+        "startLine": 249,
+        "startChar": 8,
+        "endLine": 249,
+        "endChar": 37
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1c3dd9d8_9c833d04",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 2
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "f9a10511_a01f6b9f",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 12200
+      },
+      "writtenOn": "2020-03-24T01:11:19Z",
+      "side": 1,
+      "message": "Correct.",
+      "parentUuid": "1c3dd9d8_9c833d04",
+      "range": {
+        "startLine": 251,
+        "startChar": 35,
+        "endLine": 251,
+        "endChar": 53
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d7f542ee_140dfe3a",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 2
@@ -105,6 +201,30 @@
       "writtenOn": "2020-03-24T00:45:40Z",
       "side": 1,
       "message": "Consider a second report of type PER_DEVICE_HISTOGRAM",
+      "range": {
+        "startLine": 265,
+        "startChar": 6,
+        "endLine": 265,
+        "endChar": 17
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4403de1c_27292678",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 12200
+      },
+      "writtenOn": "2020-03-24T01:11:19Z",
+      "side": 1,
+      "message": "parroting the above here \"what would the buckets look like?\" and \"can it wait?\"",
+      "parentUuid": "d7f542ee_140dfe3a",
       "range": {
         "startLine": 265,
         "startChar": 6,
@@ -151,6 +271,30 @@
       "writtenOn": "2020-03-24T00:45:40Z",
       "side": 1,
       "message": "Consider a second report of type PER_DEVICE_HISTOGRAM",
+      "range": {
+        "startLine": 293,
+        "startChar": 6,
+        "endLine": 293,
+        "endChar": 18
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4315ecfd_862a4ac4",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 12200
+      },
+      "writtenOn": "2020-03-24T01:11:19Z",
+      "side": 1,
+      "message": "ditto",
+      "parentUuid": "1328bd2a_b230a637",
       "range": {
         "startLine": 293,
         "startChar": 6,
