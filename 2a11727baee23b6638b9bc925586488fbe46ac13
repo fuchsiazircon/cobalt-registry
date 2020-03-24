@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f35ad839_537c083a",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T17:55:04Z",
+      "side": 1,
+      "message": "Note that this is a comment about the metric not the report. You might want to add a comment about the report above the report.\n\nFor the comment on the metric please indicate what the trigger is, what data is logged, and an order-of-magnitude-level\nestimate of the frequency. Something like (I\u0027m just making this up since I know nothing about your domain here...)\n\nOnce per boot we log a \"1\" along with the type of ndpra configuration, for each configuration found.\n\nor\n\nEvery time the user goes through the configuration dialogue we log a \"1\" along with the type of ndpra configuration they configured.\n\nor\n\nEvery 5 minutes, for each type of ndpra configuraiton, we log the number of network interfaces found with that ndpra configuraiton.",
+      "range": {
+        "startLine": 398,
+        "startChar": 2,
+        "endLine": 398,
+        "endChar": 29
+      },
+      "revId": "2a11727baee23b6638b9bc925586488fbe46ac13",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
