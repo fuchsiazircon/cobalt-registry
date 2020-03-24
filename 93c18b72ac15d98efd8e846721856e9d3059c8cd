@@ -1,0 +1,211 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a2fdd67f_e7b63a1b",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T00:45:40Z",
+      "side": 1,
+      "message": "Please say:\n\n...log a \"1\" every time fetch_blob fails...\n\nThis is because with the EVENT_COUNT metric type you log an integer count each time.\n\nUnless you want to buffer in-process and log the total number after a minute.",
+      "range": {
+        "startLine": 209,
+        "startChar": 10,
+        "endLine": 209,
+        "endChar": 24
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7a4f2bd6_ef826168",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T00:45:40Z",
+      "side": 1,
+      "message": "Consider a second report of type PER_DEVICE_HISTOGRAM",
+      "range": {
+        "startLine": 237,
+        "startChar": 18,
+        "endLine": 237,
+        "endChar": 43
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8d9271ce_f6936ed9",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T00:45:40Z",
+      "side": 1,
+      "message": "Please say\n\n... logs \"1\" along with whether the package was...\n\n\nBTW you spelled \"whether\" wrong.",
+      "range": {
+        "startLine": 249,
+        "startChar": 8,
+        "endLine": 249,
+        "endChar": 37
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1c3dd9d8_9c833d04",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 251,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T00:45:40Z",
+      "side": 1,
+      "message": "Oh, so you expect not_font to never be used but you want to make sure. yeah?",
+      "range": {
+        "startLine": 251,
+        "startChar": 35,
+        "endLine": 251,
+        "endChar": 53
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d7f542ee_140dfe3a",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 265,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T00:45:40Z",
+      "side": 1,
+      "message": "Consider a second report of type PER_DEVICE_HISTOGRAM",
+      "range": {
+        "startLine": 265,
+        "startChar": 6,
+        "endLine": 265,
+        "endChar": 17
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b30ebaae_791292d1",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T00:45:40Z",
+      "side": 1,
+      "message": "Logs \"1\" along with the load result.",
+      "range": {
+        "startLine": 276,
+        "startChar": 70,
+        "endLine": 277,
+        "endChar": 35
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1328bd2a_b230a637",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 293,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T00:45:40Z",
+      "side": 1,
+      "message": "Consider a second report of type PER_DEVICE_HISTOGRAM",
+      "range": {
+        "startLine": 293,
+        "startChar": 6,
+        "endLine": 293,
+        "endChar": 18
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "297beb55_c5007d7c",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T00:45:40Z",
+      "side": 1,
+      "message": "This part is not necessary. \"once per boot\" is good. I just want to understand the resource usage.",
+      "range": {
+        "startLine": 305,
+        "startChar": 16,
+        "endLine": 305,
+        "endChar": 40
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9e8fd1d3_b8b9955e",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-24T00:45:40Z",
+      "side": 1,
+      "message": "Logs a \"1\" along with the status.\n\nSimilarly below.",
+      "range": {
+        "startLine": 331,
+        "startChar": 70,
+        "endLine": 332,
+        "endChar": 22
+      },
+      "revId": "93c18b72ac15d98efd8e846721856e9d3059c8cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
