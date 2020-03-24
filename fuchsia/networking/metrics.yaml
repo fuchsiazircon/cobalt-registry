@@ -391,3 +391,30 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+
+#####################################################################
+# dhcp_v6_configuration
+#
+# Count the number of unique instances of each DHCPv6 configuration.
+#####################################################################
+- id: 12
+  metric_name: dhcp_v6_configuration
+  metric_type: EVENT_OCCURRED
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/12/10"
+  metric_dimensions:
+    - dimension: configuration_from_ndpra
+      event_codes:
+        0: no_configuration
+        1: managed_address
+        2: other_configurations
+      max_event_code: 7
+  reports:
+    - report_name: dhcp_v6_configuration
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
