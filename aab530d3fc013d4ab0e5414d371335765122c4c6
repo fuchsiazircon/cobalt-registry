@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "0232a181_9b13bbe6",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 6766
+      },
+      "writtenOn": "2020-03-25T20:10:12Z",
+      "side": 1,
+      "message": "What is this one?",
+      "range": {
+        "startLine": 27,
+        "startChar": 11,
+        "endLine": 27,
+        "endChar": 54
+      },
+      "revId": "aab530d3fc013d4ab0e5414d371335765122c4c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
