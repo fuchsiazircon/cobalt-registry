@@ -408,3 +408,36 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/03/20"
+################################################################################
+# Compression format
+#
+# Total file sizes per compression format
+################################################################################
+- id: 15
+  metric_name: compression_format
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: "source"
+      event_codes:
+        0: Unknown
+        1: BlobFs
+    - dimension: "compression_format"
+      event_codes:
+        0: Unknown
+        1: Uncompressed
+        2: LZ4
+        3: ZSTD
+        4: ZSTDSeekable
+  reports:
+    ############################################################################
+    # A fleet-wide summary.
+    ############################################################################
+    - report_name: compression_per_device
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/20"
