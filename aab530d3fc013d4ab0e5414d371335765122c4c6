@@ -22,6 +22,30 @@
       "revId": "aab530d3fc013d4ab0e5414d371335765122c4c6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ceefe9ad_7be04f89",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-03-26T01:39:37Z",
+      "side": 1,
+      "message": "I was intending any case that didn\u0027t look exactly like our expectation for a new account or an existing account, i.e. one directory with the wrong name or multiple directories. I don\u0027t love the name and am happy to change. I did like the symmetry to the other Create*PersistentAccount cases.",
+      "parentUuid": "0232a181_9b13bbe6",
+      "range": {
+        "startLine": 27,
+        "startChar": 11,
+        "endLine": 27,
+        "endChar": 54
+      },
+      "revId": "aab530d3fc013d4ab0e5414d371335765122c4c6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
