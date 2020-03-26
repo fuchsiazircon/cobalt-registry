@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1c1ba16c_de0c0644",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-03-26T22:43:39Z",
+      "side": 1,
+      "message": "Sure, I added the expectation in here - they are rare.",
+      "parentUuid": "e0377b63_9336bea2",
+      "range": {
+        "startLine": 14,
+        "startChar": 9,
+        "endLine": 14,
+        "endChar": 18
+      },
+      "revId": "3a638e48d13d11f101e268b0ac5e782997aa7f24",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9b7cfa18_a5146efe",
         "filename": "fuchsia/modular/metrics.yaml",
         "patchSetId": 3
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "6f6ae15d_25f75c6f",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 82,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-03-26T22:43:39Z",
+      "side": 1,
+      "message": "Good point, I created fxb/49064 for the team to track this",
+      "parentUuid": "9b7cfa18_a5146efe",
+      "range": {
+        "startLine": 82,
+        "startChar": 4,
+        "endLine": 82,
+        "endChar": 33
+      },
+      "revId": "3a638e48d13d11f101e268b0ac5e782997aa7f24",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4b0c315b_c6e5d655",
         "filename": "fuchsia/modular/metrics.yaml",
         "patchSetId": 3
@@ -68,6 +116,30 @@
       "revId": "3a638e48d13d11f101e268b0ac5e782997aa7f24",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2985d107_fb5d1a06",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 146,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-03-26T22:43:39Z",
+      "side": 1,
+      "message": "Good point, I created fxb/49064 for the team to track this",
+      "parentUuid": "4b0c315b_c6e5d655",
+      "range": {
+        "startLine": 146,
+        "startChar": 4,
+        "endLine": 146,
+        "endChar": 33
+      },
+      "revId": "3a638e48d13d11f101e268b0ac5e782997aa7f24",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
