@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "fe66eecf_5243a92d",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-03-27T22:10:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "568bc163_0aff9a37",
+      "range": {
+        "startLine": 414,
+        "startChar": 2,
+        "endLine": 414,
+        "endChar": 42
+      },
+      "revId": "fbbf4b684af75d4726f00c3dbf3c60f2d1aa47ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8bdeca73_df960b73",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 3
@@ -36,6 +60,30 @@
       "writtenOn": "2020-03-27T21:35:55Z",
       "side": 1,
       "message": "Is this dimension actually necessary? If this metric is specifically about BlobFS you could name it blobfs_compression_format and not use this dimension.",
+      "range": {
+        "startLine": 420,
+        "startChar": 18,
+        "endLine": 420,
+        "endChar": 24
+      },
+      "revId": "fbbf4b684af75d4726f00c3dbf3c60f2d1aa47ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1aedb08_ecaacfaa",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-03-27T22:10:46Z",
+      "side": 1,
+      "message": "I want to keep the option open for other filesystems to be able to use this with minimal changes. I\u0027ve kept the code paths which handle this metric pretty generic as well with the same intention.",
+      "parentUuid": "8bdeca73_df960b73",
       "range": {
         "startLine": 420,
         "startChar": 18,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "77a70516_2b79056e",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-03-27T22:10:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9924b89_a1c481a2",
+      "range": {
+        "startLine": 438,
+        "startChar": 24,
+        "endLine": 438,
+        "endChar": 27
+      },
+      "revId": "fbbf4b684af75d4726f00c3dbf3c60f2d1aa47ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5025284b_a366ac84",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 3
@@ -82,6 +154,30 @@
       "writtenOn": "2020-03-27T21:35:55Z",
       "side": 1,
       "message": "You could just use MB instead of bytes as your unit, rounding the value in your own process. Its up to you. But then you could use a step_size of 5 here.",
+      "range": {
+        "startLine": 441,
+        "startChar": 21,
+        "endLine": 441,
+        "endChar": 28
+      },
+      "revId": "fbbf4b684af75d4726f00c3dbf3c60f2d1aa47ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "16d8922b_e161dcab",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-03-27T22:10:46Z",
+      "side": 1,
+      "message": "I would like to keep it in bytes, the code for that is simpler.\n\nThe Counters are incremented multiple times with the size of each file. Rounding at that point would not work for file sizes \u003c 1 MB. Flushing to Cobalt is done from a separate thread, and I don\u0027t want to introduce any synchronization between that and the logging thread - we would have to know when it\u0027s safe to flush if we rounded once all the increments were done.",
+      "parentUuid": "5025284b_a366ac84",
       "range": {
         "startLine": 441,
         "startChar": 21,
