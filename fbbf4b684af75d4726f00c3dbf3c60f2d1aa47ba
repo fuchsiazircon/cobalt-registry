@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "568bc163_0aff9a37",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 414,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-27T21:35:55Z",
+      "side": 1,
+      "message": "Please add the details from our IM chat about this: What is the trigger, what is the unit. For example write something like this:\n\nJust after boot when BlobFs first starts up, for each of the compression formats, we count the number of blobs that use that format and log the count to Cobalt.",
+      "range": {
+        "startLine": 414,
+        "startChar": 2,
+        "endLine": 414,
+        "endChar": 42
+      },
+      "revId": "fbbf4b684af75d4726f00c3dbf3c60f2d1aa47ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8bdeca73_df960b73",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-27T21:35:55Z",
+      "side": 1,
+      "message": "Is this dimension actually necessary? If this metric is specifically about BlobFS you could name it blobfs_compression_format and not use this dimension.",
+      "range": {
+        "startLine": 420,
+        "startChar": 18,
+        "endLine": 420,
+        "endChar": 24
+      },
+      "revId": "fbbf4b684af75d4726f00c3dbf3c60f2d1aa47ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9924b89_a1c481a2",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-27T21:35:55Z",
+      "side": 1,
+      "message": "I would add a comment of explanation:\nBecause we only log the count once per boot, we use MAX here in case a device reboots several times during the day.",
+      "range": {
+        "startLine": 438,
+        "startChar": 24,
+        "endLine": 438,
+        "endChar": 27
+      },
+      "revId": "fbbf4b684af75d4726f00c3dbf3c60f2d1aa47ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5025284b_a366ac84",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 441,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-27T21:35:55Z",
+      "side": 1,
+      "message": "You could just use MB instead of bytes as your unit, rounding the value in your own process. Its up to you. But then you could use a step_size of 5 here.",
+      "range": {
+        "startLine": 441,
+        "startChar": 21,
+        "endLine": 441,
+        "endChar": 28
+      },
+      "revId": "fbbf4b684af75d4726f00c3dbf3c60f2d1aa47ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
