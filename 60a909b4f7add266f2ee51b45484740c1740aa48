@@ -46,6 +46,30 @@
       "revId": "60a909b4f7add266f2ee51b45484740c1740aa48",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cca74333_4494ff32",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 28850
+      },
+      "writtenOn": "2020-03-30T18:19:51Z",
+      "side": 1,
+      "message": "Have you considered using a histogram for the size with the dimensions?\\\nsince EVENT_COUNT stores anything the times an event happened, not a quantity.\n\nThe other option is using INTEGER type, which is kinda what you want.",
+      "parentUuid": "4a4b1bce_9bc459d0",
+      "range": {
+        "startLine": 449,
+        "startChar": 8,
+        "endLine": 451,
+        "endChar": 26
+      },
+      "revId": "60a909b4f7add266f2ee51b45484740c1740aa48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
