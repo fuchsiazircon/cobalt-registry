@@ -22,6 +22,30 @@
       "revId": "60a909b4f7add266f2ee51b45484740c1740aa48",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4a4b1bce_9bc459d0",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-03-30T18:04:35Z",
+      "side": 1,
+      "message": "No particular reason. Just wanted the order of magnitude to be in MB. The total size of all blobs is ~360MB, 5MB looked like a reasonable small number in MB.",
+      "parentUuid": "87c7d344_5759ab97",
+      "range": {
+        "startLine": 449,
+        "startChar": 8,
+        "endLine": 451,
+        "endChar": 26
+      },
+      "revId": "60a909b4f7add266f2ee51b45484740c1740aa48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
