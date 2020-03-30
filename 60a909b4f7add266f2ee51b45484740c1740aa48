@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "87c7d344_5759ab97",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 28850
+      },
+      "writtenOn": "2020-03-30T17:33:42Z",
+      "side": 1,
+      "message": "Why 5MB?",
+      "range": {
+        "startLine": 449,
+        "startChar": 8,
+        "endLine": 451,
+        "endChar": 26
+      },
+      "revId": "60a909b4f7add266f2ee51b45484740c1740aa48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
