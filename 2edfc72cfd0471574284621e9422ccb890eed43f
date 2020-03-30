@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "f956ee5f_14414a32",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-03-30T22:29:38Z",
+      "side": 1,
+      "message": "I know, sorry, that comment is out of date. That is what I meant by \"We no longer mandate...\"",
+      "parentUuid": "e283cd81_0e1b25f3",
+      "range": {
+        "startLine": 21,
+        "startChar": 15,
+        "endLine": 21,
+        "endChar": 27
+      },
+      "revId": "2edfc72cfd0471574284621e9422ccb890eed43f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "072c21c3_b75d7acf",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
