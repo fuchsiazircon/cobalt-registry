@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "e283cd81_0e1b25f3",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-03-30T21:36:36Z",
+      "side": 1,
+      "message": "Sure, I can make it clear in the comment. Although I was under the impression that the units should be microseconds: https://cs.corp.google.com/fuchsia/third_party/cobalt/src/registry/metric_definition.proto?dr\u003dC\u0026g\u003d0\u0026l\u003d120",
+      "parentUuid": "84e54755_a3fec45e",
+      "range": {
+        "startLine": 21,
+        "startChar": 15,
+        "endLine": 21,
+        "endChar": 27
+      },
+      "revId": "2edfc72cfd0471574284621e9422ccb890eed43f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "072c21c3_b75d7acf",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "46b9ee92_d19cc186",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-03-30T21:36:36Z",
+      "side": 1,
+      "message": "Good suggestion, thank you!",
+      "parentUuid": "072c21c3_b75d7acf",
+      "range": {
+        "startLine": 25,
+        "startChar": 19,
+        "endLine": 25,
+        "endChar": 38
+      },
+      "revId": "2edfc72cfd0471574284621e9422ccb890eed43f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "2d8f19a0_9342ae36",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
@@ -59,6 +107,30 @@
       "writtenOn": "2020-03-30T20:32:53Z",
       "side": 1,
       "message": "This will work in the current version of Cobalt because in the current version as soon as you get an OK response from the Cobalt FIDL API you can be sure that Cobalt has written the event down and so it is safe to reboot. In the next version of Cobalt we are building, Cobalt 1.1, there is at present a problem because we will always do do some in-memory local aggregation that is snapshotted every minute. This means that if you Log() to Cobalt and then immediately shut-down the device you may lose data.\n\nBut we now plan to fix this by implementing journalling: fxb/49213",
+      "range": {
+        "startLine": 50,
+        "startChar": 11,
+        "endLine": 50,
+        "endChar": 19
+      },
+      "revId": "2edfc72cfd0471574284621e9422ccb890eed43f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2adc95bb_72bc7f3d",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-03-30T21:36:36Z",
+      "side": 1,
+      "message": "Thanks for the heads up. I\u0027ll be sure to keep an eye on that bug. Is there a timeline for when the team is planning on addressing it?",
+      "parentUuid": "2d8f19a0_9342ae36",
       "range": {
         "startLine": 50,
         "startChar": 11,
@@ -91,6 +163,30 @@
       "revId": "2edfc72cfd0471574284621e9422ccb890eed43f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8ecf0f2b_6db6f018",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 73,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2020-03-30T21:36:36Z",
+      "side": 1,
+      "message": "Yes, we know of this existing metric. It seems duplicative at the moment, but the power manager will eventually deal with more than just this temperature sensor. And at some point we\u0027ll want to capture temperatures beyond just the single sensor that system metrics is using. Also, owning the metric means we have some more control over the collection policies (sampling rate, data range, etc.).",
+      "parentUuid": "d092b119_9687f4a7",
+      "range": {
+        "startLine": 73,
+        "startChar": 15,
+        "endLine": 73,
+        "endChar": 30
+      },
+      "revId": "2edfc72cfd0471574284621e9422ccb890eed43f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
