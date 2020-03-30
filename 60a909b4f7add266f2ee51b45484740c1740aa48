@@ -70,6 +70,30 @@
       "revId": "60a909b4f7add266f2ee51b45484740c1740aa48",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b0b585ef_2192f6fb",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 451,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-03-30T18:28:29Z",
+      "side": 1,
+      "message": "The INTEGER metric type in metric_definitions.proto has this comment:\n    // This metric type is part of Cobalt 1.1. Do not use it yet.\n\nI checked with Mitch about this as well, I believe the intention is to rename EVENT_COUNT to INTEGER at some point, so EVENT_COUNT can be used to track any integer values.\n\nI\u0027m not sure I understand the histogram option you mention. Did you mean tracking sizes of individual files instead of a total?",
+      "parentUuid": "cca74333_4494ff32",
+      "range": {
+        "startLine": 449,
+        "startChar": 8,
+        "endLine": 451,
+        "endChar": 26
+      },
+      "revId": "60a909b4f7add266f2ee51b45484740c1740aa48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
