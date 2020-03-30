@@ -11,90 +11,57 @@ metric_definitions:
 #####################################################################
 # thermal_limiting_elapsed_time
 #
-# Records the duration of a period of thermal limiting (where the
-# thermal load is greater than 0). The duration is reported after
-# a device exits a period of thermal limiting. The `average_cpu_load`
-# dimension provides a hint about the CPU load during the period.
-# The `max_thermal_load` dimension reports the highest thermal load
-# that was experienced during the period. The `max_cpu_p_state`
-# dimension reports the highest CPU P-state that was experienced
-# during the period.
+# Records the duration in seconds of a period of thermal limiting
+# (where the thermal load is greater than 0). The duration is
+# reported after the device exits thermal limiting, either due to
+# mitigation or system shutdown.
 #####################################################################
 - id: 1
   metric_name: thermal_limiting_elapsed_time
   metric_type: ELAPSED_TIME
-  metric_dimensions:
-    - dimension: average_cpu_load
-      event_codes:
-        0: Below25PercentOfMax
-        1: Below50PercentOfMax
-        2: Below75PercentOfMax
-        3: Below100PercentOfMax
-    - dimension: max_thermal_load
-      event_codes:
-        0: Under10
-        1: Under20
-        2: Under30
-        3: Under40
-        4: Under50
-        5: Under60
-        6: Under70
-        7: Under80
-        8: Under90
-        9: Under100
-    - dimension: max_cpu_p_state
-      event_codes:
-        0: PState0
-        1: PState1
-        2: PState2
-        3: PState3
-        4: PState4
-        5: PState5
-        6: PState6
-        7: PState7
-        8: PState8
-        9: PState9
-        10: PState10
-        11: PState11
-        12: PState12
-        13: PState13
-        14: PState14
-        15: PState15
   reports:
-    - report_name: thermal_limiting_elapsed_time
-      id: 2
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
+    - report_name: thermal_limiting_elapsed_time_agg
+      id: 3
+      report_type: NUMERIC_AGGREGATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: thermal_limiting_elapsed_time_hist
+      id: 4
+      report_type: PER_DEVICE_HISTOGRAM
+      window_size:
+      - 1
+      aggregation_type: MAX
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 10   # 10 seconds
+          num_buckets: 360   # 1 hour
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/02/13"
 
 
 #####################################################################
-# thermal_event_occurred
+# thermal_limit_result
 #
-# Log an event where the device has crossed a thermal threshold. The
-# type of threshold that was crossed is indicated by the `event_type`
-# dimension. Crossing a thermal threshold indicates the device is
-# operating at a higher temperature than is desired or expected, and
-# should therefore be considered a generally rare event without an
-# estimate on frequency.
+# Log the result of thermal mitigation. When the device is being
+# thermally limited, we will either exit limiting after successful
+# mitigation, or by device reboot if mitigation was not successful.
+# Entering thermal mitigation indicates the device is operating at a
+# higher temperature than is desired or expected, and should
+# therefore be considered a generally rare event without an estimate
+# on frequency.
 #####################################################################
-- id: 2
-  metric_name: thermal_event_occurred
+- id: 5
+  metric_name: thermal_limit_result
   metric_type: EVENT_OCCURRED
   metric_dimensions:
-    - dimension: event_type
+    - dimension: result
       event_codes:
-        0: ThermalLimitBegin
-        1: ThermalLimitEnd
-        2: ThermalShutdown
+        0: Mitigated
+        1: Shutdown
       max_event_code: 7
   reports:
-    - report_name: thermal_event_counts
+    - report_name: thermal_limit_result_count
       id: 1
       report_type: SIMPLE_OCCURRENCE_COUNT
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
@@ -105,40 +72,23 @@ metric_definitions:
 
 
 #####################################################################
-# selected_p_state
-#
-# Records the current CPU P-state selection at each iteration of the
-# thermal policy. The histogram data is flushed to Cobalt after 100
-# iterations (100 seconds).
-#####################################################################
-- id: 3
-  metric_name: selected_cpu_p_state
-  metric_type: INT_HISTOGRAM
-  int_buckets:
-    linear:
-      floor: 0
-      num_buckets: 16
-      step_size: 1
-  reports:
-    - report_name: selected_cpu_p_state_histogram
-      id: 1
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2021/02/13"
-
-
-#####################################################################
 # raw_temperature
 #
 # Records the raw temperature as seen by the PowerManager at each
-# iteration of the thermal policy. The histogram data is flushed to
-# Cobalt after 100 iterations (100 seconds).
+# iteration of the thermal policy. The 'sensor' dimension is used to
+# select and identify which temperature sensor the metric is referring
+# to. The histogram data is flushed to Cobalt after 100 iterations
+# (100 seconds).
 #####################################################################
-- id: 4
+- id: 6
   metric_name: raw_temperature
   metric_type: INT_HISTOGRAM
+  metric_dimensions:
+    - dimension: sensor
+      event_codes:
+        0: Ambient
+        1: ThermalPolicyInput1
+      max_event_code: 15
   int_buckets:
     linear:
       floor: 20         # 20C
