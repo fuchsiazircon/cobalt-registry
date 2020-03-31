@@ -40,7 +40,7 @@ metric_definitions:
         - 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/15"
+    expiration_date: "2021/04/15"
 
 ################################################################################
 # OTA Start
@@ -68,7 +68,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/15"
+    expiration_date: "2021/04/15"
 
 ################################################################################
 # OTA Result Attempts
@@ -122,7 +122,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/15"
+    expiration_date: "2021/04/15"
 
 
 ################################################################################
@@ -168,7 +168,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/15"
+    expiration_date: "2021/04/15"
 
 
 ################################################################################
@@ -201,7 +201,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/15"
+    expiration_date: "2021/04/15"
 
 ################################################################################
 # Fetch Blob Result
