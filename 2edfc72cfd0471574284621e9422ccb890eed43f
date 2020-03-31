@@ -167,6 +167,30 @@
     },
     {
       "key": {
+        "uuid": "afee1e97_6828ee59",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-03-31T00:40:24Z",
+      "side": 1,
+      "message": "Not yet, but I\u0027ll make sure I update the bug with progress when I have a better idea of the scope/timeline of this project.",
+      "parentUuid": "2adc95bb_72bc7f3d",
+      "range": {
+        "startLine": 50,
+        "startChar": 11,
+        "endLine": 50,
+        "endChar": 19
+      },
+      "revId": "2edfc72cfd0471574284621e9422ccb890eed43f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d092b119_9687f4a7",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
