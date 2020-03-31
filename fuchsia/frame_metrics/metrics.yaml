@@ -89,7 +89,7 @@ metric_definitions:
       id: 1
       report_type: SIMPLE_OCCURRENCE_COUNT
       local_privacy_noise_level: NONE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/02/06"
