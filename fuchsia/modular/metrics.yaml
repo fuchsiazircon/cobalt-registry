@@ -24,12 +24,19 @@ metric_definitions:
       event_codes:
         0: BootedToBaseMgr
         1: BootedToSessionMgr
+        # A session was created where a new account ID was assigned.
         2: CreateSessionNewPersistentAccount
+        # A session was created where a single random account ID
+        # directory was successfully found.
         3: CreateSessionExistingPersistentAccount
         # A session was created where the account ID could not be
         # confirmed using the set of existing account directories.
         4: CreateSessionUnverifiablePersistentAccount
+        # A session was created for an ephemeral account.
         5: CreateSessionNewEphemeralAccount
+        # A session was created where the standard account ID = 0
+        # directory was successfully found.
+        6: CreateSessionExistingFixedAccount
       max_event_code: 10
   reports:
     #####################################################################
