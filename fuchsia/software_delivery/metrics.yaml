@@ -577,6 +577,7 @@ metric_definitions:
         74: zx_err_connection_refused
         75: zx_err_connection_reset
         76: zx_err_connection_aborted
+        32767: unexpected_zx_status_value
     - dimension: resolver_type
       event_codes:
         0: regular
