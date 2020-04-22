@@ -22,6 +22,30 @@
       "revId": "2a11727baee23b6638b9bc925586488fbe46ac13",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4a4ba374_d227654c",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 398,
+      "author": {
+        "id": 18697
+      },
+      "writtenOn": "2020-04-22T15:49:55Z",
+      "side": 1,
+      "message": "Done - I took the liberty of updating the rest of the comments in this file to match that format as well.",
+      "parentUuid": "f35ad839_537c083a",
+      "range": {
+        "startLine": 398,
+        "startChar": 2,
+        "endLine": 398,
+        "endChar": 29
+      },
+      "revId": "2a11727baee23b6638b9bc925586488fbe46ac13",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
