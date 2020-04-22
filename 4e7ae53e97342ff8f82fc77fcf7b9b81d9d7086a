@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c9662e29_a3aa4903",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-04-22T15:51:46Z",
+      "side": 1,
+      "message": "Thanks for changing all of these comments. They are better now.",
+      "range": {
+        "startLine": 124,
+        "startChar": 2,
+        "endLine": 124,
+        "endChar": 15
+      },
+      "revId": "4e7ae53e97342ff8f82fc77fcf7b9b81d9d7086a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
