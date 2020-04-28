@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "95cbb726_da9b93bd",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-04-28T23:10:29Z",
+      "side": 1,
+      "message": "Ah ok, thanks for clarifying! That sounds fine then.",
+      "parentUuid": "86064bd9_ce8ba362",
+      "range": {
+        "startLine": 514,
+        "startChar": 28,
+        "endLine": 514,
+        "endChar": 39
+      },
+      "revId": "27f0c177408a0673382251eab4e775a4f8a39eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e9855f6d_d83a5e01",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 3
@@ -108,6 +132,30 @@
       "side": 1,
       "message": "I have not. I think this would be on us to decide.\n\nFWIW, the following are some measurements I have from my device after doing a quick test (a few thousand samples, collected during startup):\n\nmin: 3542ns (3.5us)\nmax: 46,260,7808ns (46,260us)\np50: 1,481,818ns (1,481us)\np90: 6,094,041ns (6,094us)\n\nSo I think starting at 10us and going up by doubling for 10 buckets is reasonable, that gives us a range of (10us, 10,240us). We could do 12 buckets to cover the entire range I measured.",
       "parentUuid": "e9855f6d_d83a5e01",
+      "range": {
+        "startLine": 527,
+        "startChar": 2,
+        "endLine": 532,
+        "endChar": 24
+      },
+      "revId": "27f0c177408a0673382251eab4e775a4f8a39eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e7b0582c_baa4b2ae",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-04-28T23:10:29Z",
+      "side": 1,
+      "message": "Those numbers are helpful, thanks!\n\nI would suggest erring on the side of more buckets, so if 12 would cover the entire range you saw locally, we could perhaps go with 15 or 16. If the buckets at the higher end are empty in the typical case, then those would simply show up as zero, but if we do hit corner cases with huge latencies, it might be useful to know a more precise range for those outliers. WDYT?",
+      "parentUuid": "df4920ed_528c8478",
       "range": {
         "startLine": 527,
         "startChar": 2,
