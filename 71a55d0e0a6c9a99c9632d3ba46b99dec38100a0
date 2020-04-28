@@ -22,6 +22,30 @@
       "revId": "71a55d0e0a6c9a99c9632d3ba46b99dec38100a0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a7a32844_ee5a9c8e",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2020-04-28T22:13:49Z",
+      "side": 1,
+      "message": "Ack -- Per offline discussion, sticking with bytes.\n\nI want to keep the UpTo prefix because I think it minimizes the chance of weird codegen issues.\n\n@Mitch -- are there any issues with having an event code that starts with a numeric?",
+      "parentUuid": "3fd1d98a_714d517f",
+      "range": {
+        "startLine": 544,
+        "startChar": 0,
+        "endLine": 550,
+        "endChar": 19
+      },
+      "revId": "71a55d0e0a6c9a99c9632d3ba46b99dec38100a0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
