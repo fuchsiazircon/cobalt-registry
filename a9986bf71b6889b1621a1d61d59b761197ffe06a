@@ -22,6 +22,52 @@
       "revId": "a9986bf71b6889b1621a1d61d59b761197ffe06a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "78179919_b4067cb8",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 544,
+      "author": {
+        "id": 28850
+      },
+      "writtenOn": "2020-04-28T21:47:22Z",
+      "side": 1,
+      "message": "use KiB as unit. People may argh whether this is KiB 1024 kB 1000 KB 1024 or 1000, and blah because OSes have been terrible at this in the past.",
+      "range": {
+        "startLine": 544,
+        "startChar": 11,
+        "endLine": 544,
+        "endChar": 17
+      },
+      "revId": "a9986bf71b6889b1621a1d61d59b761197ffe06a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5299a647_ea255542",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 551,
+      "author": {
+        "id": 28850
+      },
+      "writtenOn": "2020-04-28T21:47:22Z",
+      "side": 1,
+      "message": "512KiB+",
+      "range": {
+        "startLine": 551,
+        "startChar": 11,
+        "endLine": 551,
+        "endChar": 17
+      },
+      "revId": "a9986bf71b6889b1621a1d61d59b761197ffe06a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }

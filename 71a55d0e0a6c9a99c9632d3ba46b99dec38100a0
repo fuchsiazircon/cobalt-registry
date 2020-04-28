@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3fd1d98a_714d517f",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 28850
+      },
+      "writtenOn": "2020-04-28T21:47:22Z",
+      "side": 1,
+      "message": "can we remove the UpTo prefix and simply call this:\nprefetch_size in block numbers?\nAny operation that requires fetching from disk, if this is a read ahead on a cold path, will be in number of blocks. The size matters as a multiple of the block operation performed more than the actual size of the ops.\nYou can include as a nother dimension the block size used by the file system. Which is usually pretty fixed at this point, but may change.\n8k",
+      "range": {
+        "startLine": 544,
+        "startChar": 0,
+        "endLine": 550,
+        "endChar": 19
+      },
+      "revId": "71a55d0e0a6c9a99c9632d3ba46b99dec38100a0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
