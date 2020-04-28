@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b9d40e90_a322a091",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-04-28T22:34:03Z",
+      "side": 1,
+      "message": "Nanoseconds seems a little optimistic to me. We should probably go for a larger granularity, maybe microseconds? Large numbers on the histogram can be hard to read.",
+      "range": {
+        "startLine": 514,
+        "startChar": 28,
+        "endLine": 514,
+        "endChar": 39
+      },
+      "revId": "27f0c177408a0673382251eab4e775a4f8a39eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e9855f6d_d83a5e01",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-04-28T22:34:03Z",
+      "side": 1,
+      "message": "I\u0027m assuming you\u0027ve already discussed with Mitch if these settings make sense for this case.",
+      "range": {
+        "startLine": 527,
+        "startChar": 2,
+        "endLine": 532,
+        "endChar": 24
+      },
+      "revId": "27f0c177408a0673382251eab4e775a4f8a39eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5087e3f2_0f67ed3b",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 555,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-04-28T22:34:03Z",
+      "side": 1,
+      "message": "The buckets look reasonable to me!",
+      "range": {
+        "startLine": 548,
+        "startChar": 0,
+        "endLine": 555,
+        "endChar": 27
+      },
+      "revId": "27f0c177408a0673382251eab4e775a4f8a39eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c544fe84_70788ccb",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 563,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-04-28T22:34:03Z",
+      "side": 1,
+      "message": "Let\u0027s also include the system version and channel, those might be useful bits of information to track.",
+      "range": {
+        "startLine": 563,
+        "startChar": 6,
+        "endLine": 563,
+        "endChar": 26
+      },
+      "revId": "27f0c177408a0673382251eab4e775a4f8a39eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
