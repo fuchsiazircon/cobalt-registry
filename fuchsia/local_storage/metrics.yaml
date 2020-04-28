@@ -485,6 +485,7 @@ metric_definitions:
         2: LZ4
         3: ZSTD
         4: ZSTDSeekable
+        5: ZSTDChunked
   reports:
     ############################################################################
     # A per-device histogram report.
@@ -507,3 +508,62 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/20"
+################################################################################
+# Page fault latency
+#
+# Histogram of latencies in nanoseconds for satisfying a page fault.
+#
+# Each time a page fault occurs (a client accesses a not-present page in a
+# pager-backed VMO), the latency of the userspace fault handling is recorded
+# and its latency (in nanoseconds) is added to the histogram.
+#
+# Blobfs currently flushes this metric to Cobalt every five minutes (at the
+# same time all other metrics are flushed.)
+#
+# Currently only supported by blobfs, and only when blobfs.userpager=true is set
+# in the build.
+#
+################################################################################
+- id: 17
+  metric_name: page_fault_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 15
+      initial_step: 10000
+      step_multiplier: 2
+  metric_dimensions:
+    - dimension: "source"
+      event_codes:
+        0: Unknown
+        1: BlobFs
+    - dimension: "format"
+      event_codes:
+        0: Unknown
+        1: Uncompressed
+        2: LZ4
+        3: ZSTD
+        4: ZSTDSeekable
+        5: ZSTDChunked
+    - dimension: "read_ahead_size"
+      event_codes:
+        0: 8KiB
+        1: 16KiB
+        2: 32KiB
+        3: 64KiB
+        4: 128KiB
+        5: 256KiB
+        6: 512KiB
+        7: LargerThan512KiB
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: page_fault_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/04/28"
