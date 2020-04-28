@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8a002fa0_ce2da688",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 514,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-04-28T21:28:25Z",
+      "side": 1,
+      "message": "Please add a comment specifying what is the trigger for adding a value to the histogram and what\nis the trigger for sending the histogram to Cobalt. Also what are the units.\n\nSomething like this:\nWhenever there is a page fault we add the latency, in nanoseconds, to the in-memory histogram.\nEvery five minutes we send the histogram to Cobalt.",
+      "range": {
+        "startLine": 514,
+        "startChar": 2,
+        "endLine": 514,
+        "endChar": 11
+      },
+      "revId": "a9986bf71b6889b1621a1d61d59b761197ffe06a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
