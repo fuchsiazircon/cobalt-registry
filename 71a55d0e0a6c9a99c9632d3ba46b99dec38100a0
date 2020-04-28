@@ -46,6 +46,30 @@
       "revId": "71a55d0e0a6c9a99c9632d3ba46b99dec38100a0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f6ea61a5_6c2c02ee",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-04-28T23:11:01Z",
+      "side": 1,
+      "message": "Sorry I can\u0027t remember. You can try it and the build will fail if it is not allowed.",
+      "parentUuid": "a7a32844_ee5a9c8e",
+      "range": {
+        "startLine": 544,
+        "startChar": 0,
+        "endLine": 550,
+        "endChar": 19
+      },
+      "revId": "71a55d0e0a6c9a99c9632d3ba46b99dec38100a0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }

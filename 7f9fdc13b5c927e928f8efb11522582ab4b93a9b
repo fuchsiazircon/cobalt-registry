@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5a82be26_e64ba9dc",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-04-28T23:11:01Z",
+      "side": 1,
+      "message": "This is added to an in-memory histogram in your process. I also wanted the comment to say how often\nyour in-memory histogram is sent over FIDL to Cobalt. I think it is every 5 mintes?",
+      "range": {
+        "startLine": 518,
+        "startChar": 38,
+        "endLine": 518,
+        "endChar": 60
+      },
+      "revId": "7f9fdc13b5c927e928f8efb11522582ab4b93a9b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
