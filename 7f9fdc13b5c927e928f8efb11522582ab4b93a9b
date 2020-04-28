@@ -22,6 +22,30 @@
       "revId": "7f9fdc13b5c927e928f8efb11522582ab4b93a9b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03170512_0981a87b",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-04-28T23:15:32Z",
+      "side": 1,
+      "message": "Yeah that\u0027s right. The existing metrics collector (which I\u0027m assuming we\u0027ll use for this as well) flushes every 5 mins.",
+      "parentUuid": "5a82be26_e64ba9dc",
+      "range": {
+        "startLine": 518,
+        "startChar": 38,
+        "endLine": 518,
+        "endChar": 60
+      },
+      "revId": "7f9fdc13b5c927e928f8efb11522582ab4b93a9b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
