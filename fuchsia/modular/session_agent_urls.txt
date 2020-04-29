@@ -1,3 +1,0 @@
-SessionAgentA
-SessionAgentB
-SessionAgentC
