@@ -70,6 +70,30 @@
       "revId": "71a55d0e0a6c9a99c9632d3ba46b99dec38100a0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5676b585_df2696ca",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 550,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2020-04-29T14:02:49Z",
+      "side": 1,
+      "message": "Seems to work fine!",
+      "parentUuid": "f6ea61a5_6c2c02ee",
+      "range": {
+        "startLine": 544,
+        "startChar": 0,
+        "endLine": 550,
+        "endChar": 19
+      },
+      "revId": "71a55d0e0a6c9a99c9632d3ba46b99dec38100a0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
