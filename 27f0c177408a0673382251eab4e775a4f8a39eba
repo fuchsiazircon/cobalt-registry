@@ -168,6 +168,30 @@
     },
     {
       "key": {
+        "uuid": "29cb5110_15c19549",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2020-04-29T21:10:31Z",
+      "side": 1,
+      "message": "Sorry, I totally missed this. Changing to 15 buckets.",
+      "parentUuid": "e7b0582c_baa4b2ae",
+      "range": {
+        "startLine": 527,
+        "startChar": 2,
+        "endLine": 532,
+        "endChar": 24
+      },
+      "revId": "27f0c177408a0673382251eab4e775a4f8a39eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5087e3f2_0f67ed3b",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 3
