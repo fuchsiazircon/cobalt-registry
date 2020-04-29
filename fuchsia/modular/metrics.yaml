@@ -37,6 +37,9 @@ metric_definitions:
         # A session was created where the standard account ID = 0
         # directory was successfully found.
         6: CreateSessionExistingFixedAccount
+        # A session was created where the standard account ID = 0
+        # directory was successfully used, but others also existed.
+        7: CreateSessionUnverifiableFixedAccount
       max_event_code: 10
   reports:
     #####################################################################
