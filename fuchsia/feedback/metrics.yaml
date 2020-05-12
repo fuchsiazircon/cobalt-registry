@@ -176,6 +176,7 @@ metric_definitions:
         5: Channel
         6: ProductInfo
         7: BoardInfo
+        8: LastRebootInfo
       max_event_code: 32
   reports:
       #####################################################################
