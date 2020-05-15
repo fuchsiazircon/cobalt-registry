@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6ad93051_adb15115",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 239,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-05-15T16:34:49Z",
+      "side": 1,
+      "message": "receives",
+      "range": {
+        "startLine": 239,
+        "startChar": 23,
+        "endLine": 239,
+        "endChar": 31
+      },
+      "revId": "048e285c972f0cf7c6cda65a8714383bc970affb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c5047bdf_3e33be51",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-05-15T16:34:49Z",
+      "side": 1,
+      "message": "wide",
+      "range": {
+        "startLine": 257,
+        "startChar": 64,
+        "endLine": 257,
+        "endChar": 69
+      },
+      "revId": "048e285c972f0cf7c6cda65a8714383bc970affb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
