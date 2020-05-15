@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9b4f9ac2_aed93516",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-05-15T18:37:28Z",
+      "side": 1,
+      "message": "Is this the name of something?",
+      "range": {
+        "startLine": 240,
+        "startChar": 11,
+        "endLine": 240,
+        "endChar": 22
+      },
+      "revId": "5e84cc436ec4b4a8b382976532aaf14f6ff1033c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "779c2270_fb9246a9",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-05-15T18:37:28Z",
+      "side": 1,
+      "message": "success or failure of what?",
+      "range": {
+        "startLine": 249,
+        "startChar": 17,
+        "endLine": 249,
+        "endChar": 23
+      },
+      "revId": "5e84cc436ec4b4a8b382976532aaf14f6ff1033c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7cbb91e6_130724ff",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-05-15T18:37:28Z",
+      "side": 1,
+      "message": "choose a date a year from now unless you actually want this to expire.",
+      "range": {
+        "startLine": 273,
+        "startChar": 22,
+        "endLine": 273,
+        "endChar": 32
+      },
+      "revId": "5e84cc436ec4b4a8b382976532aaf14f6ff1033c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
