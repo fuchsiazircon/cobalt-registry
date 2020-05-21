@@ -45,6 +45,9 @@
     - project_name:    feedback
       project_id:      4228153068 # legacy long project_id
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    flash_ts
+      project_id:      2
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    frame_metrics
       project_id:      2820332838 # legacy long project_id
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
@@ -72,15 +75,12 @@
     - project_name:    networking
       project_id:      1
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    power
+      project_id:      3
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    session_framework
       project_id:      2550112954 # legacy long project_id
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    software_delivery
       project_id:      4247972873 # legacy long project_id
-      project_contact: fuchsia-cobalt-dashboard-owners@google.com
-    - project_name:    flash_ts
-      project_id:      2
-      project_contact: fuchsia-cobalt-dashboard-owners@google.com
-    - project_name:    power
-      project_id:      3
       project_contact: fuchsia-cobalt-dashboard-owners@google.com

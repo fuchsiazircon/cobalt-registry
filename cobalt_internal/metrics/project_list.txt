@@ -2,6 +2,12 @@ cobalt_internal/metrics
 2147483647/205836624
 fuchsia/e2e_test
 1/2081887856
+fuchsia/feedback
+1/4228153068
+fuchsia/flash_ts
+1/2
+fuchsia/frame_metrics
+1/2820332838
 fuchsia/fuchsia_test_app
 1/942422947
 fuchsia/test_app2
@@ -24,8 +30,14 @@ fuchsia/managed_os
 1/285903809
 fuchsia/media
 1/3142410971
+fuchsia/memory
+1/3509424520
 fuchsia/modular
 1/2165403525
+fuchsia/networking
+1/1
+fuchsia/power
+1/4
 fuchsia/software_delivery
 1/4247972873
 fuchsia/session_framework
