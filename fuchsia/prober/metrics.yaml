@@ -274,6 +274,48 @@ metric_definitions:
     expiration_date: "2020/09/16"
 
 #####################################################################
+# update_duration_new
+#
+# This is a fictional metric used for the development of Cobalt 1.1.
+# We log how long it takes (in microseconds) to complete specific
+# steps in updating a device.
+#####################################################################
+- id: 15
+  metric_name: update_duration_new
+  metric_type: INTEGER
+  metric_semantics: [LATENCY]
+  metric_units: MICROSECONDS
+  metric_dimensions:
+    - dimension: error_name
+      event_codes:
+        0: Success
+        1: TimedOut
+        2: Cancelled
+        3: Failed
+    - dimension: update_duration_stage
+      event_codes:
+        0: DownloadPayload
+        1: VerifyPayload
+        2: ApplyPayload
+        3: VerifyUpdate
+  reports:
+    #####################################################################
+    # update_duration_timing_stats
+    #
+    # This is a fictional report used for the development of Cobalt 1.1.
+    # For each registered update stage and each error code, we report
+    # statistics of the duration of that update stage across the fleet.
+    #####################################################################
+    - report_name: update_duration_timing_stats
+      id: 3
+      report_type: FLEETWIDE_MEANS
+      percentiles: [10, 25, 75, 90, 99]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2021/02/27"
+
+#####################################################################
 # game_frame_rate
 #
 # This is a fictional metric used for the development of Cobalt.
@@ -357,6 +399,47 @@ metric_definitions:
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2020/09/16"
+
+#####################################################################
+# game_frame_rate_new
+#
+# This is a fictional metric used for the development of Cobalt 1.1.
+# We log the frame rate of a game during different player actions
+# in different environments.
+#####################################################################
+- id: 16
+  metric_name: game_frame_rate_new
+  metric_type: INTEGER
+  metric_semantics: [FRAME_RENDERING]
+  metric_units_other: "FPS"
+  metric_dimensions:
+    - dimension: player_action
+      event_codes:
+        0: Standing
+        1: Walking
+        2: Running
+    - dimension: game_environment
+      event_codes:
+        0: Forest
+        1: Beach
+        2: Dungeon
+        3: City
+  reports:
+    #####################################################################
+    # game_frame_rate_stats
+    #
+    # This is a fictional report used for the development of Cobalt 1.1.
+    # For each registered game environment and each player action, we
+    # report statistics of frame rate across all logged events for
+    # this metric in the fleet.
+    #####################################################################
+    - report_name: game_frame_rate_stats
+      id: 3
+      report_type: FLEETWIDE_MEANS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2021/02/27"
 
 #####################################################################
 # application_memory
@@ -445,6 +528,50 @@ metric_definitions:
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2020/09/16"
+
+#####################################################################
+# application_memory_new
+#
+# This is a fictional metric used for the development of Cobalt 1.1.
+# We log the memory usage of different applications running on the
+# system.
+#####################################################################
+- id: 17
+  metric_name: application_memory_new
+  metric_type: INTEGER
+  metric_semantics: [MEMORY_USAGE]
+  metric_units: BYTES
+  metric_dimensions:
+    - dimension: memory_type
+      event_codes:
+        0: RSS
+        1: VSZ
+        2: PSS
+    - dimension: application_name
+      event_codes: &application_names
+        0: audio_core
+        1: chromium
+        2: logger
+        3: netstack
+        4: scheduler
+        5: sysmng
+        6: view_manager
+  reports:
+    #####################################################################
+    # application_memory_stats
+    #
+    # This is a fictional report used for the development of Cobalt 1.1.
+    # For each registered application and each player action, we
+    # report statistics of the memory usage across all logged events for
+    # this metric in the fleet.
+    #####################################################################
+    - report_name: application_memory_stats
+      id: 3
+      report_type: FLEETWIDE_MEANS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2021/02/27"
 
 #####################################################################
 # power_usage
