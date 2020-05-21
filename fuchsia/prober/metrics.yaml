@@ -274,6 +274,48 @@ metric_definitions:
     expiration_date: "2020/09/16"
 
 #####################################################################
+# update_duration_new
+#
+# This is a fictional metric used for the development of Cobalt 1.1.
+# We log how long it takes (in microseconds) to complete specific
+# steps in updating a device.
+#####################################################################
+- id: 15
+  metric_name: update_duration_new
+  metric_type: INTEGER
+  metric_semantics: [LATENCY]
+  metric_units: MICROSECONDS
+  metric_dimensions:
+    - dimension: error_name
+      event_codes:
+        0: Success
+        1: TimedOut
+        2: Cancelled
+        3: Failed
+    - dimension: update_duration_stage
+      event_codes:
+        0: DownloadPayload
+        1: VerifyPayload
+        2: ApplyPayload
+        3: VerifyUpdate
+  reports:
+    #####################################################################
+    # update_duration_timing_stats
+    #
+    # This is a fictional report used for the development of Cobalt 1.1.
+    # For each registered update stage and each error code, we report
+    # statistics of the duration of that update stage across the fleet.
+    #####################################################################
+    - report_name: update_duration_timing_stats
+      id: 3
+      report_type: FLEETWIDE_MEANS
+      percentiles: [10, 25, 75, 90, 99]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2021/02/27"
+
+#####################################################################
 # game_frame_rate
 #
 # This is a fictional metric used for the development of Cobalt.
