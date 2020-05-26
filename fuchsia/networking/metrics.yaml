@@ -427,4 +427,11 @@ metric_definitions:
         0: unknown
         1: link_state_down
         2: link_state_up
+        3: link_tx
+        4: link_rx
+        5: network_tx
+        6: network_rx
+        7: neighbors_seen
+        8: gateway_seen
+        9: test_url_success
       max_event_code: 32
