@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "34dcb5cf_aed00f74",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 294,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-05-26T19:36:47Z",
+      "side": 1,
+      "message": "Jared, this project will be a good opportunity for you to learn Cobalt from a user\u0027s perspective and also to discover the strengths and weaknesses of Cobalt. If you also own building the dashboard for these reports and trying to extract information from the dashboard it will be a valuable lesson.\n\nYou will probably want to iterate on your report definitions trying out different things to see what you like.\n\nI suggest:\n(a) Not including REALM here or at least creating one report that includes REALM and one that does not. That is because once you include REALM your dashboards will have to show the statistics only for a single REALM at a time and I think you will want to see the statistics independent of REALM.\n(b) I would consider adding channel here because you will want to understand this particularly in the dogfood-release case.\n(c) I would consider adding an additional report of type PER_DEVICE_HISTOGRAM with 10 buckets. Feel free to ask me questions about that.",
+      "range": {
+        "startLine": 294,
+        "startChar": 43,
+        "endLine": 294,
+        "endChar": 48
+      },
+      "revId": "e3cc8ab8970b65768b19a261ac9db64f1bb85c15",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
