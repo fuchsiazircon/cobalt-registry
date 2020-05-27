@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1489b615_0b1193f5",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-05-27T01:43:23Z",
+      "side": 1,
+      "message": "We\u0027ll need to check with Mitch if there\u0027s an implicit upper bound on the event code if it\u0027s not declared.",
+      "revId": "6c4f52861210e08d6dd814eced888b67a0bb94c4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3aa6a244_f2aa756f",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-05-27T01:43:23Z",
+      "side": 1,
+      "message": "We can also do a histogram but an exponential histogram starting at 0 with an initial step of 1 second and a step multiplier of 2 gives us a very bottom heavy distribution with poorly spaced buckets later and a linear histogram results in too many buckets. \n\nAnd for context, NUMERIC_AGGREGATION gives us statistics that \"include the number of observations, the mean, median, minimum, maximum, and sum\" of each day.",
+      "range": {
+        "startLine": 305,
+        "startChar": 19,
+        "endLine": 305,
+        "endChar": 38
+      },
+      "revId": "6c4f52861210e08d6dd814eced888b67a0bb94c4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
