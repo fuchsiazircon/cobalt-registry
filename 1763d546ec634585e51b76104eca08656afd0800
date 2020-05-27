@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bf9926fb_64417050",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-05-27T17:04:23Z",
+      "side": 1,
+      "message": "How closely should the Cobalt reboot reasons mirror the FIDL reboot reasons? I\u0027m slightly hesitant to have a one-to-one mapping because the FIDL reboot reason more easily updated than the Cobalt one.",
+      "range": {
+        "startLine": 288,
+        "startChar": 11,
+        "endLine": 288,
+        "endChar": 18
+      },
+      "revId": "1763d546ec634585e51b76104eca08656afd0800",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
