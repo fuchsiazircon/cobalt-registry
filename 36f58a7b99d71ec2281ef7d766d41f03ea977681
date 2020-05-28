@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "340b70e4_89d7bf2e",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-05-28T18:18:28Z",
+      "side": 1,
+      "message": "Hey Mitch, what will the effective `max_event_code` be if we don\u0027t specify it ourselves?",
+      "revId": "36f58a7b99d71ec2281ef7d766d41f03ea977681",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
