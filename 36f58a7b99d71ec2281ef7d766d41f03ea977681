@@ -2,6 +2,29 @@
   "comments": [
     {
       "key": {
+        "uuid": "562e30ed_b54e1728",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 196,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-05-28T21:09:22Z",
+      "side": 1,
+      "message": "Stray whitespace here?",
+      "range": {
+        "startLine": 196,
+        "startChar": 0,
+        "endLine": 196,
+        "endChar": 4
+      },
+      "revId": "36f58a7b99d71ec2281ef7d766d41f03ea977681",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "340b70e4_89d7bf2e",
         "filename": "fuchsia/feedback/metrics.yaml",
         "patchSetId": 7
@@ -13,6 +36,47 @@
       "writtenOn": "2020-05-28T18:18:28Z",
       "side": 1,
       "message": "Hey Mitch, what will the effective `max_event_code` be if we don\u0027t specify it ourselves?",
+      "revId": "36f58a7b99d71ec2281ef7d766d41f03ea977681",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6606148e_48fb3e0a",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-05-28T21:09:22Z",
+      "side": 1,
+      "message": "There is none. You can keep adding event_code values. The max_event_code is not necessary for this metric type in this version of Cobalt.",
+      "parentUuid": "340b70e4_89d7bf2e",
+      "revId": "36f58a7b99d71ec2281ef7d766d41f03ea977681",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4c4de089_69577fcb",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-05-28T21:09:22Z",
+      "side": 1,
+      "message": "This report type will give you separate percentiles for each (event-code,board_name,product_name,system_version,channel) tuple. You will not for example be able to get the 95%-ile over all devices independent of SystemProfile or independent of reboot reason.\n\nIf you want that, consider registering additional reports.\n\nI would also consider a report of type INT_RANGE_HISTOGRAM. You define your own integer ranges and the report gives you the number of boots that fall into each range. That report type is summable over event_codes and system profiles.\n\nAlso consider reports of type PER_DEVICE_HISTOGRAM and PER_DEVICE_NUMERIC_STATS. These give you information about the variation over devices.",
+      "range": {
+        "startLine": 314,
+        "startChar": 19,
+        "endLine": 314,
+        "endChar": 38
+      },
       "revId": "36f58a7b99d71ec2281ef7d766d41f03ea977681",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
