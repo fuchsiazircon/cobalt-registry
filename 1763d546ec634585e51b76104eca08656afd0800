@@ -122,6 +122,24 @@
       "revId": "1763d546ec634585e51b76104eca08656afd0800",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1fab5d47_fd09a8b7",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-05-28T16:27:52Z",
+      "side": 1,
+      "message": "What do other metrics do? I believe there might be another uptime metric.\n\nre: NUMERIC_AGGREGATION, is the aggregation per dimension value?",
+      "parentUuid": "181614c2_ac32cdbb",
+      "revId": "1763d546ec634585e51b76104eca08656afd0800",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
