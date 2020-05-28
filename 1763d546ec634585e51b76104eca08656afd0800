@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "4a03c86a_1ebcb224",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-05-28T02:42:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "27b1ed09_7b7d447e",
+      "revId": "1763d546ec634585e51b76104eca08656afd0800",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "bf9926fb_64417050",
         "filename": "fuchsia/feedback/metrics.yaml",
         "patchSetId": 4
@@ -60,6 +78,47 @@
         "endLine": 288,
         "endChar": 18
       },
+      "revId": "1763d546ec634585e51b76104eca08656afd0800",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "efeb74e2_bcd0de73",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 288,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-05-28T02:42:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c4d5e21b_4a45dda7",
+      "range": {
+        "startLine": 288,
+        "startChar": 11,
+        "endLine": 288,
+        "endChar": 18
+      },
+      "revId": "1763d546ec634585e51b76104eca08656afd0800",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "181614c2_ac32cdbb",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-05-28T02:42:38Z",
+      "side": 1,
+      "message": "Bringing up a comment from the first patcher set on this:\n\n\u0027We can also do a histogram but an exponential histogram starting at 0 with an initial step of 1 second/minute and a step multiplier of 2 gives us a very bottom heavy distribution with poorly spaced buckets later and a linear histogram results in too many buckets. \n\nAnd for context, NUMERIC_AGGREGATION gives us statistics that \"include the number of observations, the mean, median, minimum, maximum, and sum\" of each day.\"\u0027",
       "revId": "1763d546ec634585e51b76104eca08656afd0800",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
