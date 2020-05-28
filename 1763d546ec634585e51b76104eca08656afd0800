@@ -194,6 +194,24 @@
       "revId": "1763d546ec634585e51b76104eca08656afd0800",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "98d734f6_bc707b2d",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-05-28T18:08:34Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "94157690_97969617",
+      "revId": "1763d546ec634585e51b76104eca08656afd0800",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
