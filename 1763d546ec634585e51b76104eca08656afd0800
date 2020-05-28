@@ -176,6 +176,24 @@
       "revId": "1763d546ec634585e51b76104eca08656afd0800",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "94157690_97969617",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-05-28T18:05:41Z",
+      "side": 1,
+      "message": "After thinking about it some more a histogram is probably what we want. I\u0027d rather have more information than less.",
+      "parentUuid": "7e734b35_55ad1580",
+      "revId": "1763d546ec634585e51b76104eca08656afd0800",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
