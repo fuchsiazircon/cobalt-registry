@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "e291a362_7249975e",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-05-28T17:36:49Z",
+      "side": 1,
+      "message": "Let\u0027s call this out to Mitch in the latest patchset where we add him as a reviewer then.",
+      "parentUuid": "1489b615_0b1193f5",
+      "revId": "6c4f52861210e08d6dd814eced888b67a0bb94c4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "3aa6a244_f2aa756f",
         "filename": "fuchsia/feedback/metrics.yaml",
         "patchSetId": 3
@@ -39,6 +57,30 @@
       "revId": "6c4f52861210e08d6dd814eced888b67a0bb94c4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6644c24f_ac77f634",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-05-28T17:36:49Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3aa6a244_f2aa756f",
+      "range": {
+        "startLine": 305,
+        "startChar": 19,
+        "endLine": 305,
+        "endChar": 38
+      },
+      "revId": "6c4f52861210e08d6dd814eced888b67a0bb94c4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
