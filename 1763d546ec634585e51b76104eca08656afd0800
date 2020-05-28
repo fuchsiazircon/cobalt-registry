@@ -140,6 +140,24 @@
       "revId": "1763d546ec634585e51b76104eca08656afd0800",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "415c8370_cdd7d5cf",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 306,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-05-28T17:30:07Z",
+      "side": 1,
+      "message": "The other uptime metric is in fuchsia_system_metrics/metrics.yaml. The solution used there is having an event code for the uptime, e.g. UpOneMinute, UpTenMinutes, etc. that a device will send at a specific uptime, and then doing a daily aggregation of those codes. If we were to do it this way we end up with essentially be a histogram, i.e. we would know how many reboots we due to reason X with an uptime of approximately Y.\n\n\u003e re: NUMERIC_AGGREGATION, is the aggregation per dimension value?\n\nI believe so, just like the INT_RANGE_HISTOGRAM can be broken down by individual values.",
+      "parentUuid": "1fab5d47_fd09a8b7",
+      "revId": "1763d546ec634585e51b76104eca08656afd0800",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
