@@ -146,6 +146,30 @@
       "revId": "36f58a7b99d71ec2281ef7d766d41f03ea977681",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "55618e95_8aef8247",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-05-29T05:41:35Z",
+      "side": 1,
+      "message": "Yes if you register a new report it will only include data from the time that the updatee version of the registry gets pushed to devices. The device actually sends data specifically for each report.",
+      "parentUuid": "454ea4f9_3f97f4b8",
+      "range": {
+        "startLine": 314,
+        "startChar": 19,
+        "endLine": 314,
+        "endChar": 38
+      },
+      "revId": "36f58a7b99d71ec2281ef7d766d41f03ea977681",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
