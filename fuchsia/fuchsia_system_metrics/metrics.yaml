@@ -267,3 +267,21 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/02/04"
+
+################################################################################
+# Error log count
+#
+# Every 15 minutes we log the number of error logs that were recorded during the
+# last 15 minutes across all components.
+################################################################################
+- id: 10
+  metric_name: error_log_count
+  metric_type: EVENT_COUNT
+  reports:
+    - report_name: error_log_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/02/04"
