@@ -571,6 +571,17 @@ metric_definitions:
         - 1
         - 7
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: "connection_attempts_histogram_per_device_count"
+      id: 1 # legacy long report_id
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 1
+          num_buckets: 20
+      window_size: [1]
+      aggregation_type: SUM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2020/09/16"
