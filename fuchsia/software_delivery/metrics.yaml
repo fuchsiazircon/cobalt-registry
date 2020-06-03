@@ -66,6 +66,23 @@ metric_definitions:
       # The |component| string is used to capture the target build version
       candidate_file: fuchsia/software_delivery/build_versions.txt
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+    - report_name: ota_start_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ota_start_hist
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 50
+          step_size: 1
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/31"
@@ -120,6 +137,23 @@ metric_definitions:
       # The |component| string is used to capture the target build version
       candidate_file: fuchsia/software_delivery/build_versions.txt
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+    - report_name: ota_result_attempts_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ota_result_attempts_hist
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 50
+          step_size: 1
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/31"
@@ -166,6 +200,25 @@ metric_definitions:
       # The |component| string is used to capture the target build version
       candidate_file: fuchsia/software_delivery/build_versions.txt
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+    - report_name: ota_result_duration_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ota_result_duration_hist
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 17
+          initial_step: 1000
+          step_multiplier: 2
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/31"
