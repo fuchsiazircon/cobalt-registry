@@ -514,6 +514,8 @@ metric_definitions:
         11: unknown_hash_algorithm
         12: unknown_key_type
         13: verification_failure
+        14: http
+        15: hyper
         32767: unexpected_tuf_error_variant
   reports:
     - report_name: create_tuf_client_stats
