@@ -20,7 +20,7 @@
 
 - customer_name:      fuchsia
   customer_id:        1
-  # Next project ID:  4
+  # Next project ID:  5
   projects:
 
 ################################################################################
@@ -38,6 +38,9 @@
 ################################################################################
     - project_name:    bluetooth
       project_id:      2322225253 # legacy long project_id
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    connectivity_location
+      project_id:      4
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    connectivity_wlan
       project_id:      3708719327 # legacy long project_id
