@@ -298,6 +298,17 @@ metric_definitions:
       window_size: [1]
       aggregation_type: SUM
       system_profile_field: [PRODUCT_NAME, CHANNEL]
+    - report_name: "set_software_distribution_info_called_histogram"
+      id: 3
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 5
+          num_buckets: 25
+      window_size: [1]
+      aggregation_type: SUM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/05/01"
