@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "02c4d715_4ff9bb5b",
+        "filename": "fuchsia/connectivity_location/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-08T23:58:46Z",
+      "side": 1,
+      "message": "Here and with the metrics below please give your estimate of frequency.",
+      "range": {
+        "startLine": 20,
+        "startChar": 24,
+        "endLine": 20,
+        "endChar": 33
+      },
+      "revId": "2256fc7e8c0934f132b997c4a3eb931daeee4a6b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b78b2aa6_1db71bc4",
+        "filename": "fuchsia/connectivity_location/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-08T23:58:46Z",
+      "side": 1,
+      "message": "It is a bug in our documentation that we say that the ELAPSED_TIME type always uses microseconds.\nYou can use whatever unit you want. Why don\u0027t you use msec so you can avoid seeing \"000\" all over your chart.",
+      "range": {
+        "startLine": 69,
+        "startChar": 33,
+        "endLine": 69,
+        "endChar": 40
+      },
+      "revId": "2256fc7e8c0934f132b997c4a3eb931daeee4a6b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c9b37868_ac6dab8b",
+        "filename": "projects.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-08T23:58:46Z",
+      "side": 1,
+      "message": "FYI, this may seem lame to you. We are working on a solution that will allow you to include your real group list here.",
+      "range": {
+        "startLine": 44,
+        "startChar": 23,
+        "endLine": 44,
+        "endChar": 55
+      },
+      "revId": "2256fc7e8c0934f132b997c4a3eb931daeee4a6b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
