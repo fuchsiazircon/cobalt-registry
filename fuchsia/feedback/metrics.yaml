@@ -296,6 +296,10 @@ metric_definitions:
         7: SystemOutOfMemory
         8: HardwareWatchdogTimeout
         9: SoftwareWatchdogTimeout
+        10: UserRequest
+        11: SystemUpdate
+        12: HighTemperature
+        13: SessionFailure
   reports:
       #####################################################################
       # histogram
