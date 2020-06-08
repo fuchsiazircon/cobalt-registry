@@ -16,6 +16,24 @@
       "revId": "48ba3221c7f7dd5d168ff677e01987eb76d61df3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "69e6d022_a4813c21",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-06-08T21:13:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ca861a37_3cf7452e",
+      "revId": "48ba3221c7f7dd5d168ff677e01987eb76d61df3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
