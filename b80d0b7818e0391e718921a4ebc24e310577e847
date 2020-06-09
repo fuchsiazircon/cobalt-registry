@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "23c1dc71_d1c8968f",
+        "filename": "fuchsia/connectivity_location/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 172,
+      "author": {
+        "id": 28944
+      },
+      "writtenOn": "2020-06-09T01:17:24Z",
+      "side": 1,
+      "message": "If it helps, I can expand on this, to give the worst-case possibility. That would be: device is scanning for almost the entire day, and finally connects at the end of the day. (4 * 60 * 24 \u003d 5760 reports for that day.)",
+      "revId": "b80d0b7818e0391e718921a4ebc24e310577e847",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
