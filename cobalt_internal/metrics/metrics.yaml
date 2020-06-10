@@ -269,22 +269,24 @@ metric_definitions:
   metric_dimensions:
     - dimension: new_channel
       event_codes:
+        0: Unset
         1: Unknown
-        3: Valid
+        2: Valid
     - dimension: previous_channel
       event_codes:
         0: Unset    # SetSoftwareDistributionInfo was not called before.
         1: Unknown  # SetSoftwareDistributionInfo called with null channel.
-        3: Valid    # SetSoftwareDistributionInfo called with channel string.
+        2: Valid    # SetSoftwareDistributionInfo called with channel string.
     - dimension: new_realm
       event_codes:
+        0: Unset
         1: Unknown
-        3: Valid
+        2: Valid
     - dimension: previous_realm
       event_codes:
         0: Unset    # SetSoftwareDistributionInfo was not called before.
         1: Unknown  # SetSoftwareDistributionInfo called with null realm.
-        3: Valid    # SetSoftwareDistributionInfo called with realm string.
+        2: Valid    # SetSoftwareDistributionInfo called with realm string.
   reports:
     - report_name: "set_software_distribution_info_called_count_per_device_realm"
       id: 1
