@@ -322,3 +322,69 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/05/26"
 
+#####################################################################
+# bugreport_data_collection_result
+#
+# This metric tracks 3 things about the data collected for each
+# bugreport:
+#   1) What data was collected,
+#   2) What the state of the data was when data collection completed,
+#   3) Why data collection stopped.
+#
+# We send an event for each type of data for every bugreport
+# generated.
+#####################################################################
+- id: 9
+  metric_name: bugreport_data_collection_result
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: data
+      event_codes:
+        0: Inspect
+        1: KernelLog
+        2: SystemLog
+        3: BuildSnapshot
+        4: PreviousSystemLogs
+        5: BoardInfo
+        6: BoardName
+        7: Channel
+        8: LastRebootInfo
+        9: ProductInfo
+        10: UtcTime
+        11: DeviceUptime
+        12: BuildVersion
+        13: BuildLatestCommitDate
+        14: BuildProduct
+        15: BuildBoard
+        16: DeviceFeedbackId
+    - dimension: state
+      event_codes:
+        0: Complete
+        1: Partial
+        2: Missing
+    - dimension: stop_reason
+      event_codes:
+        0: Success
+        1: LogicError
+        2: Timeout
+        3: ConnectionError
+        4: AsyncTaskPostFailure
+        5: MissingValue
+        6: BadValue
+        7: FileReadFailure
+        8: FileWriteFailure
+  reports:
+      #####################################################################
+      # occurrences
+      #
+      # Count the number of times each type of data is collected, its
+      # state, and why data collection stopped.
+      #####################################################################
+    - report_name: occurrences
+      id: 1
+      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
