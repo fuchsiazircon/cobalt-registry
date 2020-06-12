@@ -1,0 +1,4 @@
+fuchsia-pkg://fuchsia.com/root_presenter#meta/root_presenter.cmx
+fuchsia-pkg://fuchsia.com/pkg-resolver#meta/pkg-resolver.cmx
+fuchsia-pkg://fuchsia.com/appmgr#meta/appmgr.cm
+fuchsia-pkg://fuchsia.com/sysmgr#meta/sysmgr.cmx
