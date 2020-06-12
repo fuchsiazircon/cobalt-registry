@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6fd87ce1_2a76d95a",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 302,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-12T22:46:09Z",
+      "side": 1,
+      "message": "In the next version of Cobalt being developed now (known as Cobalt 1.1) we really want to get rid of the candidate_file feature (actually we want to get rid of the whole component string feature.) This means you won\u0027t be able to pass a component string at logging time.\n\nI\u0027m really sorry if this has caused you wasted work, but could we please consider changing the strategy here and using a metric dimension instead of a component string. The idea is that you would do something like\n\n metric_dimensions:\n    - dimension: component\n      event_codes:\n        0: Other\n        1: root_presenter\n        2: pkg-resolver\n        3: sysmgr\n\nand then you would have to work with the enum in your code. For a similar situation see\nhttps://cs.corp.google.com/piper///depot/google3/third_party/tq_cobalt_config/fuchsia/memory/metrics.yaml?l\u003d15\n\nIf this doesn\u0027t work for you please set up a GVC meeting with me so we can discuss.",
+      "range": {
+        "startLine": 302,
+        "startChar": 6,
+        "endLine": 302,
+        "endChar": 20
+      },
+      "revId": "ca13e936633662f8e8c086ac259b798555e6a7e7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
