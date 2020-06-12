@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "87f4f0c6_ea96200b",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 324,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-06-12T20:33:26Z",
+      "side": 1,
+      "message": "should we define it after bugreport_generation_duration_usecs?",
+      "range": {
+        "startLine": 324,
+        "startChar": 2,
+        "endLine": 324,
+        "endChar": 34
+      },
+      "revId": "52d19b5c93b878e9991f57046c1972d2a2c2718c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8226c936_adb5604f",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-06-12T20:33:26Z",
+      "side": 1,
+      "message": "completed\n\nor stopped above",
+      "range": {
+        "startLine": 330,
+        "startChar": 27,
+        "endLine": 330,
+        "endChar": 34
+      },
+      "revId": "52d19b5c93b878e9991f57046c1972d2a2c2718c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2aa0e055_f12a661c",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 343,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-06-12T20:33:26Z",
+      "side": 1,
+      "message": "KernelLogs\nSystemLogs\n\nif we say PreviousSystemLogs",
+      "range": {
+        "startLine": 342,
+        "startChar": 11,
+        "endLine": 343,
+        "endChar": 20
+      },
+      "revId": "52d19b5c93b878e9991f57046c1972d2a2c2718c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cfab39e9_8055f57b",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-06-12T20:33:26Z",
+      "side": 1,
+      "message": "I\u0027d put it 3rd to group the Logs together",
+      "range": {
+        "startLine": 345,
+        "startChar": 0,
+        "endLine": 345,
+        "endChar": 29
+      },
+      "revId": "52d19b5c93b878e9991f57046c1972d2a2c2718c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1a72b434_8b15a7ad",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 345,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-06-12T20:33:26Z",
+      "side": 1,
+      "message": "PreviousBoot",
+      "range": {
+        "startLine": 345,
+        "startChar": 11,
+        "endLine": 345,
+        "endChar": 19
+      },
+      "revId": "52d19b5c93b878e9991f57046c1972d2a2c2718c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "606801f0_10e1bda3",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 351,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-06-12T20:33:26Z",
+      "side": 1,
+      "message": "Device\n\nshould we try to match the prefix in constants.h and group them by prefix? I understand that with time we won\u0027t be able to maintain the grouping.",
+      "range": {
+        "startLine": 351,
+        "startChar": 11,
+        "endLine": 351,
+        "endChar": 12
+      },
+      "revId": "52d19b5c93b878e9991f57046c1972d2a2c2718c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e07841fa_14445c03",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-06-12T20:33:26Z",
+      "side": 1,
+      "message": "completion_reason\n\nor stop everywhere. I guess it was to avoid the completion vs. complete",
+      "range": {
+        "startLine": 364,
+        "startChar": 17,
+        "endLine": 364,
+        "endChar": 21
+      },
+      "revId": "52d19b5c93b878e9991f57046c1972d2a2c2718c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
