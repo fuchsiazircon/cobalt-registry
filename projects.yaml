@@ -20,7 +20,7 @@
 
 - customer_name:      fuchsia
   customer_id:        1
-  # Next project ID:  5
+  # Next project ID:  6
   projects:
 
 ################################################################################
@@ -32,7 +32,7 @@
     - project_name:    test_app2
       project_id:      657579885 # legacy long project_id
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
-
+      
 ################################################################################
 # Fuchsia Projects
 ################################################################################
@@ -41,6 +41,9 @@
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    connectivity_location
       project_id:      4
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    component_diagnostics
+      project_id:      5
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    connectivity_wlan
       project_id:      3708719327 # legacy long project_id
