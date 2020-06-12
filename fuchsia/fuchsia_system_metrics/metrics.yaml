@@ -285,3 +285,28 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/02/04"
+
+################################################################################
+# Per-component error log count
+#
+# Similar to error_log_count, but reported separately for each component in an
+# approve list. Metric is calculated and reported every 15 minutes.
+################################################################################
+- id: 11
+  metric_name: per_component_error_log_count
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: component
+      event_codes:
+        0: RootPresenter
+        1: PkgResolver
+        2: Appmgr
+        3: Sysmgr
+  reports:
+    - report_name: per_component_error_log_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/02/04"
