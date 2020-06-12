@@ -322,3 +322,61 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/05/26"
 
+#####################################################################
+# bugreport_data_collection_failures
+#
+# Count of failures for each type of data collected for a bug report,
+# broken down by the type of failure that occurred.
+# We potentially send multiple events each time a bugreport is
+# generated.
+#####################################################################
+- id: 9
+  metric_name: bugreport_data_collection_failures
+  metric_type: EVENT_COUNT
+  metric_definitions:
+    - dimension: data
+      event_codes:
+        0: Inspect
+        1: KernelLog
+        2: SystemLog
+        3: BuildSnapshot
+        4: PreviousSystemLogs
+        5: BoardInfo
+        6: BoardName
+        7: Channel
+        8: LastRebootInfo
+        9: ProductInfo
+        10: UtcTime
+        11: DeviceUptime
+        12: BuildVersion
+        13: BuildLatestCommitDate
+        14: BuildProduct
+        15: BuildBoard
+        16: BuildVersion
+        17: DeviceFeedbackId
+    - dimension: reason
+      event_codes:
+        0: LogicError
+        1: Timeout
+        2: ConnectionError
+        3: AsyncTaskPostFailure
+        4: MissingValue
+        5: BadValue
+        6: FileReadFailure
+        7: FileWriteFailure
+
+  reports:
+      #####################################################################
+      # occurrences
+      #
+      # Count the number of times each type failure occurs.
+      #####################################################################
+    - report_name: occurrences
+      id: 1
+      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
+
