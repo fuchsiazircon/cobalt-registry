@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a85af7a5_74072706",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-13T01:41:58Z",
+      "side": 1,
+      "message": "Here and below, please add a comment that specifies the *trigger* and the *value* logged whenever the trigger occurs, and an estimate of the *frequency* that the trigger occurs. For example, suppose the trigger were time based. You might write the following comment:\n\nEvery minute we log the number of times that a client of Archivist has read a new batch, along with event codes specifying which pipeline was read and the data type of the batch read.\n\nAlternatively, suppose the trigger is that you log every time a batch is read. Then you might use the following comment:\n\nEvery time a client of Archivist reads a new batch, we log a \"1\" along with the event codes specifying...\nWe expect the frequency to be about 10 times per minute.",
+      "range": {
+        "startLine": 9,
+        "startChar": 2,
+        "endLine": 9,
+        "endChar": 26
+      },
+      "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a93eb8f3_78ba9ed2",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-13T01:41:58Z",
+      "side": 1,
+      "message": "We will probably have to iterate on your report definitions in order to get you reports that you find useful. That\u0027s ok it is easy to add new reports. But I might be able to help you up front if you tell me a little about what kind of information you would like to learn.",
+      "range": {
+        "startLine": 29,
+        "startChar": 19,
+        "endLine": 29,
+        "endChar": 38
+      },
+      "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "815baaa1_d417f509",
+        "filename": "projects.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-13T01:41:58Z",
+      "side": 1,
+      "message": "Alphabetize before connectivity_wlan plese",
+      "range": {
+        "startLine": 48,
+        "startChar": 23,
+        "endLine": 48,
+        "endChar": 32
+      },
+      "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1dea2d46_0494855a",
+        "filename": "projects.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-13T01:41:58Z",
+      "side": 1,
+      "message": "FYI we are working on a solution that will allow you to use your real group email alias. Should be ready soon.",
+      "range": {
+        "startLine": 50,
+        "startChar": 23,
+        "endLine": 50,
+        "endChar": 54
+      },
+      "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
