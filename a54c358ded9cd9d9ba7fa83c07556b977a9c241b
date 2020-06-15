@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a1c1b288_26f163dd",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 292,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-15T17:15:08Z",
+      "side": 1,
+      "message": "Consider changing this to \"but reported separately for each component in an approve-list.\" We are moving away from the word \"whitelist\".",
+      "range": {
+        "startLine": 292,
+        "startChar": 60,
+        "endLine": 292,
+        "endChar": 72
+      },
+      "revId": "a54c358ded9cd9d9ba7fa83c07556b977a9c241b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
