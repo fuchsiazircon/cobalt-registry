@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "0b29c89a_e89350e5",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2020-06-15T18:35:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a85af7a5_74072706",
+      "range": {
+        "startLine": 9,
+        "startChar": 2,
+        "endLine": 9,
+        "endChar": 26
+      },
+      "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a93eb8f3_78ba9ed2",
         "filename": "fuchsia/component_diagnostics/metrics.yaml",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b3af0e53_7d9e0602",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2020-06-15T18:35:45Z",
+      "side": 1,
+      "message": "I want to see the usage metrics of Archivist overall in order to create some error metrics. How many calls are being made to this specific protocol and how many of those end in an error.",
+      "parentUuid": "a93eb8f3_78ba9ed2",
+      "range": {
+        "startLine": 29,
+        "startChar": 19,
+        "endLine": 29,
+        "endChar": 38
+      },
+      "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "75495a2a_f5e90338",
+        "filename": "projects.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 48,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2020-06-15T18:35:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "815baaa1_d417f509",
+      "range": {
+        "startLine": 48,
+        "startChar": 23,
+        "endLine": 48,
+        "endChar": 32
+      },
+      "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1dea2d46_0494855a",
         "filename": "projects.yaml",
         "patchSetId": 3
@@ -91,6 +163,30 @@
       "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e10d023c_9cbbaba7",
+        "filename": "projects.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2020-06-15T18:35:45Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1dea2d46_0494855a",
+      "range": {
+        "startLine": 50,
+        "startChar": 23,
+        "endLine": 50,
+        "endChar": 54
+      },
+      "revId": "61cfca1660f94cb62d9c07a1404f246c1b950866",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
