@@ -282,6 +282,13 @@ metric_definitions:
       id: 1
       report_type: NUMERIC_AGGREGATION
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: per_device_error_log_stats
+      id: 2
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: SUM
+      window_size:
+      - 1
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/02/04"
@@ -306,6 +313,13 @@ metric_definitions:
     - report_name: per_component_error_log_stats
       id: 1
       report_type: NUMERIC_AGGREGATION
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: per_component_per_device_error_log_stats
+      id: 2
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: SUM
+      window_size:
+      - 1
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
