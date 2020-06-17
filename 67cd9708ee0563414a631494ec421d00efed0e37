@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "f174b0ad_adf07b87",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-17T23:53:19Z",
+      "side": 1,
+      "message": "consider \"Google-internal\"",
+      "range": {
+        "startLine": 12,
+        "startChar": 59,
+        "endLine": 12,
+        "endChar": 67
+      },
+      "revId": "67cd9708ee0563414a631494ec421d00efed0e37",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
