@@ -8,6 +8,9 @@
 - customer_name:       cobalt_internal
   # Customer ID MaxInt32 is reserved for cobalt-internal metrics
   customer_id:         2147483647
+
+  # When adding new projects, also make sure to update the Google-internal list
+  # of Cobalt projects: go/cobalt-internal-registry-metadata
   # Next project ID:   1
   projects:
 
@@ -20,6 +23,9 @@
 
 - customer_name:      fuchsia
   customer_id:        1
+
+  # When adding new projects, also make sure to update the internal list of
+  # Cobalt projects: go/cobalt-internal-registry-metadata
   # Next project ID:  6
   projects:
 
