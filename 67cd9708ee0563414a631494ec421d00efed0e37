@@ -22,6 +22,30 @@
       "revId": "67cd9708ee0563414a631494ec421d00efed0e37",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3818f65e_3ba6b882",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-06-22T17:13:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f174b0ad_adf07b87",
+      "range": {
+        "startLine": 12,
+        "startChar": 59,
+        "endLine": 12,
+        "endChar": 67
+      },
+      "revId": "67cd9708ee0563414a631494ec421d00efed0e37",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
