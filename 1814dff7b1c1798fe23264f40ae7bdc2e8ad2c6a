@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "33a1923a_f7dfd86d",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-06-22T22:59:20Z",
+      "side": 1,
+      "message": "nit: I found this sentence (and the similar one a few lines below about the report definition) a little confusing to read, it took me about 3 re-reads to understand what I think this was trying to convey.  Part of the confusion was that I think this is the first mention of `metric_definition` as a term for the entry in metrics.yaml, but it was also mentioned right next to MetricDefinition referring to the proto message.  So I was confused at first when it goes on to say you can use the proto as a specification for a metric_definition.  Another part of the confusion for me was that the sentence transitions in with the registry parser.  It just seemed like a break in the flow, as if it was going to be about a separate topic rather than be more info about the metric\u0027s definition.\n\nRewriting to something like this would be a little more clear to me:\n\nThe fields of the metric definition in your metrics.yaml are specified by metric_definition.proto.  Cobalt\u0027s registry_parser will translate each `metric_definition` entry in a metrics.yaml file into a `MetricDefinition` proto message, which can then be used in any implementing code.",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 64
+      },
+      "revId": "1814dff7b1c1798fe23264f40ae7bdc2e8ad2c6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
