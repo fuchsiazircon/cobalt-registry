@@ -1,13 +1,16 @@
 # Cobalt Registry
-This Git repo represents the source-of-truth
-for the registry of projects, metrics and
-reports for the Cobalt telemetry system.
+This Git repo contains the registry of customers, projects, metrics and
+reports for the [Cobalt](https://fuchsia.googlesource.com/cobalt/)
+telemetry system.
 
 ## Background
 Cobalt is a system for telemetry with built-in privacy. It is a pipeline
 for collecting metrics data from user-owned devices in the field and
-producing aggregate reports. A software or hardware developer would use
-Cobalt to learn about their products in order to make them better.
+producing aggregate reports. Cobalt includes a suite of features for preserving
+user privacy and anonymity while giving product owners the data they need
+to improve their products. A software or hardware developer would use
+Cobalt to learn about the behavior of their products in the field,
+in order to make them better.
 
 In order to use Cobalt, a developer must register a *project*. Within
 the project a developer must register one or more *metrics*. Within
@@ -22,7 +25,7 @@ If you are part of a team that is already using Cobalt you likely can use
 your team's existing project. Projects are grouped into *Customers*. A
 customer represents a larger organization consisting of many teams. For
 example, as of this writing, *Fuchsia* is a customer representing the
-group of people and projects involved in developing the Fuchisa operating
+group of people and projects involved in developing the Fuchsia operating
 system. Within the Fuchsia customer there are several projects such
 as *connectivity_wlan* and *local_storage*.
 
@@ -38,12 +41,29 @@ same name.
 
 ### Register a metric
 Within your project's directory (see **Register a project** above) there must
-be a file named `metrics.yaml`. This is where you register you metrics and
+be a file named `metrics.yaml`. This is where you register your metrics and
 reports. If you just created a new project you should now create `metrics.yaml`.
 In this case you can copy one of the `metrics.yaml` files from one of the
 other projects to use as a template.
 Inside of `metrics.yaml` you create a new entry for your new metric. You
-must give your new metrics a name distinct from the names of the other
+must give your new metric a name distinct from the names of the other
 metrics in the file and you must assign it the next available integer
 ID.
+
+Cobalt's [registry parser](https://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/bin/config_parser/src/)
+will translate each `metric_definition` entry
+in metrics.yaml into
+a `MetricDefinition` proto message as defined in
+[metric_definition.proto](https://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/metric_definition.proto) and so you can use the proto message definition as
+the specification for the fields of a `metric_definition` entry.
+
+### Register a report
+The `reports` field in a `metric_definition` contains the list of registered reports associated with the metric. You do not
+need to register any reports in order to start logging data for the new metric. But Cobalt will not send any data to the
+server nor generate any reports for the metric until you do.
+
+Each entry in the `reports` list gets translated by Cobalt's registry parser
+into a `ReportDefifinition` proto message as defined in
+[report_definition.proto](https://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/report_definition.proto) and so you can use the proto message definition as
+the specification for the fields of an entry in the `reports` list.
 
