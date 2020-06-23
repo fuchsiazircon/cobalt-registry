@@ -46,6 +46,30 @@
       "revId": "1814dff7b1c1798fe23264f40ae7bdc2e8ad2c6a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d64a6560_51539c38",
+        "filename": "README.md",
+        "patchSetId": 2
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-06-23T00:23:27Z",
+      "side": 1,
+      "message": "looks much more clear now, thanks!",
+      "parentUuid": "a98703d2_0c4a05a0",
+      "range": {
+        "startLine": 56,
+        "startChar": 0,
+        "endLine": 61,
+        "endChar": 64
+      },
+      "revId": "1814dff7b1c1798fe23264f40ae7bdc2e8ad2c6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
