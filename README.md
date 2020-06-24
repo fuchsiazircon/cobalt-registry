@@ -60,7 +60,7 @@ The `reports` field within a metric definition contains the list of registered r
 need to register any reports in order to start logging data for the new metric. But Cobalt will not send any data to the
 server nor generate any reports for the metric until you do.
 
-#### Yaml to Proto
+### Yaml to Proto
 Under the hood, Cobalt will translate the data in `metrics.yaml` into a
 protocol buffer message. It is useful to know this because then you can use
 the definition of the proto messages as the specification for the corresponding
