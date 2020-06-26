@@ -309,6 +309,21 @@ metric_definitions:
         1: PkgResolver
         2: Appmgr
         3: Sysmgr
+        4: CastAgent
+        5: Cobalt
+        6: Mdns
+        7: A11yManager
+        8: CastRunner
+        9: Dhcpd
+        10: Scenic
+        11: SessionMgr
+        12: AudioCore
+        13: Hwinfo
+        14: Netcfg
+        15: DriverManager
+        16: SystemUpdateChecker
+        17: BrightnessManager
+        18: ContextProvider
   reports:
     - report_name: per_component_error_log_stats
       id: 1
