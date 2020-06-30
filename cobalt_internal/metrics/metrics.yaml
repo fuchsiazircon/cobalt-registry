@@ -296,7 +296,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME, REALM]
     - report_name: "set_software_distribution_info_called_count_per_device_channel"
       id: 2
-      report_type: PER_DEVICE_NUMERIC_STATS
+      report_type: per_device_numeric_stats
       window_size: [1]
       aggregation_type: SUM
       system_profile_field: [PRODUCT_NAME, CHANNEL]
@@ -311,6 +311,31 @@ metric_definitions:
       window_size: [1]
       aggregation_type: SUM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/05/01"
+
+#####################################################################
+# idle_observation_upload
+#
+# Used to track the percentage of observations that are encrypted and
+# uploaded while the device is active.
+#####################################################################
+- id: 11
+  metric_name: "idle_observation_upload"
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: device_state
+      event_codes:
+        0: Known
+        1: Unknown
+  reports:
+  - report_name: "idle_observation_upload_per_device"
+    id: 1
+    report_type: PER_DEVICE_NUMERIC_STATS
+    window_size: [1]
+    aggregation_type: SUM
+    system_profile_field: [CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/05/01"
