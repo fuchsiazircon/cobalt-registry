@@ -190,6 +190,30 @@
     },
     {
       "key": {
+        "uuid": "db057223_bf498c45",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-30T22:57:47Z",
+      "side": 1,
+      "message": "I don\u0027t mean to push you to change your strategy--I just don\u0027t understand the strategy yet.",
+      "parentUuid": "926e8c71_47183dc8",
+      "range": {
+        "startLine": 328,
+        "startChar": 17,
+        "endLine": 328,
+        "endChar": 29
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b599e94_eca9a791",
         "filename": "cobalt_internal/metrics/metrics.yaml",
         "patchSetId": 2
