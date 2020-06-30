@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "493b50d9_dd7ead1b",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-30T21:50:26Z",
+      "side": 1,
+      "message": "\"perentage of observations\" might be difficult to track. Do you mean maybe \"percentage of uploads\"?",
+      "range": {
+        "startLine": 321,
+        "startChar": 20,
+        "endLine": 321,
+        "endChar": 46
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "853c3433_36ff06b7",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-30T21:50:26Z",
+      "side": 1,
+      "message": "Please phrase in terms of what will be logged and what is the trigger. So something like:\n\nWhenever Cobalt performs an upload we log \"1\" along with an event code that indicates....",
+      "range": {
+        "startLine": 321,
+        "startChar": 2,
+        "endLine": 321,
+        "endChar": 15
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "205ae8cb_f57fb4ce",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-30T21:50:26Z",
+      "side": 1,
+      "message": "What will the value of the count be? Is it always 1 or can it be other than 1?",
+      "range": {
+        "startLine": 326,
+        "startChar": 15,
+        "endLine": 326,
+        "endChar": 26
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9485d2af_b0ff5fa0",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-30T21:50:26Z",
+      "side": 1,
+      "message": "I\u0027m confused by the Known, Unknown. What about Active, NotActive? How will you compute percentages unless you have both?",
+      "range": {
+        "startLine": 328,
+        "startChar": 17,
+        "endLine": 328,
+        "endChar": 29
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6b599e94_eca9a791",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-06-30T21:50:26Z",
+      "side": 1,
+      "message": "When you pinged me on IM and I wrote \"NUMERIC STATS\" I was getting the name wrong. I mean \"NUMERIC_AGGREGATION\". From your description I don\u0027t think you are trying to compute something \"per-device\". You want to compare counts across the fleet regardless of which device the upload came from, don\u0027t you?",
+      "range": {
+        "startLine": 335,
+        "startChar": 17,
+        "endLine": 335,
+        "endChar": 41
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
