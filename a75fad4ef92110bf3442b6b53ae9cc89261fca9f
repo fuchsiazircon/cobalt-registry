@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "1d8bec0d_4f3abae6",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-06-30T23:16:17Z",
+      "side": 1,
+      "message": "I would like to be able to capture whether the uploader is trying to delay when the device is active. This is independent of the device state. Before my change this will be set to `agnostic`. Afterwords this will be set to `aware` if the ActivityListener is set and `agnostic` if the ActivityListener is unset. Does this extra dimension make sense?",
+      "parentUuid": "10ca188c_ae878174",
+      "range": {
+        "startLine": 330,
+        "startChar": 11,
+        "endLine": 330,
+        "endChar": 21
+      },
+      "revId": "a75fad4ef92110bf3442b6b53ae9cc89261fca9f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d2a85456_3653b6ab",
         "filename": "cobalt_internal/metrics/metrics.yaml",
         "patchSetId": 3
@@ -45,6 +69,30 @@
       "revId": "a75fad4ef92110bf3442b6b53ae9cc89261fca9f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cc489bc1_83a4e8a7",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 342,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-06-30T23:16:17Z",
+      "side": 1,
+      "message": "Removed",
+      "parentUuid": "d2a85456_3653b6ab",
+      "range": {
+        "startLine": 341,
+        "startChar": 4,
+        "endLine": 342,
+        "endChar": 25
+      },
+      "revId": "a75fad4ef92110bf3442b6b53ae9cc89261fca9f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
