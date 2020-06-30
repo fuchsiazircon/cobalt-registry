@@ -48,6 +48,54 @@
     },
     {
       "key": {
+        "uuid": "4272243a_5e3daaaf",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-06-30T22:28:59Z",
+      "side": 1,
+      "message": "Updated!",
+      "parentUuid": "853c3433_36ff06b7",
+      "range": {
+        "startLine": 321,
+        "startChar": 2,
+        "endLine": 321,
+        "endChar": 15
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "e6a1744d_f422f063",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-06-30T22:28:59Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "493b50d9_dd7ead1b",
+      "range": {
+        "startLine": 321,
+        "startChar": 20,
+        "endLine": 321,
+        "endChar": 46
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "205ae8cb_f57fb4ce",
         "filename": "cobalt_internal/metrics/metrics.yaml",
         "patchSetId": 2
@@ -68,6 +116,30 @@
       "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "de9bdda5_acf476ad",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-06-30T22:28:59Z",
+      "side": 1,
+      "message": "I just want to count uploads so I think it will always be 1.",
+      "parentUuid": "205ae8cb_f57fb4ce",
+      "range": {
+        "startLine": 326,
+        "startChar": 15,
+        "endLine": 326,
+        "endChar": 26
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
@@ -94,6 +166,30 @@
     },
     {
       "key": {
+        "uuid": "926e8c71_47183dc8",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-06-30T22:28:59Z",
+      "side": 1,
+      "message": "I was intending to capture a variable representing whether the shipping manager was trying to delay while active or not. I\u0027ve renamed this to `upload_strategy` and added and new event code for the device state.",
+      "parentUuid": "9485d2af_b0ff5fa0",
+      "range": {
+        "startLine": 328,
+        "startChar": 17,
+        "endLine": 328,
+        "endChar": 29
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6b599e94_eca9a791",
         "filename": "cobalt_internal/metrics/metrics.yaml",
         "patchSetId": 2
@@ -114,6 +210,30 @@
       "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b5d026fb_c7cbaaf3",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 335,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-06-30T22:28:59Z",
+      "side": 1,
+      "message": "I don\u0027t want this to be per-device. NUMERIC_AGGREGATION makes a lot more sense. Thanks for the clarification.",
+      "parentUuid": "6b599e94_eca9a791",
+      "range": {
+        "startLine": 335,
+        "startChar": 17,
+        "endLine": 335,
+        "endChar": 41
+      },
+      "revId": "d9531e8ab8f67b4c47488be9568ea8efb8e99d6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
