@@ -314,3 +314,33 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/05/01"
+
+#####################################################################
+# idle_observation_upload
+#
+# Whenever Cobalt performs an upload we log "1" along with event
+# codes representing the current upload_strategy and device state.
+#####################################################################
+- id: 11
+  metric_name: "idle_observation_upload"
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: upload_strategy
+      event_codes:
+        0: StateAware
+        1: StateAgnostic
+    - dimension: device_state
+      event_codes:
+        0: Unknown
+        1: Active
+        2: Idle
+  reports:
+  - report_name: "idle_observation_upload_per_device"
+    id: 1
+    report_type: NUMERIC_AGGREGATION
+    window_size: [1]
+    aggregation_type: SUM
+    system_profile_field: [CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/05/01"
