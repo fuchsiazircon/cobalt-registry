@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "1247438a_fcc48c4c",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-01T19:08:33Z",
+      "side": 1,
+      "message": "I don\u0027t think it makes sense as an independent dimension because upload_srategy\u003dStateAgnostic implies device_state\u003dUnknown (doesn\u0027t it?). Does something like this work:\n\nmetric_dimensions:\n - dimension: device_state\n   event_codes:\n     0: Unknown\n     1: Active\n     2: Idle\n     3: Unreported\n\nI have in mind that 0 means there is no ActivityListener and 3 means there is an ActivityListener but it is not reporting a state. Other possible names for 0 might be \"Unavailable\" or \"Unimplemented\".",
+      "parentUuid": "1d8bec0d_4f3abae6",
+      "range": {
+        "startLine": 330,
+        "startChar": 11,
+        "endLine": 330,
+        "endChar": 21
+      },
+      "revId": "a75fad4ef92110bf3442b6b53ae9cc89261fca9f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d2a85456_3653b6ab",
         "filename": "cobalt_internal/metrics/metrics.yaml",
         "patchSetId": 3
