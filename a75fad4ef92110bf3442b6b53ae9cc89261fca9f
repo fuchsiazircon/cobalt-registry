@@ -73,6 +73,30 @@
     },
     {
       "key": {
+        "uuid": "4004a90d_6bdc974a",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-07-01T20:03:59Z",
+      "side": 1,
+      "message": "That strategy makes sense.\n\nnote on naming: `Unknown`, `Active`, and `Idle` are the names of the values provided by fuchsia.ui.activity. So I\u0027ve chosen `Unreported` to mean the ActivityListener was not provided.",
+      "parentUuid": "1247438a_fcc48c4c",
+      "range": {
+        "startLine": 330,
+        "startChar": 11,
+        "endLine": 330,
+        "endChar": 21
+      },
+      "revId": "a75fad4ef92110bf3442b6b53ae9cc89261fca9f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d2a85456_3653b6ab",
         "filename": "cobalt_internal/metrics/metrics.yaml",
         "patchSetId": 3
