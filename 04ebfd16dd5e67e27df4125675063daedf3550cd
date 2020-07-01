@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8d31d13e_b7e20a39",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 330,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-01T22:38:57Z",
+      "side": 1,
+      "message": "Can you use yaml comments to explain the difference between 0 and 3?",
+      "range": {
+        "startLine": 330,
+        "startChar": 11,
+        "endLine": 330,
+        "endChar": 21
+      },
+      "revId": "04ebfd16dd5e67e27df4125675063daedf3550cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
