@@ -339,3 +339,21 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/02/04"
+
+################################################################################
+# Kernel log count
+#
+# Every 15 minutes we log the number of kernel logs that were recorded during
+# that timeframe.
+################################################################################
+- id: 12
+  metric_name: kernel_log_count
+  metric_type: EVENT_COUNT
+  reports:
+    - report_name: kernel_log_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/02/04"
