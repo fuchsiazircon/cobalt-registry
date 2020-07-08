@@ -366,6 +366,7 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_COUNTS
       privacy_level: LOW_PRIVACY
       local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
