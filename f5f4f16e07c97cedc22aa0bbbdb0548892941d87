@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bfd49f93_3fbabeab",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2020-07-15T23:31:56Z",
+      "side": 1,
+      "message": "And here is the third part.",
+      "revId": "f5f4f16e07c97cedc22aa0bbbdb0548892941d87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
