@@ -325,6 +325,7 @@ metric_definitions:
         17: BrightnessManager
         18: ContextProvider
         19: Klog
+        20: Wlancfg
       max_event_code: 1000
   reports:
     - report_name: per_component_error_log_stats
