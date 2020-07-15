@@ -322,3 +322,29 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/05/26"
 
+#####################################################################
+# previous_boot_log_compression_ratio
+#
+# The truncated compression_ratio * 100 for the previous boot logs,
+# e.g., 100 = no compression gain nor loss, 200 = 2x compression.
+# We send this metric once after a reboot.
+#####################################################################
+- id: 9
+  metric_name: previous_boot_log_compression_ratio
+  metric_type: EVENT_COUNT
+  reports:
+      #####################################################################
+      # stats
+      #
+      # Statistics for the metric value (mean, median, percentiles, etc.).
+      #####################################################################
+    - report_name: stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      percentiles: [10, 25, 75, 90]
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/05/26"
+
