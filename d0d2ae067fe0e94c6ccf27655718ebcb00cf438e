@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "6da07409_9d3a050f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T23:49:46Z",
+      "side": 1,
+      "message": "+Alex in case I forgot something",
+      "revId": "d0d2ae067fe0e94c6ccf27655718ebcb00cf438e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "38304d12_a90ff65a",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 326,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T23:49:46Z",
+      "side": 1,
+      "message": "previous_boot_log_compression_ratio",
+      "range": {
+        "startLine": 326,
+        "startChar": 2,
+        "endLine": 326,
+        "endChar": 19
+      },
+      "revId": "d0d2ae067fe0e94c6ccf27655718ebcb00cf438e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6d06e810_47e381d4",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T23:49:46Z",
+      "side": 1,
+      "message": ", e.g., 100 \u003d no compression gain nor loss, 200 \u003d 2x compression.",
+      "range": {
+        "startLine": 328,
+        "startChar": 66,
+        "endLine": 328,
+        "endChar": 67
+      },
+      "revId": "d0d2ae067fe0e94c6ccf27655718ebcb00cf438e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "54f51806_ba074a7e",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T23:49:46Z",
+      "side": 1,
+      "message": "stats",
+      "range": {
+        "startLine": 336,
+        "startChar": 8,
+        "endLine": 336,
+        "endChar": 25
+      },
+      "revId": "d0d2ae067fe0e94c6ccf27655718ebcb00cf438e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "24f4837f_226ae8ab",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T23:49:46Z",
+      "side": 1,
+      "message": "Statistics for the metric value (mean, median, percentiles, etc.).",
+      "range": {
+        "startLine": 338,
+        "startChar": 8,
+        "endLine": 339,
+        "endChar": 52
+      },
+      "revId": "d0d2ae067fe0e94c6ccf27655718ebcb00cf438e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
