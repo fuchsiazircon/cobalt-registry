@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c2cd271c_f0dd8ca1",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T22:21:12Z",
+      "side": 1,
+      "message": "shouldn\u0027t we mention the \"* 100\" and truncation?",
+      "range": {
+        "startLine": 328,
+        "startChar": 0,
+        "endLine": 328,
+        "endChar": 51
+      },
+      "revId": "b6f85e064e311d8d8f5fecea11d3dd17309bf33c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "122b8db5_f08e4513",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T22:21:12Z",
+      "side": 1,
+      "message": "let\u0027s explain why we are doing this",
+      "range": {
+        "startLine": 330,
+        "startChar": 2,
+        "endLine": 331,
+        "endChar": 61
+      },
+      "revId": "b6f85e064e311d8d8f5fecea11d3dd17309bf33c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6c81d3a7_a4e4840d",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T22:21:12Z",
+      "side": 1,
+      "message": "previous_boot_log_compression_ratio\n\nthere could be other \"compression ratio\" we track within the \"feedback\" project",
+      "range": {
+        "startLine": 334,
+        "startChar": 15,
+        "endLine": 334,
+        "endChar": 32
+      },
+      "revId": "b6f85e064e311d8d8f5fecea11d3dd17309bf33c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a8861931_acdc5e39",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T22:21:12Z",
+      "side": 1,
+      "message": "uncompressed_file_size",
+      "range": {
+        "startLine": 337,
+        "startChar": 17,
+        "endLine": 337,
+        "endChar": 30
+      },
+      "revId": "b6f85e064e311d8d8f5fecea11d3dd17309bf33c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "872b87e5_fae4f92d",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T22:21:12Z",
+      "side": 1,
+      "message": "LessThanMaxCompressedSize",
+      "range": {
+        "startLine": 339,
+        "startChar": 11,
+        "endLine": 339,
+        "endChar": 23
+      },
+      "revId": "b6f85e064e311d8d8f5fecea11d3dd17309bf33c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8db34411_1b37778c",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T22:21:12Z",
+      "side": 1,
+      "message": "MoreThanMaxCompressedSize",
+      "range": {
+        "startLine": 340,
+        "startChar": 11,
+        "endLine": 340,
+        "endChar": 23
+      },
+      "revId": "b6f85e064e311d8d8f5fecea11d3dd17309bf33c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27d89347_ddeb5126",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T22:21:12Z",
+      "side": 1,
+      "message": "I am not sure where the 100 is coming from. Typically I would expect \"100% compression\" to be 2x no?",
+      "range": {
+        "startLine": 345,
+        "startChar": 8,
+        "endLine": 346,
+        "endChar": 42
+      },
+      "revId": "b6f85e064e311d8d8f5fecea11d3dd17309bf33c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32d5c25f_3df0eae0",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 348,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-07-15T22:21:12Z",
+      "side": 1,
+      "message": "stats\n\nthe report name would be appended to the metric name in the table name so no need to repeat \"compression\"",
+      "range": {
+        "startLine": 348,
+        "startChar": 19,
+        "endLine": 348,
+        "endChar": 36
+      },
+      "revId": "b6f85e064e311d8d8f5fecea11d3dd17309bf33c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
