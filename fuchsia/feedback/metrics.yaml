@@ -322,3 +322,36 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/05/26"
 
+#####################################################################
+# compression_ratio
+#
+# The compression ratio for the previous boot logs.
+# We send this metric once after a reboot.
+# MoreThanOneX represents the compression ration when compression is
+# beneficial, i.e. when the raw file size > maximum file size
+#####################################################################
+- id: 9
+  metric_name: compression_ratio
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: log_file_size
+      event_codes:
+        0: LessThanOneX
+        1: MoreThanOneX
+  reports:
+      #####################################################################
+      # compression_stats
+      #
+      # compressed percentage ratio for the previous log file size, e.g.
+      # 100 = no compression gain nor loss.
+      #####################################################################
+    - report_name: compression_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      percentiles: [10, 25, 50, 75, 90]
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/05/26"
+
