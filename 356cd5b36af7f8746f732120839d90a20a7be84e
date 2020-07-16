@@ -208,6 +208,30 @@
     },
     {
       "key": {
+        "uuid": "54cc50c7_64207079",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-16T22:41:00Z",
+      "side": 1,
+      "message": "You could try also adding PER_DEVICE_HISTOGRAM.",
+      "parentUuid": "c2785c9a_32b8c3f5",
+      "range": {
+        "startLine": 51,
+        "startChar": 13,
+        "endLine": 51,
+        "endChar": 32
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e6bd8b0b_6d2b91ca",
         "filename": "projects.yaml",
         "patchSetId": 1
