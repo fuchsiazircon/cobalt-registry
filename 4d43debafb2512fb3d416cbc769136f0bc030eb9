@@ -63,6 +63,30 @@
       "revId": "4d43debafb2512fb3d416cbc769136f0bc030eb9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "32b07cd9_192dc300",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-16T01:36:22Z",
+      "side": 1,
+      "message": "It is also true of the mean. However it is not true of the \"sum\" and \"count\" separately so you can use those to compute the mean over a dynamically selected population at display time by computing mean \u003d sum/count in Plx.",
+      "parentUuid": "874061ab_53375e86",
+      "range": {
+        "startLine": 346,
+        "startChar": 6,
+        "endLine": 346,
+        "endChar": 26
+      },
+      "revId": "4d43debafb2512fb3d416cbc769136f0bc030eb9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
