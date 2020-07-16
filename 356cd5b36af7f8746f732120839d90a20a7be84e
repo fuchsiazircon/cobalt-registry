@@ -19,6 +19,29 @@
     },
     {
       "key": {
+        "uuid": "39fde324_6c490ce7",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2020-07-16T19:40:53Z",
+      "side": 1,
+      "message": "Can we infer these occurrences from event counts for 3 and 4?",
+      "range": {
+        "startLine": 21,
+        "startChar": 11,
+        "endLine": 21,
+        "endChar": 36
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "4f2b8e66_10bcf73a",
         "filename": "fuchsia/time/metrics.yaml",
         "patchSetId": 1
