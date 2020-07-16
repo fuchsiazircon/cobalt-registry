@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ea37af23_b621ccbf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-16T01:16:08Z",
+      "side": 1,
+      "message": "lgtm with remark",
+      "revId": "4d43debafb2512fb3d416cbc769136f0bc030eb9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3830913d_28de01b8",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-16T01:16:08Z",
+      "side": 1,
+      "message": "Note that a peculiarity of Cobalt is that you will only be able to know the 75%-ile (for example) for a *fixed* (board_name, product_name, system_version, channel).\n\nFor example you will not be able to know the 75%-ile for a fixed (board_name, product_name, channel) without specifying the product name. \n\nIf you want that you need to register a second report in which you don\u0027t include system_version in this list. Similarly with the other fields. You need to register a separate report for each combination of system profile fields that you care to look at.",
+      "range": {
+        "startLine": 346,
+        "startChar": 6,
+        "endLine": 346,
+        "endChar": 26
+      },
+      "revId": "4d43debafb2512fb3d416cbc769136f0bc030eb9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
