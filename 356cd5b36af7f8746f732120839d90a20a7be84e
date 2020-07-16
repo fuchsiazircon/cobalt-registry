@@ -184,6 +184,30 @@
     },
     {
       "key": {
+        "uuid": "c2785c9a_32b8c3f5",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-07-16T21:35:36Z",
+      "side": 1,
+      "message": "Alright, digging more at the row definitions, per_device_numeric_stats should work (although I\u0027ll miss knowing the maximum). Removed NUMERIC_AGGREGATION.",
+      "parentUuid": "1f0f2798_d8d7175c",
+      "range": {
+        "startLine": 51,
+        "startChar": 13,
+        "endLine": 51,
+        "endChar": 32
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "e6bd8b0b_6d2b91ca",
         "filename": "projects.yaml",
         "patchSetId": 1
