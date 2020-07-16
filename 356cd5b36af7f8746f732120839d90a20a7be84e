@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "26d2c7fb_bf14db69",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-07-16T20:00:31Z",
+      "side": 1,
+      "message": "Not quite because some devices may fail to ever start the clock, subtracting 3 and 4 from this lets us tell how many.",
+      "parentUuid": "39fde324_6c490ce7",
+      "range": {
+        "startLine": 21,
+        "startChar": 11,
+        "endLine": 21,
+        "endChar": 36
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4f2b8e66_10bcf73a",
         "filename": "fuchsia/time/metrics.yaml",
         "patchSetId": 1
@@ -62,6 +86,30 @@
       "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "82081b4c_1fb3a1b7",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-07-16T20:00:31Z",
+      "side": 1,
+      "message": "Ah. I was going from the description in the proto \"Optional. If not specified a reasonable default will be used.\" and thought having a reasonable default sounds nice. I can add explicit fields.",
+      "parentUuid": "4f2b8e66_10bcf73a",
+      "range": {
+        "startLine": 33,
+        "startChar": 2,
+        "endLine": 33,
+        "endChar": 9
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
@@ -88,6 +136,30 @@
     },
     {
       "key": {
+        "uuid": "887c7501_92ae34f1",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-07-16T20:00:31Z",
+      "side": 1,
+      "message": "Its a bit tricky to say since different time sources will use different rates and those rates will tend to slow down as the algorithms converge. I\u0027d guess about 1-2 per second is the maximum we\u0027ll ever see but thats just a guess, do you think thats worth including in the description?",
+      "parentUuid": "87b9a226_94b86a3d",
+      "range": {
+        "startLine": 51,
+        "startChar": 13,
+        "endLine": 51,
+        "endChar": 32
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "e6bd8b0b_6d2b91ca",
         "filename": "projects.yaml",
         "patchSetId": 1
@@ -99,6 +171,30 @@
       "writtenOn": "2020-07-16T19:05:47Z",
       "side": 1,
       "message": "Up to you but in my opinion \"time\" is too generic for a project name. I would use a couple of more words to capture what aspect of time this project is about.",
+      "range": {
+        "startLine": 99,
+        "startChar": 23,
+        "endLine": 99,
+        "endChar": 27
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8e668253_f9639ce6",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-07-16T20:00:31Z",
+      "side": 1,
+      "message": "Maybe we could discuss this more out of band?\n\nThe first couple of metrics in this CL are just easy timekeeper stats but when mature this project will encompass a wide range of metrics about how Fuchsia devices track their motion through time; network time sync events, oscillator performance, real time clock performance, UTC algorithm statistics, and UTC/TAI kernel clock updates. To me that put it in a similarly general category as things like \"power\", \"media\", and \"memory\". \"utc_time\" and \"time_synchronization\" would be possible alternatives but the scope does go beyond either of those.",
+      "parentUuid": "e6bd8b0b_6d2b91ca",
       "range": {
         "startLine": 99,
         "startChar": 23,
