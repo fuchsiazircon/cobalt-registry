@@ -111,6 +111,30 @@
       "revId": "4d43debafb2512fb3d416cbc769136f0bc030eb9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2e3df773_bf59f3a0",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2020-07-16T02:07:02Z",
+      "side": 1,
+      "message": "I have removed the 50th percentile. How fast does system_version change on average?",
+      "parentUuid": "f16d03a4_8ab7d158",
+      "range": {
+        "startLine": 346,
+        "startChar": 6,
+        "endLine": 346,
+        "endChar": 26
+      },
+      "revId": "4d43debafb2512fb3d416cbc769136f0bc030eb9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
