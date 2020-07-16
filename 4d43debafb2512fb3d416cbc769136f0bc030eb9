@@ -87,6 +87,30 @@
       "revId": "4d43debafb2512fb3d416cbc769136f0bc030eb9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f16d03a4_8ab7d158",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 346,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-07-16T01:53:08Z",
+      "side": 1,
+      "message": "Regarding median and 50th percentile, they are equivalent, so adding the 50th percentile to the list of percentiles is redundant from a data perspective.",
+      "parentUuid": "32b07cd9_192dc300",
+      "range": {
+        "startLine": 346,
+        "startChar": 6,
+        "endLine": 346,
+        "endChar": 26
+      },
+      "revId": "4d43debafb2512fb3d416cbc769136f0bc030eb9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
