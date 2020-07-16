@@ -1,0 +1,94 @@
+# Copyright 2020 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+metric_definitions:
+################################################################################
+# Life Cycle events for Timekeeper.
+#
+# An event is generated when certain key conditions are met during the execution
+# of Timekeeper. These events are infrequent, with each occurring at most once
+# per instantiation of the Timekeeper component.
+################################################################################
+- id: 1
+  metric_name: timekeeper_lifecycle_events
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: event_type
+      event_codes:
+        # Timekeeper was initialized before the UTC clock had been started.
+        # This is the expected initialization path.
+        0: InitializedBeforeUtcStart
+        # Timekeeper was initialized after the UTC clock was already started,
+        # probably indicating Timekeeper has been restarted.
+        1: InitializedAfterUtcStart
+        # Timekeeper successfully read performance data from the stash.
+        2: ReadFromStash
+        # Timekeeper started the UTC clock using data it received from a time
+        # source.
+        3: StartedUtcFromTimeSource
+        # Timekeeper started the UTC clock using data from the real time clock.
+        4: StartedUtcFromRtc
+      max_event_code: 31
+  reports:
+    - report_name: counts
+      id: 1
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: n_day_actives
+      id: 2
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+           - 1
+           - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/15"
+################################################################################
+# Time source time update events.
+#
+# An event is generated for each successful or failed time update Timekeeper
+# receives from a time source. For successful time updates the event indicates
+# whether it was accepted or rejected by Timekeeper.
+################################################################################
+- id: 2
+  metric_name: time_update_events
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: outcome
+      event_codes:
+        0: Accepted
+        1: Failed
+        2: RejectedNotAfterBackstop
+        3: RejectedRateLimitExceeded
+      max_event_code: 31
+    - dimension: role
+      event_codes:
+        0: Primary
+        1: Fallback
+        2: Gating
+        3: Monitor
+    - dimension: experiment
+      # Product and role are sufficient to identify which time source produced a
+      # particular event, except for cases where an experiment or partial
+      # rollout is in progress. The experiment dimension is used to distinguish
+      # between the potential options in these cases.
+      event_codes:
+        0: None
+        1: A
+        2: B
+  reports:
+    - report_name: per_device_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+           - 1
+           - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/15"
+
