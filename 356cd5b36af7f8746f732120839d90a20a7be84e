@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "009cecbe_519e2852",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-16T19:05:47Z",
+      "side": 1,
+      "message": "Mostly looks good. A couple of nits. Thanks for using Cobalt!",
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4f2b8e66_10bcf73a",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 33,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-16T19:05:47Z",
+      "side": 1,
+      "message": "Do you want to include any system_profile_fields in your report definition? If not you cannot filter on channel or build.",
+      "range": {
+        "startLine": 33,
+        "startChar": 2,
+        "endLine": 33,
+        "endChar": 9
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "87b9a226_94b86a3d",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-16T19:05:47Z",
+      "side": 1,
+      "message": "Any estimate as to frequency?",
+      "range": {
+        "startLine": 51,
+        "startChar": 13,
+        "endLine": 51,
+        "endChar": 32
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "e6bd8b0b_6d2b91ca",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-16T19:05:47Z",
+      "side": 1,
+      "message": "Up to you but in my opinion \"time\" is too generic for a project name. I would use a couple of more words to capture what aspect of time this project is about.",
+      "range": {
+        "startLine": 99,
+        "startChar": 23,
+        "endLine": 99,
+        "endChar": 27
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
