@@ -276,6 +276,30 @@
       "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "bf8c8266_d12626fe",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-17T01:10:56Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "8e668253_f9639ce6",
+      "range": {
+        "startLine": 99,
+        "startChar": 23,
+        "endLine": 99,
+        "endChar": 27
+      },
+      "revId": "356cd5b36af7f8746f732120839d90a20a7be84e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
