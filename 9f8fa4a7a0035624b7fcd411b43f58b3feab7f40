@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ec579348_65833412",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2020-07-22T02:12:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "990e2774_4f9f38b9",
+      "range": {
+        "startLine": 10,
+        "startChar": 33,
+        "endLine": 10,
+        "endChar": 34
+      },
+      "revId": "9f8fa4a7a0035624b7fcd411b43f58b3feab7f40",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "b99bb981_8dbffddd",
         "filename": "fuchsia/feedback/metrics.yaml",
         "patchSetId": 2
@@ -45,6 +69,30 @@
       "revId": "9f8fa4a7a0035624b7fcd411b43f58b3feab7f40",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9bc689ab_db8178a8",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2020-07-22T02:12:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b99bb981_8dbffddd",
+      "range": {
+        "startLine": 339,
+        "startChar": 11,
+        "endLine": 339,
+        "endChar": 13
+      },
+      "revId": "9f8fa4a7a0035624b7fcd411b43f58b3feab7f40",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
