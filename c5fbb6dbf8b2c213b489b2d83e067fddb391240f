@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "759455a4_05b758ac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5240
+      },
+      "writtenOn": "2020-07-22T04:45:36Z",
+      "side": 1,
+      "message": "Cobalt does not need a dimension. See my response to the Hangouts chat. You need to use a different method from the API. But if you need a dimension anyway, that\u0027s fine.",
+      "revId": "c5fbb6dbf8b2c213b489b2d83e067fddb391240f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
