@@ -332,6 +332,15 @@ metric_definitions:
 - id: 9
   metric_name: previous_boot_log_compression_ratio
   metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: version
+      event_codes:
+        0: Unknown
+        1: v1
+        2: v2
+        3: v3
+        4: v4
+        5: v5
   reports:
       #####################################################################
       # stats
