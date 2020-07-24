@@ -63,6 +63,30 @@ metric_definitions:
       report_type: SIMPLE_OCCURRENCE_COUNT
       local_privacy_noise_level: NONE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      #####################################################################
+      # active_devices
+      #
+      # Every day we count the number of unique devices that are
+      # - up at all during the day
+      # - up during the day and have been up for at least one minute
+      # - up during the day and have been up for at least 10 minutes
+      # - etc.
+      #
+      # This report is used to track the 1- 7- 28- and 30-day actives.
+      # It is similar to the `fuchsia_unique_device_up_counts` report
+      # above, however will be used specifically for active device
+      # counts rather than for uptime.
+      #####################################################################
+    - report_name: active_devices
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+        - 28
+        - 30
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/01/17"
