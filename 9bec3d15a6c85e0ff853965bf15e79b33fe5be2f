@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d0e97498_f95c16f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-07-24T22:41:48Z",
+      "side": 1,
+      "message": "Thanks Steve. Just a couple of nits.",
+      "revId": "9bec3d15a6c85e0ff853965bf15e79b33fe5be2f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "1cfddba1_19776bf9",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-07-24T22:41:48Z",
+      "side": 1,
+      "message": "Change to \"up at all during the past 7 days\" (+ for other lines in this comment, and the other reports)?",
+      "range": {
+        "startLine": 74,
+        "startChar": 10,
+        "endLine": 74,
+        "endChar": 34
+      },
+      "revId": "9bec3d15a6c85e0ff853965bf15e79b33fe5be2f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd749190_1022a15e",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-07-24T22:41:48Z",
+      "side": 1,
+      "message": "--\u003e \"id: 2\"",
+      "range": {
+        "startLine": 98,
+        "startChar": 6,
+        "endLine": 98,
+        "endChar": 11
+      },
+      "revId": "9bec3d15a6c85e0ff853965bf15e79b33fe5be2f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
