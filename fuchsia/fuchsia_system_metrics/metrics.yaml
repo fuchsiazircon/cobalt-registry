@@ -49,7 +49,10 @@ metric_definitions:
       local_privacy_noise_level: NONE
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+        - 7
+        - 28
+        - 30
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       #####################################################################
       # fuchsia_up_ping
       #
