@@ -813,6 +813,7 @@ metric_definitions:
         1: InvalidPasswordArg
         2: NoCompatibleNetwork
         3: InternalError
+        4: CredentialError
   reports:
     - report_name: network_selection_failure
       id: 1524481705 # legacy long report_id
