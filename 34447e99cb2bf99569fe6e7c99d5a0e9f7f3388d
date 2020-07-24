@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "960d0a3e_a55457ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-07-24T19:31:17Z",
+      "side": 1,
+      "message": "Moved to re-use the existing report, as per discussion on the bug",
+      "revId": "34447e99cb2bf99569fe6e7c99d5a0e9f7f3388d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
