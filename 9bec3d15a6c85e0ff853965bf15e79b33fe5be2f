@@ -37,6 +37,24 @@
     },
     {
       "key": {
+        "uuid": "06920e28_b1d18e5f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-07-24T23:17:13Z",
+      "side": 1,
+      "message": "Done.  I thought that might be the case, but the standalone build and test both succeeded.  Apparently neither of those run the check_config command though.  The check_config command also failed because the prober and test_app2 configs were out of sync, so ran the script to sync them up.",
+      "parentUuid": "2f47cdf2_bb9e122f",
+      "revId": "9bec3d15a6c85e0ff853965bf15e79b33fe5be2f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1cfddba1_19776bf9",
         "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
         "patchSetId": 3
@@ -60,6 +78,30 @@
     },
     {
       "key": {
+        "uuid": "0c485664_5796aabb",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-07-24T23:17:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1cfddba1_19776bf9",
+      "range": {
+        "startLine": 74,
+        "startChar": 10,
+        "endLine": 74,
+        "endChar": 34
+      },
+      "revId": "9bec3d15a6c85e0ff853965bf15e79b33fe5be2f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd749190_1022a15e",
         "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
         "patchSetId": 3
@@ -80,6 +122,30 @@
       "revId": "9bec3d15a6c85e0ff853965bf15e79b33fe5be2f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2e59afed_c65b9fa2",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-07-24T23:17:13Z",
+      "side": 1,
+      "message": "Done.  thanks for catching that",
+      "parentUuid": "fd749190_1022a15e",
+      "range": {
+        "startLine": 98,
+        "startChar": 6,
+        "endLine": 98,
+        "endChar": 11
+      },
+      "revId": "9bec3d15a6c85e0ff853965bf15e79b33fe5be2f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
