@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "a196264d_6af9f435",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-07-24T01:04:52Z",
+      "side": 1,
+      "message": "Hi Alex and Laura, ptal.  Also see the referenced bug for reasoning behind adding this as a new report rather than just modifying the fields of the existing `fuchsia_unique_device_up_counts` report.",
+      "revId": "12fd0f0ef82176448d10275730c3a8d46a806035",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
