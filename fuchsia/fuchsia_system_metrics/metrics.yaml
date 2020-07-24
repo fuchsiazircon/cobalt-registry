@@ -37,6 +37,8 @@ metric_definitions:
       #####################################################################
       # fuchsia_unique_device_counts
       #
+      # The number of 1-day actives.
+      #
       # Every day we count the number of unique devices that are
       # - up at all during the day
       # - up during the day and have been up for at least one minute
@@ -49,7 +51,7 @@ metric_definitions:
       local_privacy_noise_level: NONE
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       #####################################################################
       # fuchsia_up_ping
       #
@@ -63,6 +65,60 @@ metric_definitions:
       report_type: SIMPLE_OCCURRENCE_COUNT
       local_privacy_noise_level: NONE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      #####################################################################
+      # fuchsia_7_day_actives
+      #
+      # The number of 7-day actives.
+      #
+      # Every day we count the number of unique devices that are
+      # - up at all during the past 7 days
+      # - up during the past 7 days and have been up for at least one minute
+      # - up during the past 7 days and have been up for at least 10 minutes
+      # - etc.
+      #####################################################################
+    - report_name: fuchsia_7_day_actives
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 7
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      #####################################################################
+      # fuchsia_28_day_actives
+      #
+      # The number of 28-day actives.
+      #
+      # Every day we count the number of unique devices that are
+      # - up at all during the past 28 days
+      # - up during the past 28 days and have been up for at least one minute
+      # - up during the past 28 days and have been up for at least 10 minutes
+      # - etc.
+      #####################################################################
+    - report_name: fuchsia_28_day_actives
+      id: 2
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 28
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      #####################################################################
+      # fuchsia_30_day_actives
+      #
+      # The number of 30-day actives.
+      #
+      # Every day we count the number of unique devices that are
+      # - up at all during the past 30 days
+      # - up during the past 30 days and have been up for at least one minute
+      # - up during the past 30 days and have been up for at least 10 minutes
+      # - etc.
+      #####################################################################
+    - report_name: fuchsia_30_day_actives
+      id: 3
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 30
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/01/17"
