@@ -335,7 +335,7 @@ metric_definitions:
   - report_name: "idle_observation_upload_per_device"
     id: 1
     report_type: NUMERIC_AGGREGATION
-    system_profile_field: [CHANNEL]
+    system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/05/01"
