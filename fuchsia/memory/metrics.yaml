@@ -41,6 +41,9 @@ metric_definitions:
         23: "Cobalt"
         24: "Audio"
         25: "Context"
+        26: "ContiguousPool"
+        27: "ProtectedPool"
+        28: "FlutterApps"
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/11/01"
