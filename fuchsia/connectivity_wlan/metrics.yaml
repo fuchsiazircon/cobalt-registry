@@ -1987,3 +1987,149 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/04/04"
+
+################################################################################
+# Scan results received
+#
+# On each scan completion, count the number of saved networks observed within
+# that scan.
+################################################################################
+- id: 310
+  metric_name: scan_results_received
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: saved_networks_count
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTwenty
+        4: TwentyOneToForty
+        5: FortyOneOrMore
+      max_event_code: 5
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of saved
+    # network in scan results" was observed during rolling windows of 1 and 7
+    # days.
+    ############################################################################
+    - report_name: saved_networks_in_scan_results_unique_devices
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/30"
+
+################################################################################
+# Saved network observed in scan result
+#
+# On each scan completion, for each saved network, count the number of BSSs seen
+# for that saved network.
+################################################################################
+- id: 311
+  metric_name: saved_network_in_scan_result
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: bss_count
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTen
+        4: ElevenToTwenty
+        5: TwentyOneOrMore
+      max_event_code: 5
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of bss per
+    # saved network in scan results" was observed during rolling windows of 1 and
+    # 7 days.
+    ############################################################################
+    - report_name: bss_per_saved_network_in_scan_result_unique_devices
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/30"
+
+################################################################################
+# Saved networks
+#
+# Periodically record the count of networks saved on the device every 24h.
+################################################################################
+- id: 312
+  metric_name: saved_networks
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: saved_networks
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToForty
+        4: FortyToFiveHundred
+        5: FiveHundredAndOneOrMore
+      max_event_code: 5
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of saved
+    # networks" was observed during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: saved_networks_on_device_unique_devices
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/30"
+
+################################################################################
+# Saved configuration for saved network
+#
+# Periodically record the count of saved configurations for each saved network
+# on the device every 24h.
+################################################################################
+- id: 313
+  metric_name: saved_configurations_for_saved_network
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: saved_configurations
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToForty
+        4: FortyToFiveHundred
+        5: FiveHundredAndOneOrMore
+      max_event_code: 5
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of
+    # configurations per saved network" was observed during rolling windows of
+    # 1 and 7 days.
+    ############################################################################
+    - report_name: saved_configurations_per_saved_network_unique_devices
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/30"
