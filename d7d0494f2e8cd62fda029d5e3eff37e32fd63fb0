@@ -16,6 +16,23 @@
       "revId": "d7d0494f2e8cd62fda029d5e3eff37e32fd63fb0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fac86e11_ea5a5b27",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-07-31T20:04:18Z",
+      "side": 1,
+      "message": "Since in the future, we plan to migrate users of candidate_files to a STRING_HISTOGRAMS report type, the closest Cobalt 1.0 report type to that would be an EVENT_COMPONENT_OCCURRENCE_COUNT report, which gives you a sum and a count.  Would that report type work for you?  Or will you need the additional fields that a NUMERIC_AGGREGATION report provides (median, min, max)",
+      "revId": "d7d0494f2e8cd62fda029d5e3eff37e32fd63fb0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
