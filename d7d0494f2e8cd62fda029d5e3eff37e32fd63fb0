@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "40d67abd_395af177",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47645
+      },
+      "writtenOn": "2020-07-31T19:01:27Z",
+      "side": 1,
+      "message": "Steve PTAL. This is the metric we chatted about. We can be smarter with the candidate file but I\u0027m not sure if we need to because the number of entries is still way below the 26k you mentioned.",
+      "revId": "d7d0494f2e8cd62fda029d5e3eff37e32fd63fb0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
