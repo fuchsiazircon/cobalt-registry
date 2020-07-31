@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "18354edf_7cc2f274",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2023,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-07-31T00:31:33Z",
+      "side": 1,
+      "message": "I\u0027d actually recommend changing this to NONE for now, since the differential privacy feature requires a certain minimum population size in order to get a good signal. It\u0027s good to know that you\u0027re interested in using DP for these reports and we\u0027ll work with you to adjust this parameter in the future.",
+      "range": {
+        "startLine": 2023,
+        "startChar": 6,
+        "endLine": 2023,
+        "endChar": 38
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4a1aae73_86ce31df",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2052,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-07-31T00:31:33Z",
+      "side": 1,
+      "message": "Report IDs just need to be unique within a metric, so this ID can be 1 (same for the reports in the 3 following metrics)",
+      "range": {
+        "startLine": 2052,
+        "startChar": 6,
+        "endLine": 2052,
+        "endChar": 11
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ed2a4d40_f7a226a2",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2066,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-07-31T00:31:33Z",
+      "side": 1,
+      "message": "Could you add how often this count will be recorded?",
+      "range": {
+        "startLine": 2066,
+        "startChar": 2,
+        "endLine": 2066,
+        "endChar": 64
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d58e65c9_2d00a2b8",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2088,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-07-31T00:31:33Z",
+      "side": 1,
+      "message": "30 days is the maximum rolling window size that we support, unless an exemption has been given by the privacy review team. Would 7 and 30 day windows work for you, for this and the following report?",
+      "range": {
+        "startLine": 2088,
+        "startChar": 7,
+        "endLine": 2088,
+        "endChar": 13
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
