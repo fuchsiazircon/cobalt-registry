@@ -33,6 +33,24 @@
       "revId": "d7d0494f2e8cd62fda029d5e3eff37e32fd63fb0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "860c2a81_ad3bbc68",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 47645
+      },
+      "writtenOn": "2020-07-31T21:01:04Z",
+      "side": 1,
+      "message": "Switched to EVENT_COMPONENT_OCCURRENCE_COUNT. Sum and count should be good enough.",
+      "parentUuid": "fac86e11_ea5a5b27",
+      "revId": "d7d0494f2e8cd62fda029d5e3eff37e32fd63fb0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
