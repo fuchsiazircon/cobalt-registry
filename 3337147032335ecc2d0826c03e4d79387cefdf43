@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "b6ce3ac3_74ad6b90",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2023,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2020-07-31T18:04:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "18354edf_7cc2f274",
+      "range": {
+        "startLine": 2023,
+        "startChar": 6,
+        "endLine": 2023,
+        "endChar": 38
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4a1aae73_86ce31df",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
@@ -45,6 +69,30 @@
       "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a64c81c4_f9804f13",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2052,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2020-07-31T18:04:07Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4a1aae73_86ce31df",
+      "range": {
+        "startLine": 2052,
+        "startChar": 6,
+        "endLine": 2052,
+        "endChar": 11
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
@@ -82,6 +130,30 @@
       "writtenOn": "2020-07-31T00:31:33Z",
       "side": 1,
       "message": "30 days is the maximum rolling window size that we support, unless an exemption has been given by the privacy review team. Would 7 and 30 day windows work for you, for this and the following report?",
+      "range": {
+        "startLine": 2088,
+        "startChar": 7,
+        "endLine": 2088,
+        "endChar": 13
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "90b60af3_97bb1805",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2088,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2020-07-31T18:04:07Z",
+      "side": 1,
+      "message": "This also ties into your previous comment (\"how often this count will be recorded\"), I\u0027m hoping you could provide some advice for this metric.\n\nThis measurement (count of saved networks) will change very rarely on devices. Some devices may change once a week, but other may not change for a year or more at a time. I\u0027m struggling with how often to log this and how to handle the report.\n\nGoal: Look at a report and determine the number of unique devices with N saved networks, where N is one of the event_codes. I need to be able to say \"72% of users have 1 saved network, 21 have 2 saved networks, ... etc\".\n\nApproaches I considered:\n\nApproach 1: Log each time this measurement changes. This may as often as a few times daily or as infrequently as once (or maybe even less) per year. Use a UNIQUE_N_DAY_ACTIVES report with a rolling window of 1 year in order to capture [almost] all devices\n\nApproach 2: Log at system startup. This may as often as a few times daily or as infrequently as once every few months. Use a rolling window of 1 year in order to capture [almost] all devices\n\nApproach 3: Log on a timer of (1 \u003c N \u003c 24) hours. Use a rolling window of 1 or 7 days.\n\nApproach 4: Log triggered by a frequent event (e.g. connection established). This may be many times daily or as infrequently as every few weeks. Use a rolling window of 30 days.\n\nApproach 5: ??? something better that other teams have used for infrequently changing data?",
+      "parentUuid": "d58e65c9_2d00a2b8",
       "range": {
         "startLine": 2088,
         "startChar": 7,
