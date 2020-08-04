@@ -163,6 +163,30 @@
       "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "642f022e_f897ca1f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2088,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-08-04T22:50:05Z",
+      "side": 1,
+      "message": "Hi Marc, sorry for the long wait. This is actually a great test case for some issues we were discussing with the privacy team, so I\u0027m adding Anna as a reviewer.\n\nMy 2 cents is that the best approach from your list is (3), with logging every 24 hours and a rolling window of 1 day. That minimizes the amount of historical data which is stored on-device; only the current (and possibly previous) day\u0027s data will be present. It\u0027s also the friendliest towards Cobalt\u0027s memory/disk footprint.\n\nHowever, that approach might miss short-lived peaks or valleys in the count. If it\u0027s very important that each device reports the max number it saw over the day, then I\u0027d use a PerDeviceNumericStats report with aggregation type MAX and a rolling window of 1 day, and log every time the number changes.",
+      "parentUuid": "90b60af3_97bb1805",
+      "range": {
+        "startLine": 2088,
+        "startChar": 7,
+        "endLine": 2088,
+        "endChar": 13
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
