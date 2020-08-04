@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c2d6e9af_13f7bfca",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2020-08-04T22:04:31Z",
+      "side": 1,
+      "message": "This change is in preparation for fxr/410382. Note that event code aliasing is not used because the Rust syntax for an aliased enum is not identical to the enum value itself. \u003d[",
+      "revId": "b4826a2a02d174e76cd3679db9d44a9075137195",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
