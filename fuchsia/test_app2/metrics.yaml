@@ -111,7 +111,7 @@ metric_definitions:
     #####################################################################
     - report_name: error_counts
       id: 1
-      report_type: STRING_HISTOGRAMS
+      report_type: STRING_COUNTS
       privacy_level: LOW_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
       max_count: 30
