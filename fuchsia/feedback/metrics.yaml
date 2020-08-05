@@ -300,6 +300,7 @@ metric_definitions:
         11: SystemUpdate
         12: HighTemperature
         13: SessionFailure
+        14: SystemFailure
   reports:
       #####################################################################
       # histogram
