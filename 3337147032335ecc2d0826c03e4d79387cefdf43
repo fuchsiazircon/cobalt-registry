@@ -187,6 +187,30 @@
       "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "48c9e2c2_d4a5016b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2088,
+      "author": {
+        "id": 46752
+      },
+      "writtenOn": "2020-08-05T19:59:21Z",
+      "side": 1,
+      "message": "Marc, can you please describe the purpose of each metric added in this CL. Why does the platform need to know the number of users\u0027 saved networks, the number of active sets in each network, and the number of configurations for each network.",
+      "parentUuid": "642f022e_f897ca1f",
+      "range": {
+        "startLine": 2088,
+        "startChar": 7,
+        "endLine": 2088,
+        "endChar": 13
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
