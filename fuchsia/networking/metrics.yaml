@@ -25,7 +25,7 @@ metric_definitions:
     - report_name: socket_count_max
       id: 1
       report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
         exponential:
           floor: 0
@@ -36,7 +36,7 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -61,7 +61,7 @@ metric_definitions:
     - report_name: sockets_created
       id: 1
       report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
         exponential:
           floor: 0
@@ -72,7 +72,7 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -97,7 +97,7 @@ metric_definitions:
     - report_name: sockets_destroyed
       id: 1
       report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
         exponential:
           floor: 0
@@ -108,7 +108,7 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -134,7 +134,7 @@ metric_definitions:
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -160,7 +160,7 @@ metric_definitions:
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -186,7 +186,7 @@ metric_definitions:
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -212,7 +212,7 @@ metric_definitions:
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -249,7 +249,7 @@ metric_definitions:
     - report_name: tcp_connections_established_total
       id: 1
       report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
         exponential:
           floor: 0
@@ -260,7 +260,7 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -286,7 +286,7 @@ metric_definitions:
     - report_name: tcp_connections_closed
       id: 1
       report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
         exponential:
           floor: 0
@@ -297,7 +297,7 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -323,7 +323,7 @@ metric_definitions:
     - report_name: tcp_connections_reset
       id: 1
       report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
         exponential:
           floor: 0
@@ -334,7 +334,7 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -360,7 +360,7 @@ metric_definitions:
     - report_name: tcp_connections_timed_out
       id: 1
       report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
         exponential:
           floor: 0
@@ -371,7 +371,7 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
       int_buckets:
@@ -405,7 +405,7 @@ metric_definitions:
     - report_name: dhcp_v6_configuration
       id: 1
       report_type: UNIQUE_N_DAY_ACTIVES
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       local_privacy_noise_level: NONE
       window_size:
         - 1
