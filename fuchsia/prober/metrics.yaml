@@ -287,8 +287,6 @@ metric_definitions:
     - report_name: query_response
       id: 3195866187 # legacy long report_id
       report_type: CUSTOM_RAW_DUMP
-      # A processed log source owned by the team which uses this metric.
-      output_location: "processed/<team_name>-cobalt-dev:custom-proto-prober-test"
       system_profile_field: [BOARD_NAME]
   meta_data:
     max_release_stage: DEBUG
