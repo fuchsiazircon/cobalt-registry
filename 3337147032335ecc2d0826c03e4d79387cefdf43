@@ -211,6 +211,30 @@
       "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6db69d8b_12226f16",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2088,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2020-08-10T14:40:45Z",
+      "side": 1,
+      "message": "Re: Laura\u0027s suggestion about logging timeframe:\n\nMissing short-lived changes is not very important to us, as we expect these values to be largely steady-state and are not expecting them to change frequently.\n\nFor the third option of logging once every (1 \u003c N \u003c 24), I could see some sub-options:\n\n- log at a certain wall-clock time every day. Is it problematic to have lots of devices log at the same time every day? Probably not, since we\u0027re not directly hitting the server and rather have the local cobalt agent mediating?\n\n- log N hours (recurring) after startup. One worry I have with this is that people have floated (and implemented) the idea of a daily restart for other components on our system. A daily restart would be bad if the window is 24H after startup 😐\n\n- log at startup and N hours (recurring) after startup. This seems to be the most robust\n\n\n--------------------\n\n\nRe: Anna\u0027s question about purpose (please let me know if you intended for this answer to go into code rather than as a comment here):\n\nThe core question my team is looking to answer is \"should we prioritize development/improvement of roaming (i.e. switching between access points / bss with on the same network) vs network switching (i.e. switching between two different networks)\". Neither of these two features exist in a meaningful way in our system, and both require a relatively large development commitment, so we want to make sure we pick the one that will impact the most users.\n\nThe first two reports defined in this CL are:\n\n- \"count of saved network in scan results\" (i.e. are there any candidates for performing a _network switch_)\n- \"count of bss per saved network in scan results\" (i.e. are there any candidates for performing a _roam_)\n\nThese two reports directly help us identify the count of devices which could use either (or both) of these features.\n\nThe next report is \"count of saved networks\". Our team has been told that devices we are targeting today only support 1 saved network at a time. However, we\u0027ve already seen in practice (in bug reports) that some devices have multiple networks. This report will help us identify how prevalent multiple networks are, to help us prioritize development of network switching (if needed)\n\nThe final report is \"count of configurations per saved network\". In theory, a user may save the same network with multiple different passwords. E.g. an SSID \"ssid_foo\" may exist at their office with password \"foo\", and \"ssid_foo\" may also exist at their home with password \"bar\". Both of those configurations may be saved. We expect this count of \"count of configurations per saved network\" to be `1` an overwhelming majority of the time. However, if this report were to show otherwise, we would need to prioritize development of a feature to handle those multiple configurations as logically independent networks -- whereas today, we treat them",
+      "parentUuid": "48c9e2c2_d4a5016b",
+      "range": {
+        "startLine": 2088,
+        "startChar": 7,
+        "endLine": 2088,
+        "endChar": 13
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
