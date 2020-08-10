@@ -772,3 +772,112 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
+
+################################################################################
+# update_channel_control_set_target
+#
+# Number of times the ChannelControl.set_target method was called. Happens once
+# per method call.
+################################################################################
+- id: 18
+  metric_name: update_channel_control_set_target
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: success
+  reports:
+    - report_name: update_channel_control_set_target_count
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      window_size:
+        - 1
+    - report_name: update_channel_control_set_target_histogram
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 1
+      window_size:
+        - 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/04"
+
+################################################################################
+# update_manager_connection
+#
+# Number of times the fuchsia.update.Manager is connected to. Happens once per
+# call.
+################################################################################
+- id: 19
+  metric_name: update_manager_connection
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: success
+  reports:
+    - report_name: update_manager_connection_count
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      window_size:
+        - 1
+    - report_name: update_manager_connection_histogram
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 1
+      window_size:
+        - 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/04"
+
+################################################################################
+# update_manager_check_now
+#
+# Number of times an update was checked for, or an error was encountered during
+# the check.
+################################################################################
+- id: 20
+  metric_name: update_manager_check_now
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: success
+        1: internal
+        2: invalid_options
+        3: already_in_progress
+        4: throttled
+  reports:
+    - report_name: update_manager_check_now_count
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      window_size:
+        - 1
+    - report_name: update_manager_check_now_histogram
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 1
+      window_size:
+        - 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/04"
