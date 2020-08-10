@@ -235,6 +235,30 @@
       "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "0dbba5c8_724ed9ca",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2088,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-08-10T16:38:52Z",
+      "side": 1,
+      "message": "That\u0027s a good point -- you\u0027ll want to log at startup as well as periodically afterwards. Logging at the same wall clock time isn\u0027t a problem (the Cobalt client buffers observations and adds some jitter) but logging at startup + every 24 hours thereafter is probably going to be a bit simpler to implement and interpret.",
+      "parentUuid": "6db69d8b_12226f16",
+      "range": {
+        "startLine": 2088,
+        "startChar": 7,
+        "endLine": 2088,
+        "endChar": 13
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
