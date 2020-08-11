@@ -26,7 +26,7 @@
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
-  # Next project ID:  7
+  # Next project ID:  8
   projects:
 
 ################################################################################
@@ -38,7 +38,10 @@
     - project_name:    test_app2
       project_id:      657579885 # legacy long project_id
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
-      
+    - project_name:    devel_project
+      project_id:      7
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+
 ################################################################################
 # Fuchsia Projects
 ################################################################################
