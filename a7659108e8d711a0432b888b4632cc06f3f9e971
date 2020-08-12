@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "f2baf3f0_965c8a55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-08-12T19:15:07Z",
+      "side": 1,
+      "message": "Overall looks good, but want to check on the target version question before setting to +2",
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1ad99313_727c18b3",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 1
