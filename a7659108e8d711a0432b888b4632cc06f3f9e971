@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "67cf96d5_93ff430a",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 793,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-08-12T22:30:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e648f491_551d65e4",
+      "range": {
+        "startLine": 793,
+        "startChar": 19,
+        "endLine": 793,
+        "endChar": 38
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1ad99313_727c18b3",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 1
@@ -89,6 +113,30 @@
     },
     {
       "key": {
+        "uuid": "0194089c_71046756",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 795,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-08-12T22:30:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "04876d06_4e432dc0",
+      "range": {
+        "startLine": 794,
+        "startChar": 3,
+        "endLine": 795,
+        "endChar": 66
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "192219da_5d3b22c1",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 1
@@ -112,6 +160,30 @@
     },
     {
       "key": {
+        "uuid": "89a408b6_cc192e53",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 799,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-08-12T22:30:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "192219da_5d3b22c1",
+      "range": {
+        "startLine": 799,
+        "startChar": 19,
+        "endLine": 799,
+        "endChar": 38
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "a4000d50_ff4b73ee",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 1
@@ -132,6 +204,30 @@
       "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7ad616ad_46d1d913",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-08-12T22:30:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4000d50_ff4b73ee",
+      "range": {
+        "startLine": 804,
+        "startChar": 8,
+        "endLine": 804,
+        "endChar": 14
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
