@@ -119,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "295c3aad_b5d378d5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2066,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2020-08-12T20:22:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ed2a4d40_f7a226a2",
+      "range": {
+        "startLine": 2066,
+        "startChar": 2,
+        "endLine": 2066,
+        "endChar": 64
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "d58e65c9_2d00a2b8",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
@@ -250,6 +274,30 @@
       "side": 1,
       "message": "That\u0027s a good point -- you\u0027ll want to log at startup as well as periodically afterwards. Logging at the same wall clock time isn\u0027t a problem (the Cobalt client buffers observations and adds some jitter) but logging at startup + every 24 hours thereafter is probably going to be a bit simpler to implement and interpret.",
       "parentUuid": "6db69d8b_12226f16",
+      "range": {
+        "startLine": 2088,
+        "startChar": 7,
+        "endLine": 2088,
+        "endChar": 13
+      },
+      "revId": "3337147032335ecc2d0826c03e4d79387cefdf43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "8102d5c7_97000f5a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2088,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2020-08-12T20:22:29Z",
+      "side": 1,
+      "message": "pesk@: Thanks, I\u0027ll go with startup + every 24h logging on those, and I\u0027ve modified the comment in code to reflect the 24h logging.\n\nitsowlgood@ / glamrock@: I\u0027ve updated the buckets in the CL as we discussed.",
+      "parentUuid": "0dbba5c8_724ed9ca",
       "range": {
         "startLine": 2088,
         "startChar": 7,
