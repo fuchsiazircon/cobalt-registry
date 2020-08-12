@@ -19,6 +19,29 @@
     },
     {
       "key": {
+        "uuid": "e648f491_551d65e4",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 793,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2020-08-12T22:08:20Z",
+      "side": 1,
+      "message": "i think we generally want per-device reports, so PER_DEVICE_NUMERIC_STATS in this case",
+      "range": {
+        "startLine": 793,
+        "startChar": 19,
+        "endLine": 793,
+        "endChar": 38
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1ad99313_727c18b3",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 1
@@ -35,6 +58,76 @@
         "startChar": 3,
         "endLine": 795,
         "endChar": 66
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "04876d06_4e432dc0",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 795,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2020-08-12T22:08:20Z",
+      "side": 1,
+      "message": "the cl that is generating these events is using self.cobalt_sender.log_event_count, which does not set the component, so this field is not necessary. also, in the upcoming cobalt 1.1, component string will only work for string reports.",
+      "parentUuid": "1ad99313_727c18b3",
+      "range": {
+        "startLine": 794,
+        "startChar": 3,
+        "endLine": 795,
+        "endChar": 66
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "192219da_5d3b22c1",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 799,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2020-08-12T22:08:20Z",
+      "side": 1,
+      "message": "PER_DEVICE_HISTOGRAM",
+      "range": {
+        "startLine": 799,
+        "startChar": 19,
+        "endLine": 799,
+        "endChar": 38
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a4000d50_ff4b73ee",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2020-08-12T22:08:20Z",
+      "side": 1,
+      "message": "might want to use an exponential bucketing scheme to see how bad the get/set loops are",
+      "range": {
+        "startLine": 804,
+        "startChar": 8,
+        "endLine": 804,
+        "endChar": 14
       },
       "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
