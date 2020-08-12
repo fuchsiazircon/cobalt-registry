@@ -228,6 +228,30 @@
       "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "981d2f8f_5d080db2",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-08-12T22:35:35Z",
+      "side": 1,
+      "message": "I\u0027d rather have the linear set here, or a manually specified set of buckets that starts linear, and grows to exponential.\n\nThe reason being that I\u0027d like to have a fair bit of clarity in the lower values (\u003c30), and the values \u003e10 are moderately interesting, and I don\u0027t care about \u003e100.  Anything in that range is misbehaving badly, and so badly that it\u0027s moot what the value is.\n\nThere are specific integer values that will point to interesting behavior:\n- 3-5 (unnecessary but not surprising)\n- 23-25 (hourly task)\n- \u003e100 (broken)",
+      "parentUuid": "7ad616ad_46d1d913",
+      "range": {
+        "startLine": 804,
+        "startChar": 8,
+        "endLine": 804,
+        "endChar": 14
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
