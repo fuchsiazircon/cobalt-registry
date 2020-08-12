@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "aba22bca_70e021de",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-08-12T23:28:29Z",
+      "side": 1,
+      "message": "+1 from Cobalt for config well-formedness (if that\u0027s a word?)\n\nGriffin, feel free to +2 if this has privacy approval, or discuss further. Thanks!\n\n",
+      "revId": "6b1f801e55cc8f0362527f5dd5b7bca01c44255e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
