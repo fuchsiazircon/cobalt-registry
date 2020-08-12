@@ -10,6 +10,7 @@ metric_definitions:
 
 ################################################################################
 # audio_output_underflow_duration
+# TODO(fxbug.dev/58121): this is being deprecated
 #
 # When an output underflow occurs during audio playback, we log its duration in
 # nanoseconds, together with an event_code representing the time since boot.
@@ -46,3 +47,139 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/07"
+
+################################################################################
+# audio_session_duration
+#
+# Total amount of time (ns) in which audio input or output was being processed.
+# Typically this is the time between Play/Pause or Record/Stop, or for components
+# behind a mixer, it's the time between the first Play of any input being mixed
+# until all inputs have been Stopped.
+################################################################################
+- id: 3
+  metric_name: audio_session_duration
+  metric_type: ELAPSED_TIME
+
+  metric_dimensions:
+    - dimension: component
+      event_codes: &component_event_codes
+        0: OutputDevice
+        1: OutputPipeline
+        2: Renderer
+        3: Capturer
+
+  reports:
+    - report_name: audio_session_duration_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/11"
+
+################################################################################
+# audio_overflow_duration
+#
+# Total amount of time (ns) in which the system was stalled by an overflow.
+################################################################################
+- id: 4
+  metric_name: audio_overflow_duration
+  metric_type: ELAPSED_TIME
+
+  metric_dimensions:
+    - dimension: component
+      event_codes: *component_event_codes
+
+  reports:
+    - report_name: audio_overflow_duration_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/11"
+
+################################################################################
+# audio_underflow_duration
+#
+# Total amount of time (ns) in which the system was stalled by an underflow.
+################################################################################
+- id: 5
+  metric_name: audio_underflow_duration
+  metric_type: ELAPSED_TIME
+
+  metric_dimensions:
+    - dimension: component
+      event_codes: *component_event_codes
+
+  reports:
+    - report_name: audio_underflow_duration_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/11"
+
+################################################################################
+# audio_time_since_last_overflow_or_session_start
+#
+# Total amount of time (ns) since the last overflow event, or since the session
+# started, whichever happened most recently. This is recorded at every overflow
+# event and when the session ends.
+################################################################################
+- id: 6
+  metric_name: audio_time_since_last_overflow_or_session_start
+  metric_type: ELAPSED_TIME
+
+  metric_dimensions:
+    - dimension: component
+      event_codes: *component_event_codes
+
+    - dimension: last_event
+      event_codes:
+        0: SessionStart
+        1: Overflow
+
+  reports:
+    - report_name: audio_time_since_last_overflow_or_session_start_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/11"
+
+################################################################################
+# audio_time_since_last_underflow_or_session_start
+#
+# Total amount of time (ns) since the last underflow event, or since the session
+# started, whichever happened most recently. This is recorded at every underflow
+# event and when the session ends.
+################################################################################
+- id: 7
+  metric_name: audio_time_since_last_underflow_or_session_start
+  metric_type: ELAPSED_TIME
+
+  metric_dimensions:
+    - dimension: component
+      event_codes: *component_event_codes
+
+    - dimension: last_event
+      event_codes:
+        0: SessionStart
+        1: Underflow
+
+  reports:
+    - report_name: audio_time_since_last_underflow_or_session_start_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/11"
