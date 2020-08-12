@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "8a5a6887_610eea5e",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 16540
+      },
+      "writtenOn": "2020-08-12T23:47:04Z",
+      "side": 1,
+      "message": "How do these dates work? Does this mean this metric isn\u0027t being reported anymore since it\u0027s past expiration?",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 33
+      },
+      "revId": "20b1eaebd0a66b374452103761ec25950606fc06",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
