@@ -66,6 +66,30 @@
     },
     {
       "key": {
+        "uuid": "34a0f480_597ed441",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 793,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-08-12T22:49:51Z",
+      "side": 1,
+      "message": "I assumed this was the total count of calls (across all devices), vs. the non-histogram bucketed set of counts.  But both work for me (so long as we can use this in GA).",
+      "parentUuid": "67cf96d5_93ff430a",
+      "range": {
+        "startLine": 793,
+        "startChar": 19,
+        "endLine": 793,
+        "endChar": 38
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "1ad99313_727c18b3",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 1
