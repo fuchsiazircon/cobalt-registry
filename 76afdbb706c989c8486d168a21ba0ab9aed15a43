@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5cbc8339_98e9c735",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 868,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-08-13T21:57:36Z",
+      "side": 1,
+      "message": "Just to double check, is the candidate file needed, or is this just copy-pasted from one of the other reports above?  The build version of the running device should already be captured under the SYSTEM_VERSION system profile field below.  For the most part, we\u0027re also looking to move away from using the candidate list feature in reports unless its the absolute only way to capture the data that a user needs.",
+      "revId": "76afdbb706c989c8486d168a21ba0ab9aed15a43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
