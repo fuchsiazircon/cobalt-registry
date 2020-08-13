@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "ab47726d_01ee25d3",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 18697
+      },
+      "writtenOn": "2020-08-13T14:16:20Z",
+      "side": 1,
+      "message": "Is there some kind of join we want to compute between this metric and dhcpv6? After the data gets into Cobalt, we can\u0027t do joins (if I understand correctly), so maybe it\u0027s useful to compute the relevant information as a metric dimension on dhcpv6 observations?\n\ni.e. one dimension is the NDPRA field, and the other is slaac address kind",
+      "range": {
+        "startLine": 446,
+        "startChar": 15,
+        "endLine": 446,
+        "endChar": 28
+      },
+      "revId": "612ba8eb0e7862b1fddf3e5f1478bc738c37a8c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
