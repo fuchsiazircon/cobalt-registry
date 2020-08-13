@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b0ab5b18_e04c4b65",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-08-13T22:23:19Z",
+      "side": 1,
+      "message": "lgtm with a few nits",
+      "revId": "3a350d601ee54faf06d9398ceeb83af27a8abe7c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "d2b22676_98fee8a1",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-08-13T22:23:19Z",
+      "side": 1,
+      "message": "nit: looks like a stray \u0027n\u0027 got saved up here",
+      "range": {
+        "startLine": 1,
+        "startChar": 2,
+        "endLine": 1,
+        "endChar": 3
+      },
+      "revId": "3a350d601ee54faf06d9398ceeb83af27a8abe7c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9be8bb67_f5e9cc96",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 847,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-08-13T22:23:19Z",
+      "side": 1,
+      "message": "nit: \u0027update_manager_check_now\u0027 to keep the same convention as the other entries to use the metric name rather than one of the report names",
+      "range": {
+        "startLine": 847,
+        "startChar": 2,
+        "endLine": 847,
+        "endChar": 32
+      },
+      "revId": "3a350d601ee54faf06d9398ceeb83af27a8abe7c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7f2f5e18_579134db",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 849,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-08-13T22:23:19Z",
+      "side": 1,
+      "message": "nit: Not sure this sentence reads correctly.  Maybe just replace this with \"The number of times...\"",
+      "range": {
+        "startLine": 849,
+        "startChar": 2,
+        "endLine": 849,
+        "endChar": 13
+      },
+      "revId": "3a350d601ee54faf06d9398ceeb83af27a8abe7c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
