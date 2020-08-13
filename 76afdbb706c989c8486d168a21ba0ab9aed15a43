@@ -16,6 +16,24 @@
       "revId": "76afdbb706c989c8486d168a21ba0ab9aed15a43",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ba0561d3_46fad562",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 868,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-08-13T22:01:24Z",
+      "side": 1,
+      "message": "oops, I thought I got rid of all these. Removed it in the latest version.",
+      "parentUuid": "5cbc8339_98e9c735",
+      "revId": "76afdbb706c989c8486d168a21ba0ab9aed15a43",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
