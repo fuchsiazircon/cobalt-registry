@@ -435,3 +435,36 @@ metric_definitions:
         1: link_state_down
         2: link_state_up
       max_event_code: 32
+
+###############################################################################
+# slaac_address_with_dhcpv6_config
+#
+# Every minute, logs the last observed DHCPv6 configuration with each kind of
+# SLAAC address generated.
+###############################################################################
+- id: 14
+  metric_name: slaac_address_with_dhcpv6_config
+  metric_type: EVENT_COUNT
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/12/10"
+  metric_dimensions:
+    - dimension: slaac_address_kind
+      event_codes:
+        0: link_local
+        1: global
+        2: unique_local
+      max_event_code: 16
+    - dimension: dhcpv6_config
+      event_codes:
+        0: no_configuration
+        1: managed_address
+        2: other_configurations
+      max_event_code: 7
+  reports:
+    - report_name: slaac_address
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      window_size:
+        - 1
