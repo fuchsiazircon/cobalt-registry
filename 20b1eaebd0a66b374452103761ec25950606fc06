@@ -70,6 +70,30 @@
       "revId": "20b1eaebd0a66b374452103761ec25950606fc06",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "579b17bc_d1c12175",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-08-13T00:23:08Z",
+      "side": 1,
+      "message": "Thanks for the clarification. Turns out I couldn\u0027t find it in the dashboard because I was looking at the wrong product name. D\u0027oh.",
+      "parentUuid": "4112ef8d_2676e1b3",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 33
+      },
+      "revId": "20b1eaebd0a66b374452103761ec25950606fc06",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
