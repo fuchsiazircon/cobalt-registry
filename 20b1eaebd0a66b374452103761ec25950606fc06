@@ -46,6 +46,30 @@
       "revId": "20b1eaebd0a66b374452103761ec25950606fc06",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4112ef8d_2676e1b3",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-08-13T00:18:26Z",
+      "side": 1,
+      "message": "Cobalt doesn\u0027t currently enforce the expiration date. You can see this in other expired metrics like this one:\n\nhttp://go/cobalt-ui#/view/2147483647/205836624/3\n\nClicking through to the dashboard for that one shows lots of recent data.\n\nBefore we start enforcing expiration dates, we need to work on a way to notify Cobalt customers of upcoming expirations so that there is no stoppage in metrics collection.",
+      "parentUuid": "a1895c1c_408910f9",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 33
+      },
+      "revId": "20b1eaebd0a66b374452103761ec25950606fc06",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
