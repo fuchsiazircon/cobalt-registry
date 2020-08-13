@@ -94,6 +94,30 @@
       "revId": "20b1eaebd0a66b374452103761ec25950606fc06",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "b78aaaef_3b1e14e5",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-08-13T00:30:16Z",
+      "side": 1,
+      "message": "Regarding the dashboards, most have filters applied that are required to be set since the data is multi-keyed and cannot be aggregated over just a subset of the keys.  The default values for those filters unfortunately do not always work, so you may have to set the filter values yourself based on what subset of devices you\u0027re looking to get statistics for, in order to see data in the charts.",
+      "parentUuid": "4112ef8d_2676e1b3",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 33
+      },
+      "revId": "20b1eaebd0a66b374452103761ec25950606fc06",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
