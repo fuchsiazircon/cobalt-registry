@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "854ce29d_894ed285",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-08-13T19:40:50Z",
+      "side": 1,
+      "message": "As an FYI technically unrelated to this CL, you have a metric defined here but no defined reports.  So I don\u0027t think cobalt collects any data for this metric, even if your code makes any log calls.  Consider adding reports (if this metric is still valid) or removing the metric definition.",
+      "revId": "612ba8eb0e7862b1fddf3e5f1478bc738c37a8c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ab47726d_01ee25d3",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 1
