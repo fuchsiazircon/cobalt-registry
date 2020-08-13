@@ -22,6 +22,30 @@
       "revId": "20b1eaebd0a66b374452103761ec25950606fc06",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a1895c1c_408910f9",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-08-13T00:11:23Z",
+      "side": 1,
+      "message": "Yep, that\u0027s how it works AFAIK. Go to go/cobalt-ui and click through \"media\" to this metric, then click on the dashboard: there\u0027s no data because this is expired. Chrome\u0027s UMA does the same thing to force SWEs to reevaluate metrics periodically, largely to reduce bloat. I assume there\u0027s a similar rational here.\n\nChrome\u0027s UMA team sends automated notifications when metrics are about to expire. It would be nice to do the same thing for Cobalt metrics. In the interim I can file a bug, unless the Cobalt folks on this review have any other ideas. (With buganizer, we could ask bugjuggler to auto-assign the bug to us in ~10 months.)",
+      "parentUuid": "8a5a6887_610eea5e",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 33
+      },
+      "revId": "20b1eaebd0a66b374452103761ec25950606fc06",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
