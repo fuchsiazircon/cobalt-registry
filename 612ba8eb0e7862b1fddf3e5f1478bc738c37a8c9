@@ -22,6 +22,23 @@
       "revId": "612ba8eb0e7862b1fddf3e5f1478bc738c37a8c9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5df37f29_91488952",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-08-13T17:01:14Z",
+      "side": 1,
+      "message": "Consider adding an aggregation_type to the report definition. That determines how the Cobalt client aggregates the address counts you log. The default is SUM, i.e. Cobalt will sum all of the address counts on that device over the day and then upload the total. Other options are MAX and MIN:\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/report_definition.proto#752\nThis doesn\u0027t affect the unique_actives field, but it does affect the other fields of the report row,\n\nThe other fields for this report type are meant to answer questions like \"what\u0027s the median (over all devices) of the total daily event count (on one device)?\" or \"what\u0027s the 95th percentile (over all devices) of the max memory usage (on one device)?\" So if there\u0027s a question of that form which you\u0027d like to answer, in addition to the unique device count, it might be worth thinking about whether you want each device to upload the sum, max, or min of the values you log over the day.",
+      "revId": "612ba8eb0e7862b1fddf3e5f1478bc738c37a8c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
