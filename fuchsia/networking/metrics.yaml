@@ -435,3 +435,65 @@ metric_definitions:
         1: link_state_down
         2: link_state_up
       max_event_code: 32
+
+###############################################################################
+# available_dynamic_ipv6_address_config
+#
+# Every hour, logs whether IPv6 addresses are available via DHCPv6 and SLAAC.
+###############################################################################
+- id: 14
+  metric_name: available_dynamic_ipv6_address_config
+  metric_type: EVENT_COUNT
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/12/10"
+  metric_dimensions:
+    - dimension: dynamic_ipv6_address_source
+      event_codes:
+        0: no_global_slaac_or_dhcpv6_managed_address
+        1: global_slaac_only
+        2: dhcpv6_managed_address_only
+        3: global_slaac_and_dhcpv6_managed_address
+      max_event_code: 4
+    - dimension: interface_id
+      # This dimension is used so we can seperate dynamic_ipv6_address_source
+      # codes from different interfaces on the same device.
+      #
+      # Cobalt requires that event codes be predefined. In most cases, the
+      # netstack will not have more than 3 devices added. We use 15 to be
+      # conservative (0 is not actually used).
+      event_codes:
+        0: interface0
+        1: interface1
+        2: interface2
+        3: interface3
+        4: interface4
+        5: interface5
+        6: interface6
+        7: interface7
+        8: interface8
+        9: interface9
+        10: interface10
+        11: interface11
+        12: interface12
+        13: interface13
+        14: interface14
+        15: interface15
+      max_event_code: 16
+  reports:
+    - report_name: available_dynamic_ipv6_address_config
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      local_privacy_noise_level: NONE
+      aggregation_type: MAX
+      window_size:
+        - 1
+    - report_name: available_dynamic_ipv6_address_config_7_day_actives
+      id: 2
+      report_type: PER_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      local_privacy_noise_level: NONE
+      aggregation_type: MAX
+      window_size:
+        - 7
