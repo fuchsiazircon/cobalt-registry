@@ -276,6 +276,30 @@
       "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1715d4e3_5b799f91",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 804,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-08-13T17:38:21Z",
+      "side": 1,
+      "message": "I switched back to the linear buckets. Does this look good?",
+      "parentUuid": "981d2f8f_5d080db2",
+      "range": {
+        "startLine": 804,
+        "startChar": 8,
+        "endLine": 804,
+        "endChar": 14
+      },
+      "revId": "a7659108e8d711a0432b888b4632cc06f3f9e971",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
