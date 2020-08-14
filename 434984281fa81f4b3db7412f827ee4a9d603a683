@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4703ead6_c232896e",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 19891
+      },
+      "writtenOn": "2020-08-14T22:39:20Z",
+      "side": 1,
+      "message": "I think we\u0027re still missing access control on this label",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 26
+      },
+      "revId": "434984281fa81f4b3db7412f827ee4a9d603a683",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
