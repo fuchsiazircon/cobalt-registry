@@ -22,6 +22,30 @@
       "revId": "434984281fa81f4b3db7412f827ee4a9d603a683",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d8c98e4a_780f0b00",
+        "filename": "project.config",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 47654
+      },
+      "writtenOn": "2020-08-14T23:00:03Z",
+      "side": 1,
+      "message": "label can be added through UI, I\u0027ll add through UI",
+      "parentUuid": "4703ead6_c232896e",
+      "range": {
+        "startLine": 3,
+        "startChar": 0,
+        "endLine": 3,
+        "endChar": 26
+      },
+      "revId": "434984281fa81f4b3db7412f827ee4a9d603a683",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
