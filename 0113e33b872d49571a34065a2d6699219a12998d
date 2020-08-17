@@ -16,6 +16,24 @@
       "revId": "0113e33b872d49571a34065a2d6699219a12998d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "fe677f3c_792735be",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-08-17T19:38:58Z",
+      "side": 1,
+      "message": "Griffin, could you take a look? Thanks!",
+      "parentUuid": "465fe704_3a689e9f",
+      "revId": "0113e33b872d49571a34065a2d6699219a12998d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
