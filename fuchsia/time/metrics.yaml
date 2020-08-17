@@ -91,4 +91,55 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/07/15"
+################################################################################
+# Real Time Clock events.
+#
+# A single read or failure event is generated during Timekeeper initialization,
+# one or more write events may occur after initialization as time is updated.
+################################################################################
+- id: 3
+  metric_name: real_time_clock_events
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: event_type
+      event_codes:
+        # No real time clock devices could be found. No reads or writes will
+        # be attempted.
+        0: NoDevices
+        # More than one real time clock device was found. Since the correct
+        # clock could not be determined no reads or writes will be attemped.
+        1: MultipleDevices
+        # A single RTC was found but a connection could not be established.
+        # No reads or writes will be attempted.
+        2: ConnectionFailed
+        # A read of the RTC failed.
+        3: ReadFailed
+        # A read of the RTC succeeded but the returned value was less than the
+        # minimum allowed time.
+        4: ReadInvalidBeforeBackstop
+        # A valid time was read from the RTC. Note this does not imply the
+        # system used the RTC time.
+        5: ReadSucceeded
+        # A write to the RTC failed.
+        6: WriteFailed
+        # A write to the RTC succeeded.
+        7: WriteSucceeded
+      max_event_code: 15
+  reports:
+    - report_name: counts
+      id: 1
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: n_day_actives
+      id: 2
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+           - 1
+           - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/17"
 
