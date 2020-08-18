@@ -16,6 +16,23 @@
       "revId": "b4dc4a33f2d24ab377f31d51736d9f64ccb7a1cd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4c44b3c2_92c2cec6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-08-18T20:58:01Z",
+      "side": 1,
+      "message": "Can this script be removed? I haven\u0027t found any uses of it and the functionality is easily replaced by `./cobaltb.py check_config`",
+      "revId": "b4dc4a33f2d24ab377f31d51736d9f64ccb7a1cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
