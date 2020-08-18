@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9f06fc34_5f1c6a4b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-08-18T20:55:40Z",
+      "side": 1,
+      "message": "This script no longer seems needed. ",
+      "revId": "b4dc4a33f2d24ab377f31d51736d9f64ccb7a1cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
