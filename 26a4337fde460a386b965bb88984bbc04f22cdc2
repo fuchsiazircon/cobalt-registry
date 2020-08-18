@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "015da817_7bd40990",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-08-18T00:01:29Z",
+      "side": 1,
+      "message": "Note this won\u0027t pass CQ until after fxr/418002 is submitted.",
+      "revId": "26a4337fde460a386b965bb88984bbc04f22cdc2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
