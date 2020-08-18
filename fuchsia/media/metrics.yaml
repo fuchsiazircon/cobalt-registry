@@ -183,3 +183,97 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/08/11"
+
+################################################################################
+# stream_processor_events
+#
+# We log counts of various stream processor events.  We use an EVENT_COUNT to
+# allow accumulating event counts in-process before sending the count to cobalt.
+#
+# Expected frequency: Batch logging frequency capped at no more than once every
+# 5 seconds.  The max batch size of 64 will essentially always be large enough
+# to avoid spilling into an additional batch.  Batch sizes larger than 12 are
+# expected to be rare, as 12 is the number of different events we'd expect to
+# see if streams are being created and destroyed successfully, plus one type of
+# generic error and one more specific error.  It's rare that we'd see a storm of
+# different error codes within 5 seconds.
+################################################################################
+- id: 8
+  metric_name: stream_processor_events
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: implementation
+      event_codes:
+        0: AmlogicDecoderShared
+        1: AmlogicDecoderH264Multi
+        2: AmlogicDecoderH264Single
+        3: AmlogicDecoderVp9
+        4: AmlogicMpeg12
+        5: FfmpegDecoderH264
+    - dimension: event
+      event_codes:
+        # Often under a "shared" component since sometimes the hosting process
+        # will start before we know which specific stream processor.
+        0: HostProcessStart
+        1: StreamCreated
+        2: StreamDeleted
+        3: StreamFlushed
+        4: StreamEndOfStreamInput
+        5: StreamEndOfStreamOutput
+        # In addition to separate reasons listed below.
+        6: StreamFailureAnyReason
+        7: CoreCreated
+        8: CoreDeleted
+        9: CoreFlushed
+        10: CoreEndOfStreamInput
+        11: CoreEndOfStreamOuput
+        # In addition to separate reasons listed below.
+        12: CoreFailureAnyReason
+        13: InputBufferAllocationStarted
+        14: InputBufferAllocationSuccess
+        15: InputBufferAllocationFailure
+        16: OutputBufferAllocationStarted
+        17: OutputBufferAllocationSuccess
+        18: OutputBufferAllocationFailure
+  reports:
+    - report_name: stream_processor_events_device_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 24
+          initial_step: 1
+          step_multiplier: 2
+      window_size: [1]
+      aggregation_type: SUM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stream_processor_events_device_stats
+      id: 2
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size: [1]
+      aggregation_type: SUM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stream_processor_events_fleet_histogram
+      id: 3
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 48
+          initial_step: 1
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stream_processor_events_fleet_stats
+      id: 4
+      report_type: NUMERIC_AGGREGATION
+      percentiles: [0, 1, 2, 3, 4, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 96, 97, 98, 99, 100]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stream_processor_events_component_occurrence_count
+      id: 5
+      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/18"
+    # also_log_locally: true
