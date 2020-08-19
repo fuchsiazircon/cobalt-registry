@@ -33,6 +33,23 @@
       "revId": "b4dc4a33f2d24ab377f31d51736d9f64ccb7a1cd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4d369aa2_1da019c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2020-08-19T18:02:58Z",
+      "side": 1,
+      "message": "In theory, it\u0027s to be used by people who don\u0027t have a checkout of the cobalt repo... Can you check what our documentation says regarding making changes to the registry and if check.py is mentioned?",
+      "revId": "b4dc4a33f2d24ab377f31d51736d9f64ccb7a1cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
