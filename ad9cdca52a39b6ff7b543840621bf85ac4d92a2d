@@ -1,0 +1,95 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "31289815_6e6161cf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-08-20T18:34:34Z",
+      "side": 1,
+      "message": "Comments are mostly questions for my education. You\u0027ll need OWNERS and privacy approval from the cobalt team.",
+      "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f397793d_330808c0",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-08-20T18:34:34Z",
+      "side": 1,
+      "message": "Just curious: Do you have specific uses in mind for each of these reports, or are you adding all of these just to maximize flexibility?",
+      "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "6ec89724_ce287b61",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-08-20T18:34:34Z",
+      "side": 1,
+      "message": "Up to you:\n\nI believe that Cobalt 1.1 (in development) has deleted the idea of a \"component\". Instead, the \"component\" must be specified as another metric dimension. Eventually everything will be migrated to Cobalt 1.1, at which point these will be converted to dimensions. Since there\u0027s no need for backwards compatibility here, you might as well implement this now as a dimension.",
+      "range": {
+        "startLine": 226,
+        "startChar": 0,
+        "endLine": 230,
+        "endChar": 21
+      },
+      "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "dbd18a73_0e89a858",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-08-20T18:34:34Z",
+      "side": 1,
+      "message": "If you actually expect up to 2^24 events per device (PER_DEVICE_HISTOGRAM), this seems low -- it will truncate after the fleet exceeds 16M devices.",
+      "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "1ea3a02b_bde81eb0",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-08-20T18:34:34Z",
+      "side": 1,
+      "message": "Cobalt question: Is this required, or if not specified, does Cobalt use a default set of percentiles? The answer is not obvious to me from reading report_definition.proto.",
+      "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
