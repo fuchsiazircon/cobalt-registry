@@ -36,6 +36,24 @@
     },
     {
       "key": {
+        "uuid": "c3b60eb1_5aba8ff6",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 221,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-08-21T20:54:32Z",
+      "side": 1,
+      "message": "Each one I added seemed potentially useful depending on which event and which question being asked.\n\nAlso I did lean more toward including than not, since I\u0027m not familiar with how the report UI works yet so don\u0027t know if the report UI allows any aggregation - seems like probably it doesn\u0027t.\n\nAck",
+      "parentUuid": "f397793d_330808c0",
+      "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "6ec89724_ce287b61",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 3
@@ -59,6 +77,30 @@
     },
     {
       "key": {
+        "uuid": "c8b9d84d_89be7210",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-08-21T20:54:32Z",
+      "side": 1,
+      "message": "Cobalt 1.0 seems to limit the representations to 1023 total combinations of values across all dimensions (not counting the component as a dimension), so for now I\u0027m sticking with using component to avoid overly limiting the # of main event codes.  We may need to do something different for cobalt 1.1, like splitting the metric up into separate metrics per codec implementation or similar.\n\nMaybe other suggestions will come up during privacy review.\n\nAck",
+      "parentUuid": "6ec89724_ce287b61",
+      "range": {
+        "startLine": 226,
+        "startChar": 0,
+        "endLine": 230,
+        "endChar": 21
+      },
+      "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "dbd18a73_0e89a858",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 3
@@ -76,6 +118,24 @@
     },
     {
       "key": {
+        "uuid": "52b04e89_be21fe48",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 254,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-08-21T20:54:32Z",
+      "side": 1,
+      "message": "I don\u0027t actually expect 16M per device per day, but I also don\u0027t see any reason to limit to 48 here, so changed to 62 (avoiding int64_t max).\n\nDone",
+      "parentUuid": "dbd18a73_0e89a858",
+      "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "1ea3a02b_bde81eb0",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 3
@@ -90,6 +150,24 @@
       "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "09985675_ae15b8cf",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 262,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-08-21T20:54:32Z",
+      "side": 1,
+      "message": "I searched the cobalt report generating code (elsewhere) but didn\u0027t find any default percentiles there, so keeping these for now unless someone knows of a default percentiles list somewhere.\n\nWe can remove later if it turns out to be overly redundant with any default.\n\nAck",
+      "parentUuid": "1ea3a02b_bde81eb0",
+      "revId": "ad9cdca52a39b6ff7b543840621bf85ac4d92a2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
