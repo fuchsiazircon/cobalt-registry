@@ -44,6 +44,7 @@ metric_definitions:
         26: "ContiguousPool"
         27: "ProtectedPool"
         28: "FlutterApps"
+        29: "BlobfsInactive"
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/11/01"
