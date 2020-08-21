@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9d8e3bdf_f0780338",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-08-21T21:55:11Z",
+      "side": 1,
+      "message": "Bug: 52810",
+      "revId": "9886d668a1468deb8d7f80b73c3a6be1fb0e6d08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
