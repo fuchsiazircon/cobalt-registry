@@ -1678,7 +1678,7 @@ src/devices/block/drivers/ahci/pci-bus.cc
 src/devices/block/drivers/ahci/port.cc
 src/devices/block/drivers/ahci/sata.cc
 src/devices/block/drivers/ahci/sata.h
-src/devices/block/drivers/aml-sd-emmc/aml-sd-emmc.cc
+src/devices/block/drivers/aml-sdmmc/aml-sdmmc.cc
 src/devices/block/drivers/as370-sdhci/as370-sdhci.cc
 src/devices/block/drivers/block-verity/config.cc
 src/devices/block/drivers/block-verity/debug.h
@@ -2045,7 +2045,7 @@ src/devices/lib/amlogic/include/soc/aml-common/aml-power.h
 src/devices/lib/amlogic/include/soc/aml-common/aml-pwm-regs.h
 src/devices/lib/amlogic/include/soc/aml-common/aml-ram.h
 src/devices/lib/amlogic/include/soc/aml-common/aml-rawnand.h
-src/devices/lib/amlogic/include/soc/aml-common/aml-sd-emmc.h
+src/devices/lib/amlogic/include/soc/aml-common/aml-sdmmc.h
 src/devices/lib/amlogic/include/soc/aml-common/aml-spi.h
 src/devices/lib/amlogic/include/soc/aml-common/aml-tdm-audio.h
 src/devices/lib/amlogic/include/soc/aml-common/aml-thermal.h
