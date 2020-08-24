@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "63fb4bf2_727a2c91",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2020-08-24T20:46:44Z",
+      "side": 1,
+      "message": "Adding Griffin for privacy review. Factory resets can be user-triggered events.",
+      "revId": "e1143906476c0b1fee4c259056eb547e8a8e1a76",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
