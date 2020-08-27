@@ -68,6 +68,24 @@
       "revId": "b4dc4a33f2d24ab377f31d51736d9f64ccb7a1cd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "3bd466b8_f9afb7a5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2020-08-27T20:18:27Z",
+      "side": 1,
+      "message": "Nope. This CL sounds good if that\u0027s the state of things.",
+      "parentUuid": "2b8a7047_32eb651f",
+      "revId": "b4dc4a33f2d24ab377f31d51736d9f64ccb7a1cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
