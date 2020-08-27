@@ -50,6 +50,24 @@
       "revId": "b4dc4a33f2d24ab377f31d51736d9f64ccb7a1cd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "2b8a7047_32eb651f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2020-08-27T19:09:49Z",
+      "side": 1,
+      "message": "Currently the \"Developer workflow\" section of our getting started page suggests running `fx build` to run the registry_parser. I can\u0027t find any mentions of check.py\n\nTo the best of my knowledge, no current cobalt customers would have a standalone checkout of the repository without cobalt. But maybe this is a future use case we should support?\n\nI can also update the documentation if that\u0027s the right approach here.",
+      "parentUuid": "4d369aa2_1da019c2",
+      "revId": "b4dc4a33f2d24ab377f31d51736d9f64ccb7a1cd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
