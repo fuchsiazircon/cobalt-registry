@@ -359,3 +359,36 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/05/26"
 
+
+#####################################################################
+# snapshot_size
+#
+# The size of the snapshot.zip file in bytes.
+# We log the snapshot size whenever we generate a snapshot.
+#####################################################################
+- id: 10
+  metric_name: snapshot_size
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: version
+      event_codes:
+        0: Unknown
+        1: V_01
+        2: V_02
+        3: V_03
+  reports:
+      #####################################################################
+      # stats
+      #
+      # Statistics for the metric value (mean, median, percentiles, etc.).
+      #####################################################################
+    - report_name: stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      percentiles: [10, 25, 75, 90]
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/05/26"
+
