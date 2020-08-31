@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "1110c706_268a1a9a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-08-31T18:58:29Z",
+      "side": 1,
+      "message": "thanks for getting on this so quickly",
+      "revId": "6ca68ad351362a6bc786df030c258f9dff5cda82",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "36fce169_51de9b5e",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-08-31T18:58:29Z",
+      "side": 1,
+      "message": "better have it in bytes and do some conversion in the plx script no?",
+      "range": {
+        "startLine": 366,
+        "startChar": 42,
+        "endLine": 366,
+        "endChar": 44
+      },
+      "revId": "6ca68ad351362a6bc786df030c258f9dff5cda82",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "214d8a56_65d64fea",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-08-31T18:58:29Z",
+      "side": 1,
+      "message": "stale",
+      "range": {
+        "startLine": 367,
+        "startChar": 0,
+        "endLine": 367,
+        "endChar": 42
+      },
+      "revId": "6ca68ad351362a6bc786df030c258f9dff5cda82",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a07bf54a_f1196985",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 373,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-08-31T18:58:29Z",
+      "side": 1,
+      "message": "it\u0027s probably worth having a dimension for the encoding version (today V_01 \u003d\u003d ZIP) if we anticipate further improvements",
+      "range": {
+        "startLine": 373,
+        "startChar": 17,
+        "endLine": 373,
+        "endChar": 33
+      },
+      "revId": "6ca68ad351362a6bc786df030c258f9dff5cda82",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e77680b_535c6a41",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 377,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-08-31T18:58:29Z",
+      "side": 1,
+      "message": "is the idea to send two events? how will we correlate them in the Cobalt table if we wanted to compute the ratio?",
+      "range": {
+        "startLine": 376,
+        "startChar": 1,
+        "endLine": 377,
+        "endChar": 21
+      },
+      "revId": "6ca68ad351362a6bc786df030c258f9dff5cda82",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
