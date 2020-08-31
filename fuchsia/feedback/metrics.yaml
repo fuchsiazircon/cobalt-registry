@@ -335,6 +335,7 @@ metric_definitions:
   metric_name: previous_boot_log_compression_ratio
   metric_type: EVENT_COUNT
   metric_dimensions:
+    # Represents how the data was compressed, e.g, using lz4.
     - dimension: encoding_version
       event_codes:
         0: Unknown
@@ -343,6 +344,42 @@ metric_definitions:
         3: V_03
         4: V_04
         5: V_05
+  reports:
+      #####################################################################
+      # stats
+      #
+      # Statistics for the metric value (mean, median, percentiles, etc.).
+      #####################################################################
+    - report_name: stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      percentiles: [10, 25, 75, 90]
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/05/26"
+
+
+#####################################################################
+# snapshot_size
+#
+# A Fuchsia snapshot is a bundle of files representing the current
+# state of the device, e.g., logs, Inspect data that we attach to
+# feedback reports. This metric tracks the file size in bytes of that
+# bundle and we log the metric every time we generate a snapshot.
+#####################################################################
+- id: 10
+  metric_name: snapshot_size
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    # Represents how the snapshot was generated, e.g., using ZIP.
+    - dimension: version
+      event_codes:
+        0: Unknown
+        1: V_01
+        2: V_02
+        3: V_03
   reports:
       #####################################################################
       # stats
