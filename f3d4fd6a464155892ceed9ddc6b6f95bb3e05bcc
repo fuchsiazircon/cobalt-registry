@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "c5cbbf4e_0dc4078c",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-08-31T21:34:29Z",
+      "side": 1,
+      "message": ".",
+      "range": {
+        "startLine": 366,
+        "startChar": 23,
+        "endLine": 366,
+        "endChar": 24
+      },
+      "revId": "f3d4fd6a464155892ceed9ddc6b6f95bb3e05bcc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
