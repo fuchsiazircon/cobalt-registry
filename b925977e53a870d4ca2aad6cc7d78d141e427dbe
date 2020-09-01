@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "767cbb3e_eb138e01",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-01T21:52:29Z",
+      "side": 1,
+      "message": "Perhaps add this at the top instead, with another comment like:\n# Next Metric ID: 5\n\nIn addition to being more visible, I think if we eventually add a field to track the reserved metric IDs, it would go at the top of the file.",
+      "range": {
+        "startLine": 91,
+        "startChar": 12,
+        "endLine": 91,
+        "endChar": 18
+      },
+      "revId": "b925977e53a870d4ca2aad6cc7d78d141e427dbe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
