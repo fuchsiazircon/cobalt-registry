@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9c038919_aefe7e74",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-01T19:51:45Z",
+      "side": 1,
+      "message": "Adding Griffin for privacy review.",
+      "revId": "8d1b7e0551495df506659de73024b7912c0b687f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c32de030_ced2c27e",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 366,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-01T19:51:45Z",
+      "side": 1,
+      "message": "Please describe in more detail what the snapshot size is a measure of, and how often the metric will be logged.",
+      "range": {
+        "startLine": 366,
+        "startChar": 2,
+        "endLine": 366,
+        "endChar": 10
+      },
+      "revId": "8d1b7e0551495df506659de73024b7912c0b687f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f4a7aec9_fc856201",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 372,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-01T19:51:45Z",
+      "side": 1,
+      "message": "This looks the same as encoding_version in the previous_boot_log_compression_ratio metric. If these two metrics will always have the same values for this dimension, you can refer to the encoding_version dimension here instead of repeating the codes/values. Here\u0027s an example of how to do this:\n\nhttps://fuchsia.googlesource.com/cobalt-registry/+/refs/heads/master/fuchsia/test_app2/metrics.yaml#772\nhttps://fuchsia.googlesource.com/cobalt-registry/+/refs/heads/master/fuchsia/test_app2/metrics.yaml#903",
+      "range": {
+        "startLine": 372,
+        "startChar": 17,
+        "endLine": 372,
+        "endChar": 24
+      },
+      "revId": "8d1b7e0551495df506659de73024b7912c0b687f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
