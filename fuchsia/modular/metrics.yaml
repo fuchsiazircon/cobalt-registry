@@ -9,6 +9,10 @@
 metric_definitions:
 
 #####################################################################
+# Next Metric ID: 5
+#####################################################################
+
+#####################################################################
 # modular_lifetime_events
 #
 # We log each time one of the following events occurs. A maximum of
