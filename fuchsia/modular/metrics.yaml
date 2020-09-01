@@ -87,3 +87,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/24"
+
+# Reserved: Metric ID 4 (deleted in fxr/384365)
+
