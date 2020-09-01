@@ -9,6 +9,10 @@
 metric_definitions:
 
 #####################################################################
+# Next Metric ID: 5
+#####################################################################
+
+#####################################################################
 # modular_lifetime_events
 #
 # We log each time one of the following events occurs. A maximum of
@@ -87,3 +91,4 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/24"
+
