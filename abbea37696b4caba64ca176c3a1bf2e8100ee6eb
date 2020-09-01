@@ -16,6 +16,29 @@
       "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "ae2f6ef2_bb15621b",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2020-09-01T17:11:40Z",
+      "side": 1,
+      "message": "If you know the list of possible stream processors ahead of time, you\u0027d be better-off adding a dimension to metric_dimension above and listing them as event codes.",
+      "range": {
+        "startLine": 228,
+        "startChar": 6,
+        "endLine": 235,
+        "endChar": 29
+      },
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
