@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "69037bcf_14982cfb",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 338,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-09-01T20:38:35Z",
+      "side": 1,
+      "message": "# Represents how the data was compressed, e.g, using lz4.",
+      "range": {
+        "startLine": 338,
+        "startChar": 2,
+        "endLine": 338,
+        "endChar": 4
+      },
+      "revId": "e076b026f0273d155ee4f9a76c9324f2d1e12b86",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f74e2783_913ff60b",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 367,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-09-01T20:38:35Z",
+      "side": 1,
+      "message": "A Fuchsia snapshot is a bundle of files representing the current state of the device, e.g., logs, Inspect data that we attach to feedback reports. This metric tracks the file size in bytes of that bundle and we log the metric every time we generate a snapshot.",
+      "range": {
+        "startLine": 366,
+        "startChar": 2,
+        "endLine": 367,
+        "endChar": 59
+      },
+      "revId": "e076b026f0273d155ee4f9a76c9324f2d1e12b86",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "153ff8e0_7ebc2627",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 373,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-09-01T20:38:35Z",
+      "side": 1,
+      "message": "# Represents how the snapshot was generated, e.g., using ZIP.",
+      "range": {
+        "startLine": 373,
+        "startChar": 2,
+        "endLine": 373,
+        "endChar": 3
+      },
+      "revId": "e076b026f0273d155ee4f9a76c9324f2d1e12b86",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
