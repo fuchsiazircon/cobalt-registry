@@ -22,6 +22,30 @@
       "revId": "b925977e53a870d4ca2aad6cc7d78d141e427dbe",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "950d9386_03a1174b",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-09-01T21:59:26Z",
+      "side": 1,
+      "message": "Sure, I can move it up there, and add a similar field to all the other config files.  I was putting it at the end here to increase the chance that it would be seen when a user goes to add the next metric.  If so, though, will need all team members to be aware of this and to check it during reviews (or is it possible for the config validator to automatically validate something in a comment?).  Otherwise it will likely go overlooked and fall out of sync, which I\u0027ve seen happen a lot with similar fields in proto files.",
+      "parentUuid": "767cbb3e_eb138e01",
+      "range": {
+        "startLine": 91,
+        "startChar": 12,
+        "endLine": 91,
+        "endChar": 18
+      },
+      "revId": "b925977e53a870d4ca2aad6cc7d78d141e427dbe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
