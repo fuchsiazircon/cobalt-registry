@@ -9,6 +9,12 @@
 metric_definitions:
 
 #####################################################################
+# Next Metric ID: 5
+#
+# Reserved: Metric ID 4 (deleted in fxr/384365)
+#####################################################################
+
+#####################################################################
 # modular_lifetime_events
 #
 # We log each time one of the following events occurs. A maximum of
