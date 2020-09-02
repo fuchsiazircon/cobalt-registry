@@ -36,6 +36,23 @@
     },
     {
       "key": {
+        "uuid": "913effe9_bf3c6571",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-09-02T22:28:08Z",
+      "side": 1,
+      "message": "I have a couple questions in the CR comments regarding component vs. dimension and the limit of 1023 overall combinations of event_code values across all dimensions.\n",
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "8602e16d_be7783c3",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 4
