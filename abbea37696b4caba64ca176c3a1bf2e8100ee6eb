@@ -19,6 +19,23 @@
     },
     {
       "key": {
+        "uuid": "ecfb66aa_a4a7b88e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2020-09-02T18:11:44Z",
+      "side": 1,
+      "message": "LGTM for privacy",
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ae2f6ef2_bb15621b",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 4
