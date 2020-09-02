@@ -36,6 +36,29 @@
     },
     {
       "key": {
+        "uuid": "8602e16d_be7783c3",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-02T20:12:25Z",
+      "side": 1,
+      "message": "Please add to this comment the expected frequency of logging of this metric.",
+      "range": {
+        "startLine": 191,
+        "startChar": 73,
+        "endLine": 191,
+        "endChar": 79
+      },
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "27fd36fb_ba0bcd9d",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 4
@@ -70,6 +93,30 @@
       "writtenOn": "2020-09-01T17:11:40Z",
       "side": 1,
       "message": "If you know the list of possible stream processors ahead of time, you\u0027d be better-off adding a dimension to metric_dimension above and listing them as event codes.",
+      "range": {
+        "startLine": 228,
+        "startChar": 6,
+        "endLine": 235,
+        "endChar": 29
+      },
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "c38ee9eb_1f053289",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-02T20:12:25Z",
+      "side": 1,
+      "message": "+1\n\nWe are planning to move to new metric types in the future, and they only support metric_dimension and not candidate lists. Since this is the same for every report and the values are known, using a metric dimension will make the eventual migration much easier.",
+      "parentUuid": "ae2f6ef2_bb15621b",
       "range": {
         "startLine": 228,
         "startChar": 6,
