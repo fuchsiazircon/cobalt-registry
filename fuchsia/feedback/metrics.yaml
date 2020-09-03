@@ -39,7 +39,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/27"
+    expiration_date: "2021/09/02"
 
 #####################################################################
 # crash
@@ -74,7 +74,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/27"
+    expiration_date: "2021/09/02"
 
 #####################################################################
 # crash_upload_attempts
@@ -118,7 +118,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: 2020/08/27
+    expiration_date: "2021/09/02"
 #####################################################################
 # crashpad_errors
 #
@@ -154,7 +154,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/27"
+    expiration_date: "2021/09/02"
 
 #####################################################################
 # feedback_data_collection_timeout
@@ -192,7 +192,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/27"
+    expiration_date: "2021/09/02"
 
 #####################################################################
 # bugreport_generation_duration_usecs
@@ -233,7 +233,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/27"
+    expiration_date: "2021/09/02"
 
 #######################################################################
 # reboot_reason_persist_duration_usecs
@@ -271,7 +271,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/05/15"
+    expiration_date: "2021/09/02"
 
 #####################################################################
 # last_reboot_uptime
@@ -322,7 +322,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/05/26"
+    expiration_date: "2021/09/02"
 
 #####################################################################
 # previous_boot_log_compression_ratio
@@ -358,7 +358,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/05/26"
+    expiration_date: "2021/09/02"
 
 
 #####################################################################
@@ -394,5 +394,5 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/05/26"
+    expiration_date: "2021/09/02"
 
