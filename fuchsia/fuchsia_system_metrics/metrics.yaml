@@ -4,6 +4,8 @@
 
 metric_definitions:
 
+# Reserved: Metric ID 7 (deleted in fxr/423757)
+
 #####################################################################
 # fuchsia_up_ping
 #
@@ -241,30 +243,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/06/14"
-
-#####################################################################
-# fuchsia device temperature in degree celsius
-
-# Device temperature is fetched every 10 seconds, and flushed into Cobalt
-# every 1 minute (6 samples at once).
-#####################################################################
-- id: 7
-  metric_name: fuchsia_temperature_experimental
-  metric_type: INT_HISTOGRAM
-  int_buckets:
-    linear:
-      floor: 0
-      num_buckets: 80 # Assuming max 80 degree celsius.
-      step_size: 1
-  reports:
-    - report_name: fuchsia_temperature_histogram_experimental
-      id: 1340833861 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/10/25"
-
 
 #####################################################################
 # fuchsia CPU% * 100 averaged over all cores taken per sec
