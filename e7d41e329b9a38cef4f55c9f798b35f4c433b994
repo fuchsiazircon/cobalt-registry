@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "fcbed4d4_1c9740fb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35832
+      },
+      "writtenOn": "2020-09-03T22:23:20Z",
+      "side": 1,
+      "message": "Wait for https://fuchsia-review.googlesource.com/c/fuchsia/+/423723 to land.",
+      "revId": "e7d41e329b9a38cef4f55c9f798b35f4c433b994",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
