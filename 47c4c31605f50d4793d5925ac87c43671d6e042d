@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "17b34c9f_b25ce6e6",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-03T17:56:58Z",
+      "side": 1,
+      "message": "We\u0027re planning to track this better in the future, (see fxb/41863) but until then we should manually record the metric IDs that are removed in comments. That way they aren\u0027t reused, which can cause confusion in our backend code.\n\nI suggest adding a comment below this line, something like:\n\n# Reserved: Metric ID 7 (deleted in fxr/423757)",
+      "range": {
+        "startLine": 5,
+        "startChar": 0,
+        "endLine": 5,
+        "endChar": 18
+      },
+      "revId": "47c4c31605f50d4793d5925ac87c43671d6e042d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
