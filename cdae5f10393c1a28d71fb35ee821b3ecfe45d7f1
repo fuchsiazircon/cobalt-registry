@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "87a4756b_75de5b18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-03T22:34:26Z",
+      "side": 1,
+      "message": "Sorry, I forgot about the privacy approval. I can grant that trivially in this case.",
+      "revId": "cdae5f10393c1a28d71fb35ee821b3ecfe45d7f1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
