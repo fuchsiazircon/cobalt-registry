@@ -70,6 +70,30 @@
       "revId": "b925977e53a870d4ca2aad6cc7d78d141e427dbe",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "4dbd0bae_064ca1eb",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 91,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-03T17:53:11Z",
+      "side": 1,
+      "message": "Looks like you removed the \"reserved\" comment, which was not my intention. I think the reserved comment should still be present, but at the top, along with the Next ID comment. I don\u0027t think they are redundant (the reserved comment will eventually get turned into a programmatic field, but the next ID comment will always remain as a comment).",
+      "parentUuid": "0378e3ce_4aa8f3d1",
+      "range": {
+        "startLine": 91,
+        "startChar": 12,
+        "endLine": 91,
+        "endChar": 18
+      },
+      "revId": "b925977e53a870d4ca2aad6cc7d78d141e427dbe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
