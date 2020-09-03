@@ -123,6 +123,30 @@
     },
     {
       "key": {
+        "uuid": "b54c253a_b9c824e4",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-03T18:15:11Z",
+      "side": 1,
+      "message": "Are you planning to pass event codes other than what is registered here to the Cobalt logger? If not, you can leave off the max_event_code, and only the listed event codes can be used when logging:\n\nhttps://fuchsia.git.corp.google.com/cobalt/+/362d744f71593ede393300239f13de3809315745/src/registry/metric_definition.proto#301",
+      "parentUuid": "2e37c1b0_59ee667c",
+      "range": {
+        "startLine": 223,
+        "startChar": 6,
+        "endLine": 223,
+        "endChar": 26
+      },
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ae2f6ef2_bb15621b",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 4
@@ -182,6 +206,30 @@
       "side": 1,
       "message": "I tried adding a dimension for which stream processor, but because there\u0027s a max of 1023 possible event_code combinations across all dimensions, using a dimension for stream processor was overly limiting to max_event_code for the main dimension.\n\nWe could easily have a number of different error causes in the low hundreds as we add a new event code for every possible error.\n\nAlso, as we add more stream processors, the max_event_code would be further limited, so at some point we\u0027d be forced to switch away from using a dimension to indicate which stream processor.\n\nIs the 1023 limit increasing with the new metric types to compensate for \"component\" going away?",
       "parentUuid": "c38ee9eb_1f053289",
+      "range": {
+        "startLine": 228,
+        "startChar": 6,
+        "endLine": 235,
+        "endChar": 29
+      },
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "cb1017c7_9678e7dc",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-03T18:15:11Z",
+      "side": 1,
+      "message": "You currently have 19 event codes in one dimension, and 5 in the other. So the currently possible event code combinations is 95 which is far less than 1024. Do you plan to add a very large number of values to either of these dimensions, that will cause this combination value to exceed 1024? I think our privacy team might have an issue with defining that level of granularity in the data. I\u0027m not sure if we have a check of number of component strings in combination with event codes, but using component strings won\u0027t help circumvent this limit, as the privacy team review of the changes adding a large number of event codes or component strings should catch this.\n\nIn Cobalt 1.1, the limit on the combination of event codes will be on a per-device, per-aggregation window basis. So as long as one device is not logging many possible combinations in a single day, then you should be fine:\n\nhttps://docs.google.com/document/d/1oEWT6hFuPWoweyy2nCmOYlOk_UvLC-9qOS78rBWY1pk/edit#bookmark\u003did.n3yk7xk54tzk",
+      "parentUuid": "59215b73_7e5d2c40",
       "range": {
         "startLine": 228,
         "startChar": 6,
