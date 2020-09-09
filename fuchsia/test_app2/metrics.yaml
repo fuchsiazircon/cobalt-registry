@@ -35,7 +35,7 @@ metric_definitions:
       id: 85498028 # legacy long report_id
       report_type: SIMPLE_OCCURRENCE_COUNT
       local_privacy_noise_level: SMALL
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2020/09/16"
@@ -72,7 +72,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: LOW_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       max_count: 20
   meta_data:
     max_release_stage: DEBUG
@@ -111,7 +111,7 @@ metric_definitions:
       id: 1
       report_type: STRING_COUNTS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       max_count: 30
   meta_data:
     max_release_stage: DEBUG
@@ -162,7 +162,7 @@ metric_definitions:
       report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
       # File system types which a device may report.
       candidate_file: fuchsia/test_app2/file_system_types.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     #####################################################################
     # file_system_cache_miss_histograms
     #
@@ -248,7 +248,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     #####################################################################
     # file_system_cache_miss_stats
     #
@@ -259,7 +259,7 @@ metric_definitions:
     - report_name: file_system_cache_miss_stats
       id: 3
       report_type: HOURLY_VALUE_NUMERIC_STATS
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
@@ -324,7 +324,7 @@ metric_definitions:
       window_size:
         - 1
         - 7
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2020/09/16"
@@ -363,7 +363,7 @@ metric_definitions:
       privacy_level: LOW_PRIVACY
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
@@ -574,7 +574,7 @@ metric_definitions:
       report_type: NUMERIC_AGGREGATION
       # A file listing the game enviroments which a device may report.
       candidate_file: fuchsia/test_app2/game_environments.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2020/09/16"
@@ -624,7 +624,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1000
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     #####################################################################
     # game_frame_rate_histograms_linear_constant_width
     #
@@ -655,7 +655,7 @@ metric_definitions:
     - report_name: game_frame_rate_stats
       id: 3
       report_type: FLEETWIDE_MEANS
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
@@ -707,7 +707,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1000
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     #####################################################################
     # application_memory_histograms_linear_from_list
     #
@@ -1041,7 +1041,7 @@ metric_definitions:
       window_size:
         - 1
         - 7
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2020/09/16"
@@ -1081,7 +1081,7 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_7_DAYS
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
