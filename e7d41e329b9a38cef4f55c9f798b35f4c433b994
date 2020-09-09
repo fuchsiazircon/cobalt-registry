@@ -16,6 +16,46 @@
       "revId": "e7d41e329b9a38cef4f55c9f798b35f4c433b994",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "99757905_8ae9431e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-09-09T17:29:02Z",
+      "side": 1,
+      "message": "LGTM with one nit. \nRemoving a metric is strictly better privacy, so Privacy-Approval+1",
+      "revId": "e7d41e329b9a38cef4f55c9f798b35f4c433b994",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "c5089915_d5b57aaa",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-09-09T17:29:02Z",
+      "side": 1,
+      "message": "Use http://fxrev.dev so it actually works like a link.",
+      "range": {
+        "startLine": 7,
+        "startChar": 36,
+        "endLine": 7,
+        "endChar": 39
+      },
+      "revId": "e7d41e329b9a38cef4f55c9f798b35f4c433b994",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
