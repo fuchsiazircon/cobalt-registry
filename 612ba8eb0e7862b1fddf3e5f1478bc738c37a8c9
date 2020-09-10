@@ -42,6 +42,30 @@
     },
     {
       "key": {
+        "uuid": "e109afbe_445ba6e3",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 446,
+      "author": {
+        "id": 36079
+      },
+      "writtenOn": "2020-09-10T06:20:32Z",
+      "side": 1,
+      "message": "We can\u0027t have 2 dimensions with EVENT_OCCURED so I just combined the dimensions to a single dimension that enumerates over the variations we are actually interested in.\n\nLMK if you have a better idea.",
+      "parentUuid": "ab47726d_01ee25d3",
+      "range": {
+        "startLine": 446,
+        "startChar": 15,
+        "endLine": 446,
+        "endChar": 28
+      },
+      "revId": "612ba8eb0e7862b1fddf3e5f1478bc738c37a8c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5df37f29_91488952",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 1
@@ -56,6 +80,24 @@
       "revId": "612ba8eb0e7862b1fddf3e5f1478bc738c37a8c9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52e48c47_8ff2d7ec",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 36079
+      },
+      "writtenOn": "2020-09-10T06:20:32Z",
+      "side": 1,
+      "message": "updated the metric after some thought, and am no longer using EVENT_COUNT.\n\nPreviously thought we can do joins across metrics but since that can\u0027t be done, i simplified the metric to be done with EVENT_OCCURED",
+      "parentUuid": "5df37f29_91488952",
+      "revId": "612ba8eb0e7862b1fddf3e5f1478bc738c37a8c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
