@@ -384,9 +384,8 @@ metric_definitions:
 ###############################################################################
 # dhcp_v6_configuration
 #
-# Every minute, if a device's DHCPv6 configuration has changed, we log the
-# unique DHCPv6 configurations we've observed in the last minute (at most, this
-# will be the cardinality of configuration_from_ndpra).
+# Every minute, we log the DHCPv6 configurations we've observed in the last
+# minute.
 ###############################################################################
 - id: 12
   metric_name: dhcp_v6_configuration
