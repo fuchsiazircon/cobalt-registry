@@ -19,6 +19,24 @@
     },
     {
       "key": {
+        "uuid": "92327288_377845b7",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 437,
+      "author": {
+        "id": 36079
+      },
+      "writtenOn": "2020-09-10T06:22:52Z",
+      "side": 1,
+      "message": "opened a bug for this fxb/59716",
+      "parentUuid": "854ce29d_894ed285",
+      "revId": "612ba8eb0e7862b1fddf3e5f1478bc738c37a8c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ab47726d_01ee25d3",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 1
