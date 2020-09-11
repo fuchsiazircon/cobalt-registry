@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "9b7fd4d7_36c6028c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36079
+      },
+      "writtenOn": "2020-09-11T21:04:15Z",
+      "side": 1,
+      "message": "updated metric to use EVENT_COOUNT with an interface_id dimension as per offline discussion to separate configurations from different interfaces on the same device.",
+      "revId": "caf8d769bdce7c91aecddf119943048fa709cdd9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
