@@ -2132,3 +2132,32 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/07/30"
+
+################################################################################
+# Phy addition result
+#
+# Record the result of phy addition. Failures here commonly occur due to
+# mismatch in state information across the wlan stack.
+################################################################################
+- id: 314
+  metric_name: phy_addition_result
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: Success
+        1: Failure
+      max_event_code: 1
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of
+    # configurations per saved network" was observed during rolling windows of
+    # 1 and 7 days.
+    ############################################################################
+    - report_name: saved_configurations_per_saved_network_unique_devices
+      id: 1
+      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/11"
