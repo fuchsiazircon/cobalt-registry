@@ -2132,3 +2132,37 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/07/30"
+
+################################################################################
+# Phy addition result
+#
+# Record the result of phy addition. Failures here commonly occur due to
+# mismatch in state information across the wlan stack.
+################################################################################
+- id: 314
+  metric_name: phy_addition_result
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: Success
+        1: Failure
+      max_event_code: 1
+  reports:
+    ############################################################################
+    # We monitor to report the frequency of device add failures to understand
+    # how often the wlan stack gets state information out of sync due to resets.
+    ############################################################################
+    - report_name: phy_addition_failure_rate
+      id: 1
+      #report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/11"
+    also_log_locally: true
