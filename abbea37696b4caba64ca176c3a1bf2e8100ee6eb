@@ -239,6 +239,30 @@
       "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "20a987e5_38988f35",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-09-22T06:06:20Z",
+      "side": 1,
+      "message": "In the long run I think we\u0027ll have enough decoder implementations that 1023 / num_decoder_implementations will be too low a number of distinct error/event codes, but we\u0027re not there yet.\n\nI\u0027m glad to hear that in Cobalt 1.1 it\u0027s fine to have many potential combinations as long as \u003c\u003d X are actually emitted by a single device over a given window.  That sounds great.  Most of the event codes should never happen, because they\u0027re errors.  Even when errors happen, they\u0027ll tend to be a small number of error types per device in any given window especially.  I don\u0027t expect to see a single device ever hit more than a small % of the error codes, with the possible exception of devices under test.\n\nFor now, I have in mind removing the max from all dimensions as suggested.  Then hopefully we\u0027ll move to Cobalt 1.1 before we create too many potential combos, or we can find a workaround later as necessary.\n\n(I\u0027ll mark resolved when this is done.)",
+      "parentUuid": "cb1017c7_9678e7dc",
+      "range": {
+        "startLine": 228,
+        "startChar": 6,
+        "endLine": 235,
+        "endChar": 29
+      },
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
