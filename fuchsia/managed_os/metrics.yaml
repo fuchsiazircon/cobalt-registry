@@ -104,6 +104,34 @@ metric_definitions:
           initial_step: 10000000
           step_multiplier: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    #####################################################################
+    # update_duration_histogram_10sec_buckets
+    #
+    # Linear histogram of 10sec buckets over the 0-15 minute range
+    #####################################################################
+    - report_name: update_duration_histogram_10sec_buckets
+      #id:
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 90
+          step_size: 10000000
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    #####################################################################
+    # update_duration_histogram_1min_buckets
+    #
+    # Linear histogram of 1 minute buckets over the 1-2 hour range
+    #####################################################################
+    - report_name: update_duration_histogram_10sec_buckets
+      #id:
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 120
+          step_size: 60000000
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
