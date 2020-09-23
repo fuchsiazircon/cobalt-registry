@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "91abfa84_fce823f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-09-23T03:36:47Z",
+      "side": 1,
+      "message": "Triggering cq+1, to double check that the lack of ID number as well as duplicated report name cause a validation error",
+      "revId": "da9049b0c6a8d39b1be9267014486162e786935f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "aa8fe451_b84b5c54",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-09-23T03:36:47Z",
+      "side": 1,
+      "message": "You can use 1 and 2 for the IDs here, since the already defined report was using the legacy long ID numbers",
+      "range": {
+        "startLine": 113,
+        "startChar": 6,
+        "endLine": 113,
+        "endChar": 10
+      },
+      "revId": "da9049b0c6a8d39b1be9267014486162e786935f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "4189d6f6_db87fa07",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-09-23T03:36:47Z",
+      "side": 1,
+      "message": "Are you going to eventually want/need the REALM also added to the system profile fields?",
+      "range": {
+        "startLine": 120,
+        "startChar": 29,
+        "endLine": 120,
+        "endChar": 78
+      },
+      "revId": "da9049b0c6a8d39b1be9267014486162e786935f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "51a36b2b_d6e3b88b",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-09-23T03:36:47Z",
+      "side": 1,
+      "message": "1min",
+      "range": {
+        "startLine": 126,
+        "startChar": 45,
+        "endLine": 126,
+        "endChar": 50
+      },
+      "revId": "da9049b0c6a8d39b1be9267014486162e786935f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
