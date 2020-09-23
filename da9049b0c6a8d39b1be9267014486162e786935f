@@ -66,6 +66,30 @@
     },
     {
       "key": {
+        "uuid": "b44702ac_d04464d6",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 113,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-09-23T23:42:11Z",
+      "side": 1,
+      "message": "They\u0027re unique IDs within the parent metric.  In the first version of Cobalt, we did not expose directly setting the report ID in the registry.  Instead, we just hashed the report name to get a numerical ID.  However in order to allow renaming of reports, while keeping data consistency across the rename (data is keyed on the report ID, not the name), we decided to expose the ID field too in the registry definition.  To keep data consistency on the existing reports, we then populated the report ID for existing reports with what the old hashing function converted the report name to.  Any new reports should instead just start report numbers at 1 and increment.",
+      "parentUuid": "603921dd_961a74ab",
+      "range": {
+        "startLine": 113,
+        "startChar": 6,
+        "endLine": 113,
+        "endChar": 10
+      },
+      "revId": "da9049b0c6a8d39b1be9267014486162e786935f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "4189d6f6_db87fa07",
         "filename": "fuchsia/managed_os/metrics.yaml",
         "patchSetId": 1
@@ -101,6 +125,30 @@
       "side": 1,
       "message": "It\u0027s implicit from the channel, but it could be added.  Can that be added to existing reports, or will that cause the devices using the older definition to fail to send their events to Cobalt?",
       "parentUuid": "4189d6f6_db87fa07",
+      "range": {
+        "startLine": 120,
+        "startChar": 29,
+        "endLine": 120,
+        "endChar": 78
+      },
+      "revId": "da9049b0c6a8d39b1be9267014486162e786935f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "f6b24d31_dfb480af",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-09-23T23:42:11Z",
+      "side": 1,
+      "message": "Yes, you can add/remove from the system profile fields any time you want.  This field controls what data the devices send up to the server.  Since the server receives a proto, it always processes the field from the received observation data, which if the client did not explicitly set it, defaults to blank/unknown.",
+      "parentUuid": "79bbfc00_af713732",
       "range": {
         "startLine": 120,
         "startChar": 29,
@@ -171,6 +219,30 @@
       "side": 1,
       "message": "Not given how we use them (we don\u0027t have many buckets with values in the same report).  stevefung@ was saying we can go up considerably higher than this (order of magnitude, maybe), so long as we\u0027re not sending up values for all the buckets on each report.",
       "parentUuid": "6223d585_0c287078",
+      "range": {
+        "startLine": 132,
+        "startChar": 23,
+        "endLine": 132,
+        "endChar": 26
+      },
+      "revId": "da9049b0c6a8d39b1be9267014486162e786935f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "88d165a7_98648e09",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-09-23T23:42:11Z",
+      "side": 1,
+      "message": "Right now, I think our user with the largest definition sets theirs at 1000 buckets, and it seems to be working fine.\n\nTo clarify, even if you went higher, it probably would still work even if all the buckets were saturated.  However since the device has to send up data for each bucket that it has data in, if you\u0027re saturating all your buckets and you have thousands of buckets defined, you\u0027ll likely be using up a lot of bandwidth, which is undesirable.  If you find yourself in this use case and don\u0027t want to decrease the number of buckets, I\u0027d suggest switching to a locally aggregated report type, so that a device will only be sending up data once per aggregation period rather than continuously as data is generated.",
+      "parentUuid": "cf79db28_6c04f83e",
       "range": {
         "startLine": 132,
         "startChar": 23,
