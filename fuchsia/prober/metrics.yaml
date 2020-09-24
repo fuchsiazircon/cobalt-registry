@@ -488,6 +488,7 @@ metric_definitions:
     - report_name: update_duration_timing_stats
       id: 3
       report_type: FLEETWIDE_MEANS
+      privacy_level: NO_ADDED_PRIVACY
       percentiles: [10, 25, 75, 90, 99]
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
@@ -655,6 +656,7 @@ metric_definitions:
     - report_name: game_frame_rate_stats
       id: 3
       report_type: FLEETWIDE_MEANS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
@@ -827,6 +829,7 @@ metric_definitions:
     - report_name: application_memory_stats
       id: 3
       report_type: FLEETWIDE_MEANS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
