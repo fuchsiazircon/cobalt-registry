@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "64d1436e_7237bc8a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-09-24T00:29:51Z",
+      "side": 1,
+      "message": "(This is needed because Cobalt 1.1 report generators now only select reports which have a PrivacyLevel set.)",
+      "revId": "ae0eca08f0a60aac55fe5f7c6c11ed67520c45c1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
