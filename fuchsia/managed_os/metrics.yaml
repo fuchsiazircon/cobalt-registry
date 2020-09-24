@@ -212,6 +212,18 @@ metric_definitions:
       report_type: SIMPLE_OCCURRENCE_COUNT
       local_privacy_noise_level: NONE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    #####################################################################
+    # update_check_failure_reason_device_count
+    #
+    # count of number of devices that are seeing a given error each day
+    #####################################################################
+    - report_name: update_check_failure_reason_device_count
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+       - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
