@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "3dbc8c62_b70bd405",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-09-25T21:50:48Z",
+      "side": 1,
+      "message": "* fxr/431559 removes the only client",
+      "revId": "4f341b4803fbd1647d1ed60fdbdf492aa40a077d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
