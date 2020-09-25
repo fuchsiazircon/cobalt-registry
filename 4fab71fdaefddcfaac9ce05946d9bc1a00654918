@@ -16,6 +16,23 @@
       "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "496ae70d_648a8c1b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2020-09-25T22:56:11Z",
+      "side": 1,
+      "message": "What happens to the metrics that are \"outdated\"? Some of the metrics we choose not to renew are still logged (but not used) -- just want to make sure that that\u0027s okay.",
+      "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
