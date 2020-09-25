@@ -33,6 +33,24 @@
       "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "127b4a14_6ab026a7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47254
+      },
+      "writtenOn": "2020-09-25T23:32:13Z",
+      "side": 1,
+      "message": "I guess the right answer would be for us to remove the logging from the code, if it is not used. Once that is done, we could remove the metrics from the .yaml.\n\nHowever, if you feel those might come in handy in the future, then we might have to leave it in the code, but not renew until the need arises. Let\u0027s see if Nina or Cameron have any thoughts.",
+      "parentUuid": "496ae70d_648a8c1b",
+      "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
