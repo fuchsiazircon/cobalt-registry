@@ -8,136 +8,6 @@
 
 metric_definitions:
 
-################################################################################
-# RSNA Delay
-#
-# We log the delay of each RSN association process.
-################################################################################
-- id: 2
-  metric_name: rsna_delay
-  # RSNA delay in microseconds
-  metric_type: ELAPSED_TIME
-  metric_dimensions:
-    - dimension: rsna_result
-      event_codes:
-        0: success
-  reports:
-    ############################################################################
-    # RSNA Delay histogram
-    #
-    # A fleet-wide histogram of RSNA delays, in microseconds.
-    ############################################################################
-    - report_name: rsna_delay_histogram
-      id: 1630125616 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 30
-          # 100,000 micros = 0.1s
-          step_size: 100000
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
-
-################################################################################
-# Association Delay
-#
-# We log the delay of the entire IEEE 802.11 association process. This
-# includes configuring the hardware (switching channels etc.) and exchanging
-# Authentication and Association frames with the access point. Does not include
-# the RSN handshake.
-################################################################################
-- id: 3
-  metric_name: association_delay
-  # Association time in microseconds
-  metric_type: ELAPSED_TIME
-  metric_dimensions:
-    - dimension: association_result
-      event_codes:
-        0: success
-  reports:
-    ############################################################################
-    # Association Delay histogram
-    #
-    # A fleet-wide histogram of association delays, in microseconds.
-    ############################################################################
-    - report_name: association_delay_histogram
-      id: 3649901329 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 30
-          # 100,000 micros = 0.1s
-          step_size: 100000
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
-
-################################################################################
-# Scan Delay
-#
-# We log the delay of each scanning process.
-################################################################################
-- id: 4
-  metric_name: scan_delay
-  # Scan delay in microseconds
-  metric_type: ELAPSED_TIME
-  reports:
-    ############################################################################
-    # Scan Delay histogram
-    #
-    # A fleet-wide histogram of scan delays, in microseconds.
-    ############################################################################
-    - report_name: scan_delay_histogram
-      id: 281019261 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 30
-          # 1,000,000 micros = 1s
-          step_size: 1000000
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
-
-
-################################################################################
-# Dispatcher Packet Counts
-#
-# We log the number of incoming, outgoing and dropped packets from the
-# dispatcher, once per minute.
-################################################################################
-- id: 5
-  metric_name: dispatcher_packet_counts
-  metric_type: EVENT_COUNT
-  metric_dimensions:
-    - dimension: packet_type
-      event_codes:
-        0: in
-        1: out
-        2: dropped
-  reports:
-    ############################################################################
-    # Dispatcher packet count fleet-wide sums
-    #
-    # The fleet-wide sum of packet counts by type.
-    #
-    # TODO(rudominer) Change the report type to NUMERIC_AGGREGATION when
-    # support for metrics of type EVENT_COUNT is added.
-    ############################################################################
-    - report_name: dispatcher_packet_counts_fleetwide_sum
-      id: 3067369612 # legacy long report_id
-      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
 
 ################################################################################
 # Client Association RSSI [dBm]
@@ -170,7 +40,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Client Beacon RSSI [dBm]
@@ -203,240 +73,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
-
-################################################################################
-# Connection Delay
-#
-# We log the time until a connection is made (including scanning).
-# More precisely, this is the period starting from the scanning initiation
-# until the connection establishment (control port open in IEEE expression).
-# This does not include DHCP delay.
-################################################################################
-- id: 8
-  metric_name: connection_delay
-  # Connection time in microseconds
-  metric_type: ELAPSED_TIME
-  metric_dimensions:
-    - dimension: connection_result
-      event_codes:
-        # Fuchsia defined error codes
-        0: success
-        1: fail
-        2: NO_MATCHING_BSS_FOUND
-        # IEEE error codes
-        1000: JOIN_FAILURE_TIMEOUT
-        2000: AUTHENTICATION_REFUSED
-        2001: AUTHENTICATION_ANTI_CLOGGING_TOKEN_REQUIRED
-        2002: AUTHENTICATION_FINITE_CYCLIC_GROUP_NOT_SUPPORTED
-        2003: AUTHENTICATION_REJECTED
-        2004: AUTHENTICATION_FAILURE_TIMEOUT
-        3000: ASSOCIATION_REFUSED_REASON_UNSPECIFIED
-        3001: ASSOCIATION_REFUSED_NOT_AUTHENTICATED
-        3002: ASSOCIATION_REFUSED_CAPABILITIES_MISMATCH
-        3003: ASSOCIATION_REFUSED_EXTERNAL_REASON
-        3004: ASSOCIATION_REFUSED_AP_OUT_OF_MEMORY
-        3005: ASSOCIATION_REFUSED_BASIC_RATES_MISMATCH
-        3006: ASSOCIATION_REJECTED_EMERGENCY_SERVICES_NOT_SUPPORTED
-        3007: ASSOCIATION_REFUSED_TEMPORARILY
-        4000: SCAN_NOT_SUPPORTED
-        4001: SCAN_INVALID_ARGS
-        4002: SCAN_INTERNAL_ERROR
-        5000: RSNA_TIMEOUT
-  reports:
-    ############################################################################
-    # Connection Delay histogram
-    #
-    # A fleet-wide histogram of scan delays, in microseconds.
-    ############################################################################
-    - report_name: connection_delay_histogram
-      id: 1865897390 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 30
-          # 1,000,000 micros = 1s
-          step_size: 1000000
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
-
-################################################################################
-# MLME Rx/Tx frame count
-#
-# We log the count for inbound (Rx) and outbound (Tx) frames, once per minute
-################################################################################
-- id: 9
-  metric_name: mlme_rx_tx_frame_counts
-  metric_type: EVENT_COUNT
-  metric_dimensions:
-    - dimension: frame_type
-      event_codes:
-        0: rx
-        1: tx
-  reports:
-    ############################################################################
-    # MLME Rx/Tx frame count fleet-wide sums
-    #
-    # The fleet-wide sum of frame counts by type.
-    #
-    # TODO(rudominer) Change the report type to NUMERIC_AGGREGATION when
-    # support for metrics of type EVENT_COUNT is added.
-    ############################################################################
-    - report_name: mlme_rx_tx_frame_counts_fleetwide_sum
-      id: 1893401689 # legacy long report_id
-      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
-
-
-################################################################################
-# MLME Rx/Tx frame bytes
-#
-# We log the number of bytes for inbound (Rx) and outbound (Tx) frames,
-# once per minute
-################################################################################
-- id: 10
-  metric_name: mlme_rx_tx_frame_bytes
-  # TODO(rudominer) Change this to metric_type: SIZE when that type exists.
-  metric_type: EVENT_COUNT
-  metric_dimensions:
-    - dimension: frame_type
-      event_codes:
-        0: rx
-        1: tx
-  reports:
-    ############################################################################
-    # MLME Rx/Tx frame count fleet-wide sums
-    #
-    # The fleet-wide sum of frame counts by type.
-    #
-    # TODO(rudominer) Change the report type to NUMERIC_AGGREGATION when
-    # support for metrics of type EVENT_COUNT (or SIZE) is added.
-    ############################################################################
-    - report_name: mlme_rx_tx_frame_bytes_fleetwide_sum
-      id: 3808203134 # legacy long report_id
-      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
-
-
-################################################################################
-# Neighbor networks count
-#
-# On each scan, we log the number of neighbor networks of each type found.
-################################################################################
-- id: 11
-  metric_name: neighbor_networks_count
-  metric_type: EVENT_COUNT
-  metric_dimensions:
-    - dimension: network_type
-      event_codes:
-        0: BSS
-        1: ESS
-  reports:
-    ############################################################################
-    # Neighbor networks count histogram
-    #
-    # A fleet-wide histogram of count of neighbor networks found, for each type.
-    ############################################################################
-    - report_name: neighbor_networks_count_histogram
-      id: 3606397704 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 10
-          step_size: 10
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
-
-################################################################################
-# WLAN Standards count
-#
-# On each scan, we log the number of BSS neighbor networks found, by announced
-# standard.
-################################################################################
-- id: 12
-  metric_name: neighbor_networks_wlan_standards_count
-  metric_type: EVENT_COUNT
-  metric_dimensions:
-    - dimension: wlan_standard_type
-      event_codes:
-        0: "802.11b"
-        1: "802.11g"
-        2: "802.11a"
-        3: "802.11n"
-        4: "802.11ac"
-  reports:
-    ############################################################################
-    # WLAN Standards count fleet-wide sums
-    #
-    # The fleet-wide sum of counts of found BSS neighbor networks, by
-    # announced standard.
-    #
-    # TODO(rudominer) Change the report type to NUMERIC_AGGREGATION when
-    # support for metrics of type EVENT_COUNT is added.
-    ############################################################################
-    - report_name: neighbor_networks_wlan_standards_count_fleetwide_sum
-      id: 1666098325 # legacy long report_id
-      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-    ############################################################################
-    # WLAN Standards count histogram
-    #
-    # A fleet-wide histogram of counts of BSS neighbor networks found, for each
-    # standard.
-    ############################################################################
-    - report_name: neighbor_networks_wlan_standards_count_histogram
-      id: 2820204886 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 10
-          step_size: 10
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
-
-
-################################################################################
-# Primary channels
-#
-# On each scan, we log the number of BSS neighbor networks found, by their
-# primary channel.
-################################################################################
-- id: 13
-  metric_name: neighbor_networks_primary_channels_count
-  metric_type: EVENT_COUNT
-  metric_dimensions:
-    - dimension: channel
-      max_event_code: 255
-  reports:
-    ############################################################################
-    # Primary channels fleet-wide sums
-    #
-    # The fleet-wide sum of counts of found BSS neighbor networks, by
-    # primary channel.
-    ############################################################################
-    - report_name: neighbor_networks_primary_channels_count_fleetwide_sum
-      id: 2342797783 # legacy long report_id
-      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/04/04"
-
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection attempts
@@ -455,7 +92,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection success with attempts breakdown
@@ -505,7 +142,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection result
@@ -549,7 +186,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection result post network selection
@@ -579,7 +216,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection result per RSSI (post network selection)
@@ -615,7 +252,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection failure
@@ -646,7 +283,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Successive connection failure
@@ -683,7 +320,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Successive connection failure breakdown
@@ -732,7 +369,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Scan result
@@ -765,7 +402,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Scan failure
@@ -795,7 +432,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Network selection failure
@@ -821,7 +458,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # No-compatible network failure - group cipher
@@ -857,7 +494,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/30"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # No-compatible network failure - AKM
@@ -893,7 +530,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/30"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # No-compatible network failure - pairwise cipher
@@ -916,7 +553,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/30"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # No-compatible network failure - suites
@@ -959,7 +596,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/30"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Authentication failure
@@ -992,7 +629,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Authentication failure per RSSI
@@ -1017,7 +654,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Association failure
@@ -1049,7 +686,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Association failure per RSSI
@@ -1074,7 +711,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Establish RSNA failure
@@ -1098,7 +735,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Establish RSNA failure high-level error
@@ -1125,7 +762,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Establish RSNA failure low-level error
@@ -1207,7 +844,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Establish RSNA failure msg-specific error
@@ -1250,7 +887,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Establish RSNA failure progress
@@ -1280,7 +917,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection setup time (unit: microseconds)
@@ -1308,7 +945,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection setup time per result (unit: microseconds)
@@ -1340,7 +977,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection setup time without scan (unit: microseconds)
@@ -1369,7 +1006,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection setup time without scan per result (unit: microseconds)
@@ -1400,7 +1037,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection time without scan per RSSI (unit: microseconds)
@@ -1431,7 +1068,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Scan time (unit: microseconds)
@@ -1461,7 +1098,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Scan time per scan result (unit: microseconds)
@@ -1492,7 +1129,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Scan time per scan type (unit: microseconds)
@@ -1523,7 +1160,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Scan time per join or discovery (unit: microseconds)
@@ -1555,7 +1192,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Scan time per client state (unit: microseconds)
@@ -1586,7 +1223,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Authentication time (unit: microseconds)
@@ -1615,7 +1252,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Authentication time per RSSI (unit: microseconds)
@@ -1646,7 +1283,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Association time (unit: microseconds)
@@ -1674,7 +1311,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Association time per RSSI (unit: microseconds)
@@ -1705,7 +1342,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 
 ################################################################################
@@ -1735,7 +1372,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Establish RSNA time per RSSI (unit: microseconds)
@@ -1766,7 +1403,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Start supplicant time (unit: microseconds)
@@ -1797,7 +1434,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/10/16"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection queued time (unit: microseconds)
@@ -1827,7 +1464,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection gap time (unit: microseconds)
@@ -1853,7 +1490,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection gap time breakdown (unit: microseconds)
@@ -1881,7 +1518,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection count by duration
@@ -1921,7 +1558,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Lost connection counts
@@ -1952,7 +1589,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Connection uptime ping
@@ -1985,7 +1622,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/29"
 
 ################################################################################
 # Scan results received
