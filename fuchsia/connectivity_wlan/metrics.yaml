@@ -170,7 +170,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Client Beacon RSSI [dBm]
@@ -203,7 +203,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection Delay
@@ -455,7 +455,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection success with attempts breakdown
@@ -505,7 +505,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection result
@@ -549,7 +549,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection result post network selection
@@ -579,7 +579,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection result per RSSI (post network selection)
@@ -615,7 +615,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection failure
@@ -646,7 +646,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Successive connection failure
@@ -683,7 +683,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Successive connection failure breakdown
@@ -732,7 +732,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Scan result
@@ -765,7 +765,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Scan failure
@@ -795,7 +795,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Network selection failure
@@ -821,7 +821,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # No-compatible network failure - group cipher
@@ -857,7 +857,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/30"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # No-compatible network failure - AKM
@@ -893,7 +893,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/30"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # No-compatible network failure - pairwise cipher
@@ -916,7 +916,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/30"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # No-compatible network failure - suites
@@ -959,7 +959,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/08/30"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Authentication failure
@@ -992,7 +992,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Authentication failure per RSSI
@@ -1017,7 +1017,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Association failure
@@ -1049,7 +1049,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Association failure per RSSI
@@ -1074,7 +1074,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Establish RSNA failure
@@ -1098,7 +1098,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Establish RSNA failure high-level error
@@ -1125,7 +1125,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Establish RSNA failure low-level error
@@ -1207,7 +1207,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Establish RSNA failure msg-specific error
@@ -1250,7 +1250,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Establish RSNA failure progress
@@ -1280,7 +1280,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection setup time (unit: microseconds)
@@ -1308,7 +1308,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection setup time per result (unit: microseconds)
@@ -1340,7 +1340,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection setup time without scan (unit: microseconds)
@@ -1369,7 +1369,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection setup time without scan per result (unit: microseconds)
@@ -1400,7 +1400,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection time without scan per RSSI (unit: microseconds)
@@ -1431,7 +1431,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Scan time (unit: microseconds)
@@ -1461,7 +1461,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Scan time per scan result (unit: microseconds)
@@ -1492,7 +1492,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Scan time per scan type (unit: microseconds)
@@ -1523,7 +1523,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Scan time per join or discovery (unit: microseconds)
@@ -1555,7 +1555,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Scan time per client state (unit: microseconds)
@@ -1586,7 +1586,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Authentication time (unit: microseconds)
@@ -1615,7 +1615,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Authentication time per RSSI (unit: microseconds)
@@ -1646,7 +1646,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Association time (unit: microseconds)
@@ -1674,7 +1674,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Association time per RSSI (unit: microseconds)
@@ -1705,7 +1705,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 
 ################################################################################
@@ -1735,7 +1735,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Establish RSNA time per RSSI (unit: microseconds)
@@ -1766,7 +1766,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Start supplicant time (unit: microseconds)
@@ -1797,7 +1797,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/10/16"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection queued time (unit: microseconds)
@@ -1827,7 +1827,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection gap time (unit: microseconds)
@@ -1853,7 +1853,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection gap time breakdown (unit: microseconds)
@@ -1881,7 +1881,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection count by duration
@@ -1921,7 +1921,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Lost connection counts
@@ -1952,7 +1952,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Connection uptime ping
@@ -1985,7 +1985,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/04/04"
+    expiration_date: "2021/09/25"
 
 ################################################################################
 # Scan results received
