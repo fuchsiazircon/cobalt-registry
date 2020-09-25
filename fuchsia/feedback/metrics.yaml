@@ -120,43 +120,6 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/02"
 #####################################################################
-# crashpad_errors
-#
-# Record the number of times each Crashpad database function fails.
-# We send the event each time a Crashpad database function returns
-# an error.
-#####################################################################
-- id: 4
-  metric_name: crashpad_errors
-  metric_type: EVENT_OCCURRED
-  metric_dimensions:
-    - dimension: function
-      event_codes:
-        0: Unknown
-        1: InitializeDatabase
-        2: PrepareNewCrashReport
-        3: FinishedWritingCrashReport
-        4: GetReportForUploading
-        5: RecordUploadComplete
-        6: SkipReportUpload
-        7: LookUpCrashReport
-      max_event_code: 32
-  reports:
-      #####################################################################
-      # counts
-      #
-      # Count the number of times each function fails.
-      #####################################################################
-    - report_name: counts
-      id: 1
-      report_type: SIMPLE_OCCURRENCE_COUNT
-      local_privacy_noise_level: NONE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2021/09/02"
-
-#####################################################################
 # feedback_data_collection_timeout
 #
 # Record the number of times each data collection function times out
