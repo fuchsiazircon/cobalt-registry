@@ -51,6 +51,52 @@
       "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "eca1efc4_67a3dfdf",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-28T19:11:57Z",
+      "side": 1,
+      "message": "Are all the expired metrics above this no longer relevant? Can we remove them?",
+      "range": {
+        "startLine": 173,
+        "startChar": 22,
+        "endLine": 173,
+        "endChar": 26
+      },
+      "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd0dae1f_8bedc179",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-09-28T19:11:57Z",
+      "side": 1,
+      "message": "Some more metrics that are not being renewed, here and below. Can they be removed?",
+      "range": {
+        "startLine": 264,
+        "startChar": 22,
+        "endLine": 264,
+        "endChar": 26
+      },
+      "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
