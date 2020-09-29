@@ -77,6 +77,30 @@
     },
     {
       "key": {
+        "uuid": "3d9eda94_a9a91107",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 173,
+      "author": {
+        "id": 47254
+      },
+      "writtenOn": "2020-09-29T22:12:12Z",
+      "side": 1,
+      "message": "Done.\n\nThe changes to remove its usage from code has merged - fxr/432356",
+      "parentUuid": "eca1efc4_67a3dfdf",
+      "range": {
+        "startLine": 173,
+        "startChar": 22,
+        "endLine": 173,
+        "endChar": 26
+      },
+      "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "fd0dae1f_8bedc179",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
@@ -97,6 +121,30 @@
       "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "fd80bb72_4616674c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 264,
+      "author": {
+        "id": 47254
+      },
+      "writtenOn": "2020-09-29T22:12:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fd0dae1f_8bedc179",
+      "range": {
+        "startLine": 264,
+        "startChar": 22,
+        "endLine": 264,
+        "endChar": 26
+      },
+      "revId": "4fab71fdaefddcfaac9ce05946d9bc1a00654918",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
