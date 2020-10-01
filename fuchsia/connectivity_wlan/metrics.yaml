@@ -286,6 +286,36 @@ metric_definitions:
     expiration_date: "2021/09/29"
 
 ################################################################################
+# Connection result per SNR (post network selection)
+#
+# Same as "connection_result_post_network_selection" metric, but with SNR
+# dimension instead of AP profile.
+################################################################################
+- id: 114
+  metric_name: connection_result_per_snr
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: result
+      event_codes: *connection_result
+    - dimension: snr
+      event_codes: &snrs
+        0: "0"
+        1: From1To10
+        2: From11To15
+        3: From16To25
+        4: From26To40
+        5: MoreThan40
+  reports:
+    - report_name: connection_result_per_snr
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/06"
+
+################################################################################
 # Successive connection failure
 #
 # On connection failure, log count=1, along with how many successive failures
