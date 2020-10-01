@@ -2,6 +2,23 @@
   "comments": [
     {
       "key": {
+        "uuid": "83878345_4f7e8699",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-10-01T16:51:35Z",
+      "side": 1,
+      "message": "* removed client in fxr/433835\n\nmight as well mention it in the CL description",
+      "revId": "fabb8c5c7b48129ebd09446635b96d6727164539",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "ddd2d2ff_940cdf2e",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
