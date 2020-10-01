@@ -5,43 +5,6 @@
 metric_definitions:
 
 #####################################################################
-# reboot
-#
-# Count of times the system rebooted.
-# We send the event upon reboot.
-# This metric is being phased out in favor of last_reboot_uptime.
-#####################################################################
-- id: 1
-  metric_name: reboot
-  metric_type: EVENT_OCCURRED
-  metric_dimensions:
-    - dimension: reason
-      event_codes:
-        0: KernelPanic
-        1: OOM
-        2: Clean
-        3: Cold
-        4: Unknown
-        5: HardwareWatchdog
-        6: SoftwareWatchdog
-        7: Brownout
-      max_event_code: 7
-  reports:
-      #####################################################################
-      # reboot_event_counts
-      #
-      # Count of each of the types of reboot occurrences.
-      #####################################################################
-    - report_name: reboot_event_counts
-      id: 3671940974 # legacy long report_id
-      report_type: SIMPLE_OCCURRENCE_COUNT
-      local_privacy_noise_level: NONE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2021/09/02"
-
-#####################################################################
 # crash
 #
 # Count of times the crash reporter handles crash reports in various
