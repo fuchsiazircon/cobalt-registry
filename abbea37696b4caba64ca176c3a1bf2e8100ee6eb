@@ -76,6 +76,30 @@
     },
     {
       "key": {
+        "uuid": "eecc96b5_5c8da45e",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 191,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-10-01T06:57:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8602e16d_be7783c3",
+      "range": {
+        "startLine": 191,
+        "startChar": 73,
+        "endLine": 191,
+        "endChar": 79
+      },
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "27fd36fb_ba0bcd9d",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 4
@@ -144,6 +168,30 @@
       "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db0a9cca_ab06651f",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-10-01T06:57:13Z",
+      "side": 1,
+      "message": "I\u0027ve removed max_event_code for now, since it can be added back in future if it starts to become a hassle in rolling out new event codes.\n\nDone",
+      "parentUuid": "b54c253a_b9c824e4",
+      "range": {
+        "startLine": 223,
+        "startChar": 6,
+        "endLine": 223,
+        "endChar": 26
+      },
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     },
     {
       "key": {
@@ -263,6 +311,30 @@
       "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "504f9a71_221fe2b6",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-10-01T06:57:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "20a987e5_38988f35",
+      "range": {
+        "startLine": 228,
+        "startChar": 6,
+        "endLine": 235,
+        "endChar": 29
+      },
+      "revId": "abbea37696b4caba64ca176c3a1bf2e8100ee6eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
     }
   ]
 }
