@@ -7,7 +7,7 @@
 ################################################################################
 
 metric_definitions:
-
+# IDs 1-5 were already used
 
 ################################################################################
 # Client Association RSSI [dBm]
@@ -74,6 +74,8 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/09/29"
+
+# IDs 8-13 were already used
 
 ################################################################################
 # Connection attempts
@@ -1601,7 +1603,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   metric_dimensions:
     - dimension: connected_time
-      event_codes:
+      event_codes: &connected_times
         0: LessThanOneMinute
         1: LessThanTenMinutes
         2: LessThanThirtyMinutes
@@ -1653,6 +1655,60 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/09/29"
+
+################################################################################
+# Disconnect counts
+#
+# Whenever client sees a disconnect, log count=1.
+################################################################################
+- id: 303
+  metric_name: disconnect_count
+  metric_type: EVENT_COUNT
+  reports:
+    - report_name: disconnect_count_per_device
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: SUM
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/02"
+
+################################################################################
+# Disconnect counts breakdown
+#
+# Whenever client sees an unexpected disconnect, log count=1, with breakdown
+# on how long that connection has lasted, disconnect source, and SNR.
+################################################################################
+- id: 304
+  metric_name: disconnect_count_breakdown
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: connected_time
+      event_codes: *connected_times
+    - dimension: disconnect_source
+      event_codes:
+        0: user
+        1: mlme
+        2: ap
+    - dimension: snr
+      event_codes: *snrs
+    - dimension: recent_channel_switch
+      event_codes: *yes_no
+    - dimension: channel_band
+      event_codes: *channel_bands
+  reports:
+    - report_name: disconnect_count_breakdown
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/02"
 
 ################################################################################
 # Scan results received
