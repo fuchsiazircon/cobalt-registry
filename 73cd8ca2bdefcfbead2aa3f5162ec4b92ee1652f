@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "383b0b13_436dcf61",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-10-02T18:05:08Z",
+      "side": 1,
+      "message": "@Cameron: is there a way to alias a metric to soft transition it?",
+      "range": {
+        "startLine": 136,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 50
+      },
+      "revId": "73cd8ca2bdefcfbead2aa3f5162ec4b92ee1652f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
