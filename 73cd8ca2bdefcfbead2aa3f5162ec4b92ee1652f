@@ -22,6 +22,30 @@
       "revId": "73cd8ca2bdefcfbead2aa3f5162ec4b92ee1652f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "eb685d8c_75f3fca1",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-05T17:45:06Z",
+      "side": 1,
+      "message": "In a sense, the name of the metric is an alias. The underlying structure is based on the numeric ID of the metric. So if you change the name of the metric, the Plx table name will change, but the data the new table contains will be for both before and after the rename of the metric.\n\nThe tricky part is to update the logging in your Fuchsia code. To do that, you need to do 3 steps:\n\n1. Update your fuchsia logging code to use the numeric IDs instead of the generated constants that use this name. To find them: cs/search/?q\u003dbugreport.?generation.?duration.?usecs+package:%5Efuchsia$\n\n2. After that rolls, rename this metric in the registry.\n\n3. After the registry change rolls into Fuchsia, update your fuchsia logging code to use the newly generated constants.",
+      "parentUuid": "383b0b13_436dcf61",
+      "range": {
+        "startLine": 136,
+        "startChar": 0,
+        "endLine": 136,
+        "endChar": 50
+      },
+      "revId": "73cd8ca2bdefcfbead2aa3f5162ec4b92ee1652f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
     }
   ]
 }
