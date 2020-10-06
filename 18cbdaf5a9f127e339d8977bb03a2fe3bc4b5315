@@ -33,6 +33,24 @@
       "message": "Could you make this 114 and move this after the ID 113 metric?",
       "revId": "18cbdaf5a9f127e339d8977bb03a2fe3bc4b5315",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f45c482_7579b4a8",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1779,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-10-06T19:16:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80d796bc_bbc45f1f",
+      "revId": "18cbdaf5a9f127e339d8977bb03a2fe3bc4b5315",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
