@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b950b3d1_fff37c61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-10-06T18:57:38Z",
+      "side": 1,
+      "message": "See also fxr/434780, which will follow this one.",
+      "revId": "18cbdaf5a9f127e339d8977bb03a2fe3bc4b5315",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
