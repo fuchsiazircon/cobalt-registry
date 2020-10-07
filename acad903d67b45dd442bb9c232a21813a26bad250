@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e976675a_a37ba064",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 862,
+      "author": {
+        "id": 21195
+      },
+      "writtenOn": "2020-10-07T23:08:41Z",
+      "side": 1,
+      "message": "Journa updated -\u003e The journal updates\n\nmet(like -\u003e met (like",
+      "range": {
+        "startLine": 862,
+        "startChar": 2,
+        "endLine": 862,
+        "endChar": 8
+      },
+      "revId": "acad903d67b45dd442bb9c232a21813a26bad250",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
