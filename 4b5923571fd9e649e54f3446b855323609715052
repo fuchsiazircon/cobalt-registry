@@ -22,6 +22,30 @@
       },
       "revId": "4b5923571fd9e649e54f3446b855323609715052",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c26a1ce3_7df397c7",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 575,
+      "author": {
+        "id": 28175
+      },
+      "writtenOn": "2020-10-07T23:04:10Z",
+      "side": 1,
+      "message": "Done. (Not sure what level details to added).",
+      "parentUuid": "cca70e98_d526aad6",
+      "range": {
+        "startLine": 575,
+        "startChar": 33,
+        "endLine": 575,
+        "endChar": 38
+      },
+      "revId": "4b5923571fd9e649e54f3446b855323609715052",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
