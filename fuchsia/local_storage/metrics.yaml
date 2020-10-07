@@ -567,3 +567,319 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/04/28"
+
+################################################################################
+# Journal write data latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal spent to write data, in nanoseconds.
+# Typically a "write" here is just a mem-copy into a ring buffer. Payload of the
+# write is user data instead of filesystem metadata.
+# This is a filesystem facing async api metric. A high latency may mean that
+# the ring-buffer is full maybe because there is a back-pressure from slower
+# underlying disk.
+################################################################################
+- id: 18
+  metric_name: journal_write_data_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_write_data_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
+################################################################################
+# Journal write metadata latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal spent to write metadata, in nanoseconds.
+# Typically a "write" here is just a mem-copy into a ring buffer. Payload of the
+# write is filesystem metadata.
+# This is a filesystem facing async api metric. A high latency may mean that
+# the ring-buffer is full maybe because there is a back-pressure from slower
+# underlying disk.
+################################################################################
+- id: 19
+  metric_name: journal_write_metadata_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_write_metadata_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
+################################################################################
+# Journal trim data latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal spent to trim data, in nanoseconds.
+# Trim helps nand based storage to mark a block as unused. Trimmed blocks help
+# storage software to improve nand performance.
+# This api queues a trim command in journal buffer without actually issuing
+# trim to underlying device.
+# This is a filesystem facing async api metric. A high latency may mean that
+# the ring-buffer is full maybe because there is a back-pressure from slower
+# underlying disk.
+################################################################################
+- id: 20
+  metric_name: journal_trim_data_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_trim_data_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
+################################################################################
+# Journal sync latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal spent to sync, in nanoseconds.
+# Sync provides a way to ensure that all the queued operations before sync are
+# complete.
+# This is a filesystem facing async api metric. A high latency may mean that
+# the ring-buffer is full maybe because there is a back-pressure from slower
+# underlying disk.
+################################################################################
+- id: 21
+  metric_name: journal_sync_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_sync_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
+################################################################################
+# Journal schedule task latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal spent to schedule task, in nanoseconds.
+# A task is a collection of journal operations(like data write, metadata write,
+# etc.). These operations are executed on background task.
+################################################################################
+- id: 22
+  metric_name: journal_schedule_task_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_schedule_task_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
+################################################################################
+# Journal writer write data latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal writer spent to write data, in nanoseconds.
+# Journal writer is a journal background thread that deals with issuing IOs to
+# the underlying disk.
+# This is latency to write user data as opposed to filesystem metadata to disk
+# by journal writer.
+# See comments for journal_write_data
+################################################################################
+- id: 23
+  metric_name: journal_writer_write_data_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_write_data_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
+################################################################################
+# Journal writer write metadata latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal writer spent to write metadata, in nanoseconds.
+# Journal writer is a journal background thread that deals with issuing blocking
+# IOs to the underlying disk.
+# This is latency to write filesystem metadata to disk by journal writer.
+# See comments for journal_write_metadata
+################################################################################
+- id: 24
+  metric_name: journal_writer_write_metadata_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_write_metadata_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
+################################################################################
+# Journal trim data latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal writer spent to trim data, in nanoseconds.
+# Journal writer is a journal background thread that deals with issuing blocking
+# IOs to the underlying disk.
+# This is latency to trim blocks as seen by journal writer.
+# See comments for journal_trim_data.
+################################################################################
+- id: 25
+  metric_name: journal_writer_trim_data_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_trim_data_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
+################################################################################
+# Journal writer sync latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal writer spent to sync, in nanoseconds.
+# Journal writer is a journal background thread that deals with issuing blocking
+# IOs to the underlying disk.
+# This is latency to sync journal operation as seen by journal writer.
+# See comments for journal_sync.
+################################################################################
+- id: 26
+  metric_name: journal_writer_sync_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_sync_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
+################################################################################
+# Journal writer write info block latency
+#
+# A histogram, aggregated in-process and logged to Cobalt every few minutes,
+# of the time a journal writer spent to write info block, in nanoseconds.
+# Journal writer is a journal background thread that deals with issuing blocking
+# IOs to the underlying disk.
+# Journal updates its headers on-disk when certain conditions are met (like ring
+# buffer running full). This metric tracks latency of such writes.
+################################################################################
+- id: 27
+  metric_name: journal_writer_write_info_block_latency
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_write_info_block_latency_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/08"
+
