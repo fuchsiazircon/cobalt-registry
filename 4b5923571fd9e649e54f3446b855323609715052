@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cca70e98_d526aad6",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 575,
+      "author": {
+        "id": 21195
+      },
+      "writtenOn": "2020-10-07T21:58:47Z",
+      "side": 1,
+      "message": "Can you expand on these comments? I\u0027m trying to think from the perspective of somebody who doesn\u0027t have any background in this trying to figure out what these histograms mean. Often it ends up being PMs and TMPs who monitor these things, for example, when an experiment makes some histograms go bad.\n\n- The terms \"read\" and \"write\" are very general, can we be more clear exactly what these cover?\n- Likewise with \"sync\", does this happen every time or is this just for an explicit filesystem sync command?\n- I don\u0027t know what the difference between a \"journal writer\" and the regular ones is.\n- I don\u0027t think \"trim\" is well-understood by most engineers.",
+      "range": {
+        "startLine": 575,
+        "startChar": 33,
+        "endLine": 575,
+        "endChar": 38
+      },
+      "revId": "4b5923571fd9e649e54f3446b855323609715052",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
