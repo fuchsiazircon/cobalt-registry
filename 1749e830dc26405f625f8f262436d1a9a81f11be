@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d390f413_a055e24c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-08T23:26:04Z",
+      "side": 1,
+      "message": "Adding Griffin for privacy approval.",
+      "revId": "1749e830dc26405f625f8f262436d1a9a81f11be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cb0e838_a1a91b43",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-08T23:26:04Z",
+      "side": 1,
+      "message": "These numbers are off by one from those in zircon/system/ulib/fs/metrics/include/fs/metrics/events.h. Are you planning to fix those? If so, you should do it before submitting this to avoid polluting your metrics with the wrong data.",
+      "range": {
+        "startLine": 582,
+        "startChar": 6,
+        "endLine": 582,
+        "endChar": 8
+      },
+      "revId": "1749e830dc26405f625f8f262436d1a9a81f11be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7f4e4b0_a997d259",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 583,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-08T23:26:04Z",
+      "side": 1,
+      "message": "This name suggests it is a measure of the data written. But the comment above indicates it\u0027s actually how long you spent writing the data? Perhaps, like a lot of the other metrics in this file, the suffix \"_latency\" should be used?",
+      "range": {
+        "startLine": 583,
+        "startChar": 15,
+        "endLine": 583,
+        "endChar": 33
+      },
+      "revId": "1749e830dc26405f625f8f262436d1a9a81f11be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc5483f3_1e3bc2df",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 598,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-08T23:26:04Z",
+      "side": 1,
+      "message": "A lot of the other existing metrics include SYSTEM_VERSION and CHANNEL. Is there a reason you don\u0027t want that here? Usually those fields are used to filter to only \"real\" devices, such as those on a release build in one of the *food channels. Without them, you may find your data is poisoned with devhost or test devices.",
+      "range": {
+        "startLine": 598,
+        "startChar": 41,
+        "endLine": 598,
+        "endChar": 53
+      },
+      "revId": "1749e830dc26405f625f8f262436d1a9a81f11be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cbd5126_4919eddf",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 601,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-08T23:26:04Z",
+      "side": 1,
+      "message": "Unless you only want these metrics for a short time, you can set this to up to a year in the future.",
+      "range": {
+        "startLine": 601,
+        "startChar": 27,
+        "endLine": 601,
+        "endChar": 29
+      },
+      "revId": "1749e830dc26405f625f8f262436d1a9a81f11be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58ce9315_782d5a8c",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-08T23:26:04Z",
+      "side": 1,
+      "message": "Same comments as above apply to the other metrics as well.",
+      "range": {
+        "startLine": 615,
+        "startChar": 15,
+        "endLine": 615,
+        "endChar": 37
+      },
+      "revId": "1749e830dc26405f625f8f262436d1a9a81f11be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
