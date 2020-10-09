@@ -8,45 +8,11 @@
 
 metric_definitions:
 
-################################################################################
-# audio_output_underflow_duration
-# TODO(fxbug.dev/58121): this is being deprecated
+#####################################################################
+# Next Metric ID: 9
 #
-# When an output underflow occurs during audio playback, we log its duration in
-# nanoseconds, together with an event_code representing the time since boot.
-################################################################################
-- id: 2
-  metric_name: audio_output_underflow_duration
-  metric_type: ELAPSED_TIME
-
-  metric_dimensions:
-    - dimension: time_since_boot
-      event_codes:
-        0: UpLessThan15s
-        1: UpLessThan30s
-        2: UpLessThan1m
-        3: UpLessThan2m
-        4: UpLessThan4m
-        5: UpLessThan8m
-        6: UpLessThan16m
-        7: UpLessThan32m
-        8: UpLessThan64m
-
-        # 'Overflow' bucket.  Make sure to rename if adding buckets
-        99: UpMoreThan64m
-
-  reports:
-    #####################################################################
-    # audio_output_underflow_duration_stats
-    #####################################################################
-    - report_name: audio_output_underflow_duration_stats
-      id: 4271602451 # legacy long report_id
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2020/05/07"
+# Reserved: Metric ID 2 (deleted in fxr/437254)
+#####################################################################
 
 ################################################################################
 # audio_session_duration
@@ -72,6 +38,7 @@ metric_definitions:
     - report_name: audio_session_duration_stats
       id: 1
       report_type: NUMERIC_AGGREGATION
+      percentiles: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
@@ -95,6 +62,7 @@ metric_definitions:
     - report_name: audio_overflow_duration_stats
       id: 1
       report_type: NUMERIC_AGGREGATION
+      percentiles: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
@@ -118,6 +86,7 @@ metric_definitions:
     - report_name: audio_underflow_duration_stats
       id: 1
       report_type: NUMERIC_AGGREGATION
+      percentiles: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
@@ -148,6 +117,7 @@ metric_definitions:
     - report_name: audio_time_since_last_overflow_or_session_start_stats
       id: 1
       report_type: NUMERIC_AGGREGATION
+      percentiles: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
@@ -178,6 +148,7 @@ metric_definitions:
     - report_name: audio_time_since_last_underflow_or_session_start_stats
       id: 1
       report_type: NUMERIC_AGGREGATION
+      percentiles: [0, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100]
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
