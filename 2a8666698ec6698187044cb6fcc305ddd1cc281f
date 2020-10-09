@@ -33,6 +33,24 @@
       "message": "Reassigning to Griffin for privacy review. This looks like it could be the result of user action.",
       "revId": "2a8666698ec6698187044cb6fcc305ddd1cc281f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "752fc385_c125088a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47528
+      },
+      "writtenOn": "2020-10-09T15:34:25Z",
+      "side": 1,
+      "message": "In case it\u0027s helpful: this per-SNR metric is very similar to the existing connection_result_per_rssi metric that was introduced in fxb/29780 and https://fuchsia.git.corp.google.com/cobalt-registry/+/1601553fc7e3e573ec7e21c7f5adf06b2d430272/fuchsia/connectivity_wlan/metrics.yaml . I expect it has the exact same privacy profile as the pre-existing metric.",
+      "parentUuid": "12d9641a_2638de93",
+      "revId": "2a8666698ec6698187044cb6fcc305ddd1cc281f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
