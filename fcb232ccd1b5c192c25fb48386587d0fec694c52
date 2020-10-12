@@ -63,6 +63,30 @@
       },
       "revId": "fcb232ccd1b5c192c25fb48386587d0fec694c52",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2eda80dd_70036027",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-10-12T20:25:57Z",
+      "side": 1,
+      "message": "Also, regarding cl/293489750:\n\n\u003e double percentile_1 \u003d 101;\n\n\u003e How about instead:\n\u003e map\u003cint64, double\u003e percentile\n\n\u003e I intentionally decided not to use a map after speaking with Steve about this. Here are my arguments against using a map:\n\n\u003e - The map adds complexity to the Plx processing (according to Steve)\n\nIMO, individual fields are not an ergonomic way to deal with percentiles. Any sort of computation (such as the above survival analysis, MW tests, etc) will be much simpler when the percentile is represented in such a way that we can write a function over percentile[x]. This could be an array of numbers, as in APPROX_QUANTILES:\nhttps://g3doc.corp.google.com/storage/googlesql/g3doc/approximate_aggregate_functions.md#approx-quantiles\n\nOr an array of structs, as an Chrome\u0027s HistogramEvent (similar in spirit to the map\u003c\u003e idea):\nhttps://source.corp.google.com/piper///depot/google3/logs/proto/googleclient/chrome/uma/histogram_event.proto;rcl\u003d336280260;l\u003d29",
+      "parentUuid": "35f42e79_ec5e38e7",
+      "range": {
+        "startLine": 35,
+        "startChar": 6,
+        "endLine": 35,
+        "endChar": 17
+      },
+      "revId": "fcb232ccd1b5c192c25fb48386587d0fec694c52",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
