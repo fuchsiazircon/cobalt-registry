@@ -39,6 +39,30 @@
       },
       "revId": "fcb232ccd1b5c192c25fb48386587d0fec694c52",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35f42e79_ec5e38e7",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-10-12T18:49:59Z",
+      "side": 1,
+      "message": "I was planning to use this to perform a survival analysis similar to something that youtube does:\nhttps://g3doc.corp.google.com/video/qoe/g3doc/survival/stfr.md#on-pencil-and-paper\n\nI\u0027m curious, if we\u0027re going to hardcode percentiles, why not hardcode to regularly-spaced percentiles, such as every 1pp or at least every 5pp? When I worked on Chrome, there were many times I made use of percentiles other than the ones that have been hardcoded for Cobalt 1.1, especially when doing statistical tests (such as Mann-Whitney) to compare two distributions. There were also cases where I wanted to ask the question \"how many samples of metric X had a value \u003e Y?\". This question cannot be answered unless either (a) we have enough percentiles to get a good estimate, or (b) we had the foresight to add appropriate undercount/overcount metrics (i.e., count of times where X \u003e Y and X \u003c Y).",
+      "parentUuid": "d92a2e81_232cd08c",
+      "range": {
+        "startLine": 35,
+        "startChar": 6,
+        "endLine": 35,
+        "endChar": 17
+      },
+      "revId": "fcb232ccd1b5c192c25fb48386587d0fec694c52",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
