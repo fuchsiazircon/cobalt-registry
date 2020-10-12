@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d92a2e81_232cd08c",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-12T17:52:17Z",
+      "side": 1,
+      "message": "Do you need all of these percentiles? Before you introduced a similar list last week, no one was using any percentiles outside the set {1, 5, 10, 25, 50, 75, 90, 95, 99}. So in the next version of Cobalt (1.1 which we will start to migrate users to this quarter), the list of percentiles was hard coded to that set.\n\nhttps://fuchsia.googlesource.com/cobalt/+/dd073e1b49c7bbe8666d6e3b16d187de5ab97a51/src/pb/report_row.proto#197\n\nThis means when we migrate media to Cobalt 1.1, the set of percentiles will go back down to this set. Is that a problem?",
+      "range": {
+        "startLine": 35,
+        "startChar": 6,
+        "endLine": 35,
+        "endChar": 17
+      },
+      "revId": "fcb232ccd1b5c192c25fb48386587d0fec694c52",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

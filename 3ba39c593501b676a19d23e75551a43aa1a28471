@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3185b17_9128ec5e",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-12T17:52:17Z",
+      "side": 0,
+      "message": "Please add a comment to the top of this file to reserve the deleted metric ID so that it is not accidentally reused. Something like this:\n\nhttps://fuchsia.git.corp.google.com/cobalt-registry/+/c89444435ed9d8956f9ada1c766a0cce5ee2eb37/fuchsia/modular/metrics.yaml#12",
+      "range": {
+        "startLine": 18,
+        "startChar": 6,
+        "endLine": 18,
+        "endChar": 7
+      },
+      "revId": "3ba39c593501b676a19d23e75551a43aa1a28471",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
