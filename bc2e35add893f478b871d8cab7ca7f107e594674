@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30a64abf_91eaa5dc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1697,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2020-10-12T21:58:44Z",
+      "side": 1,
+      "message": "Should we include the last RSSI too? I think having both RSSI and SNR would possibly allow us to differentiate bad signal from an AP itself or bad signal because of noisy surroundings.",
+      "revId": "bc2e35add893f478b871d8cab7ca7f107e594674",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
