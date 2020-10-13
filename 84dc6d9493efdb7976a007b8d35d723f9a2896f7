@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e994eb9_00c459fe",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2020-10-13T18:26:06Z",
+      "side": 1,
+      "message": "+2 Code Review\nWill need Griffin to do privacy review.",
+      "revId": "84dc6d9493efdb7976a007b8d35d723f9a2896f7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
