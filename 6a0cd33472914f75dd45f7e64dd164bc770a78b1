@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "05796a45_ea44cced",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2020-10-15T14:46:29Z",
+      "side": 1,
+      "message": "Scans can be initiated for many reasons:\n1. User opens a \"wifi settings\" UI, which triggers a scan\n2. Device loses wifi connectivity (this could be due to the device moving, environmental conditions, the access point being turned off, and more)\n3. Internally, our WLAN code determines the current connection is poor (e.g. too many retries / packet loss), and scans to find a potential candidate to switch to\n4. The Location Services on the device requests a scan to determine device location (doesn\u0027t yet exist in Fuchsia, but will one day)\n\nAs you can see, some of these are direct results of user action (1), some are sometimes influenced by user action (2, 3), some are sometimes totally independent of user action (2, 3, 4). All of these reasons would trigger this metric upload.",
+      "parentUuid": "d59596bd_001698c4",
+      "revId": "6a0cd33472914f75dd45f7e64dd164bc770a78b1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3c6d38e5_49df5578",
@@ -31,6 +49,30 @@
       "writtenOn": "2020-10-15T00:41:56Z",
       "side": 1,
       "message": "Looks like this comment needs to be updated.",
+      "range": {
+        "startLine": 1815,
+        "startChar": 5,
+        "endLine": 1817,
+        "endChar": 19
+      },
+      "revId": "6a0cd33472914f75dd45f7e64dd164bc770a78b1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be1e13dc_ebff489f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1817,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2020-10-15T14:46:29Z",
+      "side": 1,
+      "message": "Whoops -- I\u0027ve totally removed the (outdated) comment, I think the inline comments are descriptive enough.",
+      "parentUuid": "3c6d38e5_49df5578",
       "range": {
         "startLine": 1815,
         "startChar": 5,
