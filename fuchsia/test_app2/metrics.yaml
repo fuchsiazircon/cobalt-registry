@@ -489,7 +489,6 @@ metric_definitions:
       id: 3
       report_type: FLEETWIDE_MEANS
       privacy_level: NO_ADDED_PRIVACY
-      percentiles: [10, 25, 75, 90, 99]
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
