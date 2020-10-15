@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df989a9d_a67c6fe6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2020-10-15T18:45:31Z",
+      "side": 1,
+      "message": "@glamrock: ping for privacy review",
+      "revId": "94c9da59f1540c746d12a87b2dd225a7185d4040",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
