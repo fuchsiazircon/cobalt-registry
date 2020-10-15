@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d59596bd_001698c4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-10-15T00:41:56Z",
+      "side": 1,
+      "message": "LGTM after the report comment is updated (sorry I can\u0027t pre-+2 in this repo).\n\nDoes the scan frequency depend on user actions, like moving in/out of range of a given wifi network?",
+      "revId": "6a0cd33472914f75dd45f7e64dd164bc770a78b1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c6d38e5_49df5578",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1817,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-10-15T00:41:56Z",
+      "side": 1,
+      "message": "Looks like this comment needs to be updated.",
+      "range": {
+        "startLine": 1815,
+        "startChar": 5,
+        "endLine": 1817,
+        "endChar": 19
+      },
+      "revId": "6a0cd33472914f75dd45f7e64dd164bc770a78b1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
