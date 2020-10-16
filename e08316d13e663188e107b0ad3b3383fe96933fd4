@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e51de4dd_90de292d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2020-10-16T20:31:23Z",
+      "side": 1,
+      "message": "Hi Zach,\nCould you take a look at these metrics? They will be used to evaluate the performance of our time synchronization components.",
+      "revId": "e08316d13e663188e107b0ad3b3383fe96933fd4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d39dea9_1c10924c",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2020-10-16T20:31:23Z",
+      "side": 1,
+      "message": "Just wanted to verify this is the recommended type for this metric - initially I\u0027d put ELAPSED_TIME since this is a time duration measurement but it looks like that\u0027s deprecated.",
+      "range": {
+        "startLine": 174,
+        "startChar": 15,
+        "endLine": 174,
+        "endChar": 26
+      },
+      "revId": "e08316d13e663188e107b0ad3b3383fe96933fd4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
