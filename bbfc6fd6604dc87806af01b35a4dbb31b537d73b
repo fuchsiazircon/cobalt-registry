@@ -16,6 +16,23 @@
       "message": "LGTM for code review. Griffin, could you please take a look for privacy approval?",
       "revId": "bbfc6fd6604dc87806af01b35a4dbb31b537d73b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c579c752_e4bcbf96",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2020-10-16T20:35:53Z",
+      "side": 1,
+      "message": "LGTM for privacy.",
+      "revId": "bbfc6fd6604dc87806af01b35a4dbb31b537d73b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
