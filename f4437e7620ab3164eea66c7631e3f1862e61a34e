@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "754b12cd_7f9185d2",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-10-16T19:29:23Z",
+      "side": 1,
+      "message": "I remember Mitch mentioning some metrics types were not advisable since the move to Cobalt 1.1. is imminent, this might have been one but would need Cobalt team to confirm.",
+      "range": {
+        "startLine": 174,
+        "startChar": 0,
+        "endLine": 174,
+        "endChar": 27
+      },
+      "revId": "f4437e7620ab3164eea66c7631e3f1862e61a34e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aff26441_0e70bb35",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-10-16T19:29:23Z",
+      "side": 1,
+      "message": "I\u0027m also really interested in the distribution here, do you think we could/should do an INT_RANGE_HISTOGRAM, possibly in addition to the percentiles? Something like 50ms buckets.",
+      "range": {
+        "startLine": 184,
+        "startChar": 19,
+        "endLine": 184,
+        "endChar": 38
+      },
+      "revId": "f4437e7620ab3164eea66c7631e3f1862e61a34e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7d494f6_f7fa4515",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 185,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-10-16T19:29:23Z",
+      "side": 1,
+      "message": "I\u0027d also be interested in 99. Maybe in addition to 95, maybe instead of.",
+      "range": {
+        "startLine": 185,
+        "startChar": 28,
+        "endLine": 185,
+        "endChar": 30
+      },
+      "revId": "f4437e7620ab3164eea66c7631e3f1862e61a34e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
