@@ -277,6 +277,8 @@ metric_definitions:
         5: EstablishRsna
     - dimension: timeout
       event_codes: *yes_no
+    - dimension: credential_rejected
+      event_codes: *yes_no
   reports:
     - report_name: connection_failure
       id: 2546121118 # legacy long report_id
@@ -655,6 +657,8 @@ metric_definitions:
       event_codes: *channel_bands
     - dimension: protection
       event_codes: *protections
+    - dimension: credential_rejected
+      event_codes: *yes_no
   reports:
     - report_name: authentication_failure
       id: 1788679658 # legacy long report_id
@@ -680,6 +684,8 @@ metric_definitions:
       event_codes: *rssis
     - dimension: channel_band
       event_codes: *channel_bands
+    - dimension: credential_rejected
+      event_codes: *yes_no
   reports:
     - report_name: authentication_failure_per_rssi
       id: 271540892 # legacy long report_id
@@ -712,6 +718,8 @@ metric_definitions:
         7: RefusedTemporarily
     - dimension: protection
       event_codes: *protections
+    - dimension: credential_rejected
+      event_codes: *yes_no
   reports:
     - report_name: association_failure
       id: 977264429 # legacy long report_id
@@ -737,6 +745,8 @@ metric_definitions:
       event_codes: *rssis
     - dimension: channel_band
       event_codes: *channel_bands
+    - dimension: credential_rejected
+      event_codes: *yes_no
   reports:
     - report_name: association_failure_per_rssi
       id: 1605532061 # legacy long report_id
@@ -761,6 +771,8 @@ metric_definitions:
       event_codes: *protections  # For DRY, we reuse the same "protections" event
                                  # codes. However, values like "Open" and "Wep"
                                  # are invalid.
+    - dimension: credential_rejected
+      event_codes: *yes_no
   reports:
     - report_name: establish_rsna_failure
       id: 4155328192 # legacy long report_id
