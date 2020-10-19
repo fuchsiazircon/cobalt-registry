@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "702b250a_0063a914",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-19T23:05:01Z",
+      "side": 1,
+      "message": "Alex, did you mean to +1 this for privacy approval, or to add Griffin so he can +1 it?",
+      "parentUuid": "7e179fad_c77264a9",
+      "revId": "fcb232ccd1b5c192c25fb48386587d0fec694c52",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d92a2e81_232cd08c",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 1
@@ -79,6 +97,30 @@
       "side": 1,
       "message": "Also, regarding cl/293489750:\n\n\u003e double percentile_1 \u003d 101;\n\n\u003e How about instead:\n\u003e map\u003cint64, double\u003e percentile\n\n\u003e I intentionally decided not to use a map after speaking with Steve about this. Here are my arguments against using a map:\n\n\u003e - The map adds complexity to the Plx processing (according to Steve)\n\nIMO, individual fields are not an ergonomic way to deal with percentiles. Any sort of computation (such as the above survival analysis, MW tests, etc) will be much simpler when the percentile is represented in such a way that we can write a function over percentile[x]. This could be an array of numbers, as in APPROX_QUANTILES:\nhttps://g3doc.corp.google.com/storage/googlesql/g3doc/approximate_aggregate_functions.md#approx-quantiles\n\nOr an array of structs, as an Chrome\u0027s HistogramEvent (similar in spirit to the map\u003c\u003e idea):\nhttps://source.corp.google.com/piper///depot/google3/logs/proto/googleclient/chrome/uma/histogram_event.proto;rcl\u003d336280260;l\u003d29",
       "parentUuid": "35f42e79_ec5e38e7",
+      "range": {
+        "startLine": 35,
+        "startChar": 6,
+        "endLine": 35,
+        "endChar": 17
+      },
+      "revId": "fcb232ccd1b5c192c25fb48386587d0fec694c52",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9371f438_cd0fd802",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-19T23:05:01Z",
+      "side": 1,
+      "message": "I\u0027m still concerned about the use of percentiles, regardless of how they are implemented in the report row proto.\n\nTo answer the question above:\nThe hardcoded percentiles are based on the values that were chosen by our users over the couple of years that they were able to choose percentiles. Only a small number of percentiles were ever chosen, and they were never regularly spaced (e.g. 1/99 and 5/95 are both very popular, but none of the other 1pp or 5pp are).\n\nGiven that this flexibility to specify arbitrary percentiles is not currently supported in Cobalt 1.1, I think we have to consider the arbitrary percentiles feature deprecated at this point. This means that we should not introduce new uses of the arbitrary percentiles, as we will not be able to migrate them to Cobalt 1.1 (which we are planning to do this quarter). Possibly we could add support into Cobalt 1.1 for arbitrary percentiles, but that would take time, and I\u0027m not even sure that adding arbitrary percentiles in Cobalt 1.1 would meet your needs.\n\nIn Cobalt 1.1, we no longer send every measurement to the server, and so cannot give you a 75th percentile across all measurements in the fleet. Instead, we can calculate a statistic (e.g. one of max or median or 75th percentile) over all the measurements on a device for an hour, and then tell you the 75th percentile of all of those values across the fleet. I\u0027m not sure I fully understand the link you provided, but it appears you need the duration of each individual audio session in order to perform the survival calculation, so I think this on-device hourly aggregation will not work for you. I think a better solution is to use the INT_RANGE_HISTOGRAM report type (supported in Cobalt 1.1 as FLEETWIDE_HISTOGRAMS) and use the histogram to estimate the percentiles you need for the calculation. This should continue to work fine with Cobalt 1.1.\n\nYou can find a discussion about this in the first open comment in http://go/fuchsia-cobalt-1.1\n\n(BTW, the 0th and 100th percentiles you are adding are actually redundant with the min and max values that are already provided in the NumericAggregationReportRow output. Is there any reason you can\u0027t just use the min and max fields?)",
+      "parentUuid": "2eda80dd_70036027",
       "range": {
         "startLine": 35,
         "startChar": 6,
