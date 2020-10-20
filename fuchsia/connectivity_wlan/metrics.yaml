@@ -1823,3 +1823,96 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/10/14"
+
+################################################################################
+# Active scan requested
+#
+# Count the number of saved networks we request to actively scan for during
+# automated network selection.
+################################################################################
+- id: 315
+  metric_name: active_scan_requested_for_network_selection
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: active_scan_ssids_requested
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTen
+        4: ElevenToTwenty
+        5: TwentyOneToFifty
+        6: FiftyOneToOneHundred
+        7: OneHundredAndOneOrMore
+      max_event_code: 7
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which attempted an active scan
+    # to find a saved network during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # We report the total number of active scan attempts to find a saved network.
+    ############################################################################
+    - report_name: active_scan_requested_for_network_selection_ssid_count
+      id: 2
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/14"
+
+################################################################################
+# Saved network observed in active scan result
+#
+# On each scan completion, for each saved network, count the number of BSSs seen
+# for that saved network that were found via an active scan.
+################################################################################
+- id: 316
+  metric_name: saved_network_in_scan_result_with_active_scan
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: active_scan_ssids_observed
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTen
+        4: ElevenToTwenty
+        5: TwentyOneToFifty
+        6: FiftyOneToOneHundred
+        7: OneHundredAndOneOrMore
+      max_event_code: 7
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which used an active scan to
+    # find a saved network during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # We report the total number of active scan successes in finding a saved
+    # network.
+    ############################################################################
+    - report_name: active_scan_results_for_network_selection_ssid_count
+      id: 2
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/14"
