@@ -129,6 +129,30 @@
       },
       "revId": "fcb232ccd1b5c192c25fb48386587d0fec694c52",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7a89545_77fcff32",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-10-20T00:27:53Z",
+      "side": 1,
+      "message": "\u003e In Cobalt 1.1, we no longer send every measurement to the server, and so cannot give you a 75th percentile across all measurements in the fleet. Instead, we can calculate a statistic (e.g. one of max or median or 75th percentile) over all the measurements on a device for an hour, and then tell you the 75th percentile of all of those values across the fleet. I\u0027m not sure I fully understand the link you provided, but it appears you need the duration of each individual audio session in order to perform the survival calculation, so I think this on-device hourly aggregation will not work for you. I think a better solution is to use the INT_RANGE_HISTOGRAM report type (supported in Cobalt 1.1 as FLEETWIDE_HISTOGRAMS) and use the histogram to estimate the percentiles you need for the calculation. This should continue to work fine with Cobalt 1.1.\n\nThank you for pointing this out! You are right, on-device aggregation will not work in this case and I should switch to INT_RANGE_HISTOGRAM. Done, PTAL.",
+      "parentUuid": "9371f438_cd0fd802",
+      "range": {
+        "startLine": 35,
+        "startChar": 6,
+        "endLine": 35,
+        "endChar": 17
+      },
+      "revId": "fcb232ccd1b5c192c25fb48386587d0fec694c52",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
