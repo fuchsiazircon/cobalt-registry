@@ -285,6 +285,7 @@ metric_definitions:
         10: hyper
         11: http
         12: blob_url
+        13: deadline_exceeded
   reports:
     - report_name: fetch_blob_stats
       id: 1
@@ -516,6 +517,7 @@ metric_definitions:
         13: verification_failure
         14: http
         15: hyper
+        16: deadline_exceeded
         32767: unexpected_tuf_error_variant
   reports:
     - report_name: create_tuf_client_stats
