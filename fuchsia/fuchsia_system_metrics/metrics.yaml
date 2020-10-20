@@ -382,6 +382,7 @@ metric_definitions:
         18: ContextProvider
         19: Klog
         20: Wlancfg
+        21: Weavestack
         1000: Other
       max_event_code: 1000
   reports:
