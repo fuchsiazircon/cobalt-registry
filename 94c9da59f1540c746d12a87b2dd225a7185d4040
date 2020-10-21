@@ -16,6 +16,23 @@
       "message": "@glamrock: ping for privacy review",
       "revId": "94c9da59f1540c746d12a87b2dd225a7185d4040",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "07ca6fec_e6c4b9c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2020-10-21T16:50:50Z",
+      "side": 1,
+      "message": "LGTM for Privacy.",
+      "revId": "94c9da59f1540c746d12a87b2dd225a7185d4040",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
