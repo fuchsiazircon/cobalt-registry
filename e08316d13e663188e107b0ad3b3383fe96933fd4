@@ -80,6 +80,30 @@
       },
       "revId": "e08316d13e663188e107b0ad3b3383fe96933fd4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5dc14caf_9aa18fc1",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2020-10-21T21:43:03Z",
+      "side": 1,
+      "message": "(Sent link to doc over email).",
+      "parentUuid": "765eb164_435b3d8d",
+      "range": {
+        "startLine": 174,
+        "startChar": 15,
+        "endLine": 174,
+        "endChar": 26
+      },
+      "revId": "e08316d13e663188e107b0ad3b3383fe96933fd4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
