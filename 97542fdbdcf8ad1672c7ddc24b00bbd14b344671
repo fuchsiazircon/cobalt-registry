@@ -16,6 +16,23 @@
       "message": "LGTM for code review, adding Griffin to take a look for privacy review.",
       "revId": "97542fdbdcf8ad1672c7ddc24b00bbd14b344671",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9597cdb_5e4fa3ce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2020-10-21T16:43:38Z",
+      "side": 1,
+      "message": "LGTM for Privacy.",
+      "revId": "97542fdbdcf8ad1672c7ddc24b00bbd14b344671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
