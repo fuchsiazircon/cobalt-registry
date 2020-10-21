@@ -39,6 +39,30 @@
       },
       "revId": "e08316d13e663188e107b0ad3b3383fe96933fd4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "765eb164_435b3d8d",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-10-21T18:50:11Z",
+      "side": 1,
+      "message": "Could you point to where the deprecation is documented? As far as I\u0027m aware, ELAPSED_TIME is a fine metric type to use that can be mapped to Cobalt 1.1.",
+      "parentUuid": "8d39dea9_1c10924c",
+      "range": {
+        "startLine": 174,
+        "startChar": 15,
+        "endLine": 174,
+        "endChar": 26
+      },
+      "revId": "e08316d13e663188e107b0ad3b3383fe96933fd4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
