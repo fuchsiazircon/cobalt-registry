@@ -18,6 +18,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c193f39d_72fdd26b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-10-21T20:49:25Z",
+      "side": 1,
+      "message": "CR+2. Metrics are not based on any user action, so Privacy-Aproval+1",
+      "revId": "e08316d13e663188e107b0ad3b3383fe96933fd4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8d39dea9_1c10924c",
