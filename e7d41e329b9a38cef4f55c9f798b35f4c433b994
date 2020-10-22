@@ -1,6 +1,7 @@
 {
   "comments": [
     {
+      "unresolved": false,
       "key": {
         "uuid": "fcbed4d4_1c9740fb",
         "filename": "/PATCHSET_LEVEL",
@@ -14,10 +15,10 @@
       "side": 1,
       "message": "Wait for https://fuchsia-review.googlesource.com/c/fuchsia/+/423723 to land.",
       "revId": "e7d41e329b9a38cef4f55c9f798b35f4c433b994",
-      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
-      "unresolved": false
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
       "key": {
         "uuid": "99757905_8ae9431e",
         "filename": "/PATCHSET_LEVEL",
@@ -31,10 +32,27 @@
       "side": 1,
       "message": "LGTM with one nit. \nRemoving a metric is strictly better privacy, so Privacy-Approval+1",
       "revId": "e7d41e329b9a38cef4f55c9f798b35f4c433b994",
-      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
-      "unresolved": false
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "76280599_57659890",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-22T19:32:36Z",
+      "side": 1,
+      "message": "Removing myself from reviewer for now. Feel free to add me back as reviewer when this is active again.",
+      "revId": "e7d41e329b9a38cef4f55c9f798b35f4c433b994",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
       "key": {
         "uuid": "c5089915_d5b57aaa",
         "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
@@ -54,8 +72,7 @@
         "endChar": 39
       },
       "revId": "e7d41e329b9a38cef4f55c9f798b35f4c433b994",
-      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
-      "unresolved": true
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
