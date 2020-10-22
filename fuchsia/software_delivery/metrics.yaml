@@ -285,7 +285,13 @@ metric_definitions:
         10: hyper
         11: http
         12: blob_url
-        13: deadline_exceeded
+        13: fidl_error
+        14: io_error
+        15: local_mirror
+        16: no_blob_source
+        17: conflicting_blob_sources
+        18: blob_header_deadline_exceeded
+        19: blob_body_deadline_exceeded
   reports:
     - report_name: fetch_blob_stats
       id: 1
