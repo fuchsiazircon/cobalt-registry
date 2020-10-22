@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "008522c5_6a1a8b10",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-22T17:47:29Z",
+      "side": 1,
+      "message": "1 should be reserved, also below.",
+      "range": {
+        "startLine": 145,
+        "startChar": 19,
+        "endLine": 145,
+        "endChar": 20
+      },
+      "revId": "08ec877fdddc7ba3680827fb2e688f3feaf568f8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
