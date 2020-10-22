@@ -285,7 +285,8 @@ metric_definitions:
         10: hyper
         11: http
         12: blob_url
-        13: deadline_exceeded
+        13: blob_header_deadline_exceeded
+        14: blob_body_deadline_exceeded
   reports:
     - report_name: fetch_blob_stats
       id: 1
