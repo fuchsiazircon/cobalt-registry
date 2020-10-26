@@ -416,24 +416,7 @@ metric_definitions:
       window_size:
         - 7
 
-###############################################################################
-# reachability_events
-#
-# When we observe reachability events (at most once a minute), we log them.
-###############################################################################
-- id: 13
-  metric_name: reachability_events
-  metric_type: EVENT_OCCURRED
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2021/05/21"
-  metric_dimensions:
-    - dimension: reachability_event
-      event_codes:
-        0: unknown
-        1: link_state_down
-        2: link_state_up
-      max_event_code: 32
+# id 13 was used and should not be reused.
 
 ###############################################################################
 # available_dynamic_ipv6_address_config
