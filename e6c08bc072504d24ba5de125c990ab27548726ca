@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "09575ef3_b0310131",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18697
+      },
+      "writtenOn": "2020-10-26T20:34:21Z",
+      "side": 1,
+      "message": "We can remove this without replacement - it\u0027s not going to be used in the near future.",
+      "revId": "e6c08bc072504d24ba5de125c990ab27548726ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
