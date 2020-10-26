@@ -48,22 +48,27 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/07/15"
 ################################################################################
-# Time source time update events.
+# Time source events for Timekeeper.
 #
-# An event is generated for each successful or failed time update Timekeeper
-# receives from a time source. For successful time updates the event indicates
-# whether it was accepted or rejected by Timekeeper.
+# This metric covers all pertinent events associated with one of the input
+# sources to Timekeeper. Events are generated for each failure of a time source
+# and for each rejection of a sample received from the time source.
 ################################################################################
 - id: 2
-  metric_name: time_update_events
+  metric_name: timekeeper_time_source_events
   metric_type: EVENT_COUNT
   metric_dimensions:
-    - dimension: outcome
+    - dimension: event
       event_codes:
-        0: Accepted
-        1: Failed
-        2: RejectedNotAfterBackstop
-        3: RejectedRateLimitExceeded
+        0: SampleRejectedStatusNotOk
+        1: SampleRejectedMonotonicInFuture
+        2: SampleRejectedMonotonicTooOld
+        3: SampleRejectedBeforeBackstop
+        4: SampleRejectedTooCloseToPrevious
+        5: LaunchFailed
+        6: RestartedStreamFailed
+        7: RestartedCallFailed
+        8: RestartedSampleTimeOut
       max_event_code: 31
     - dimension: role
       event_codes:
