@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "06f8c451_b36b67c5",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-10-27T01:40:10Z",
+      "side": 1,
+      "message": "Thanks! Yes, no existing code has written these yet. We just want to get all our metrics consistent as best we can before populating.",
+      "parentUuid": "6630ff79_f460cfd3",
+      "range": {
+        "startLine": 174,
+        "startChar": 59,
+        "endLine": 174,
+        "endChar": 71
+      },
+      "revId": "86a20ad1a3d57ef28b284fc66e64387c03303cd5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "971f8c41_d450899a",
@@ -61,6 +85,24 @@
       "writtenOn": "2020-10-27T01:24:27Z",
       "side": 1,
       "message": "As an FYI, while I think it should technically work, in the past users have found changing bucket sizes on existing metrics somewhat difficult to work with.\n\nSpecifically, when users attempt to query _all_ of their Cobalt data after a CL changes the number of buckets or the step size, they\u0027ll get \"jumbled\" data; rows returned for report dates before the change will have buckets defined for the old definition, and rows returned after the change will have buckets defined with the new definition.  Getting a continuous graph of the data across the bucketing change boundary is tricky (maybe even impossible, depending on how the bucketing is being changed).  So users have usually had to put a `WHERE date \u003e YYYY/MM/DD` into their select statement to get just the data after the bucketing change, and ignore any data from before the change in their queries/dashboards (and/or create separate dashboards for before and after the change, using similar WHERE clauses to partition their data).\n\nIf you don\u0027t care about keeping the older data, its usually suggested to treat bucketing changes as deleting the old report and creating a new one by simply bumping the report ID field.  This will cause the \"new\" report to be stored to a new datastore based on the new report ID, and all the generated tables to be regenerated pointing to this new datastore (effectively dropping all the old data).  This will allow any existing scripts/dashboards that you have to continue working, but will make any of your old data for the report unqueryable.",
+      "revId": "86a20ad1a3d57ef28b284fc66e64387c03303cd5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3aaff4c9_3a7e4559",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-10-27T01:40:10Z",
+      "side": 1,
+      "message": "Ack, as above we\u0027re not yet started to populate these metrics.",
+      "parentUuid": "971f8c41_d450899a",
       "revId": "86a20ad1a3d57ef28b284fc66e64387c03303cd5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
