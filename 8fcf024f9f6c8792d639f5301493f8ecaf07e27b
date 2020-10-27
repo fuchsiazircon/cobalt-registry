@@ -22,6 +22,30 @@
       },
       "revId": "8fcf024f9f6c8792d639f5301493f8ecaf07e27b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3dcf5b10_6a993220",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-10-27T01:40:49Z",
+      "side": 1,
+      "message": "I\u0027m not sure about the client side, but on the server side, if the server has never received any data for a given metric yet, then all changes except changing the report type for a given report ID should be safe to do.\n\nAlso maybe worth noting, though, that once a metric/report is registered, even if no client is logging samples of that metric yet, clients with a version of Cobalt on it that knows about the metric _may_ be sending up 0-count observations for the report to the server, depending on the report type (i.e. locally aggregated reports).  In this particular case, though, I believe changing the metric name and the dimensions is a server-safe change, with the caveat that changing the dimensions does not change any historical reports that have already been generated, so any queries of your data that spans the change will return the old event codes for days before the change, and the new event codes for the days after the change.",
+      "parentUuid": "63800fa3_24a6e1b6",
+      "range": {
+        "startLine": 58,
+        "startChar": 2,
+        "endLine": 58,
+        "endChar": 44
+      },
+      "revId": "8fcf024f9f6c8792d639f5301493f8ecaf07e27b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
