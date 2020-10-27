@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6630ff79_f460cfd3",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-10-27T01:28:17Z",
+      "side": 1,
+      "message": "Ah, just saw your comment in your other CL.  I may have jumped in here too early.  If no client code has yet implemented any of these metrics too, then you can likely ignore my comments here, as there will be no existing data that would get invalidated or confused by a change in the definition.",
+      "parentUuid": "b89d8141_70e9ea8d",
+      "range": {
+        "startLine": 174,
+        "startChar": 59,
+        "endLine": 174,
+        "endChar": 71
+      },
+      "revId": "86a20ad1a3d57ef28b284fc66e64387c03303cd5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "971f8c41_d450899a",
         "filename": "fuchsia/time/metrics.yaml",
         "patchSetId": 1
