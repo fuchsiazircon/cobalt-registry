@@ -117,6 +117,30 @@
       },
       "revId": "8fcf024f9f6c8792d639f5301493f8ecaf07e27b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "552ce09a_52950378",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2020-10-27T19:45:43Z",
+      "side": 1,
+      "message": "Got it, thanks for the explanation.",
+      "parentUuid": "bf77fde0_2049ab91",
+      "range": {
+        "startLine": 69,
+        "startChar": 11,
+        "endLine": 70,
+        "endChar": 30
+      },
+      "revId": "8fcf024f9f6c8792d639f5301493f8ecaf07e27b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
