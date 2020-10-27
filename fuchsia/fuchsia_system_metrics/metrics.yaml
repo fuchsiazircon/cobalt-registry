@@ -383,6 +383,7 @@ metric_definitions:
         19: Klog
         20: Wlancfg
         21: Weavestack
+        22: Archivist
         1000: Other
       max_event_code: 1000
   reports:
