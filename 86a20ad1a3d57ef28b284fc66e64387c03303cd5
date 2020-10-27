@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b89d8141_70e9ea8d",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 174,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-10-27T01:24:27Z",
+      "side": 1,
+      "message": "Since this changes the units of the reported value, you might consider treating this change as deleting the old reports and defining new ones, by simply bumping the report ID numbers for any affected reports.\n\nCobalt\u0027s server side does not have any notion of units, nor any knowledge of semantic changes to the units across different client versions.  It just processes any data values it receives using the latest registry definition.  Thus once this CL rolls into our server infrastructure, the new bucketing will treat all data received as being microsecond values, including data from devices still running older versions of Fuchsia/Cobalt, which I\u0027m guessing would still be sending millisecond values.  Bumping the report ID numbers and making sure that any implementing client code that uses the generated named constants is first updated to send microseconds before a CL that changes the report ID numbers is landed would ensure that data from older devices does not incorrectly pollute your metrics (the second part about named constants isn\u0027t necessary in this particular instance since you\u0027re changing the report names and thus the named constants; however this CL also wouldn\u0027t be able to roll unless you remove any reference to the old named constants).\n\n(See the below comment for more of the effects of bumping the Report ID numbers).",
+      "range": {
+        "startLine": 174,
+        "startChar": 59,
+        "endLine": 174,
+        "endChar": 71
+      },
+      "revId": "86a20ad1a3d57ef28b284fc66e64387c03303cd5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "971f8c41_d450899a",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 199,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-10-27T01:24:27Z",
+      "side": 1,
+      "message": "As an FYI, while I think it should technically work, in the past users have found changing bucket sizes on existing metrics somewhat difficult to work with.\n\nSpecifically, when users attempt to query _all_ of their Cobalt data after a CL changes the number of buckets or the step size, they\u0027ll get \"jumbled\" data; rows returned for report dates before the change will have buckets defined for the old definition, and rows returned after the change will have buckets defined with the new definition.  Getting a continuous graph of the data across the bucketing change boundary is tricky (maybe even impossible, depending on how the bucketing is being changed).  So users have usually had to put a `WHERE date \u003e YYYY/MM/DD` into their select statement to get just the data after the bucketing change, and ignore any data from before the change in their queries/dashboards (and/or create separate dashboards for before and after the change, using similar WHERE clauses to partition their data).\n\nIf you don\u0027t care about keeping the older data, its usually suggested to treat bucketing changes as deleting the old report and creating a new one by simply bumping the report ID field.  This will cause the \"new\" report to be stored to a new datastore based on the new report ID, and all the generated tables to be regenerated pointing to this new datastore (effectively dropping all the old data).  This will allow any existing scripts/dashboards that you have to continue working, but will make any of your old data for the report unqueryable.",
+      "revId": "86a20ad1a3d57ef28b284fc66e64387c03303cd5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
