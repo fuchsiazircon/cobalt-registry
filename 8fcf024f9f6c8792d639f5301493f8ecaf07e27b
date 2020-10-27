@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63800fa3_24a6e1b6",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-10-27T01:22:07Z",
+      "side": 1,
+      "message": "Note that Fuchsia has never generated this metric. Given that is it OK to change its name and dimensions? If needs be I could move to a new metric ID.",
+      "range": {
+        "startLine": 58,
+        "startChar": 2,
+        "endLine": 58,
+        "endChar": 44
+      },
+      "revId": "8fcf024f9f6c8792d639f5301493f8ecaf07e27b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
