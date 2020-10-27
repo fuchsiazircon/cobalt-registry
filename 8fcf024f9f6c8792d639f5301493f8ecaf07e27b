@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "67ac2cd2_bc9d5f30",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 58,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-10-27T19:02:13Z",
+      "side": 1,
+      "message": "Alright, thanks.",
+      "parentUuid": "3dcf5b10_6a993220",
+      "range": {
+        "startLine": 58,
+        "startChar": 2,
+        "endLine": 58,
+        "endChar": 44
+      },
+      "revId": "8fcf024f9f6c8792d639f5301493f8ecaf07e27b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dc4ce2cd_5c405af9",
@@ -61,6 +85,30 @@
       "writtenOn": "2020-10-27T16:57:03Z",
       "side": 1,
       "message": "When would we choose one over the other? Are they both related to a fidl connection closing?",
+      "range": {
+        "startLine": 69,
+        "startChar": 11,
+        "endLine": 70,
+        "endChar": 30
+      },
+      "revId": "8fcf024f9f6c8792d639f5301493f8ecaf07e27b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf77fde0_2049ab91",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-10-27T19:02:13Z",
+      "side": 1,
+      "message": "Stream failed is caused by the FIDL connection closing, call failed is caused by an error when sending a message on the FIDL connection. These are already in use - e.g. //src/sys/time/timekeeper/src/time_source_manager.rs;l\u003d193\n\nThey are very similar but if we do start to observe FIDL problems I\u0027d like to know which failure mode is to blame.",
+      "parentUuid": "dc4ce2cd_5c405af9",
       "range": {
         "startLine": 69,
         "startChar": 11,
