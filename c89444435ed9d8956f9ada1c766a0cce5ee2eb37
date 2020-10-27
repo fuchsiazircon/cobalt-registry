@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5b4818e_21da10be",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 36079
+      },
+      "writtenOn": "2020-10-27T17:04:06Z",
+      "side": 0,
+      "message": "we shouldn\u0027t reuse IDs so can we leave a comment that ID 13 was used and removed and should not be used for future metrics?",
+      "range": {
+        "startLine": 424,
+        "startChar": 1,
+        "endLine": 424,
+        "endChar": 8
+      },
+      "revId": "c89444435ed9d8956f9ada1c766a0cce5ee2eb37",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
