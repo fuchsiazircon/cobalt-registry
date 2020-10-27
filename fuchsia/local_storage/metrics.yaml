@@ -408,58 +408,9 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/03/20"
-################################################################################
-# FTL: Wear Count
-#
-# A counter representing the highest wear count of the FTL driver.
-#
-# A NAND block has an expected lifetime in erase cycles. An erase must occur
-# before anything can be written (updating data).
-#
-# This count is the highest number of erase cycles per block, across all
-# erase blocks in the NAND device.
-#
-# This metric allows observing how the FTL wear leveling algorithm is performing,
-# such that the device lifetime is maximized, because the higher the wear the
-# more probable the block is expected to fail.
-#
-# Sampling Frequency: Once per FTL Driver initialization, usually once per boot.
-#
-# + |measured_at|: refers to the moment the metric was sampled during
-#                  device's lifecycle.
-################################################################################
-- id: 15
-  metric_name: wear_count
-  metric_type: EVENT_COUNT
-  metric_dimensions:
-    - dimension: "measured_at"
-      event_codes:
-        0: Unknown
-        1: Initialization
-  reports:
-    ############################################################################
-    # A fleet-wide summary.
-    ############################################################################
-    - report_name: wear_count_per_device
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: wear_count_histogram_per_device
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
-        exponential:
-          floor: 0
-          num_buckets: 20
-          initial_step: 1
-          step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2021/02/24"
+
+# id: 15 deprecated.
+
 ################################################################################
 # Compression format
 #
@@ -883,3 +834,176 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/10/08"
 
+# FTL Metrics
+# Reserved Range: [2000, 3000)
+
+################################################################################
+# FTL: Wear Count
+#
+# A counter representing the highest wear count of the FTL driver.
+#
+# A NAND block has an expected lifetime in erase cycles. An erase must occur
+# before anything can be written (updating data).
+#
+# This count is the highest number of erase cycles per block, across all
+# erase blocks in the NAND device.
+#
+# This metric allows observing how the FTL wear leveling algorithm is performing,
+# such that the device lifetime is maximized, because the higher the wear the
+# more probable the block is expected to fail.
+#
+# Sampling Frequency: 1 sample per hour.
+################################################################################
+- id: 2000
+  metric_name: ftl_wear_count
+  # Current version of cobalt doesn't support logging an integer sample.
+  # The closest is |MEMORY_USAGE|, which will be mapped to |Integer| once
+  # Cobalt 1.1 is released.
+  metric_type: MEMORY_USAGE
+  reports:
+    ############################################################################
+    # A fleet-wide summary.
+    ############################################################################
+    - report_name: ftl_wear_count_per_device
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_wear_count_histogram_per_device
+      id: 2
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 1
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/27"
+
+################################################################################
+# FTL: Block Operation Count
+#
+# A counter representing the number of block operations the FTL receives.
+#
+# Allows measuring the IO pressure on the FTL. When combined with the
+# |ftl_nand_operation_count| an approximate operation amplification
+# can be estimated.
+#
+# Sampling Frequency: 1 sample per hour.
+#
+# |operation_type|: Refers to the type of block operation received in the FTL Layer.
+#
+################################################################################
+- id: 2001
+  metric_name: ftl_block_operation_count
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+   - dimension: operation_type
+     event_codes:
+       0: Unknown
+       1: BLOCK_READ
+       2: BLOCK_WRITE
+       3: BLOCK_FLUSH
+       4: BLOCK_TRIM
+  reports:
+    ############################################################################
+    # A fleet-wide summary.
+    ############################################################################
+    - report_name: ftl_block_operation_per_device
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: SUM
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_block_max_operations_per_device
+      id: 2
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_block_operation_histogram_per_device
+      id: 3
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 1
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/27"
+
+################################################################################
+# FTL: NAND Operation Count
+#
+# A counter representing the number of block operations the FTL receives.
+#
+# Allows measuring the IO pressure on the FTL. When combined with the
+# |ftl_nand_operation_count| an approximate operation amplification
+# can be estimated.
+#
+# Sampling Frequency: 1 sample per hour.
+#
+# |operation_type|: Refers to the type of NAND operation issued to the NAND layer by the ftl,
+#                   in response to a given operation type.
+# |source_operation_type|: Refers to the type of block operation received in the FTL Layer.
+#
+#
+################################################################################
+- id: 2002
+  metric_name: ftl_nand_operation_count
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+   - dimension: operation_type
+     event_codes:
+       0: Unknown
+       1: NAND_READ
+       2: NAND_WRITE
+       3: NAND_ERASE
+   - dimension: source_operation_type
+     event_codes:
+       0: Unknown
+       1: BLOCK_READ
+       2: BLOCK_WRITE
+       3: BLOCK_ERASE
+       4: BLOCK_TRIM
+  reports:
+    ############################################################################
+    # A fleet-wide summary.
+    ############################################################################
+    - report_name: ftl_nand_operations_per_device
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: SUM
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_nand_operation_max_per_device
+      id: 2
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_nand_operation_histogram_per_device
+      id: 3
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 1
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/27"
