@@ -16,6 +16,23 @@
       "message": "I assume you already know that changing the meaning of enum values will invalidate data from old versions, and you\u0027re ok with that?",
       "revId": "1baa8a75eed2d5efc99e43b2ddc0395fdb08f53f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "022e6f83_49357de0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-10-28T17:34:11Z",
+      "side": 1,
+      "message": "Added Zach because he added the validation that event codes should not be removed (fxr/231699).",
+      "revId": "1baa8a75eed2d5efc99e43b2ddc0395fdb08f53f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
