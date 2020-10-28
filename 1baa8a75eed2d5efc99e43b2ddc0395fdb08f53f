@@ -105,6 +105,42 @@
       "parentUuid": "eb7f0af5_616f9031",
       "revId": "1baa8a75eed2d5efc99e43b2ddc0395fdb08f53f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0831c510_739a5262",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-10-28T19:07:11Z",
+      "side": 1,
+      "message": "Went with adding stream_processor_events_2 after all, since that\u0027ll let it be a 2 stage change that avoids cross-repo issues.",
+      "parentUuid": "def69194_cc645141",
+      "revId": "1baa8a75eed2d5efc99e43b2ddc0395fdb08f53f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7675c94c_23104947",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-10-28T19:07:11Z",
+      "side": 1,
+      "message": "Went with adding stream_processor_events_2 instead of changing stream_processor_events, mainly to avoid cross-repo issues.",
+      "parentUuid": "d0fa3639_0a53db44",
+      "revId": "1baa8a75eed2d5efc99e43b2ddc0395fdb08f53f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
