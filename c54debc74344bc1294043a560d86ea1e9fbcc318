@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c7c5b3a_f1e0d4c8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-10-28T18:36:35Z",
+      "side": 1,
+      "message": "I\u0027ll keep the old version temporarily in order to two-stage the change, since it\u0027s cross-repo.\n",
+      "revId": "c54debc74344bc1294043a560d86ea1e9fbcc318",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
