@@ -205,37 +205,110 @@ metric_definitions:
   metric_dimensions:
     - dimension: implementation
       event_codes:
-        0: AmlogicDecoderShared
-        1: AmlogicDecoderH264Multi
-        2: AmlogicDecoderH264Single
+        # Unspecified is used in a few places where we don't actually need
+        # metrics, to avoid going over 1023 potential combinations in Cobalt v1.
+        #
+        # In Cobalt v2, the need for this usage of Unspecified will go away
+        # becuase only combinations which actually occur on a given device in
+        # 24h will count toward the limit.
+        0: Unspecified
+        1: AmlogicDecoderShared
+        2: AmlogicDecoderH264
         3: AmlogicDecoderVp9
-        4: AmlogicMpeg12
-        5: FfmpegDecoderH264
     - dimension: event
       event_codes:
         # Often under a "shared" component since sometimes the hosting process
         # will start before we know which specific stream processor.
         0: HostProcessStart
-        1: StreamCreated
-        2: StreamDeleted
-        3: StreamFlushed
-        4: StreamEndOfStreamInput
-        5: StreamEndOfStreamOutput
         # In addition to separate reasons listed below.
-        6: StreamFailureAnyReason
-        7: CoreCreated
-        8: CoreDeleted
-        9: CoreFlushed
-        10: CoreEndOfStreamInput
-        11: CoreEndOfStreamOuput
+        1: StreamProcessorFailureAnyReason
         # In addition to separate reasons listed below.
-        12: CoreFailureAnyReason
-        13: InputBufferAllocationStarted
-        14: InputBufferAllocationSuccess
-        15: InputBufferAllocationFailure
-        16: OutputBufferAllocationStarted
-        17: OutputBufferAllocationSuccess
-        18: OutputBufferAllocationFailure
+        2: StreamFailureAnyReason
+        3: StreamCreated
+        4: StreamDeleted
+        5: StreamFlushed
+        6: StreamEndOfStreamInput
+        7: StreamEndOfStreamOutput
+        # In addition to separate reasons listed below.
+        8: CoreFailureAnyReason
+        9: CoreCreated
+        10: CoreDeleted
+        11: CoreFlushed
+        12: CoreEndOfStreamInput
+        13: CoreEndOfStreamOuput
+        14: InputBufferAllocationStarted
+        # WaitForBuffersAllocated() done (with success or failure)
+        15: InputBufferAllocationCompleted
+        # WaitForBuffersAllocated() succeeded and codec_impl config succeeded.
+        16: InputBufferAllocationSuccess
+        # WaitForBuffersAllocated() allocation_status is not ZX_OK.
+        17: InputBufferAllocationFailure
+        18: OutputBufferAllocationStarted
+        # WaitForBuffersAllocated() done (with success or failure)
+        19: OutputBufferAllocationCompleted
+        # WaitForBuffersAllocated() succeeded and codec_impl config succeeded.
+        20: OutputBufferAllocationSuccess
+        # WaitForBuffersAllocated() allocation_status is not ZX_OK.
+        21: OutputBufferAllocationFailure
+        22: InitializationError
+        23: AllocationError
+        24: FirmwareSizeError
+        25: StuckError
+        26: FlushError
+        27: InterlacedUnsupportedError
+        28: ChromaFormatUnsupportedError
+        29: MissingPictureError
+        30: ZeroMbWidthError
+        31: DimensionTooLargeError
+        32: CropInfoError
+        33: LevelZeroError
+        34: LevelTooLargeError
+        35: MaxDpbMbsError
+        36: RedundantPicCntUnsupportedError
+        37: SliceExtensionUnsupportedError
+        38: MmcoSrcCmdCountUnsupportedError
+        39: MmcoCommandError
+        40: ReorderCommandError
+        41: MmcoDstCmdCountUnsupportedError
+        42: FirstMbInSliceError
+        43: BrokenPictureBodyError
+        44: GenericDecodeError
+        45: MissingOutputSurfaceError
+        46: UnreachableError
+        47: DecodeResultInvalidError
+        48: SwHwSyncError
+        49: AspectRatioIdcTooLargeError
+        50: NumSliceGroupsUnsupportedError
+        51: NumRefIdxDefaultActiveError
+        52: PicInitQpRangeError
+        53: ReorderListTooLargeError
+        54: FrameNumError
+        55: PicOrderCntError
+        56: TimeoutWaitingForHwError
+        57: MotionVectorContextError
+        58: HwTimeoutError
+        59: StaleInterruptSeen
+        60: DrmConfigError
+        61: NumRefFramesInPocCycleError
+        62: SeqParameterSetIdTooLargeError
+        63: InputBufferFullError
+        64: InputHwTimeout
+        65: StreamReset
+        66: MaxFrameNumTooLargeError
+        67: InputHwError
+        68: InputProcessingError
+        69: WatchdogFired
+        70: FirmwareLoadError
+        71: SlowFrameSkip
+        72: DimensionsInvalidError
+        73: DimensionsUnsupportedError
+        74: EndOfStreamTimeoutError
+        75: ClientProtocolError
+        76: FidlError
+        77: SysmemChannelClosed
+        78: ClientConstraintsFailure
+        79: MaxInFlightStreamsExceededError
+        80: ClientProtocolFailure
   reports:
     - report_name: stream_processor_events_device_histogram
       id: 1
