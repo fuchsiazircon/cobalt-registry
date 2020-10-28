@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8463afa9_1a9eafe7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-10-28T18:35:15Z",
+      "side": 1,
+      "message": "Bug: 59682",
+      "revId": "2732b0c55e6357d9a3e97ba36d27dee050153eeb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8eb23a2e_1df382ef",
         "filename": "fuchsia/feedback/metrics.yaml",
         "patchSetId": 1
@@ -14,6 +31,30 @@
       "writtenOn": "2020-10-28T18:09:16Z",
       "side": 1,
       "message": "Throttled or QuotaReached? We\u0027ve used Throttled in discussion, but throttled typically refers to something being slowed down, not stopped entirely.",
+      "range": {
+        "startLine": 26,
+        "startChar": 11,
+        "endLine": 26,
+        "endChar": 20
+      },
+      "revId": "2732b0c55e6357d9a3e97ba36d27dee050153eeb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3a5b576_d99bbfbd",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-10-28T18:35:15Z",
+      "side": 1,
+      "message": "UploadThrottled\n\nas discussed offline",
+      "parentUuid": "8eb23a2e_1df382ef",
       "range": {
         "startLine": 26,
         "startChar": 11,
