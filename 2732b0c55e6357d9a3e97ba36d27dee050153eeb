@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8eb23a2e_1df382ef",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-10-28T18:09:16Z",
+      "side": 1,
+      "message": "Throttled or QuotaReached? We\u0027ve used Throttled in discussion, but throttled typically refers to something being slowed down, not stopped entirely.",
+      "range": {
+        "startLine": 26,
+        "startChar": 11,
+        "endLine": 26,
+        "endChar": 20
+      },
+      "revId": "2732b0c55e6357d9a3e97ba36d27dee050153eeb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
