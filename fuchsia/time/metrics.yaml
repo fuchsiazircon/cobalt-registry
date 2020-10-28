@@ -58,7 +58,7 @@ metric_definitions:
   metric_name: timekeeper_time_source_events
   metric_type: EVENT_COUNT
   metric_dimensions:
-    - dimension: event
+    - dimension: event_type
       event_codes:
         0: SampleRejectedStatusNotOk
         1: SampleRejectedMonotonicInFuture
@@ -212,7 +212,7 @@ metric_definitions:
   metric_name: timekeeper_track_events
   metric_type: EVENT_COUNT
   metric_dimensions:
-    - dimension: event
+    - dimension: event_type
       event_codes:
         0: EstimatedOffsetUpdated
         1: EstimatedFrequencyUpdated
