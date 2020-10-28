@@ -23,6 +23,7 @@ metric_definitions:
         3: Archived
         4: GarbageCollected
         5: Dropped
+        6: UploadThrottled
       max_event_code: 32
   reports:
       #####################################################################
@@ -62,6 +63,7 @@ metric_definitions:
         2: Uploaded
         3: Archived
         4: GarbageCollected
+        5: UploadThrottled
       max_event_code: 16
   reports:
       #####################################################################
