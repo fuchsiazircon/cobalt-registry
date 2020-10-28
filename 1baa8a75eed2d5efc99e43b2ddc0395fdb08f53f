@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab5495ea_1f3dc1ce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-10-28T15:47:27Z",
+      "side": 1,
+      "message": "I assume you already know that changing the meaning of enum values will invalidate data from old versions, and you\u0027re ok with that?",
+      "revId": "1baa8a75eed2d5efc99e43b2ddc0395fdb08f53f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
