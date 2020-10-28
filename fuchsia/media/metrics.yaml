@@ -186,7 +186,7 @@ metric_definitions:
     expiration_date: "2021/08/11"
 
 ################################################################################
-# stream_processor_events
+# stream_processor_events (deprecated)
 #
 # We log counts of various stream processor events.  We use an EVENT_COUNT to
 # allow accumulating event counts in-process before sending the count to cobalt.
@@ -200,7 +200,7 @@ metric_definitions:
 # different error codes within 5 seconds.
 ################################################################################
 - id: 8
-  metric_name: stream_processor_events
+  metric_name: stream_processor_events # deprecated
   metric_type: EVENT_COUNT
   metric_dimensions:
     - dimension: implementation
@@ -236,6 +236,173 @@ metric_definitions:
         16: OutputBufferAllocationStarted
         17: OutputBufferAllocationSuccess
         18: OutputBufferAllocationFailure
+  reports:
+    - report_name: stream_processor_events_device_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 24
+          initial_step: 1
+          step_multiplier: 2
+      window_size: [1]
+      aggregation_type: SUM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stream_processor_events_device_stats
+      id: 2
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size: [1]
+      aggregation_type: SUM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stream_processor_events_fleet_histogram
+      id: 3
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 48
+          initial_step: 1
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stream_processor_events_fleet_stats
+      id: 4
+      report_type: NUMERIC_AGGREGATION
+      percentiles: [0, 1, 2, 3, 4, 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 96, 97, 98, 99, 100]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stream_processor_events_component_occurrence_count
+      id: 5
+      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/18"
+    # also_log_locally: true
+
+################################################################################
+# stream_processor_events_2
+#
+# We log counts of various stream processor events.  We use an EVENT_COUNT to
+# allow accumulating event counts in-process before sending the count to cobalt.
+#
+# Expected frequency: Batch logging frequency capped at no more than once every
+# 5 seconds.  The max batch size of 64 will essentially always be large enough
+# to avoid spilling into an additional batch.  Batch sizes larger than 12 are
+# expected to be rare, as 12 is the number of different events we'd expect to
+# see if streams are being created and destroyed successfully, plus one type of
+# generic error and one more specific error.  It's rare that we'd see a storm of
+# different error codes within 5 seconds.
+################################################################################
+- id: 9
+  metric_name: stream_processor_events_2
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: implementation
+      event_codes:
+        # Unspecified is used in a few places where we don't actually need
+        # metrics, to avoid going over 1023 potential combinations in Cobalt v1.
+        #
+        # In Cobalt v2, the need for this usage of Unspecified will go away
+        # becuase only combinations which actually occur on a given device in
+        # 24h will count toward the limit.
+        0: Unspecified
+        1: AmlogicDecoderShared
+        2: AmlogicDecoderH264
+        3: AmlogicDecoderVp9
+    - dimension: event
+      event_codes:
+        # Often under a "shared" component since sometimes the hosting process
+        # will start before we know which specific stream processor.
+        0: HostProcessStart
+        # In addition to separate reasons listed below.
+        1: StreamProcessorFailureAnyReason
+        # In addition to separate reasons listed below.
+        2: StreamFailureAnyReason
+        3: StreamCreated
+        4: StreamDeleted
+        5: StreamFlushed
+        6: StreamEndOfStreamInput
+        7: StreamEndOfStreamOutput
+        # In addition to separate reasons listed below.
+        8: CoreFailureAnyReason
+        9: CoreCreated
+        10: CoreDeleted
+        11: CoreFlushed
+        12: CoreEndOfStreamInput
+        13: CoreEndOfStreamOuput
+        14: InputBufferAllocationStarted
+        # WaitForBuffersAllocated() done (with success or failure)
+        15: InputBufferAllocationCompleted
+        # WaitForBuffersAllocated() succeeded and codec_impl config succeeded.
+        16: InputBufferAllocationSuccess
+        # WaitForBuffersAllocated() allocation_status is not ZX_OK.
+        17: InputBufferAllocationFailure
+        18: OutputBufferAllocationStarted
+        # WaitForBuffersAllocated() done (with success or failure)
+        19: OutputBufferAllocationCompleted
+        # WaitForBuffersAllocated() succeeded and codec_impl config succeeded.
+        20: OutputBufferAllocationSuccess
+        # WaitForBuffersAllocated() allocation_status is not ZX_OK.
+        21: OutputBufferAllocationFailure
+        22: InitializationError
+        23: AllocationError
+        24: FirmwareSizeError
+        25: StuckError
+        26: FlushError
+        27: InterlacedUnsupportedError
+        28: ChromaFormatUnsupportedError
+        29: MissingPictureError
+        30: ZeroMbWidthError
+        31: DimensionTooLargeError
+        32: CropInfoError
+        33: LevelZeroError
+        34: LevelTooLargeError
+        35: MaxDpbMbsError
+        36: RedundantPicCntUnsupportedError
+        37: SliceExtensionUnsupportedError
+        38: MmcoSrcCmdCountUnsupportedError
+        39: MmcoCommandError
+        40: ReorderCommandError
+        41: MmcoDstCmdCountUnsupportedError
+        42: FirstMbInSliceError
+        43: BrokenPictureBodyError
+        44: GenericDecodeError
+        45: MissingOutputSurfaceError
+        46: UnreachableError
+        47: DecodeResultInvalidError
+        48: SwHwSyncError
+        49: AspectRatioIdcTooLargeError
+        50: NumSliceGroupsUnsupportedError
+        51: NumRefIdxDefaultActiveError
+        52: PicInitQpRangeError
+        53: ReorderListTooLargeError
+        54: FrameNumError
+        55: PicOrderCntError
+        56: TimeoutWaitingForHwError
+        57: MotionVectorContextError
+        58: HwTimeoutError
+        59: StaleInterruptSeen
+        60: DrmConfigError
+        61: NumRefFramesInPocCycleError
+        62: SeqParameterSetIdTooLargeError
+        63: InputBufferFullError
+        64: InputHwTimeout
+        65: StreamReset
+        66: MaxFrameNumTooLargeError
+        67: InputHwError
+        68: InputProcessingError
+        69: WatchdogFired
+        70: FirmwareLoadError
+        71: SlowFrameSkip
+        72: DimensionsInvalidError
+        73: DimensionsUnsupportedError
+        74: EndOfStreamTimeoutError
+        75: ClientProtocolError
+        76: FidlError
+        77: SysmemChannelClosed
+        78: ClientConstraintsFailure
+        79: MaxInFlightStreamsExceededError
+        80: ClientProtocolFailure
   reports:
     - report_name: stream_processor_events_device_histogram
       id: 1
