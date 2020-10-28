@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a8b68ed_fdde356c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-10-28T18:37:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8463afa9_1a9eafe7",
+      "revId": "2732b0c55e6357d9a3e97ba36d27dee050153eeb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8eb23a2e_1df382ef",
@@ -55,6 +73,30 @@
       "side": 1,
       "message": "UploadThrottled\n\nas discussed offline",
       "parentUuid": "8eb23a2e_1df382ef",
+      "range": {
+        "startLine": 26,
+        "startChar": 11,
+        "endLine": 26,
+        "endChar": 20
+      },
+      "revId": "2732b0c55e6357d9a3e97ba36d27dee050153eeb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d806b652_f8b3abd8",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 26,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-10-28T18:37:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3a5b576_d99bbfbd",
       "range": {
         "startLine": 26,
         "startChar": 11,
