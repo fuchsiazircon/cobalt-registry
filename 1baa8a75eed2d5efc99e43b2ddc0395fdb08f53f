@@ -33,6 +33,42 @@
       "message": "Added Zach because he added the validation that event codes should not be removed (fxr/231699).",
       "revId": "1baa8a75eed2d5efc99e43b2ddc0395fdb08f53f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "28889e66_6b9e944d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-10-28T18:24:07Z",
+      "side": 1,
+      "message": "I\u0027ll replace the entire metric with stream_processor_events_2 and see if that makes the validation happy.",
+      "parentUuid": "022e6f83_49357de0",
+      "revId": "1baa8a75eed2d5efc99e43b2ddc0395fdb08f53f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0fa3639_0a53db44",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-10-28T18:24:07Z",
+      "side": 1,
+      "message": "Yep, I\u0027m ok with that.",
+      "parentUuid": "ab5495ea_1f3dc1ce",
+      "revId": "1baa8a75eed2d5efc99e43b2ddc0395fdb08f53f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
