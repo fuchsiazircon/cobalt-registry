@@ -33,6 +33,23 @@
       "message": "This is ready for Cobalt review.\n",
       "revId": "fca5db859acefd05292e3e8edd328b3934c2c47a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "824efc54_3a579e09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-10-29T20:11:02Z",
+      "side": 1,
+      "message": "Looks good to me.\n\nPrivacy-Approval+1 since the metric is not indicative of user action.",
+      "revId": "fca5db859acefd05292e3e8edd328b3934c2c47a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
