@@ -16,6 +16,23 @@
       "message": "lgtm",
       "revId": "fca5db859acefd05292e3e8edd328b3934c2c47a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4f8a8f53_28ce5391",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2020-10-29T19:58:42Z",
+      "side": 1,
+      "message": "This is ready for Cobalt review.\n",
+      "revId": "fca5db859acefd05292e3e8edd328b3934c2c47a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
