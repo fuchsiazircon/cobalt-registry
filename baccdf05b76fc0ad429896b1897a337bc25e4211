@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e64b3fe5_c42d4591",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 862,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-02T18:36:45Z",
+      "side": 1,
+      "message": "I actually misspoke. FRAME_RATE multiplies all values it receives by 1000 (fps -\u003e frames_per_1000_seconds). ELAPSED_TIME and MEMORY_USAGE don\u0027t do this.",
+      "range": {
+        "startLine": 862,
+        "startChar": 15,
+        "endLine": 862,
+        "endChar": 25
+      },
+      "revId": "baccdf05b76fc0ad429896b1897a337bc25e4211",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
