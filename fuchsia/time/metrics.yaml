@@ -352,3 +352,47 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/10/25"
+################################################################################
+# Timekeeper monitor to primary difference, in microseconds.
+#
+# When timekeeper is maintaining two independant tracks, this records the
+# magnitude and direction of the difference between the clock times for these
+# tracks.
+################################################################################
+- id: 9
+  metric_name: timekeeper_monitor_difference
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: direction
+      event_codes:
+        # The monitor clock is earlier than the primary clock.
+        0: Negative
+        # The monitor clock is later than the primary clock.
+        1: Positive
+    - dimension: experiment
+      # Product is sufficient to identify which time source produced the monitor
+      # and primary times, except for cases where an experiment or partial
+      # rollout is in progress. The experiment dimension is used to distinguish
+      # between the potential options in these cases.
+      event_codes:
+        0: None
+        1: A
+        2: B
+  reports:
+    - report_name: percentiles
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      percentiles: [50, 90, 95, 99]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: histogram
+      id: 2
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100 # 2 seconds
+          step_size: 20000 # 20 ms
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/25"
