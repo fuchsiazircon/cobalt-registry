@@ -71,7 +71,7 @@ metric_definitions:
         8: RestartedSampleTimeOut
       max_event_code: 31
     - dimension: role
-      event_codes:
+      event_codes: &roles
         0: Primary
         1: Fallback
         2: Gating
@@ -81,7 +81,7 @@ metric_definitions:
       # particular event, except for cases where an experiment or partial
       # rollout is in progress. The experiment dimension is used to distinguish
       # between the potential options in these cases.
-      event_codes:
+      event_codes: &experiments
         0: None
         1: A
         2: B
@@ -148,7 +148,7 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/08/17"
 ################################################################################
-# HTTPSDate time source poll latency
+# HTTPSDate time source poll latency, in microseconds.
 #
 # Round trip times observed while polling a server in microseconds.
 ################################################################################
@@ -169,7 +169,7 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/10/15"
 ################################################################################
-# HTTPSDate time source bound size
+# HTTPSDate time source bound size, in microseconds.
 #
 # Size of the final bounds produced for a single sample in microseconds. Serves
 # as a measure of the accuracy achieved by HTTPSDate.
@@ -228,18 +228,11 @@ metric_definitions:
         11: ClockUpdateChangeFrequency
       max_event_code: 31
     - dimension: track
-      event_codes:
+      event_codes: &tracks
         0: Primary
         1: Monitor
     - dimension: experiment
-      # Product and track are sufficient to identify which time source produced a
-      # particular event, except for cases where an experiment or partial
-      # rollout is in progress. The experiment dimension is used to distinguish
-      # between the potential options in these cases.
-      event_codes:
-        0: None
-        1: A
-        2: B
+      event_codes: *experiments
   reports:
     - report_name: per_device_stats
       id: 1
@@ -265,18 +258,9 @@ metric_definitions:
   metric_type: EVENT_COUNT
   metric_dimensions:
     - dimension: track
-      event_codes:
-        0: Primary
-        1: Monitor
+      event_codes: *tracks
     - dimension: experiment
-      # Product and track are sufficient to identify which time source produced a
-      # particular event, except for cases where an experiment or partial
-      # rollout is in progress. The experiment dimension is used to distinguish
-      # between the potential options in these cases.
-      event_codes:
-        0: None
-        1: A
-        2: B
+      event_codes: *experiments
   reports:
     - report_name: percentiles
       id: 1
@@ -298,9 +282,10 @@ metric_definitions:
 ################################################################################
 # Timekeeper clock corrections, in microseconds.
 #
-# Records the magnitude and direction of each update to be applied to a clock
-# that has previously been initialized from some time source. Note that these
-# corrections might either be applied by stepping or slewing the clock.
+# Records the magnitude (in microseconds) and direction of each update to be
+# applied to a clock that has previously been initialized from some time source.
+# Note that these corrections might either be applied by stepping or slewing the
+# clock.
 ################################################################################
 - id: 8
   metric_name: timekeeper_clock_correction
@@ -313,18 +298,9 @@ metric_definitions:
         # Increase the clock time, i.e. correct a clock that was too slow.
         1: Positive
     - dimension: track
-      event_codes:
-        0: Primary
-        1: Monitor
+      event_codes: *tracks
     - dimension: experiment
-      # Product and track are sufficient to identify which time source produced a
-      # particular event, except for cases where an experiment or partial
-      # rollout is in progress. The experiment dimension is used to distinguish
-      # between the potential options in these cases.
-      event_codes:
-        0: None
-        1: A
-        2: B
+      event_codes: *experiments
   reports:
     - report_name: percentiles
       id: 1
@@ -356,8 +332,8 @@ metric_definitions:
 # Timekeeper monitor to primary difference, in microseconds.
 #
 # When timekeeper is maintaining two independant tracks, this records the
-# magnitude and direction of the difference between the clock times for these
-# tracks.
+# magnitude (in microseconds) and direction of the difference between the clock
+# times for these tracks.
 ################################################################################
 - id: 9
   metric_name: timekeeper_monitor_difference
@@ -370,14 +346,7 @@ metric_definitions:
         # The monitor clock is later than the primary clock.
         1: Positive
     - dimension: experiment
-      # Product is sufficient to identify which time source produced the monitor
-      # and primary times, except for cases where an experiment or partial
-      # rollout is in progress. The experiment dimension is used to distinguish
-      # between the potential options in these cases.
-      event_codes:
-        0: None
-        1: A
-        2: B
+      event_codes: *experiments
   reports:
     - report_name: percentiles
       id: 1
