@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7de3065_ea7647d5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-03T04:51:02Z",
+      "side": 1,
+      "message": "Privacy-Approval+1 since no user data is involved.",
+      "revId": "572c64577b50068e9fd8bb38e020e6bcf277818d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b8d2474_ef7dffd5",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-03T04:51:02Z",
+      "side": 1,
+      "message": "Please specify the units used (from the histogram bucket definition, I\u0027m guessing its microseconds) so that other users can look up the units easily.",
+      "range": {
+        "startLine": 359,
+        "startChar": 2,
+        "endLine": 359,
+        "endChar": 11
+      },
+      "revId": "572c64577b50068e9fd8bb38e020e6bcf277818d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5d28f42_92f0269e",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-03T04:51:02Z",
+      "side": 1,
+      "message": "This is a small enough list of dimensions where its not really necessary, but as an FYI, since this specific set of event codes is used multiple times in the file, if you didn\u0027t want to repeat the event codes you could use a yaml anchor above and alias here to repeat them.",
+      "revId": "572c64577b50068e9fd8bb38e020e6bcf277818d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
