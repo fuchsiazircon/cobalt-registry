@@ -67,6 +67,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "71af03ee_d7fce229",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-11-03T07:39:17Z",
+      "side": 1,
+      "message": "Sorry I missed the comment. The units are specified in the first line of the description as I\u0027ve been doing with the other metrics, line 356 here.",
+      "parentUuid": "c1a89fde_92e3374a",
+      "range": {
+        "startLine": 359,
+        "startChar": 2,
+        "endLine": 359,
+        "endChar": 11
+      },
+      "revId": "572c64577b50068e9fd8bb38e020e6bcf277818d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "e5d28f42_92f0269e",
         "filename": "fuchsia/time/metrics.yaml",
         "patchSetId": 1
@@ -78,6 +102,24 @@
       "writtenOn": "2020-11-03T04:51:02Z",
       "side": 1,
       "message": "This is a small enough list of dimensions where its not really necessary, but as an FYI, since this specific set of event codes is used multiple times in the file, if you didn\u0027t want to repeat the event codes you could use a yaml anchor above and alias here to repeat them.",
+      "revId": "572c64577b50068e9fd8bb38e020e6bcf277818d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9564bd4f_442f38a5",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-11-03T07:39:17Z",
+      "side": 1,
+      "message": "Thats a good tip. I\u0027m reusing things like experiment quite a bit so may send a follow up CL.",
+      "parentUuid": "e5d28f42_92f0269e",
       "revId": "572c64577b50068e9fd8bb38e020e6bcf277818d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
