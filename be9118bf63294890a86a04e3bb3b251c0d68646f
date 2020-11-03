@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c9433ec_e912bbf6",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 347,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-11-03T07:51:39Z",
+      "side": 1,
+      "message": "Note I\u0027m not deduplicating the definition of direction because I\u0027d like to keep the very explicit per-metric comments about which way is which.",
+      "range": {
+        "startLine": 341,
+        "startChar": 0,
+        "endLine": 347,
+        "endChar": 19
+      },
+      "revId": "be9118bf63294890a86a04e3bb3b251c0d68646f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
