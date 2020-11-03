@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b1967dad_e87c4ba6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2020-11-03T01:50:14Z",
+      "side": 1,
+      "message": "See https://fuchsia-review.googlesource.com/c/fuchsia/+/446538 for the motivating change.",
+      "revId": "c3bb06d2c6ae04feb1508c0718f3e109398f60b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
