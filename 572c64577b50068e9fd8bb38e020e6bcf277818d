@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1a89fde_92e3374a",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-03T06:33:50Z",
+      "side": 1,
+      "message": "Can you please address this comment in a follow-up CL?  This comment was left unresolved, which is why the auto submit didn\u0027t trigger.",
+      "parentUuid": "6b8d2474_ef7dffd5",
+      "range": {
+        "startLine": 359,
+        "startChar": 2,
+        "endLine": 359,
+        "endChar": 11
+      },
+      "revId": "572c64577b50068e9fd8bb38e020e6bcf277818d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "e5d28f42_92f0269e",
