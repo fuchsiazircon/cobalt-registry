@@ -482,6 +482,8 @@ metric_definitions:
         2: NoCompatibleNetwork
         3: InternalError
         4: CredentialError
+        5: IncompatibleConnectRequest
+        6: InternalProtectionError
   reports:
     - report_name: network_selection_failure
       id: 1524481705 # legacy long report_id
