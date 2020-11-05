@@ -16,6 +16,29 @@
       "message": "as discussed, rm this option",
       "revId": "b6ab3568799893af3c700183c70e3800c0c39c93",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "faf5623d_b0534c98",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-05T22:57:38Z",
+      "side": 1,
+      "message": "You can use ID 1 here. Report IDs only need to be unique within a metric.",
+      "range": {
+        "startLine": 211,
+        "startChar": 6,
+        "endLine": 211,
+        "endChar": 8
+      },
+      "revId": "b6ab3568799893af3c700183c70e3800c0c39c93",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
