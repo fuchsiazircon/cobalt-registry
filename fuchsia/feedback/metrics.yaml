@@ -24,6 +24,7 @@ metric_definitions:
         4: GarbageCollected
         5: Dropped
         6: UploadThrottled
+        7: OnDeviceQuotaReached
       max_event_code: 32
   reports:
       #####################################################################
