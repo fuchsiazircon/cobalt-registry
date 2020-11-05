@@ -232,6 +232,7 @@ metric_definitions:
         13: SessionFailure
         14: SystemFailure
         15: FactoryDataReset
+        16: CriticalComponentFailure
   reports:
       #####################################################################
       # histogram
