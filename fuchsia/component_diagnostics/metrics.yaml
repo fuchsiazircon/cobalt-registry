@@ -187,3 +187,29 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
+################################################################################
+# Lifecycle Events Observed
+#
+# The number of a class of lifecycle events seen by Archivist.
+#
+# Every minute we log the number of newly observed lifecycle events
+# since the last logging.
+#
+################################################################################
+- id: 7
+  metric_name: lifecycle_events_observed
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: lifecycle_event
+      event_codes:
+        0: ComponentStart
+        1: ComponentStop
+        2: DiagnosticsReady
+  reports:
+    - report_name: lifecycle_events_observed
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
