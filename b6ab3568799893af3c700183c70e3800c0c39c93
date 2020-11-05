@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "878de84f_26ace308",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2020-11-05T22:47:43Z",
+      "side": 1,
+      "message": "as discussed, rm this option",
+      "revId": "b6ab3568799893af3c700183c70e3800c0c39c93",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
