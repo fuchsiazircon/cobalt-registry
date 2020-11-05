@@ -136,6 +136,7 @@ metric_definitions:
     - dimension: events
       event_codes:
         0: Boot
+        1: Activation
       max_event_code: 7
   reports:
       #####################################################################
@@ -144,6 +145,7 @@ metric_definitions:
       # Every day we count the number of times the following events occur across
       # the fleet:
       # - boots
+      # - activation (first time or after factory reset)
       #####################################################################
     - report_name: fuchsia_lifetime_event_counts
       id: 14219118 # legacy long report_id
@@ -157,6 +159,7 @@ metric_definitions:
       # Every day we count the number of unique devices for which each
       # of the following events occurred during the course of the day:
       # - boot
+      # - activation (first time or after factory reset)
       #####################################################################
     - report_name: fuchsia_unique_device_lifetime_event_counts
       id: 560138269 # legacy long report_id
