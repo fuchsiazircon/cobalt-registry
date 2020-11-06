@@ -230,7 +230,7 @@ metric_definitions:
         11: SystemUpdate
         12: HighTemperature
         13: SessionFailure
-        14: SystemFailure
+        14: SysmgrFailure
         15: FactoryDataReset
         16: CriticalComponentFailure
   reports:
