@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3b6b39f_76ace61d",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2020-11-09T20:05:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "878de84f_26ace308",
+      "revId": "b6ab3568799893af3c700183c70e3800c0c39c93",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "faf5623d_b0534c98",
@@ -31,6 +49,30 @@
       "writtenOn": "2020-11-05T22:57:38Z",
       "side": 1,
       "message": "You can use ID 1 here. Report IDs only need to be unique within a metric.",
+      "range": {
+        "startLine": 211,
+        "startChar": 6,
+        "endLine": 211,
+        "endChar": 8
+      },
+      "revId": "b6ab3568799893af3c700183c70e3800c0c39c93",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd3a4ba2_af0c640e",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2020-11-09T20:05:27Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "faf5623d_b0534c98",
       "range": {
         "startLine": 211,
         "startChar": 6,
