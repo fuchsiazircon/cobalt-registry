@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7eaf9708_dc01ad8f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2020-11-10T16:15:49Z",
+      "side": 1,
+      "message": "We should probably let the dust settle on fxr/444975 before pushing this change. The codes removed here are indeed unused now.",
+      "revId": "5ad4eaa1fad16a4da417ce3e0d1409cce5be57b7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
