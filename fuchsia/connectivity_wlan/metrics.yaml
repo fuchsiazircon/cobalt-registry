@@ -479,9 +479,7 @@ metric_definitions:
     - dimension: error_reason
       event_codes:
         0: NoScanResultWithSsid
-        2: NoCompatibleNetwork
-        3: InternalError
-        4: CredentialError
+        # 1-4 removed by http://fxrev.dev/448836
         5: IncompatibleConnectRequest
         6: InternalProtectionError
   reports:
