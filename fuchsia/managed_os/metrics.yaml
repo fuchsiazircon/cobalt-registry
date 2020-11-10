@@ -229,25 +229,27 @@ metric_definitions:
     expiration_date: "2020/05/01"
 
 #####################################################################
-# update_check_retries
+# requests_per_check
 #
-# Number of retries within a single update check attempt.
-# Logged when an update check is done.
+# Number of requests to omaha within a single update attempt to check
+# for the availability of an update. Logged when an update check is
+# done.
 #####################################################################
 - id: 6
-  metric_name: update_check_retries
+  metric_name: requests_per_check
   metric_type: EVENT_COUNT
   metric_dimensions:
     - dimension: result
       event_codes:
         0: Success
+        1: Failed
   reports:
     #####################################################################
-    # update_check_retries_histogram
+    # requests_per_check_exponential_histogram
     #
     # Exponential histogram starting from 1 to 1024.
     #####################################################################
-    - report_name: update_check_retries_histogram
+    - report_name: requests_per_check_exponential_histogram
       id: 3306701443 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
       int_buckets:
@@ -256,6 +258,57 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
+    #####################################################################
+    # requests_per_check_linear_histogram
+    #
+    # Linear histogram starting from 1 to 8.
+    #####################################################################
+    - report_name: requests_per_check_linear_histogram
+      id: 2
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 1
+          num_buckets: 8
+          step_size: 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
+    #####################################################################
+    # requests_per_check_per_device_min_histogram
+    #
+    # Linear histogram min aggregated starting from 1 to 8.
+    #####################################################################
+    - report_name: requests_per_check_per_device_min_histogram
+      id: 3
+      report_type: PER_DEVICE_HISTOGRAM
+      aggregation_type: MIN
+      int_buckets:
+        linear:
+          floor: 1
+          num_buckets: 8
+          step_size: 1
+      window_size:
+        - 1 # 1 day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
+    #####################################################################
+    # requests_per_check_per_device_max_histogram
+    #
+    # Per device Linear histogram max aggregated starting from 1 to 8.
+    #####################################################################
+    - report_name: requests_per_check_per_device_max_histogram
+      id: 4
+      report_type: PER_DEVICE_HISTOGRAM
+      aggregation_type: MAX
+      int_buckets:
+        linear:
+          floor: 1
+          num_buckets: 8
+          step_size: 1
+      window_size:
+        - 1 # 1 day
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
