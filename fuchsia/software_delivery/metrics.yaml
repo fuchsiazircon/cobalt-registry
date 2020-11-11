@@ -65,7 +65,7 @@ metric_definitions:
       report_type: NUMERIC_AGGREGATION
       # The |component| string is used to capture the target build version
       candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_start_stats
       id: 1
       report_type: PER_DEVICE_NUMERIC_STATS
@@ -125,7 +125,7 @@ metric_definitions:
       report_type: INT_RANGE_HISTOGRAM
       # The |component| string is used to capture the target build version
       candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       int_buckets:
         linear:
           floor: 0
@@ -136,7 +136,7 @@ metric_definitions:
       report_type: NUMERIC_AGGREGATION
       # The |component| string is used to capture the target build version
       candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_result_attempts_stats
       id: 1
       report_type: PER_DEVICE_NUMERIC_STATS
@@ -188,7 +188,7 @@ metric_definitions:
       report_type: INT_RANGE_HISTOGRAM
       # The |component| string is used to capture the target build version
       candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       int_buckets:
         linear:
           floor: 0
@@ -199,7 +199,7 @@ metric_definitions:
       report_type: NUMERIC_AGGREGATION
       # The |component| string is used to capture the target build version
       candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_result_duration_stats
       id: 1
       report_type: PER_DEVICE_NUMERIC_STATS
