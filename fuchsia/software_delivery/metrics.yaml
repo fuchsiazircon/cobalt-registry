@@ -31,11 +31,11 @@ metric_definitions:
     - report_name: system_up_to_date_counts
       id: 3897546620 # legacy long report_id
       report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: system_up_to_date_per_device_count
       id: 2703326378 # legacy long report_id
       report_type: PER_DEVICE_NUMERIC_STATS
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       window_size:
         - 1
   meta_data:
@@ -71,7 +71,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_start_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -82,7 +82,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/31"
@@ -142,7 +142,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_result_attempts_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -153,7 +153,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/31"
@@ -205,7 +205,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_result_duration_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -218,7 +218,7 @@ metric_definitions:
       aggregation_type: MAX
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/31"
@@ -298,7 +298,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: fetch_blob_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -309,7 +309,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -337,7 +337,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: is_font_package_check_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -348,7 +348,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -376,7 +376,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: font_manager_load_static_registry_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -387,7 +387,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -411,7 +411,7 @@ metric_definitions:
           num_buckets: 17
           initial_step: 1000
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       aggregation_type: MAX
       window_size:
         - 1
@@ -442,7 +442,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: repository_manager_load_static_configs_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -451,7 +451,7 @@ metric_definitions:
           floor: 0
           num_buckets: 30
           step_size: 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       window_size:
         - 1
   meta_data:
@@ -479,7 +479,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: repository_manager_load_repository_for_channel_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -490,7 +490,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -531,7 +531,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: create_tuf_client_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -542,7 +542,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -565,7 +565,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: update_tuf_client_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -576,7 +576,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -652,7 +652,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: resolve_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -663,7 +663,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -693,7 +693,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: resolve_duration_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -705,7 +705,7 @@ metric_definitions:
           step_multiplier: 2
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       aggregation_type: MAX
   meta_data:
     max_release_stage: GA
@@ -732,7 +732,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: pkg_cache_open_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -743,7 +743,7 @@ metric_definitions:
           step_size: 1
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -776,7 +776,7 @@ metric_definitions:
       report_type: PER_DEVICE_NUMERIC_STATS
       window_size:
         - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -798,13 +798,13 @@ metric_definitions:
     - report_name: update_channel_control_set_target_count
       id: 1
       report_type: PER_DEVICE_NUMERIC_STATS
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       window_size:
         - 1
     - report_name: update_channel_control_set_target_histogram
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       int_buckets:
         linear:
           floor: 0
@@ -833,13 +833,13 @@ metric_definitions:
     - report_name: update_manager_connection_count
       id: 1
       report_type: PER_DEVICE_NUMERIC_STATS
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       window_size:
         - 1
     - report_name: update_manager_connection_histogram
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       int_buckets:
         linear:
           floor: 0
@@ -872,13 +872,13 @@ metric_definitions:
     - report_name: update_manager_check_now_count
       id: 1
       report_type: PER_DEVICE_NUMERIC_STATS
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       window_size:
         - 1
     - report_name: update_manager_check_now_histogram
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       int_buckets:
         linear:
           floor: 0
