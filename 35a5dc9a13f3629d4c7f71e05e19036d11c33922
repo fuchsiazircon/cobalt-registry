@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa283c22_ef95f5f8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33718
+      },
+      "writtenOn": "2020-11-11T01:07:38Z",
+      "side": 1,
+      "message": "looks good; I expect this will end up being unset on non-omaha products, but that\u0027s ok.",
+      "revId": "35a5dc9a13f3629d4c7f71e05e19036d11c33922",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
