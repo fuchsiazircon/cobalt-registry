@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b01fc43_f0a4f58a",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-12T22:08:52Z",
+      "side": 1,
+      "message": "let\u0027s drop \"update\" from this entirely, as it\u0027s about checks.  This is the count of requests it took to reach omaha (or give up), during a single \"checking_for_updates\" phase from the flow in update.fidl.",
+      "range": {
+        "startLine": 232,
+        "startChar": 2,
+        "endLine": 232,
+        "endChar": 27
+      },
+      "revId": "be888d0382ab9693059ae5feb2a6a5521edec277",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b680082_c391c501",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-12T22:08:52Z",
+      "side": 1,
+      "message": "How about we switch to something like \"single attempt to check for the availability of an update\"?",
+      "range": {
+        "startLine": 234,
+        "startChar": 36,
+        "endLine": 234,
+        "endChar": 42
+      },
+      "revId": "be888d0382ab9693059ae5feb2a6a5521edec277",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7b38402_b9437fdb",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-12T22:08:52Z",
+      "side": 1,
+      "message": "This one isn\u0027t about checks, but attempts to do an update (each of which starts with a check, though).\n\nThis corresponds to the number of times we arrived at \"installing_update\" in the diagram in update.fidl.",
+      "range": {
+        "startLine": 317,
+        "startChar": 2,
+        "endLine": 317,
+        "endChar": 30
+      },
+      "revId": "be888d0382ab9693059ae5feb2a6a5521edec277",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
