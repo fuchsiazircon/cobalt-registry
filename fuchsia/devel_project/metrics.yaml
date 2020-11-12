@@ -28,3 +28,30 @@ metric_definitions:
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/08/01"
+- id: 2
+  metric_name: error_occurred2
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+  - dimension: status
+    event_codes:
+      0: OK
+      1: InvalidArgument
+      2: FailedPrecondition
+      9: Unknown
+    max_event_code: 9
+  reports:
+  - report_name: error_counts_no_added_privacy
+    id: 1
+    report_type: FLEETWIDE_OCCURRENCE_COUNTS
+    privacy_level: NO_ADDED_PRIVACY
+    system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  - report_name: error_counts_low_privacy
+    id: 2
+    report_type: FLEETWIDE_OCCURRENCE_COUNTS
+    privacy_level: LOW_PRIVACY
+    system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    max_count: 20
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2021/02/27"
