@@ -9,7 +9,7 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 9
+# Next Metric ID: 11
 #
 # Reserved: Metric ID 2 (deleted in fxrev.dev/437254)
 #####################################################################
@@ -278,6 +278,53 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/08/18"
     # also_log_locally: true
+
+################################################################################
+# audio_objects_created
+#
+# Count of audio renderers created, broken down by type and format.
+################################################################################
+- id: 10
+  metric_name: audio_objects_created
+  metric_type: EVENT_COUNT
+
+  metric_dimensions:
+    - dimension: object_type
+      event_codes:
+        0: OutputDevice
+        1: InputDevice
+        2: Renderer
+        3: Capturer
+    - dimension: sample_format
+      event_codes:
+        0: Other
+        1: Uint8
+        2: Int16
+        3: Int24
+        4: Float32
+    - dimension: channels
+      event_codes:
+        0: Other
+        1: Chan1
+        2: Chan2
+        3: Chan4
+    - dimension: frame_rate
+      event_codes:
+        0: Other
+        1: Rate16000
+        2: Rate44100
+        3: Rate48000
+        4: Rate96000
+
+  reports:
+    - report_name: audio_objects_created_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/11"
 
 ################################################################################
 # stream_processor_events_2
