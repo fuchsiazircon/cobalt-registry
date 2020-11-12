@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e53c4b6c_81d1cfb8",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2020-11-12T22:12:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "88ae7c66_df122260",
+      "range": {
+        "startLine": 49,
+        "startChar": 4,
+        "endLine": 49,
+        "endChar": 13
+      },
+      "revId": "8a71a22393f5063e6b4d76e21acc70839c7d79b7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d093a497_738d0300",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-12T22:05:50Z",
       "side": 1,
       "message": "Remove this meta_data",
+      "range": {
+        "startLine": 50,
+        "startChar": 2,
+        "endLine": 50,
+        "endChar": 11
+      },
+      "revId": "8a71a22393f5063e6b4d76e21acc70839c7d79b7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5963ab66_5c3c34cd",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2020-11-12T22:12:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d093a497_738d0300",
       "range": {
         "startLine": 50,
         "startChar": 2,
