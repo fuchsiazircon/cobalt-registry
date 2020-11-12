@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88ae7c66_df122260",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-12T22:05:50Z",
+      "side": 1,
+      "message": "I don\u0027t think this is used for NO_ADDED_PRIVACY FLEETWIDE_OCCURRENCE_COUNTS reports.",
+      "range": {
+        "startLine": 49,
+        "startChar": 4,
+        "endLine": 49,
+        "endChar": 13
+      },
+      "revId": "8a71a22393f5063e6b4d76e21acc70839c7d79b7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d093a497_738d0300",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 50,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-12T22:05:50Z",
+      "side": 1,
+      "message": "Remove this meta_data",
+      "range": {
+        "startLine": 50,
+        "startChar": 2,
+        "endLine": 50,
+        "endChar": 11
+      },
+      "revId": "8a71a22393f5063e6b4d76e21acc70839c7d79b7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
