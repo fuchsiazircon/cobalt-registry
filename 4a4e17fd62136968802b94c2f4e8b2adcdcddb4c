@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2feb8f13_c8a5078c",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-11-12T22:38:27Z",
+      "side": 1,
+      "message": "this one will no longer be possible right? shouldn\u0027t we rename it into Delete instead?",
+      "range": {
+        "startLine": 51,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 71
+      },
+      "revId": "4a4e17fd62136968802b94c2f4e8b2adcdcddb4c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
