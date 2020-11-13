@@ -974,7 +974,7 @@ metric_definitions:
        0: Unknown
        1: BLOCK_READ
        2: BLOCK_WRITE
-       3: BLOCK_ERASE
+       3: BLOCK_FLUSH
        4: BLOCK_TRIM
   reports:
     ############################################################################
