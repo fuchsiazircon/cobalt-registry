@@ -16,6 +16,24 @@
       "message": "* rename for upload attempts (safe as the downstream client switched to numeric)\n\nBug: 62362",
       "revId": "ef8f08d460f45ea95e154376cef0c2d38ad239ee",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa4d9205_20bb5a76",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-11-13T21:22:25Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "661e624a_66c106b8",
+      "revId": "ef8f08d460f45ea95e154376cef0c2d38ad239ee",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
