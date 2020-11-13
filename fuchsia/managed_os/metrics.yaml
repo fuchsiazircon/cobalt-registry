@@ -315,13 +315,13 @@ metric_definitions:
     expiration_date: "2020/05/01"
 
 #####################################################################
-# attempts_to_succeed
+# attempts_to_successful_check
 #
-# Number of update check attempts to get an update to succeed.
-# Logged when an update has been successfully applied.
+# Number of update check attempts to get a response from omaha.
+# Logged when a response has been received.
 #####################################################################
 - id: 7
-  metric_name: attempts_to_succeed
+  metric_name: attempts_to_successful_check
   metric_type: EVENT_COUNT
   metric_dimensions:
     - dimension: result
@@ -329,11 +329,11 @@ metric_definitions:
         0: Success
   reports:
     #####################################################################
-    # attempts_to_succeed_histogram
+    # attempts_to_successful_check_histogram
     #
     # Exponential histogram starting from 1 to 1024.
     #####################################################################
-    - report_name: attempts_to_succeed_histogram
+    - report_name: attempts_to_successful_check_histogram
       id: 2840086323 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
       int_buckets:
