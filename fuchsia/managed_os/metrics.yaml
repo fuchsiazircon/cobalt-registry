@@ -362,3 +362,61 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
+
+#####################################################################
+# update_check_failure_count
+#
+# Why an update check failed (network, omaha, proxy, etc).
+# Logged when an update check is failed.
+#####################################################################
+- id: 10
+  metric_name: update_check_failure_count
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: reason
+      event_codes:
+        0: Omaha
+        1: Network
+        2: Proxy
+        3: Configuration
+        4: Internal
+      max_event_code: 4
+  reports:
+    #####################################################################
+    # per_device_exponential_histogram
+    #
+    # Exponential histogram of the number of devices that have seen the
+    # bucketed number of failures each day.
+    #####################################################################
+    - report_name: per_device_exponential_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 1
+          step_multiplier: 2
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of devices that have seen the
+    # bucketed number of failures each day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 64
+          step_size: 1
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
