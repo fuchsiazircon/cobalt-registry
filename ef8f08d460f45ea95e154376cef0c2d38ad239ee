@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "661e624a_66c106b8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2020-11-13T21:11:00Z",
+      "side": 1,
+      "message": "* rename for upload attempts (safe as the downstream client switched to numeric)\n\nBug: 62362",
+      "revId": "ef8f08d460f45ea95e154376cef0c2d38ad239ee",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
