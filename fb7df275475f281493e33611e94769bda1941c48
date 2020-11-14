@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ee7fd6e_d9de523c",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2020-11-14T02:46:04Z",
+      "side": 1,
+      "message": "Nice, removed",
+      "parentUuid": "d9d4ee22_cb03025c",
+      "range": {
+        "startLine": 391,
+        "startChar": 19,
+        "endLine": 391,
+        "endChar": 45
+      },
+      "revId": "fb7df275475f281493e33611e94769bda1941c48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b167fe8d_1853f398",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-14T01:54:03Z",
       "side": 1,
       "message": "you should extend this date, as this is already expired.",
+      "range": {
+        "startLine": 422,
+        "startChar": 21,
+        "endLine": 422,
+        "endChar": 33
+      },
+      "revId": "fb7df275475f281493e33611e94769bda1941c48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97996b21_e974da85",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2020-11-14T02:46:04Z",
+      "side": 1,
+      "message": "Extended to about a year from now",
+      "parentUuid": "b167fe8d_1853f398",
       "range": {
         "startLine": 422,
         "startChar": 21,
