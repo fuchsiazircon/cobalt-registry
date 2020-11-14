@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9d4ee22_cb03025c",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 391,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-14T01:54:03Z",
+      "side": 1,
+      "message": "Optional, but since the report tables that we generate for each report include the metric name already, repeating the metric name in the report name is a bit redundant.  I don\u0027t think this name is a problem, but FYI if names get too long, it also hits a file name length limit in our internal systems: b/148794949.",
+      "range": {
+        "startLine": 391,
+        "startChar": 19,
+        "endLine": 391,
+        "endChar": 45
+      },
+      "revId": "fb7df275475f281493e33611e94769bda1941c48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b167fe8d_1853f398",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-14T01:54:03Z",
+      "side": 1,
+      "message": "you should extend this date, as this is already expired.",
+      "range": {
+        "startLine": 422,
+        "startChar": 21,
+        "endLine": 422,
+        "endChar": 33
+      },
+      "revId": "fb7df275475f281493e33611e94769bda1941c48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
