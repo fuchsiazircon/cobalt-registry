@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33c0aee3_a78b4bac",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 388,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-14T01:13:39Z",
+      "side": 1,
+      "message": "Can you add that it\u0027s a histogram of the number of devices that have seen the bucketed number of failures each day?",
+      "range": {
+        "startLine": 388,
+        "startChar": 0,
+        "endLine": 388,
+        "endChar": 63
+      },
+      "revId": "1eb06768af893132d83f04c4ffba3b17e834802c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb3d86b6_e3dc762a",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 405,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-14T01:13:39Z",
+      "side": 1,
+      "message": "same here.",
+      "range": {
+        "startLine": 405,
+        "startChar": 0,
+        "endLine": 405,
+        "endChar": 58
+      },
+      "revId": "1eb06768af893132d83f04c4ffba3b17e834802c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
