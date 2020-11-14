@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d966dd88_a563f948",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-11-14T00:09:24Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f2a6dcb2_0ef8181d",
+      "range": {
+        "startLine": 234,
+        "startChar": 12,
+        "endLine": 234,
+        "endChar": 19
+      },
+      "revId": "0038a7cb536d0e5bc5a1dcc471e9ae598833ee9b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "93892af5_ba2a4a61",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-11-13T00:29:01Z",
       "side": 1,
       "message": "this comment also needs to be updated.",
+      "range": {
+        "startLine": 319,
+        "startChar": 2,
+        "endLine": 319,
+        "endChar": 62
+      },
+      "revId": "0038a7cb536d0e5bc5a1dcc471e9ae598833ee9b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f35b2664_e33f0bb8",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 319,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-11-14T00:09:24Z",
+      "side": 1,
+      "message": "Done in a separate CL.",
+      "parentUuid": "93892af5_ba2a4a61",
       "range": {
         "startLine": 319,
         "startChar": 2,
