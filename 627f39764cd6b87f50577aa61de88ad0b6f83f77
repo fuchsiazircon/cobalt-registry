@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81c1772e_9332ab30",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2020-11-14T00:56:16Z",
+      "side": 1,
+      "message": "extra #",
+      "range": {
+        "startLine": 235,
+        "startChar": 10,
+        "endLine": 235,
+        "endChar": 12
+      },
+      "revId": "627f39764cd6b87f50577aa61de88ad0b6f83f77",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10a777eb_8f42f110",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 279,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2020-11-14T00:56:16Z",
+      "side": 1,
+      "message": "extra _",
+      "range": {
+        "startLine": 279,
+        "startChar": 40,
+        "endLine": 279,
+        "endChar": 41
+      },
+      "revId": "627f39764cd6b87f50577aa61de88ad0b6f83f77",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f88c58e5_8f837ca5",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 281,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2020-11-14T00:56:16Z",
+      "side": 1,
+      "message": "1",
+      "range": {
+        "startLine": 281,
+        "startChar": 52,
+        "endLine": 281,
+        "endChar": 53
+      },
+      "revId": "627f39764cd6b87f50577aa61de88ad0b6f83f77",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7204568e_5dd7878c",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 299,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2020-11-14T00:56:16Z",
+      "side": 1,
+      "message": "1",
+      "range": {
+        "startLine": 299,
+        "startChar": 63,
+        "endLine": 299,
+        "endChar": 64
+      },
+      "revId": "627f39764cd6b87f50577aa61de88ad0b6f83f77",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
