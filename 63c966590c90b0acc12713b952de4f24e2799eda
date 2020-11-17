@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b7eb87e_15e6b351",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-17T20:24:05Z",
+      "side": 1,
+      "message": "It looks like the generated constants from this metric are being used in the source, so in order to get this CL to roll, you\u0027ll need to change the source to hardcode the metric ID and enum values, land this CL, then change the source back to using the new generated constants.",
+      "revId": "63c966590c90b0acc12713b952de4f24e2799eda",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "10413cd3_1d43e7e9",
@@ -19,6 +36,29 @@
         "startChar": 42,
         "endLine": 320,
         "endChar": 43
+      },
+      "revId": "63c966590c90b0acc12713b952de4f24e2799eda",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f95951d2_9b3b8d63",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 336,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-17T20:24:05Z",
+      "side": 1,
+      "message": "optional: Both the metric and report name are used in the generated table and dashboards, so including `attempts_to_successful_check` in the report name is redundant and can be removed if you wish.",
+      "range": {
+        "startLine": 336,
+        "startChar": 19,
+        "endLine": 336,
+        "endChar": 57
       },
       "revId": "63c966590c90b0acc12713b952de4f24e2799eda",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
