@@ -512,6 +512,23 @@ metric_definitions:
           initial_step: 1
           step_multiplier: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
+    #####################################################################
+    # device_count_attempts_histogram
+    #
+    # Linear histogram report from 1 to 32 tracking how many attempts each
+    # device takes to successfully install an update.
+    #####################################################################
+    - report_name: device_count_attempts_histogram
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      aggregation_type: MAX
+      int_buckets:
+        linear:
+          floor: 1
+          num_buckets: 32
+          step_size: 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/11/01"
