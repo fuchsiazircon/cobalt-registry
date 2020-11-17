@@ -53,6 +53,14 @@ metric_definitions:
     - dimension: result
       event_codes:
         0: Success
+    - dimension: clock
+      event_codes:
+        0: Monotonic
+        1: Wall
+    - dimension: initiator
+      event_codes:
+        0: ScheduledTask
+        1: OnDemand
   reports:
     #####################################################################
     # update_check_interval_histogram
