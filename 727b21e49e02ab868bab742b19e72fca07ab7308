@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21d7384b_3228222a",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-17T20:16:57Z",
+      "side": 1,
+      "message": "optional: In all the generated tables and dashboards, both the metric and report name are used in the table name, so including \"requests_per_check\" in the report names here and below is redundant",
+      "range": {
+        "startLine": 252,
+        "startChar": 19,
+        "endLine": 252,
+        "endChar": 59
+      },
+      "revId": "727b21e49e02ab868bab742b19e72fca07ab7308",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d7effd8d_8ab36e73",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 315,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-17T20:16:57Z",
+      "side": 1,
+      "message": "Please update the expiration date",
+      "range": {
+        "startLine": 315,
+        "startChar": 22,
+        "endLine": 315,
+        "endChar": 32
+      },
+      "revId": "727b21e49e02ab868bab742b19e72fca07ab7308",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
