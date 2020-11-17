@@ -169,7 +169,7 @@ metric_definitions:
 - id: 4
   metric_name: ota_result_duration
   # How long the update took from start to finish (not counting any necessary
-  # reboot), in milliseconds
+  # reboot), in microseconds
   metric_type: ELAPSED_TIME
   metric_dimensions:
       # What initiated the update check?
@@ -206,6 +206,7 @@ metric_definitions:
       window_size:
         - 1
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    # Replaced by ota_result_duration_hist2 around 2020-11-17 with more buckets
     - report_name: ota_result_duration_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -213,6 +214,19 @@ metric_definitions:
         exponential:
           floor: 0
           num_buckets: 17
+          initial_step: 1000
+          step_multiplier: 2
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: ota_result_duration_hist2
+      id: 3
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 30
           initial_step: 1000
           step_multiplier: 2
       aggregation_type: MAX
@@ -402,6 +416,7 @@ metric_definitions:
   metric_name: pkg_resolver_startup_duration
   metric_type: ELAPSED_TIME
   reports:
+    # Replaced by pkg_resolver_startup_duration_hist2 around 2020-11-17 with more buckets
     - report_name: pkg_resolver_startup_duration_hist
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
@@ -409,6 +424,19 @@ metric_definitions:
         exponential:
           floor: 0
           num_buckets: 17
+          initial_step: 1000
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      aggregation_type: MAX
+      window_size:
+        - 1
+    - report_name: pkg_resolver_startup_duration_hist2
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 30
           initial_step: 1000
           step_multiplier: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
@@ -694,6 +722,7 @@ metric_definitions:
       window_size:
         - 1
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    # Replaced by resolve_duration_hist2 around 2020-11-17 with more buckets
     - report_name: resolve_duration_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
@@ -701,6 +730,19 @@ metric_definitions:
         exponential:
           floor: 0
           num_buckets: 17
+          initial_step: 1000
+          step_multiplier: 2
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      aggregation_type: MAX
+    - report_name: resolve_duration_hist2
+      id: 3
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 30
           initial_step: 1000
           step_multiplier: 2
       window_size:
@@ -777,6 +819,18 @@ metric_definitions:
       window_size:
         - 1
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: merkle_for_url_hist
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 1000
+          step_size: 1
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
