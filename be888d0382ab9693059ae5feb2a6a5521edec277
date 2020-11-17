@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "30324845_f3fa2c1a",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 232,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-11-17T18:10:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2b01fc43_f0a4f58a",
+      "range": {
+        "startLine": 232,
+        "startChar": 2,
+        "endLine": 232,
+        "endChar": 27
+      },
+      "revId": "be888d0382ab9693059ae5feb2a6a5521edec277",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6b680082_c391c501",
@@ -47,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1b055fb_6c75a66c",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-11-17T18:10:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6b680082_c391c501",
+      "range": {
+        "startLine": 234,
+        "startChar": 36,
+        "endLine": 234,
+        "endChar": 42
+      },
+      "revId": "be888d0382ab9693059ae5feb2a6a5521edec277",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c7b38402_b9437fdb",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-11-12T22:08:52Z",
       "side": 1,
       "message": "This one isn\u0027t about checks, but attempts to do an update (each of which starts with a check, though).\n\nThis corresponds to the number of times we arrived at \"installing_update\" in the diagram in update.fidl.",
+      "range": {
+        "startLine": 317,
+        "startChar": 2,
+        "endLine": 317,
+        "endChar": 30
+      },
+      "revId": "be888d0382ab9693059ae5feb2a6a5521edec277",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4869102c_20f7d17e",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-11-17T18:10:03Z",
+      "side": 1,
+      "message": "I addressed this in another CL.",
+      "parentUuid": "c7b38402_b9437fdb",
       "range": {
         "startLine": 317,
         "startChar": 2,
