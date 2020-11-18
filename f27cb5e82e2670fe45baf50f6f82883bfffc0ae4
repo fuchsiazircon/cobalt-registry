@@ -16,6 +16,24 @@
       "message": "Adding Griffin for privacy approval, mainly for new report.\n\nOne thing that might be considered is changing the existing reports to just increase the number of buckets. But this may cause some discrepancies with the report data. Adding Steve who is documenting the effects of different types of registry changes.",
       "revId": "f27cb5e82e2670fe45baf50f6f82883bfffc0ae4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e49472a_5e30db2f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-18T00:37:37Z",
+      "side": 1,
+      "message": "This particular case is an interesting one.  The underlying metrics for the modified reports are ELAPSED_TIME metrics, which I believe means that the client sends up observations to the server that log the actual numerical value, not a histogram index.  These values are then bucketed on the server, rather than on the client.\n\nThis means that if you were to modify the existing reports, the new bucketing would take place for all data immediately for any new observations coming in to the server.  The change over would not be tied to any particular system version of devices in the field, but rather would be tied to reports from a specific date (the date that this change rolled into our server pipeline).\n\nAs such, if you wanted to make the modifications instead of creating a new report, its impact would be fairly minimal if you\u0027re primarily interested in analyzing more recent data.  However if you\u0027re looking to analyze data from across a wider period that spans this change going in, then you\u0027d see a rather drastic shift in the curve of the data on the date that this CL rolls into our server, as before that date the data would likely show a spike in bucket 19 (the previous overflow) and nothing above that value, and for days after this CL rolls in that spike would disappear and you\u0027d see more data leading up to (a potential spike in) bucket 31.\n\nSince creating a new report essentially creates a blank slate data-wise, I\u0027m guessing that you do not care as much about that latter case of maintaining data consistency across this transition period, so modifying the existing report may be a viable option for you.  If this is the case, and you also don\u0027t care about retaining any of the data before this CL, you could both modify the existing report, and also bump the report ID number.  This would effectively remove all previous collected data, so all your data would be valid to the new histogram specification.",
+      "parentUuid": "3489db15_5eb00672",
+      "revId": "f27cb5e82e2670fe45baf50f6f82883bfffc0ae4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
