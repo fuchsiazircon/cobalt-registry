@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3489db15_5eb00672",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-18T00:10:40Z",
+      "side": 1,
+      "message": "Adding Griffin for privacy approval, mainly for new report.\n\nOne thing that might be considered is changing the existing reports to just increase the number of buckets. But this may cause some discrepancies with the report data. Adding Steve who is documenting the effects of different types of registry changes.",
+      "revId": "f27cb5e82e2670fe45baf50f6f82883bfffc0ae4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
