@@ -1,5 +1,5 @@
 # Copyright 2018 The Fuchsia Authors. All rights reserved.
-# Use of this source code is governed by a BSD-style license that can be
+#[ Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
 metric_definitions:
@@ -71,6 +71,7 @@ metric_definitions:
 # a component string with value <customer_name>/<project_name>.
 #####################################################################
 - id: 4
+  # replacement_metric_id: This metric cannot be automatically replaced
   metric_name: "per_project_bytes_stored"
   metric_type: MEMORY_USAGE
   metric_dimensions:
@@ -106,6 +107,7 @@ metric_definitions:
 - id: 5
   metric_name: "per_project_logger_calls_made"
   metric_type: EVENT_COUNT
+  replacement_metric_id: 105
   metric_dimensions:
     - dimension: logger_method
       event_codes: &cobalt_logger_method_list
@@ -143,6 +145,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/06/06"
 
+- id: 105
+  metric_name: logger_calls_made_per_project
+  metric_type: STRING
+  metric_semantics: [USAGE_COUNTING]
+  string_candidate_file: cobalt_internal/metrics/project_list.txt
+  string_buffer_max: 100
+  metric_dimensions:
+    - dimension: logger_method
+      event_codes: *cobalt_logger_method_list
+      max_event_code: 200
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: STRING_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/06/06"
+
 #####################################################################
 # inaccurate_clock_events_cached
 #
@@ -154,6 +175,7 @@ metric_definitions:
 - id: 6
   metric_name: "inaccurate_clock_events_cached"
   metric_type: EVENT_COUNT
+  replacement_metric_id: 106
   reports:
     - report_name: inaccurate_clock_events_cached_count
       id: 1576071636 # legacy long report_id
@@ -171,6 +193,21 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/09/06"
 
+- id: 106
+  metric_name: inaccurate_clock_events_cached_2
+  metric_type: STRING
+  metric_semantics: [USAGE_COUNTING]
+  string_candidate_file: cobalt_internal/metrics/project_list.txt
+  string_buffer_max: 100
+  reports:
+    - report_name: hourly_counts
+      id: 1
+      report_type: STRING_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/09/06"
+
 #####################################################################
 # inaccurate_clock_events_dropped
 #
@@ -182,6 +219,7 @@ metric_definitions:
 - id: 7
   metric_name: "inaccurate_clock_events_dropped"
   metric_type: EVENT_COUNT
+  replacement_metric_id: 107
   reports:
     - report_name: inaccurate_clock_events_dropped_count
       id: 4212632604 # legacy long report_id
@@ -194,6 +232,21 @@ metric_definitions:
       window_size: [1]
       aggregation_type: SUM
       candidate_file: cobalt_internal/metrics/project_list.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/09/06"
+
+- id: 107
+  metric_name: inaccurate_clock_events_dropped_2
+  metric_type: STRING
+  metric_semantics: [USAGE_COUNTING]
+  string_candidate_file: cobalt_internal/metrics/project_list.txt
+  string_buffer_max: 100
+  reports:
+    - report_name: hourly_counts
+      id: 1
+      report_type: STRING_COUNTS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
