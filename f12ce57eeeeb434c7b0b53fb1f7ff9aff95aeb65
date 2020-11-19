@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d06a51d0_f75a4c1d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-19T21:41:33Z",
+      "side": 1,
+      "message": "Adding Griffin for privacy approval",
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0e07784b_6687229e",
@@ -19,6 +36,69 @@
         "startChar": 2,
         "endLine": 480,
         "endChar": 37
+      },
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d43543e1_08b7189c",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-19T21:41:33Z",
+      "side": 1,
+      "message": "optional: in the tables and scripts generated to query the data, both the metric and report name are included.  So repeating `attempts_to_successful_install` in the report name is redundant, so you could remove it if you want.",
+      "range": {
+        "startLine": 496,
+        "startChar": 19,
+        "endLine": 496,
+        "endChar": 49
+      },
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3402a8a7_0d8f93cc",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-19T21:41:33Z",
+      "side": 1,
+      "message": "aaron: Should REALM also be added to the system profile fields?",
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "067f5522_5a251bc4",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-19T21:41:33Z",
+      "side": 1,
+      "message": "Please update the date, this is already expired.",
+      "range": {
+        "startLine": 509,
+        "startChar": 22,
+        "endLine": 509,
+        "endChar": 32
       },
       "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
