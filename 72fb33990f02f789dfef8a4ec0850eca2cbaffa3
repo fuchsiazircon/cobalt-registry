@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9376a4fc_09bb2f5a",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-11-19T22:12:34Z",
+      "side": 1,
+      "message": "I know this was already changed and I don\u0027t think we have a clear policy for choosing between OCCURRENCE and INTEGER, but INTEGER seems a bit more natural to me here. \"LogOccurrence(event_codes, N)\" sounds to me like \"the event of type event_codes occurred N times\", where that doesn\u0027t 100% line up with N being the number of bytes sent. An INTEGER metric with metric_units\u003dbytes captures that better imo. What do you think?",
+      "range": {
+        "startLine": 43,
+        "startChar": 15,
+        "endLine": 43,
+        "endChar": 25
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c79a06b_0521e9ea",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-11-19T22:12:34Z",
+      "side": 1,
+      "message": "If we need the per-project breakdown and it\u0027s possible to replace the string candidate file with a named event code list and add a second dimension for the project name, then I think that would be preferable (for one thing, it would let you add a UniqueDeviceHistograms report to replace the PerDeviceHistogram report, which is pretty much 1:1).\n\n(Do we need the per-project breakdown here?)",
+      "range": {
+        "startLine": 151,
+        "startChar": 2,
+        "endLine": 151,
+        "endChar": 21
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bcb632c9_d25e12c2",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-11-19T22:12:34Z",
+      "side": 1,
+      "message": "These all need a local_aggregation_procedure.",
+      "range": {
+        "startLine": 394,
+        "startChar": 2,
+        "endLine": 394,
+        "endChar": 10
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ec3fb20_f7320d27",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-11-19T22:12:34Z",
+      "side": 1,
+      "message": "I think FleetwideOccurrenceCounts would be the best option here. I actually don\u0027t really understand the original report type choice -- NumericAggregation doesn\u0027t seem that useful if all the numeric values are 1 -- but my guess is that the goal was just to get a fleetwide count. HourlyValueNumericStats doesn\u0027t seem like such a good fit unless we want to compute a per-device min/max/etc over the hour before generating an observation.",
+      "range": {
+        "startLine": 453,
+        "startChar": 18,
+        "endLine": 453,
+        "endChar": 45
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
