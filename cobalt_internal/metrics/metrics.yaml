@@ -15,6 +15,7 @@ metric_definitions:
 # body size will be logged with status |Succeeded|.
 #####################################################################
 - id: 3
+  # replacement_metric_id: This metric is manually migrated with metric 12
   metric_name: "per_device_bytes_uploaded"
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -71,6 +72,8 @@ metric_definitions:
 # a component string with value <customer_name>/<project_name>.
 #####################################################################
 - id: 4
+  # replacement_metric_id: TODO(fxbug.dev/64989): This metric will be manually migrated to
+  #                        use metric_dimensions instead of component strings.
   metric_name: "per_project_bytes_stored"
   metric_type: MEMORY_USAGE
   metric_dimensions:
@@ -106,6 +109,8 @@ metric_definitions:
 - id: 5
   metric_name: "per_project_logger_calls_made"
   metric_type: EVENT_COUNT
+  # replacement_metric_id: TODO(fxbug.dev/64989): This metric will be manually migrated to
+  #                        use metric_dimensions instead of component strings.
   metric_dimensions:
     - dimension: logger_method
       event_codes: &cobalt_logger_method_list
@@ -154,6 +159,7 @@ metric_definitions:
 - id: 6
   metric_name: "inaccurate_clock_events_cached"
   metric_type: EVENT_COUNT
+  # replacement_metric_id: TODO(fxbug.dev/64989) Update logging sites to log to metric 106
   reports:
     - report_name: inaccurate_clock_events_cached_count
       id: 1576071636 # legacy long report_id
@@ -171,6 +177,26 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/09/06"
 
+- id: 106
+  metric_name: inaccurate_clock_events_cached_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: per_device_numeric_stats
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/09/06"
+
+
+
 #####################################################################
 # inaccurate_clock_events_dropped
 #
@@ -182,6 +208,7 @@ metric_definitions:
 - id: 7
   metric_name: "inaccurate_clock_events_dropped"
   metric_type: EVENT_COUNT
+  # replacement_metric_id: TODO(fxbug.dev/64989) Update logging sites to log to metric 107
   reports:
     - report_name: inaccurate_clock_events_dropped_count
       id: 4212632604 # legacy long report_id
@@ -194,6 +221,24 @@ metric_definitions:
       window_size: [1]
       aggregation_type: SUM
       candidate_file: cobalt_internal/metrics/project_list.txt
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/09/06"
+
+- id: 107
+  metric_name: inaccurate_clock_events_dropped_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: per_device_numeric_stats
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -214,6 +259,8 @@ metric_definitions:
 # <customer_name>/<project_name>.
 #####################################################################
 - id: 8
+  # replacement_metric_id: TODO(fxbug.dev/64989): This metric will be manually migrated to
+  #                        use metric_dimensions instead of component strings.
   metric_name: "per_project_bytes_uploaded"
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -258,9 +305,10 @@ metric_definitions:
 # logger_method value and a count of 1.
 #####################################################################
 - id: 9
+  replacement_metric_id: 109
   metric_name: "logger_calls_made"
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &lcm_dimensions
     - dimension: logger_method
       event_codes: *cobalt_logger_method_list
   reports:
@@ -279,6 +327,26 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/11/20"
 
+- id: 109
+  metric_name: logger_calls_made_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *lcm_dimensions
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 2000  # 2K
+          num_buckets: 20  # max: 40K
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/11/20"
+
 #####################################################################
 # set_software_distribution_info_called
 #
@@ -286,9 +354,10 @@ metric_definitions:
 # invoked, we log "1" along with an indication of the current and new channels and realms.
 #####################################################################
 - id: 10
+  replacement_metric_id: 110
   metric_name: "set_software_distribution_info_called"
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ssdic_dimensions
     - dimension: new_channel
       event_codes:
         0: Unset
@@ -337,6 +406,36 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/05/01"
 
+- id: 110
+  metric_name: set_software_distribution_info_called_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *ssdic_dimensions
+  reports:
+    - report_name: stats_per_device_realm
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_field: [PRODUCT_NAME, REALM]
+      local_aggregation_period: WINDOW_1_DAY
+    - report_name: stats_per_device_channel
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_field: [PRODUCT_NAME, CHANNEL]
+      local_aggregation_period: WINDOW_1_DAY
+    - report_name: histogram
+      id: 3
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 5
+          num_buckets: 25
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/05/01"
+
 #####################################################################
 # idle_observation_upload
 #
@@ -344,9 +443,10 @@ metric_definitions:
 # codes representing the current upload_strategy and device state.
 #####################################################################
 - id: 11
+  replacement_metric_id: 111
   metric_name: "idle_observation_upload"
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &iou_dimensions
     - dimension: device_state
       event_codes:
         0: Unreported # Device state not requested
@@ -354,10 +454,24 @@ metric_definitions:
         2: Idle
         3: Unknown # Device state requested unsuccessfully
   reports:
-  - report_name: "idle_observation_upload_per_device"
-    id: 1
-    report_type: NUMERIC_AGGREGATION
-    system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: "idle_observation_upload_per_device"
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/05/01"
+
+- id: 111
+  metric_name: idle_observation_upload_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *iou_dimensions
+  reports:
+    - report_name: occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/05/01"
