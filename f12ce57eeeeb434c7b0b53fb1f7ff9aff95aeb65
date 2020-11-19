@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e07784b_6687229e",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-19T21:09:52Z",
+      "side": 1,
+      "message": "\"Number of attempts to update\", maybe?",
+      "range": {
+        "startLine": 480,
+        "startChar": 2,
+        "endLine": 480,
+        "endChar": 37
+      },
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
