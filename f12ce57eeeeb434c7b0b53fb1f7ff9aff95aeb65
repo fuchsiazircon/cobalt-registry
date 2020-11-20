@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "931588c7_9ddd9e05",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2020-11-20T01:41:49Z",
+      "side": 1,
+      "message": "I think this metric is only about install? Like if an update check didn\u0027t reach the install step it doesn\u0027t count as an attempt, so maybe this should be something like \"Number of attempts to install before successfully installed a new version.\"",
+      "parentUuid": "0e07784b_6687229e",
+      "range": {
+        "startLine": 480,
+        "startChar": 2,
+        "endLine": 480,
+        "endChar": 37
+      },
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d43543e1_08b7189c",
         "filename": "fuchsia/managed_os/metrics.yaml",
         "patchSetId": 1
