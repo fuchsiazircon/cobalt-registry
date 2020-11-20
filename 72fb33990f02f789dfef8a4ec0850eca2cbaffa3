@@ -71,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0633b5f4_85f7dd68",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-20T19:51:54Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "e0e6af00_9d92b700",
+      "range": {
+        "startLine": 75,
+        "startChar": 63,
+        "endLine": 75,
+        "endChar": 71
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1c79a06b_0521e9ea",
@@ -84,6 +108,30 @@
       "writtenOn": "2020-11-19T22:12:34Z",
       "side": 1,
       "message": "If we need the per-project breakdown and it\u0027s possible to replace the string candidate file with a named event code list and add a second dimension for the project name, then I think that would be preferable (for one thing, it would let you add a UniqueDeviceHistograms report to replace the PerDeviceHistogram report, which is pretty much 1:1).\n\n(Do we need the per-project breakdown here?)",
+      "range": {
+        "startLine": 151,
+        "startChar": 2,
+        "endLine": 151,
+        "endChar": 21
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0320674e_bd902216",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 151,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-20T19:51:54Z",
+      "side": 1,
+      "message": "I\u0027ve switched to declaring that a manual migration will be needed.",
+      "parentUuid": "1c79a06b_0521e9ea",
       "range": {
         "startLine": 151,
         "startChar": 2,
@@ -117,6 +165,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a0d9358_8eb4169e",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-20T19:51:54Z",
+      "side": 1,
+      "message": "In this case, I used the event_codes anchor because it already exists, rather than make a new anchor for the whole metric_dimensions. For replacement_metrics, the metric_dimensions need to be identical, so anchoring the whole metric_dimensions was easier for metrics that didn\u0027t already use an anchor.",
+      "parentUuid": "e80c419a_237ef026",
+      "range": {
+        "startLine": 314,
+        "startChar": 20,
+        "endLine": 314,
+        "endChar": 45
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bcb632c9_d25e12c2",
@@ -140,6 +212,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f9405c0_f0581943",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-20T19:51:54Z",
+      "side": 1,
+      "message": "\"local_aggregation_procedure (only when the metric type is INTEGER)\"",
+      "parentUuid": "bcb632c9_d25e12c2",
+      "range": {
+        "startLine": 394,
+        "startChar": 2,
+        "endLine": 394,
+        "endChar": 10
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3ec3fb20_f7320d27",
@@ -153,6 +249,30 @@
       "writtenOn": "2020-11-19T22:12:34Z",
       "side": 1,
       "message": "I think FleetwideOccurrenceCounts would be the best option here. I actually don\u0027t really understand the original report type choice -- NumericAggregation doesn\u0027t seem that useful if all the numeric values are 1 -- but my guess is that the goal was just to get a fleetwide count. HourlyValueNumericStats doesn\u0027t seem like such a good fit unless we want to compute a per-device min/max/etc over the hour before generating an observation.",
+      "range": {
+        "startLine": 453,
+        "startChar": 18,
+        "endLine": 453,
+        "endChar": 45
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b98e390_7faa889b",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 453,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-20T19:51:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3ec3fb20_f7320d27",
       "range": {
         "startLine": 453,
         "startChar": 18,
