@@ -89,6 +89,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "13b847ac_b4c639cb",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-11-20T18:06:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9e379fd9_18f761e9",
+      "range": {
+        "startLine": 480,
+        "startChar": 2,
+        "endLine": 480,
+        "endChar": 37
+      },
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d43543e1_08b7189c",
@@ -147,6 +171,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c3bf45f_b0e4a085",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-11-20T18:06:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc12fbda_fc85edc7",
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "067f5522_5a251bc4",
@@ -160,6 +202,30 @@
       "writtenOn": "2020-11-19T21:41:33Z",
       "side": 1,
       "message": "Please update the date, this is already expired.",
+      "range": {
+        "startLine": 509,
+        "startChar": 22,
+        "endLine": 509,
+        "endChar": 32
+      },
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cec9d7ed_6a80871e",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 509,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-11-20T18:06:42Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "067f5522_5a251bc4",
       "range": {
         "startLine": 509,
         "startChar": 22,
