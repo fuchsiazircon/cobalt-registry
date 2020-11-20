@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4432f83_4fa1ad47",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-11-20T21:45:44Z",
+      "side": 1,
+      "message": "(Just to be clear, not asking for any changes to this CL, this is just a side note.) There wasn\u0027t a general integer metric type in Cobalt 1.0 -- the integer-valued types all had specific semantics -- so it\u0027s possible that that was the reason for choosing EVENT_COUNT.\n\n(More generally, some choices of metric types in Cobalt 1.0 were made because of specific restrictions like the set of compatible report types that were available or features like component strings or multiple metric dimensions, so the migration might be a good chance to reconsider some of that. I really don\u0027t feel strongly about changing this, though. Sorry to take up so much space on your CL, Zach!)",
+      "parentUuid": "7b63b014_6377a745",
+      "range": {
+        "startLine": 43,
+        "startChar": 15,
+        "endLine": 43,
+        "endChar": 25
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e0e6af00_9d92b700",
@@ -226,6 +250,30 @@
       "side": 1,
       "message": "\"local_aggregation_procedure (only when the metric type is INTEGER)\"",
       "parentUuid": "bcb632c9_d25e12c2",
+      "range": {
+        "startLine": 394,
+        "startChar": 2,
+        "endLine": 394,
+        "endChar": 10
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46242290_a225dfef",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 394,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-11-20T21:45:44Z",
+      "side": 1,
+      "message": "Whoops, sorry.",
+      "parentUuid": "7f9405c0_f0581943",
       "range": {
         "startLine": 394,
         "startChar": 2,
