@@ -133,6 +133,7 @@ metric_definitions:
         7: Wpa3Personal
         8: Wpa2Enterprise
         9: Wpa3Enterprise
+        10: Wpa2Legacy
     - dimension: channel_band
       event_codes: &channel_bands
         6: Band2Dot4Ghz
