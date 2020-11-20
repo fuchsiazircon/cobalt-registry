@@ -34,6 +34,24 @@
       "parentUuid": "3489db15_5eb00672",
       "revId": "f27cb5e82e2670fe45baf50f6f82883bfffc0ae4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0950d6a_206ffd69",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2020-11-20T18:38:25Z",
+      "side": 1,
+      "message": "Thank you for the explanation. I\u0027m not sure if we\u0027ll want the already existing data, so I\u0027ll make the new report now and probably delete the old one later.",
+      "parentUuid": "9e49472a_5e30db2f",
+      "revId": "f27cb5e82e2670fe45baf50f6f82883bfffc0ae4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
