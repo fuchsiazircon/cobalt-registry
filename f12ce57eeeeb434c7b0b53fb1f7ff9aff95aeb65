@@ -67,6 +67,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9e379fd9_18f761e9",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 480,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-20T02:37:59Z",
+      "side": 1,
+      "message": "That works for me.  \"update\" is too heavily overloaded.  \"attempts to install before successfully installed a version\" sounds good.",
+      "parentUuid": "931588c7_9ddd9e05",
+      "range": {
+        "startLine": 480,
+        "startChar": 2,
+        "endLine": 480,
+        "endChar": 37
+      },
+      "revId": "f12ce57eeeeb434c7b0b53fb1f7ff9aff95aeb65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d43543e1_08b7189c",
         "filename": "fuchsia/managed_os/metrics.yaml",
         "patchSetId": 1
