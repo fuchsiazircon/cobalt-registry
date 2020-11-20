@@ -52,6 +52,29 @@
       "parentUuid": "9e49472a_5e30db2f",
       "revId": "f27cb5e82e2670fe45baf50f6f82883bfffc0ae4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9198f74e_ca163ce7",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-20T20:10:06Z",
+      "side": 1,
+      "message": "optional: One other thing to note, is in all the generated table names and scripts, we include both the metric name and report name.  So repeating the metric name within the report name is sort of redundant, and makes the table name unnecessarily verbose.  So some users have found it nicer to not repeat the metric name within the report name.",
+      "range": {
+        "startLine": 223,
+        "startChar": 19,
+        "endLine": 223,
+        "endChar": 38
+      },
+      "revId": "f27cb5e82e2670fe45baf50f6f82883bfffc0ae4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
