@@ -11,9 +11,10 @@ metric_definitions:
 # on the remote peer when an A2DP connection is initiated.
 #####################################################################
 - id: 3
+  replacement_metric_id: 103
   metric_name: "a2dp_codec_availability"
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &aca_dimensions
     - dimension: "codec"
       event_codes: &a2dp_codec_dimension
         0: Unknown
@@ -40,6 +41,20 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/01/31"
 
+- id: 103
+  metric_name: a2dp_codec_availability_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions: *aca_dimensions
+  reports:
+    - report_name: occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/01/31"
+
 
 #####################################################################
 # pairing_method
@@ -48,9 +63,10 @@ metric_definitions:
 # pairing request is made by this device or its peer.
 #####################################################################
 - id: 4
+  replacement_metric_id: 104
   metric_name: "pairing_method"
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &pm_dimensions
     - dimension: "method"
       event_codes:
         0: Consent
@@ -75,6 +91,22 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/01/31"
 
+- id: 104
+  metric_name: pairing_method_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *pm_dimensions
+  reports:
+    - report_name: pairing_frequency_by_method
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/01/31"
+
+
+
 
 #####################################################################
 # pairing_result
@@ -83,9 +115,10 @@ metric_definitions:
 # pairing request is completed.
 #####################################################################
 - id: 5
+  replacement_metric_id: 105
   metric_name: "pairing_result"
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &pr_dimensions
     - dimension: "result"
       event_codes:
         0: Success
@@ -118,6 +151,20 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/01/31"
 
+- id: 105
+  metric_name: pairing_result_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *pr_dimensions
+  reports:
+    - report_name: pairing_result_frequency_by_result_reason
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/01/31"
+
 
 #####################################################################
 # l2cap_open_channel
@@ -127,9 +174,10 @@ metric_definitions:
 # device is in the LL master role.
 #####################################################################
 - id: 6
+  replacement_metric_id: 106
   metric_name: "l2cap_open_channel"
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &loc_dimensions
     - dimension: "link_layer_type"
       event_codes:
         0: ACL
@@ -147,6 +195,20 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/01/31"
 
+- id: 106
+  metric_name: l2cap_open_channel_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *loc_dimensions
+  reports:
+    - report_name: l2cap_open_channel_frequency_by_type
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/01/31"
+
 
 #####################################################################
 # a2dp_remote_codec_availability
@@ -155,9 +217,10 @@ metric_definitions:
 # on the remote peer when an A2DP connection is initiated.
 #####################################################################
 - id: 7
+  replacement_metric_id: 107
   metric_name: "a2dp_remote_codec_availability"
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &arca_dimensions
     - dimension: "codec"
       event_codes: *a2dp_codec_dimension
       max_event_code: 8
@@ -177,6 +240,20 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/01/31"
 
+- id: 107
+  metric_name: a2dp_remote_codec_availability_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *arca_dimensions
+  reports:
+    - report_name: a2dp_remote_codec_availability
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/01/31"
+
+
 #####################################################################
 # a2dp_stream_duration_in_seconds
 #
@@ -184,9 +261,10 @@ metric_definitions:
 # ends, noting the audio codec used.
 #####################################################################
 - id: 8
+  replacement_metric_id: 108
   metric_name: "a2dp_stream_duration_in_seconds"
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &asdis_dimensions
     - dimension: "codec"
       event_codes: *a2dp_codec_dimension
   reports:
@@ -230,6 +308,26 @@ metric_definitions:
           num_buckets: 17 # 2^17 > 1 day in seconds
           initial_step: 1
           step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/01/31"
+
+- id: 108
+  metric_name: a2dp_stream_duration_in_seconds_migrated
+  metric_type: INTEGER
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_units_other: "seconds" # TODO: switch to metric_units: SECONDS once logging is switched to
+                                # log here directly
+  metric_dimensions: *asdis_dimensions
+  reports:
+    - report_name: a2dp_total_number_of_seconds_streamed_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: a2dp_total_number_of_seconds_streamed_across_fleet
+      id: 2
+      report_type: HOURLY_VALUE_NUMERIC_STATS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
