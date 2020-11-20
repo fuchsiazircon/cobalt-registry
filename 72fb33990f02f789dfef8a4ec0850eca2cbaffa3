@@ -26,6 +26,53 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7b63b014_6377a745",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-20T00:11:54Z",
+      "side": 1,
+      "message": "I chose OCCURRENCE because the previous metric used EVENT_COUNT. I assume the reason for choosing EVENT_COUNT is the same as motivation for using OCCURRENCE.",
+      "parentUuid": "9376a4fc_09bb2f5a",
+      "range": {
+        "startLine": 43,
+        "startChar": 15,
+        "endLine": 43,
+        "endChar": 25
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0e6af00_9d92b700",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-20T00:11:54Z",
+      "side": 1,
+      "message": "I want to use this review as an example of the process we will eventually follow when sending reviews to other teams to create their metrics. So I will suggest something that I think should become our standard practice for these reviews:\n\nI think we should try to make this review a comprehensive migration plan for all the metrics in this file. So instead of saying this cannot be automatically replaced, I\u0027d rather we document here (with the owning team\u0027s input, of course) what the plan is for this metric. Options include:\n- declare that this metric will be deleted\n- create a replacement metric that will be manually migrated to\n- declare that this metric will later be manually migrated by X (perhaps with a TODO or a bug)",
+      "range": {
+        "startLine": 75,
+        "startChar": 63,
+        "endLine": 75,
+        "endChar": 71
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1c79a06b_0521e9ea",
         "filename": "cobalt_internal/metrics/metrics.yaml",
         "patchSetId": 4
@@ -42,6 +89,29 @@
         "startChar": 2,
         "endLine": 151,
         "endChar": 21
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e80c419a_237ef026",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-20T00:11:54Z",
+      "side": 1,
+      "message": "Below you reused the metric_dimensions (which I didn\u0027t know was possible), but here the dimensions are duplicated but the event_codes are reused. Why do one or the other?",
+      "range": {
+        "startLine": 314,
+        "startChar": 20,
+        "endLine": 314,
+        "endChar": 45
       },
       "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
