@@ -92,6 +92,30 @@
       },
       "revId": "f27cb5e82e2670fe45baf50f6f82883bfffc0ae4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5b611a2_3643cac4",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2020-11-21T00:05:43Z",
+      "side": 1,
+      "message": "Ack\n\nI\u0027ll leave it like this until we delete the old one.",
+      "parentUuid": "9198f74e_ca163ce7",
+      "range": {
+        "startLine": 223,
+        "startChar": 19,
+        "endLine": 223,
+        "endChar": 38
+      },
+      "revId": "f27cb5e82e2670fe45baf50f6f82883bfffc0ae4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
