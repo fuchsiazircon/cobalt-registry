@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c0d0f8d_5859aece",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-21T03:17:15Z",
+      "side": 1,
+      "message": "the INT_RANGE_HISTOGRAM report type actually does not do aggregation.  If you only want one observation reported per device (using the below listed aggregation_type of MAX), then you likely want the PER_DEVICE_HISTOGRAM report type.  Or, if you do want a device to report each attempt rather than aggregate on device, can leave this as INT_RANGE_HISTOGRAM but should remove the `aggregation_type` field below, as it doesn\u0027t take affect for that report type.",
+      "range": {
+        "startLine": 506,
+        "startChar": 19,
+        "endLine": 506,
+        "endChar": 38
+      },
+      "revId": "f1ea4be3314b38a1b02c25673d39ab4b3ff06789",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
