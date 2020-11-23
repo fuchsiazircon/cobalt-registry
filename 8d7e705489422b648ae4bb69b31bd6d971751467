@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19d55126_2454abfe",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-23T22:33:34Z",
+      "side": 1,
+      "message": "You should drop the http prefix:\n\nhttps://fuchsia.dev/fuchsia-src/development/languages/c-cpp/cpp-style#tip_todo_comments",
+      "range": {
+        "startLine": 75,
+        "startChar": 32,
+        "endLine": 75,
+        "endChar": 36
+      },
+      "revId": "8d7e705489422b648ae4bb69b31bd6d971751467",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b199aee2_af1ef858",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-23T22:33:34Z",
+      "side": 1,
+      "message": "I\u0027m not sure about using the \"_2\" suffix as it doesn\u0027t seem to have any meaning. Some other options that come to mind are:\n- \"_new\"\n- \"_migrated\"\n- \"_cobalt_1_1\"\n- \"_1_1\" (not sure this is any better)\n\nWe could leave it up to the team that owns the metrics, but I think our default should make more sense.",
+      "range": {
+        "startLine": 181,
+        "startChar": 15,
+        "endLine": 181,
+        "endChar": 47
+      },
+      "revId": "8d7e705489422b648ae4bb69b31bd6d971751467",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97673594_6bfad31a",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-23T22:33:34Z",
+      "side": 1,
+      "message": "Some of these TODOS are not covered by this bug. I think we should either file separate bugs per metric (which could be too much, perhaps per type of metric change), or list the needed changes in the bug. Currently the bug only talks about migrating component strings to metric dimensions.",
+      "range": {
+        "startLine": 211,
+        "startChar": 39,
+        "endLine": 211,
+        "endChar": 44
+      },
+      "revId": "8d7e705489422b648ae4bb69b31bd6d971751467",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

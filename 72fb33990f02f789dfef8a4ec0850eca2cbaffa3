@@ -215,6 +215,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0b58a91c_3ada9476",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-11-23T22:33:34Z",
+      "side": 1,
+      "message": "I think it would be safer to always reuse the dimensions, as that guarantees that any changes to the dimensions are identically made to both metrics.",
+      "parentUuid": "8a0d9358_8eb4169e",
+      "range": {
+        "startLine": 314,
+        "startChar": 20,
+        "endLine": 314,
+        "endChar": 45
+      },
+      "revId": "72fb33990f02f789dfef8a4ec0850eca2cbaffa3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bcb632c9_d25e12c2",
         "filename": "cobalt_internal/metrics/metrics.yaml",
         "patchSetId": 4
