@@ -46,6 +46,30 @@
       },
       "revId": "f1ea4be3314b38a1b02c25673d39ab4b3ff06789",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3ed63c8b_621f9e06",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-23T20:08:42Z",
+      "side": 1,
+      "message": "FYI the UNIQUE_DEVICE_HISTOGRAMS report type is a Cobalt 1.1 report type, so it is not compatible with the EVENT_COUNT metric, which is a Cobalt 1.0 metric type.  it is only compatible with the OCCURRENCE and INTEGER 1.1 metric types, which if you used, I think you\u0027d also need to use the new 1.1 fidl API on the client to log the metric.",
+      "parentUuid": "7dabe623_66dbf11f",
+      "range": {
+        "startLine": 506,
+        "startChar": 19,
+        "endLine": 506,
+        "endChar": 38
+      },
+      "revId": "f1ea4be3314b38a1b02c25673d39ab4b3ff06789",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
