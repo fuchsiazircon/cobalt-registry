@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bfbd43a4_cfa3c603",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2020-11-23T23:57:29Z",
+      "side": 1,
+      "message": "http://fxrev.dev/452962 depends on this change. ",
+      "revId": "d7d0a421ea2534102ce867d5ef1abb39ad38a72c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
