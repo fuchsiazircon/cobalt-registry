@@ -22,6 +22,30 @@
       },
       "revId": "f1ea4be3314b38a1b02c25673d39ab4b3ff06789",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7dabe623_66dbf11f",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-23T19:55:07Z",
+      "side": 1,
+      "message": "The bug references both a UNIQUE_DEVICE_HISTOGRAM (using MAX), as well as a the INT_RANGE_HISTOGRAM:  fxb/60590",
+      "parentUuid": "0c0d0f8d_5859aece",
+      "range": {
+        "startLine": 506,
+        "startChar": 19,
+        "endLine": 506,
+        "endChar": 38
+      },
+      "revId": "f1ea4be3314b38a1b02c25673d39ab4b3ff06789",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
