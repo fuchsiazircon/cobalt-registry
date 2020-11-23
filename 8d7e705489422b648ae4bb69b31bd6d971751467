@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7dbb7ba8_1a77afba",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-23T23:13:56Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "19d55126_2454abfe",
+      "range": {
+        "startLine": 75,
+        "startChar": 32,
+        "endLine": 75,
+        "endChar": 36
+      },
+      "revId": "8d7e705489422b648ae4bb69b31bd6d971751467",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b199aee2_af1ef858",
@@ -47,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3dc66e66_28b2c219",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 181,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-23T23:13:56Z",
+      "side": 1,
+      "message": "I switched the suffix to be _migrated.",
+      "parentUuid": "b199aee2_af1ef858",
+      "range": {
+        "startLine": 181,
+        "startChar": 15,
+        "endLine": 181,
+        "endChar": 47
+      },
+      "revId": "8d7e705489422b648ae4bb69b31bd6d971751467",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "97673594_6bfad31a",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-11-23T22:33:34Z",
       "side": 1,
       "message": "Some of these TODOS are not covered by this bug. I think we should either file separate bugs per metric (which could be too much, perhaps per type of metric change), or list the needed changes in the bug. Currently the bug only talks about migrating component strings to metric dimensions.",
+      "range": {
+        "startLine": 211,
+        "startChar": 39,
+        "endLine": 211,
+        "endChar": 44
+      },
+      "revId": "8d7e705489422b648ae4bb69b31bd6d971751467",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b43b3bc_a9dea9da",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-11-23T23:13:56Z",
+      "side": 1,
+      "message": "I\u0027ve updated the bug description.",
+      "parentUuid": "97673594_6bfad31a",
       "range": {
         "startLine": 211,
         "startChar": 39,
