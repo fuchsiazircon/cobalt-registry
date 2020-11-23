@@ -70,6 +70,30 @@
       },
       "revId": "f1ea4be3314b38a1b02c25673d39ab4b3ff06789",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "193f2925_541b218d",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 506,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-23T20:10:07Z",
+      "side": 1,
+      "message": "Yeah, let\u0027s chat in the bug about what the goals are, and then come back to here.",
+      "parentUuid": "3ed63c8b_621f9e06",
+      "range": {
+        "startLine": 506,
+        "startChar": 19,
+        "endLine": 506,
+        "endChar": 38
+      },
+      "revId": "f1ea4be3314b38a1b02c25673d39ab4b3ff06789",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
