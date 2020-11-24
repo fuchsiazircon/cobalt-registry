@@ -22,6 +22,30 @@
       },
       "revId": "c0af95563be89c455f2e299dd55529f3c57d529e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a6ed458_a002d1f5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2020-11-24T17:34:44Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "4cbbfb75_cdbc06c0",
+      "range": {
+        "startLine": 481,
+        "startChar": 31,
+        "endLine": 484,
+        "endChar": 26
+      },
+      "revId": "c0af95563be89c455f2e299dd55529f3c57d529e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
