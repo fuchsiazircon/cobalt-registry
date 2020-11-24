@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4cbbfb75_cdbc06c0",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2020-11-24T14:16:11Z",
+      "side": 0,
+      "message": "Nit: add a comment that event codes 1-4 are were previously there but removed.",
+      "range": {
+        "startLine": 481,
+        "startChar": 31,
+        "endLine": 484,
+        "endChar": 26
+      },
+      "revId": "c0af95563be89c455f2e299dd55529f3c57d529e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
