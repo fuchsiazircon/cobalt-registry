@@ -75,6 +75,30 @@
       },
       "revId": "2a8e0496a1f0c0509bad5167f553da54531fde45",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c16da885_01f7d2ed",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-25T02:29:04Z",
+      "side": 1,
+      "message": "Unfortunately, it appears that the proto that backs the registry stores the step size as a uint32, so that value\u0027s magnitude is causing a marshalling error: https://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/report_definition.proto#942.\n\nThat being said, to my knowledge theres nothing specific limiting that to be a uint32 instead of a uint64.  So if this is a use case that you need, feel free to file a feature request at go/cobalt-fr.  Changing that field to a uint64 would unfortunately affect both our client and server infrastructure, so likely wouldn\u0027t be a quick fix, but should be doable.\n\nAlternatively, if none of your reports actually need microsecond precision, you could also change the metric to track milliseconds or seconds, and change the logging code accordingly (or create a second metric if thats easier than doing a transition).  The Cobalt 1.0 fidl APIs might be a bit awkward to use since I think some of them reference the unit in them, but we don\u0027t actually enforce any units, and in the Cobalt 1.1 fidl APIs should be removing any reference to units.",
+      "parentUuid": "c3da7d6e_ca4b08e7",
+      "range": {
+        "startLine": 119,
+        "startChar": 21,
+        "endLine": 119,
+        "endChar": 32
+      },
+      "revId": "2a8e0496a1f0c0509bad5167f553da54531fde45",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
