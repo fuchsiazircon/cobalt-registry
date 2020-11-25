@@ -99,6 +99,30 @@
       },
       "revId": "2a8e0496a1f0c0509bad5167f553da54531fde45",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4660e45_d0812d97",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-25T02:41:47Z",
+      "side": 1,
+      "message": "I\u0027ll punt until we do the 1.0 -\u003e 1.1 migration.  The 1.0 API states durations are in micros...  And since this would break all the existing data by orders of magnitude (and reports from earlier versioned clients), it will need to be a new metric (milliseconds is fine for the other reports, but this particular report could be moved to a different, much coarser, metric that isn\u0027t based on microseconds (since the bucketing is day-sized).",
+      "parentUuid": "c16da885_01f7d2ed",
+      "range": {
+        "startLine": 119,
+        "startChar": 21,
+        "endLine": 119,
+        "endChar": 32
+      },
+      "revId": "2a8e0496a1f0c0509bad5167f553da54531fde45",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
