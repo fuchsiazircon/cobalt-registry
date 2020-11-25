@@ -77,6 +77,34 @@ metric_definitions:
           initial_step: 1000000
           step_multiplier: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # linear_histogram_1min_buckets
+    #
+    # linear histogram covering 2 hours
+    #####################################################################
+    - report_name: linear_histogram_1min_buckets
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 120
+          step_size: 60000000
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # linear_histogram_5min_buckets
+    #
+    # linear histogram covering 24 hours in 10-minute-sized buckets
+    #####################################################################
+    - report_name: linear_histogram_10min_buckets
+      id: 2
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 144
+          step_size: 600000000
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/05/01"
