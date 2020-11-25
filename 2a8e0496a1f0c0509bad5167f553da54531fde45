@@ -34,6 +34,29 @@
       "parentUuid": "6d347fe5_3046471e",
       "revId": "2a8e0496a1f0c0509bad5167f553da54531fde45",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c3da7d6e_ca4b08e7",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 119,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-11-25T01:25:36Z",
+      "side": 1,
+      "message": "\"Error while parsing yaml: json: cannot unmarshal number 86400000000 into Go value of type uint32\"\n\nDo we not have a way of specifying 1-day buckets with this?  (since our API has this all starting from microseconds)",
+      "range": {
+        "startLine": 119,
+        "startChar": 21,
+        "endLine": 119,
+        "endChar": 32
+      },
+      "revId": "2a8e0496a1f0c0509bad5167f553da54531fde45",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
