@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6d347fe5_3046471e",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 106,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-11-25T01:09:07Z",
+      "side": 1,
+      "message": "This report is missing the system_profile_field definition, so it will default to including none of the fields.  Is this what you intended?",
+      "revId": "2a8e0496a1f0c0509bad5167f553da54531fde45",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
