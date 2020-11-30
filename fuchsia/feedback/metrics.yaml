@@ -236,6 +236,7 @@ metric_definitions:
         14: SysmgrFailure
         15: FactoryDataReset
         16: CriticalComponentFailure
+        17: RetrySystemUpdate
   reports:
       #####################################################################
       # histogram
