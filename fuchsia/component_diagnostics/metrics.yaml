@@ -16,7 +16,8 @@ metric_definitions:
 - id: 1
   metric_name: batch_iterator_get_next_requests
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 101
+  metric_dimensions: &bignr_dimensions
     - dimension: pipeline
       event_codes:
         0: All
@@ -35,6 +36,20 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
+
+- id: 101
+  metric_name: batch_iterator_get_next_requests_migrated
+  metric_dimensions: *bignr_dimensions
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: batch_iterator_get_next_requests
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
 ################################################################################
 # GetNext Errors
 #
@@ -48,7 +63,8 @@ metric_definitions:
 - id: 2
   metric_name: batch_iterator_get_next_errors
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 102
+  metric_dimensions: &bigne_dimensions
     - dimension: pipeline
       event_codes:
         0: All
@@ -67,6 +83,20 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
+
+- id: 102
+  metric_name: batch_iterator_get_next_errors_migrated
+  metric_dimensions: *bigne_dimensions
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: batch_iterator_get_next_errors
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
 ################################################################################
 # GetNext Result Count
 #
@@ -79,7 +109,8 @@ metric_definitions:
 - id: 3
   metric_name: batch_iterator_get_next_result_count
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 103
+  metric_dimensions: &bignrc_dimensions
     - dimension: pipeline
       event_codes:
         0: All
@@ -98,6 +129,20 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
+
+- id: 103
+  metric_name: batch_iterator_get_next_result_count_migrated
+  metric_dimensions: *bignrc_dimensions
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: batch_iterator_get_next_result_count
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
 ################################################################################
 # GetNext Result Errors
 #
@@ -110,7 +155,8 @@ metric_definitions:
 - id: 4
   metric_name: batch_iterator_get_next_result_errors
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 104
+  metric_dimensions: &bignre_dimensions
     - dimension: pipeline
       event_codes:
         0: All
@@ -129,6 +175,20 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
+
+- id: 104
+  metric_name: batch_iterator_get_next_result_errors_migrated
+  metric_dimensions: *bignre_dimensions
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: batch_iterator_get_next_result_errors
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
 ################################################################################
 # Component timeouts count
 #
@@ -142,7 +202,8 @@ metric_definitions:
 - id: 5
   metric_name: component_timeouts_count
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 105
+  metric_dimensions: &ctc_dimensions
     - dimension: pipeline
       event_codes:
         0: All
@@ -161,6 +222,20 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
+
+- id: 105
+  metric_name: component_timeouts_count_migrated
+  metric_dimensions: *ctc_dimensions
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: component_timeouts_count
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
 ################################################################################
 # Archive Accessor Connections
 #
@@ -173,7 +248,8 @@ metric_definitions:
 - id: 6
   metric_name: archive_accessor_connections_opened
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 106
+  metric_dimensions: &aaco_dimensions
     - dimension: pipeline
       event_codes:
         0: All
@@ -183,6 +259,20 @@ metric_definitions:
     - report_name: archive_accessor_connections_opened
       id: 6
       report_type: NUMERIC_AGGREGATION
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
+
+- id: 106
+  metric_name: archive_accessor_connections_opened_migrated
+  metric_dimensions: *aaco_dimensions
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: archive_accessor_connections_opened
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -199,7 +289,8 @@ metric_definitions:
 - id: 7
   metric_name: lifecycle_events_observed
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 107
+  metric_dimensions: &leo_dimensions
     - dimension: lifecycle_event
       event_codes:
         0: ComponentStart
@@ -209,6 +300,20 @@ metric_definitions:
     - report_name: lifecycle_events_observed
       id: 1
       report_type: NUMERIC_AGGREGATION
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
+
+- id: 107
+  metric_name: lifecycle_events_observed_migrated
+  metric_dimensions: *leo_dimensions
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: lifecycle_events_observed
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
