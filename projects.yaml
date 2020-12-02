@@ -66,9 +66,6 @@
     - project_name:    frame_metrics
       project_id:      2820332838 # legacy long project_id
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
-    - project_name:    fuchsia_ledger
-      project_id:      1672220376 # legacy long project_id
-      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    fuchsia_system_metrics
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
       project_id:      1334068210 # legacy long project_id
