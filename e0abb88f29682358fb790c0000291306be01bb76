@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03ffda3a_edbf55a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28944
+      },
+      "writtenOn": "2020-12-02T21:45:38Z",
+      "side": 1,
+      "message": "Adding new flash_ts owners as reviewers.",
+      "revId": "e0abb88f29682358fb790c0000291306be01bb76",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
