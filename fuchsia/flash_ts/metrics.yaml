@@ -19,7 +19,8 @@ metric_definitions:
 - id: 1
   metric_name: load_from_flash
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  replacement_metric_id: 101
+  metric_dimensions: &lff_dimensions
     - dimension: result
       event_codes:
         0: Success
@@ -41,6 +42,20 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/12/10"
 
+- id: 101
+  metric_name: load_from_flash_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *lff_dimensions
+  reports:
+    - report_name: load_from_flash_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/12/10"
+
 #####################################################################
 # cache_read
 #
@@ -57,7 +72,8 @@ metric_definitions:
 - id: 2
   metric_name: cache_read
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  replacement_metric_id: 102
+  metric_dimensions: &cr_dimensions
     - dimension: result
       event_codes:
         0: Success
@@ -80,6 +96,21 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/01/21"
 
+- id: 102
+  metric_name: cache_read_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *cr_dimensions
+  reports:
+    - report_name: cache_read_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/01/21"
+
 #####################################################################
 # cache_write
 #
@@ -95,7 +126,8 @@ metric_definitions:
 - id: 3
   metric_name: cache_write
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  replacement_metric_id: 103
+  metric_dimensions: &cw_dimensions
     - dimension: result
       event_codes:
         0: Success
@@ -111,6 +143,21 @@ metric_definitions:
       id: 1
       report_type: SIMPLE_OCCURRENCE_COUNT
       local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/01/21"
+
+- id: 103
+  metric_name: cache_write_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *cw_dimensions
+  reports:
+    - report_name: cache_write_copunts
+      id: 1
+      privacy_level: NO_ADDED_PRIVACY
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -134,7 +181,8 @@ metric_definitions:
 - id: 4
   metric_name: parse_error
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  replacement_metric_id: 104
+  metric_dimensions: &pe_dimensions
     - dimension: result
       event_codes:
         0: ShortChunk
@@ -162,6 +210,21 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/01/21"
 
+- id: 104
+  metric_name: parse_error_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *pe_dimensions
+  reports:
+    - report_name: parse_error_counts
+      id: 1
+      privacy_level: NO_ADDED_PRIVACY
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/01/21"
+
 #####################################################################
 # parse_warning
 #
@@ -177,7 +240,8 @@ metric_definitions:
 - id: 5
   metric_name: parse_warning
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  replacement_metric_id: 105
+  metric_dimensions: &pw_dimensions
     - dimension: result
       event_codes:
         0: NonUtf8Key
@@ -194,6 +258,21 @@ metric_definitions:
       id: 1
       report_type: SIMPLE_OCCURRENCE_COUNT
       local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/01/21"
+
+- id: 105
+  metric_name: parse_warning_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *pw_dimensions
+  reports:
+    - report_name: parse_warning_counts
+      id: 1
+      privacy_level: NO_ADDED_PRIVACY
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
