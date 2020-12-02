@@ -23,7 +23,8 @@ metric_definitions:
 - id: 1
   metric_name: fuchsia_up_ping
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  replacement_metric_id: 101
+  metric_dimensions: &fup_dimensions
     - dimension: uptime
       event_codes:
         0: Up
@@ -125,6 +126,101 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
+- id: 101
+  metric_name: fuchsia_up_ping_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *fup_dimensions
+  reports:
+      #####################################################################
+      # fuchsia_unique_device_counts
+      #
+      # The number of 1-day actives.
+      #
+      # Every day we count the number of unique devices that are
+      # - up at all during the day
+      # - up during the day and have been up for at least one minute
+      # - up during the day and have been up for at least 10 minutes
+      # - etc.
+      #####################################################################
+    - report_name: fuchsia_unique_device_up_counts
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      privacy_level: NO_ADDED_PRIVACY
+      #####################################################################
+      # fuchsia_up_ping
+      #
+      # We count the number of pings without the on-device aggregation.
+      # Note that the actual values of the counts are not particularly
+      # meaningful. We expect to use this report primarily as a sanity check of
+      # the reporting system.
+      #####################################################################
+    - report_name: fuchsia_up_ping
+      id: 2
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      privacy_level: NO_ADDED_PRIVACY
+      #####################################################################
+      # fuchsia_7_day_actives
+      #
+      # The number of 7-day actives.
+      #
+      # Every day we count the number of unique devices that are
+      # - up at all during the past 7 days
+      # - up during the past 7 days and have been up for at least one minute
+      # - up during the past 7 days and have been up for at least 10 minutes
+      # - etc.
+      #####################################################################
+    - report_name: fuchsia_7_day_actives
+      id: 3
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_7_DAYS
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      privacy_level: NO_ADDED_PRIVACY
+      #####################################################################
+      # fuchsia_28_day_actives
+      #
+      # The number of 28-day actives.
+      #
+      # Every day we count the number of unique devices that are
+      # - up at all during the past 28 days
+      # - up during the past 28 days and have been up for at least one minute
+      # - up during the past 28 days and have been up for at least 10 minutes
+      # - etc.
+      #####################################################################
+    - report_name: fuchsia_28_day_actives
+      id: 4
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_28_DAYS
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      privacy_level: NO_ADDED_PRIVACY
+      #####################################################################
+      # fuchsia_30_day_actives
+      #
+      # The number of 30-day actives.
+      #
+      # Every day we count the number of unique devices that are
+      # - up at all during the past 30 days
+      # - up during the past 30 days and have been up for at least one minute
+      # - up during the past 30 days and have been up for at least 10 minutes
+      # - etc.
+      #####################################################################
+    - report_name: fuchsia_30_day_actives
+      id: 5
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_30_DAYS
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
 
 #####################################################################
 # fuchsia_lifetime_events
@@ -134,7 +230,8 @@ metric_definitions:
 - id: 2
   metric_name: fuchsia_lifetime_events
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  replacement_metric_id: 102
+  metric_dimensions: &fle_dimensions
     - dimension: events
       event_codes:
         0: Boot
@@ -174,6 +271,44 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
+- id: 102
+  metric_name: fuchsia_lifetime_events_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *fle_dimensions
+  reports:
+      #####################################################################
+      # fuchsia_lifetime_event_counts
+      #
+      # Every day we count the number of times the following events occur across
+      # the fleet:
+      # - boots
+      # - activation (first time or after factory reset)
+      #####################################################################
+    - report_name: fuchsia_lifetime_event_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+      #####################################################################
+      # fuchsia_unique_device_lifetime_event_counts
+      #
+      # Every day we count the number of unique devices for which each
+      # of the following events occurred during the course of the day:
+      # - boot
+      # - activation (first time or after factory reset)
+      #####################################################################
+    - report_name: fuchsia_unique_device_lifetime_event_counts
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
 
 #####################################################################
 # fuchsia_uptime
@@ -185,7 +320,8 @@ metric_definitions:
 - id: 6
   metric_name: "fuchsia_uptime"
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  replacement_metric_id: 106
+  metric_dimensions: &fu_dimensions
     - dimension: uptime_range
       event_codes:
         0: LessThanTwoWeeks
@@ -203,7 +339,7 @@ metric_definitions:
     - report_name: fuchsia_uptime_hourly_bucket_counts
       id: 3731123077 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &fuhbc_buckets
         linear:
           floor: 0
           num_buckets: 336
@@ -221,7 +357,7 @@ metric_definitions:
     - report_name: fuchsia_uptime_daily_bucket_counts
       id: 3715674597 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &fudbc_buckets
         linear:
           floor: 0
           num_buckets: 14
@@ -247,6 +383,65 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
+- id: 106
+  metric_name: fuchsia_uptime_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *fu_dimensions
+  reports:
+      #####################################################################
+      # fuchsia_uptime_hourly_bucket_counts
+      #
+      # Each day, we report the total number of pings we received
+      # for each 1-hour uptime bucket, up to a cap of 2 weeks. These
+      # numbers will be used to compute statistics of the uptime per
+      # boot session, under the assumption that most devices will reboot
+      # for updates at least once every 2 weeks.
+      #####################################################################
+    - report_name: fuchsia_uptime_hourly_bucket_counts
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      int_buckets: *fuhbc_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MAX_PROCEDURE
+      #####################################################################
+      # fuchsia_uptime_daily_bucket_counts
+      #
+      # Each day, we report the total number of pings we received
+      # for each 24-hour uptime bucket, up to a cap of 2 weeks. These numbers
+      # will be used to visualize the uptime per boot session, under the
+      # assumption that most devices will reboot for updates at least once
+      # every 2 weeks.
+      #####################################################################
+    - report_name: fuchsia_uptime_daily_bucket_counts
+      id: 2
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      int_buckets: *fudbc_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MAX_PROCEDURE
+      #####################################################################
+      # fuchsia_uptime_per_device_max
+      #
+      # Each day, we report statistics of the maximum uptime reached by
+      # devices on that day. (The uptime session may have started on a
+      # previous day.) One piece of information provided by this report is
+      # the number of unique devices which have been up for 2 weeks or
+      # more on a given day.
+      #####################################################################
+    - report_name: fuchsia_uptime_per_device_max
+      id: 3
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
 #####################################################################
 # fuchsia CPU% * 100 averaged over all cores taken per sec
 #
@@ -263,13 +458,14 @@ metric_definitions:
 - id: 8
   metric_name: cpu_percentage
   metric_type: INT_HISTOGRAM
-  metric_dimensions:
+  replacement_metric_id: 108
+  metric_dimensions: &cp_dimensions
     - dimension: device_state
       event_codes:
         0: Unknown
         1: Idle
         2: Active
-  int_buckets:
+  int_buckets: &cp_buckets
     linear:
       floor: 0
       num_buckets: 1000  # 0.00% - 100.00%.
@@ -286,6 +482,26 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
+- id: 108
+  metric_name: cpu_percentage_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_semantics: [CPU]
+  metric_dimensions: *cp_dimensions
+  metric_units_other: "percentage"
+  int_buckets: *cp_buckets
+  reports:
+      #####################################################################
+      # fuchsia_cpu_usage
+      #####################################################################
+    - report_name: cpu_percentage_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
 ################################################################################
 # Active Minutes
 #
@@ -295,7 +511,7 @@ metric_definitions:
 - id: 9
   metric_name: active_minutes
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 109
   reports:
     - report_name: active_minutes_stats
       id: 1
@@ -304,6 +520,22 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
+
+- id: 109
+  metric_name: active_minutes_migrated
+  metric_type: INTEGER
+  metric_semantics: [CPU, USAGE_COUNTING]
+  metric_units: MINUTES
+  reports:
+    - report_name: active_minutes_means
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
 
 ################################################################################
 # Error log count
@@ -314,6 +546,7 @@ metric_definitions:
 - id: 10
   metric_name: error_log_count
   metric_type: EVENT_COUNT
+  replacement_metric_id: 110
   reports:
     - report_name: error_log_stats
       id: 1
@@ -330,6 +563,28 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
+- id: 110
+  metric_name: error_log_count_migrated
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: "errors"
+  reports:
+    - report_name: error_log_stats
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
+    - report_name: per_device_error_log_stats
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SUM_PROCEDURE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
 ################################################################################
 # Per-component error log count
 #
@@ -339,7 +594,8 @@ metric_definitions:
 - id: 11
   metric_name: per_component_error_log_count
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 111
+  metric_dimensions: &pcelc_dimensions
     - dimension: component
       event_codes:
         0: RootPresenter
@@ -383,6 +639,29 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
+- id: 111
+  metric_name: per_component_error_log_count_migrated
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *pcelc_dimensions
+  metric_units_other: "errors"
+  reports:
+    - report_name: per_component_error_log_stats
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
+    - report_name: per_component_per_device_error_log_stats
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: SUM_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
 ################################################################################
 # Kernel log count
 #
@@ -392,11 +671,26 @@ metric_definitions:
 - id: 12
   metric_name: kernel_log_count
   metric_type: EVENT_COUNT
+  replacement_metric_id: 112
   reports:
     - report_name: kernel_log_stats
       id: 1
       report_type: NUMERIC_AGGREGATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
+- id: 112
+  metric_name: kernel_log_count_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: kernel_log_stats
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
@@ -410,7 +704,8 @@ metric_definitions:
 - id: 13
   metric_name: granular_error_log_count
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  replacement_metric_id: 113
+  metric_dimensions: &gelc_dimensions
     - dimension: line_no
       max_event_code: 1022
   reports:
@@ -419,6 +714,25 @@ metric_definitions:
       report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
       candidate_file: fuchsia/fuchsia_system_metrics/error_log_file_paths.txt
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
+- id: 113
+  metric_name: granular_error_log_count_migrated
+  metric_type: STRING
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *gelc_dimensions
+  string_candidate_file: fuchsia/fuchsia_system_metrics/error_log_file_paths.txt
+  # STRING metrics are uploaded hourly
+  # This metric is estimated to receive 100 errors/15 minutes (~400/hour)
+  string_buffer_max: 500 # 400/hour + 100 buffer
+  reports:
+    - report_name: granular_error_log_stats
+      id: 1
+      report_type: STRING_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
