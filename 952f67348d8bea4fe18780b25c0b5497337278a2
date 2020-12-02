@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5d801b4d_a26539e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-12-02T19:21:47Z",
+      "side": 1,
+      "message": "Hey Zach, \n\nWill we need to make any changes to client-side code for this change? We use a custom library for Cobalt and will need to update it if so.\n\nAlso, where\u0027s the best place to find Cobalt 1.1 documentation? We\u0027ll need to update our library and knowing more about how 1.1 differs from 1.0 will be very helpful.\n",
+      "revId": "952f67348d8bea4fe18780b25c0b5497337278a2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3b297f9_5b8d09ef",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-12-02T19:21:47Z",
+      "side": 1,
+      "message": "Are \u0027\u0026\u0027 and \u0027*\u0027 symbols for defining and using variables?",
+      "range": {
+        "startLine": 18,
+        "startChar": 21,
+        "endLine": 18,
+        "endChar": 34
+      },
+      "revId": "952f67348d8bea4fe18780b25c0b5497337278a2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
