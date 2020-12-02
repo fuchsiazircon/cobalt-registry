@@ -36,6 +36,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "88dd82eb_0f849076",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-12-02T20:46:14Z",
+      "side": 1,
+      "message": "Thanks, I\u0027ll check those out!\n\nAs for our wrapper library, it mainly serves 2 purposes:\n 1) Hiding the dirty details of FIDL, like connecting and reconnecting to the server, resending events when channels are closed, and building FIDL objects.\n 2) Constructing Cobalt events correctly. The TL;DR of this is we use templates and strong type to statically assert that we don\u0027t bungle event codes, metric ids, and event types when building events.\n\nIf you\u0027re interested in seeing more it can be found at //src/developer/forensics/utils/cobalt (https://osscs.corp.google.com/fuchsia/fuchsia/+/master:src/developer/forensics/utils/cobalt/)",
+      "parentUuid": "c548163b_0434671c",
+      "revId": "952f67348d8bea4fe18780b25c0b5497337278a2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b3b297f9_5b8d09ef",
@@ -73,6 +91,30 @@
       "side": 1,
       "message": "Essentially, yes. These are referred to as \"yaml anchors\"",
       "parentUuid": "b3b297f9_5b8d09ef",
+      "range": {
+        "startLine": 18,
+        "startChar": 21,
+        "endLine": 18,
+        "endChar": 34
+      },
+      "revId": "952f67348d8bea4fe18780b25c0b5497337278a2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1be488b2_7012e648",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2020-12-02T20:46:14Z",
+      "side": 1,
+      "message": "Thanks!",
+      "parentUuid": "e905632c_f0e7e897",
       "range": {
         "startLine": 18,
         "startChar": 21,
