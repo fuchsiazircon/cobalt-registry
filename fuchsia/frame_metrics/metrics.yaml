@@ -19,13 +19,14 @@ metric_definitions:
 - id: 1
   metric_name: scenic_latch_to_actual_presentation
   metric_type: INT_HISTOGRAM
-  metric_dimensions:
+  replacement_metric_id: 101
+  metric_dimensions: &sltap_dimensions
     - dimension: frame_status # Whether the frame is presented ontime / delayed / dropped.
       event_codes:
         0: OnTime
         1: Delayed
         2: Dropped
-  int_buckets:
+  int_buckets: &sltap_buckets
     linear:
       floor: 0
       num_buckets: 140 # 70 millisec
@@ -34,6 +35,22 @@ metric_definitions:
     - report_name: scenic_latch_to_actual_presentation_histogram
       id: 399182032 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/10/17"
+
+- id: 101
+  metric_name: scenic_latch_to_actual_presentation_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: MILLISECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions: *sltap_dimensions
+  int_buckets: *sltap_buckets
+  reports:
+    - report_name: scenic_latch_to_actual_presentation_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -55,7 +72,8 @@ metric_definitions:
 - id: 2
   metric_name: scenic_render_time
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  replacement_metric_id: 102
+  int_buckets: &srt_buckets
     linear:
       floor: 0
       num_buckets: 140 # 70 millisec
@@ -69,6 +87,21 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2020/10/17"
 
+- id: 102
+  metric_name: scenic_render_time_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: MILLISECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *srt_buckets
+  reports:
+    - report_name: scenic_render_time_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2020/10/17"
+
 #####################################################################
 # Records the occurrence of rare events.  The expected frequencies vary
 # per event type, see below.
@@ -76,7 +109,8 @@ metric_definitions:
 - id: 3
   metric_name: scenic_rare_event
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  replacement_metric_id: 103
+  metric_dimensions: &sre_dimensions
     - dimension: event
       event_codes:
          # This event is expected to never occur.  If it does, this is a
@@ -89,6 +123,20 @@ metric_definitions:
       id: 1
       report_type: SIMPLE_OCCURRENCE_COUNT
       local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/02/06"
+
+- id: 103
+  metric_name: scenic_rare_event_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *sre_dimensions
+  reports:
+    - report_name: scenic_rare_event_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
