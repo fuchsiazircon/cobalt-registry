@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c548163b_0434671c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-12-02T19:33:41Z",
+      "side": 1,
+      "message": "At the moment, no. replacement_metric_id is an automatic, in-place migration.\n\nThe intention of this method is to make sure that the new metric has data before you deprecate the old metric. Eventually, you will need to migrate your logging code to just use the 1.1 metrics, at which point the 1.0 metrics will be deleted.\n\nFor detailed documentation on cobalt 1.1 you can look at go/cobalt-1.1\nyou can also read through the metric_definition.proto and report_definition.proto in the cobalt repository.\n\nAlso, we are hoping to avoid wrapper libraries in Cobalt 1.1, so we would love to understand what functionality your library provides that is not available in just FIDL.",
+      "parentUuid": "5d801b4d_a26539e0",
+      "revId": "952f67348d8bea4fe18780b25c0b5497337278a2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b3b297f9_5b8d09ef",
@@ -31,6 +49,30 @@
       "writtenOn": "2020-12-02T19:21:47Z",
       "side": 1,
       "message": "Are \u0027\u0026\u0027 and \u0027*\u0027 symbols for defining and using variables?",
+      "range": {
+        "startLine": 18,
+        "startChar": 21,
+        "endLine": 18,
+        "endChar": 34
+      },
+      "revId": "952f67348d8bea4fe18780b25c0b5497337278a2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e905632c_f0e7e897",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2020-12-02T19:33:41Z",
+      "side": 1,
+      "message": "Essentially, yes. These are referred to as \"yaml anchors\"",
+      "parentUuid": "b3b297f9_5b8d09ef",
       "range": {
         "startLine": 18,
         "startChar": 21,
