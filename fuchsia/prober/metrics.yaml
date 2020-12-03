@@ -231,6 +231,7 @@ metric_definitions:
     - report_name: file_system_cache_miss_counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
     # file_system_cache_miss_histograms
@@ -242,6 +243,7 @@ metric_definitions:
     - report_name: file_system_cache_miss_histograms
       id: 2
       report_type: HOURLY_VALUE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         exponential:
           floor: 0
@@ -259,6 +261,7 @@ metric_definitions:
     - report_name: file_system_cache_miss_stats
       id: 3
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
@@ -618,6 +621,7 @@ metric_definitions:
     - report_name: game_frame_rate_histograms
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         exponential:
           floor: 0
@@ -638,6 +642,7 @@ metric_definitions:
     - report_name: game_frame_rate_histograms_linear_constant_width
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         linear:
           floor: 0
@@ -791,6 +796,7 @@ metric_definitions:
     - report_name: application_memory_histograms
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         exponential:
           floor: 0
@@ -811,6 +817,7 @@ metric_definitions:
     - report_name: application_memory_histograms_linear_constant_width
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         linear:
           floor: 0
@@ -918,6 +925,7 @@ metric_definitions:
     - report_name: power_usage_histograms
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
@@ -1002,6 +1010,7 @@ metric_definitions:
     - report_name: bandwidth_usage_histograms
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
@@ -1082,6 +1091,7 @@ metric_definitions:
     - report_name: connection_attempts_per_device_count
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_7_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
@@ -1166,6 +1176,7 @@ metric_definitions:
     - report_name: streaming_time_per_device_total
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: SUM_PROCEDURE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
