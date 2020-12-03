@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5527546d_9f0cd142",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5220
+      },
+      "writtenOn": "2020-12-03T09:01:11Z",
+      "side": 1,
+      "message": "For info, the ledger project is no more. So you might want to just remove the associated cobalt project to not pay these maintenance costs.",
+      "revId": "e02b3ea144264f192797cf1806ff7294f1c74029",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
