@@ -37,7 +37,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_check_interval
@@ -107,7 +107,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_duration
@@ -175,7 +175,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_duration_from_first_seen
@@ -199,6 +199,10 @@ metric_definitions:
     - dimension: result
       event_codes:
         0: Success
+    - dimension: clock
+      event_codes:
+        0: Monotonic
+        1: Wall
   reports:
     #####################################################################
     # update_duration_from_first_seen_histogram
@@ -217,7 +221,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_check_failure
@@ -258,11 +262,11 @@ metric_definitions:
       report_type: UNIQUE_N_DAY_ACTIVES
       local_privacy_noise_level: NONE
       window_size:
-       - 1
+       - 1 # day
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # requests_per_check
@@ -348,7 +352,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # attempts_to_successful_check
@@ -381,7 +385,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # waited_for_reboot_duration
@@ -416,7 +420,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # failed_boot_attempts
@@ -450,7 +454,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_check_failure_count
@@ -487,7 +491,7 @@ metric_definitions:
           initial_step: 1
           step_multiplier: 2
       window_size:
-        - 1
+        - 1 # day
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     #####################################################################
     # per_device_linear_histogram
@@ -504,7 +508,110 @@ metric_definitions:
           num_buckets: 64
           step_size: 1
       window_size:
-        - 1
+        - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+#####################################################################
+# update_check_performed
+#
+# Records that an update check was performed and the disposition of
+# that check.
+# Logged when an update check is completed, regardless of
+# disposition.
+#####################################################################
+- id: 11
+  metric_name: update_check_performed
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: checkresult
+      event_codes:
+        0: Success
+        1: Failed
+    - dimension: initiator
+      event_codes:
+        0: ScheduledTask
+        1: OnDemand
+    - dimension: availability
+      event_codes:
+        0: UpdateAvailable
+        1: NoUpdateAvailable
+    - dimension: updateresult
+      event_codes:
+        0: None
+        1: Success
+        2: Failed
+  reports:
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of update checks performed per
+    # device per day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      aggregation_type: SUM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 64
+          step_size: 1
+      window_size:
+        - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+#####################################################################
+# omaha_event_lost
+#
+# Records that an Omaha event report was interrupted and lost, and
+# logged in this case.
+#####################################################################
+- id: 12
+  metric_name: omaha_event_lost
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: eventtype
+      event_codes:
+        0: Unknown
+        1: DownloadComplete
+        2: InstallComplete
+        3: UpdateComplete
+        4: UpdateDownloadStarted
+        5: UpdateDownloadFinished
+        6: RebootedAfterUpdate
+    - dimension: eventresult
+      event_codes:
+        0: Error
+        1: Success
+        2: SuccessAndRestartRequired
+        3: SuccessAndAppRestartRequired
+        4: Cancelled
+        5: ErrorInSystemInstaller
+        6: UpdateDeferred
+  reports:
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of lost Omaha events per device
+    # per day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      aggregation_type: SUM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 64
+          step_size: 1
+      window_size:
+        - 1 # day
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
