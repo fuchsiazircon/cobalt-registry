@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f4e1ff3_11ddaafa",
+        "filename": "fuchsia/flash_ts/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-03T20:32:29Z",
+      "side": 1,
+      "message": "All Cobalt 1.1 report types need the privacy_level to be set. See fxb/65802 for details.",
+      "range": {
+        "startLine": 53,
+        "startChar": 6,
+        "endLine": 53,
+        "endChar": 17
+      },
+      "revId": "907942c583ed263eaf5d78de80a1f1f2d659d79e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
