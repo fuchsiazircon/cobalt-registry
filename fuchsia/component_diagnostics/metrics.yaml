@@ -46,6 +46,7 @@ metric_definitions:
     - report_name: batch_iterator_get_next_requests
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -93,6 +94,7 @@ metric_definitions:
     - report_name: batch_iterator_get_next_errors
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -139,6 +141,7 @@ metric_definitions:
     - report_name: batch_iterator_get_next_result_count
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -185,6 +188,7 @@ metric_definitions:
     - report_name: batch_iterator_get_next_result_errors
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -232,6 +236,7 @@ metric_definitions:
     - report_name: component_timeouts_count
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -273,6 +278,7 @@ metric_definitions:
     - report_name: archive_accessor_connections_opened
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -314,6 +320,7 @@ metric_definitions:
     - report_name: lifecycle_events_observed
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA

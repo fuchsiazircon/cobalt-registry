@@ -49,6 +49,7 @@ metric_definitions:
     - report_name: "bytes_uploaded_per_device_histogram"
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         linear:
           floor: 0
@@ -185,10 +186,12 @@ metric_definitions:
     - report_name: occurrence_counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: per_device_numeric_stats
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -234,10 +237,12 @@ metric_definitions:
     - report_name: occurrence_counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: per_device_numeric_stats
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -336,6 +341,7 @@ metric_definitions:
     - report_name: histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         linear:
           floor: 0
@@ -415,16 +421,19 @@ metric_definitions:
     - report_name: stats_per_device_realm
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [PRODUCT_NAME, REALM]
       local_aggregation_period: WINDOW_1_DAY
     - report_name: stats_per_device_channel
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [PRODUCT_NAME, CHANNEL]
       local_aggregation_period: WINDOW_1_DAY
     - report_name: histogram
       id: 3
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         linear:
           floor: 0
@@ -471,6 +480,7 @@ metric_definitions:
     - report_name: occurrence_counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA

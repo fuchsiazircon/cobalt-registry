@@ -50,6 +50,7 @@ metric_definitions:
     - report_name: occurrence_counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
@@ -100,6 +101,7 @@ metric_definitions:
     - report_name: pairing_frequency_by_method
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
@@ -160,6 +162,7 @@ metric_definitions:
     - report_name: pairing_result_frequency_by_result_reason
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
@@ -204,6 +207,7 @@ metric_definitions:
     - report_name: l2cap_open_channel_frequency_by_type
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
@@ -249,6 +253,7 @@ metric_definitions:
     - report_name: a2dp_remote_codec_availability
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/01/31"
@@ -324,10 +329,12 @@ metric_definitions:
     - report_name: a2dp_total_number_of_seconds_streamed_per_device
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: a2dp_total_number_of_seconds_streamed_across_fleet
       id: 2
       report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
