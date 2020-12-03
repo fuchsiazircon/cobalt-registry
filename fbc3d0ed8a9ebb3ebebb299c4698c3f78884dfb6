@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0fcb4024_385ab18d",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 120,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-03T22:59:19Z",
+      "side": 1,
+      "message": "This looked wrong, so I added it. Please confirm this is correct.",
+      "range": {
+        "startLine": 120,
+        "startChar": 6,
+        "endLine": 120,
+        "endChar": 26
+      },
+      "revId": "fbc3d0ed8a9ebb3ebebb299c4698c3f78884dfb6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
