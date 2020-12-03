@@ -112,6 +112,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3a439121_48c3c869",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 556,
+      "author": {
+        "id": 47645
+      },
+      "writtenOn": "2020-12-03T14:49:48Z",
+      "side": 1,
+      "message": "You\u0027re right that we currently only use sum and count.",
+      "parentUuid": "ff91b38e_e03551a2",
+      "range": {
+        "startLine": 556,
+        "startChar": 19,
+        "endLine": 556,
+        "endChar": 45
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f5c63302_ffc58878",
         "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
         "patchSetId": 2
@@ -123,6 +147,30 @@
       "writtenOn": "2020-12-03T01:32:45Z",
       "side": 1,
       "message": "How did you choose this? It seems too small to me. A device can probably experience thousands of different errors being logged in a day.",
+      "range": {
+        "startLine": 629,
+        "startChar": 21,
+        "endLine": 629,
+        "endChar": 24
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20c3be6b_28526ad5",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 47645
+      },
+      "writtenOn": "2020-12-03T14:49:48Z",
+      "side": 1,
+      "message": "We log at most 100 errors every 15 minutes, and for each error we send 64 bytes of its file name.",
+      "parentUuid": "f5c63302_ffc58878",
       "range": {
         "startLine": 629,
         "startChar": 21,
