@@ -16,6 +16,29 @@
       "message": "For info, the ledger project is no more. So you might want to just remove the associated cobalt project to not pay these maintenance costs.",
       "revId": "e02b3ea144264f192797cf1806ff7294f1c74029",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52c4657f_f4586b37",
+        "filename": "fuchsia/fuchsia_ledger/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-03T20:32:00Z",
+      "side": 1,
+      "message": "All Cobalt 1.1 report types need the privacy_level to be set. See fxb/65802 for details.",
+      "range": {
+        "startLine": 103,
+        "startChar": 6,
+        "endLine": 103,
+        "endChar": 17
+      },
+      "revId": "e02b3ea144264f192797cf1806ff7294f1c74029",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
