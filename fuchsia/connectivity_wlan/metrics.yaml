@@ -1985,3 +1985,94 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/10/14"
+
+################################################################################
+# Connection attempt at Policy layer
+#
+# On each connection attempt at the Policy layer, log the reason for the
+# connection attempt and its success.
+################################################################################
+- id: 317
+  metric_name: policy_connection_attempt
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: reason
+      event_codes:
+        0: RetryAfterDisconnectDetected
+        1: RetryAfterFailedConnectAttempt
+        2: FidlConnectRequest
+        3: ProactiveNetworkSwitch
+        4: RegulatoryChangeReconnect
+        5: IdleInterfaceAutoconnect
+        6: NewSavedNetworkAutoconnect
+      max_event_code: 6
+  reports:
+    ############################################################################
+    # We report the number of unique devices which had each connection reason
+    ############################################################################
+    - report_name: policy_connection_reasons_unique_devices
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # We report the total number of connection reasons
+    ############################################################################
+    - report_name: policy_connection_reasons_count
+      id: 2
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/02"
+
+################################################################################
+# Disconnection at Policy layer
+#
+# On each disconnection at the Policy layer, log the reason for the
+# disconnection.
+################################################################################
+- id: 318
+  metric_name: policy_disconnection
+  metric_type: EVENT_OCCURRED
+  metric_dimensions:
+    - dimension: reason
+      event_codes:
+        0: Unknown
+        1: FailedToConnect
+        2: FidlConnectRequest
+        3: FidlStopClientConnectionsRequest
+        4: ProactiveNetworkSwitch
+        5: DisconnectDetectedFromSme
+        6: RegulatoryRegionChange
+        7: Startup
+        8: NetworkUnsaved
+        9: NetworkConfigUpdated
+      max_event_code: 9
+  reports:
+    ############################################################################
+    # We report the number of unique devices which had each disconnection reason
+    ############################################################################
+    - report_name: policy_disconnection_reasons_unique_devices
+      id: 1
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # We report the total number of disconnection reasons
+    ############################################################################
+    - report_name: policy_disconnection_reasons_count
+      id: 2
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/02"
