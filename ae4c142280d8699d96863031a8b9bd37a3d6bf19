@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5d76aa3_0a293a95",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-03T01:32:45Z",
+      "side": 1,
+      "message": "Adding Saman as I think he owns the error log metrics.",
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe958dc7_924280ef",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-03T01:32:45Z",
+      "side": 1,
+      "message": "All the comments on these reports seem valuable. How do you plan to keep them?",
+      "range": {
+        "startLine": 201,
+        "startChar": 8,
+        "endLine": 201,
+        "endChar": 13
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68132d1a_d1d93c11",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-03T01:32:45Z",
+      "side": 1,
+      "message": "I can\u0027t find anything that is logging this metric, and the capacitor files are empty. fxb/45365 seems to have not been completed. Perhaps we can just remove this?",
+      "range": {
+        "startLine": 401,
+        "startChar": 15,
+        "endLine": 401,
+        "endChar": 29
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c69c5d5d_d22d81f7",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-03T01:32:45Z",
+      "side": 1,
+      "message": "I don\u0027t think replacing one report with many makes sense in general. I think we need to identify what the current report is being used for and choose one aggregation procedure.",
+      "range": {
+        "startLine": 422,
+        "startChar": 35,
+        "endLine": 422,
+        "endChar": 48
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff91b38e_e03551a2",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 556,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-03T01:32:45Z",
+      "side": 1,
+      "message": "I\u0027m not sure this is the right replacement report type. FLEETWIDE_MEANS is also an option. I can only find scripts that are using the sum and count fields from the report, but that\u0027s only in the scripts I can see. We may need to talk to the owners of this to understand better what they want.",
+      "range": {
+        "startLine": 556,
+        "startChar": 19,
+        "endLine": 556,
+        "endChar": 45
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5c63302_ffc58878",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-03T01:32:45Z",
+      "side": 1,
+      "message": "How did you choose this? It seems too small to me. A device can probably experience thousands of different errors being logged in a day.",
+      "range": {
+        "startLine": 629,
+        "startChar": 21,
+        "endLine": 629,
+        "endChar": 24
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
