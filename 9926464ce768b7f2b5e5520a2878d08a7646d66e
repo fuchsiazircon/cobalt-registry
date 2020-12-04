@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1086fbae_1fea9efc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2020-12-04T21:31:03Z",
+      "side": 1,
+      "message": "The configs LGTM, adding Griffin for privacy review since this metric could be closely tied to user actions.",
+      "revId": "9926464ce768b7f2b5e5520a2878d08a7646d66e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
