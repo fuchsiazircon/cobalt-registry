@@ -87,6 +87,24 @@
       "parentUuid": "55b30c48_a25f7a3c",
       "revId": "d3c2937ab80cb415e5189339c537140afa53ff7b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65ff9761_59e7352a",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2020-12-04T23:37:42Z",
+      "side": 1,
+      "message": "d\u0027oh!",
+      "parentUuid": "8c6d272b_27e7cbeb",
+      "revId": "d3c2937ab80cb415e5189339c537140afa53ff7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
