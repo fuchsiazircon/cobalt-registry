@@ -69,6 +69,24 @@
       "parentUuid": "177bdaf4_6d37bc06",
       "revId": "d3c2937ab80cb415e5189339c537140afa53ff7b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8c6d272b_27e7cbeb",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-12-04T23:34:03Z",
+      "side": 1,
+      "message": "Still got the \"update_\" prefix :)",
+      "parentUuid": "55b30c48_a25f7a3c",
+      "revId": "d3c2937ab80cb415e5189339c537140afa53ff7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
