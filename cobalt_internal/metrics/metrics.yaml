@@ -56,7 +56,6 @@ metric_definitions:
           step_size: 100000  # 100KB
           num_buckets: 1000  # max: 100MB
       local_aggregation_period: 1
-      local_aggregation_procedure: SUM_PROCEDURE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA

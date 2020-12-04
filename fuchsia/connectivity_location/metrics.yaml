@@ -103,7 +103,7 @@ metric_definitions:
   reports:
     - report_name: emergency_get_current_latency_histogram
       id: 1
-      report_type: HOURLY_VALUE_HISTOGRAMS
+      report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       int_buckets: *egcl_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
@@ -152,7 +152,7 @@ metric_definitions:
   reports:
     - report_name: emergency_get_current_accuracy_histogram
       id: 1
-      report_type: HOURLY_VALUE_HISTOGRAMS
+      report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       int_buckets: *egca_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
