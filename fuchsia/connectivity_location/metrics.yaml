@@ -107,6 +107,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
       int_buckets: *egcl_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      local_aggregation_procedure: SUM_PROCEDURE
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/08"
@@ -156,6 +157,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
       int_buckets: *egca_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      local_aggregation_procedure: SUM_PROCEDURE
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/08"
