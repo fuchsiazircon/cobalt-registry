@@ -331,10 +331,13 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SUM_PROCEDURE
     - report_name: a2dp_total_number_of_seconds_streamed_across_fleet
       id: 2
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: SUM_PROCEDURE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
