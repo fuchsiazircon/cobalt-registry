@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2307d0c8_4b7f3fa8",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2020-12-04T23:26:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "748f9f78_9b90c5e1",
+      "revId": "d3c2937ab80cb415e5189339c537140afa53ff7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "177bdaf4_6d37bc06",
@@ -31,6 +49,24 @@
       "writtenOn": "2020-12-04T21:16:13Z",
       "side": 1,
       "message": "here too",
+      "revId": "d3c2937ab80cb415e5189339c537140afa53ff7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "55b30c48_a25f7a3c",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2020-12-04T23:26:09Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "177bdaf4_6d37bc06",
       "revId": "d3c2937ab80cb415e5189339c537140afa53ff7b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
