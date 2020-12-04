@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "748f9f78_9b90c5e1",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 628,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-12-04T21:16:13Z",
+      "side": 1,
+      "message": "I talked this over with aaron yesterday, and  and we thought it got confusing using \"update_\" prefix everywhere. I think it reads better if we just remove the prefix and use \"attempts_...\".",
+      "revId": "d3c2937ab80cb415e5189339c537140afa53ff7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "177bdaf4_6d37bc06",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 665,
+      "author": {
+        "id": 28182
+      },
+      "writtenOn": "2020-12-04T21:16:13Z",
+      "side": 1,
+      "message": "here too",
+      "revId": "d3c2937ab80cb415e5189339c537140afa53ff7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
