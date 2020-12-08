@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4dfd004_d31bb60f",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-12-08T21:32:58Z",
+      "side": 1,
+      "message": "Are there just two states in practice?",
+      "revId": "09fb65b03df5c9360b94069033e394db5ba1dbd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "253999c8_b252d0d2",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2020-12-08T21:32:58Z",
+      "side": 1,
+      "message": "Do we want to include all states here, i.e., use the same thermal_state dimension as above? Doing so seems more flexible.",
+      "revId": "09fb65b03df5c9360b94069033e394db5ba1dbd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
