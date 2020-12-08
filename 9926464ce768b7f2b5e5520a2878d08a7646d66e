@@ -16,6 +16,23 @@
       "message": "The configs LGTM, adding Griffin for privacy review since this metric could be closely tied to user actions.",
       "revId": "9926464ce768b7f2b5e5520a2878d08a7646d66e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6da89032_7cf999a7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2020-12-08T18:11:50Z",
+      "side": 1,
+      "message": "LGTM for Privacy. ",
+      "revId": "9926464ce768b7f2b5e5520a2878d08a7646d66e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
