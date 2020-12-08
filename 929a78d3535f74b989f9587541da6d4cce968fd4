@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b75512d_0f4a814a",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 529,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2020-12-08T19:57:33Z",
+      "side": 1,
+      "message": "Probably should also use camel case here similar to EventType",
+      "range": {
+        "startLine": 529,
+        "startChar": 17,
+        "endLine": 529,
+        "endChar": 28
+      },
+      "revId": "929a78d3535f74b989f9587541da6d4cce968fd4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
