@@ -9,7 +9,7 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 11
+# Next Metric ID: 13
 #
 # Reserved: Metric ID 2 (deleted in fxrev.dev/437254)
 #####################################################################
@@ -492,3 +492,62 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/08/18"
     # also_log_locally: true
+
+################################################################################
+# audio_thermal_state_duration
+#
+# Total amount of time (ns) spent in each 'thermal_state' since boot. The
+# 'thermal_state' dimension is used to select and identify which state the
+# device is in, with "normal" representing the baseline state, and consecutive
+# states representing the various thermal configuration states available.
+################################################################################
+- id: 11
+  metric_name: audio_thermal_state_duration
+  metric_type: ELAPSED_TIME
+
+  metric_dimensions:
+    - dimension: thermal_state
+      event_codes: &thermal_state_event_codes
+        0: normal
+        1: state_1
+        2: state_2
+
+  reports:
+    - report_name: audio_thermal_state_duration_stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/08"
+
+################################################################################
+# audio_thermal_state_transitions
+#
+# We log the number of thermal state transitions per device. The histogram
+# groups devices into buckets, with each bucket corresponding to the count of
+# 'state_transitions' to a 'thermal_state'.
+################################################################################
+- id: 12
+  metric_name: audio_thermal_state_transitions
+  metric_type: INT_HISTOGRAM
+
+  metric_dimensions:
+    - dimension: state_transition
+      event_codes: *thermal_state_event_codes
+  int_buckets:
+    linear:
+      floor: 0
+      num_buckets: 50
+      step_size: 1
+
+  reports:
+    - report_name: audio_thermal_state_transitions_histograms
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/08"
