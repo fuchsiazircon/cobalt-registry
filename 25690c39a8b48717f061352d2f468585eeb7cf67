@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "901794bd_89aa5c72",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 296,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-08T18:41:07Z",
+      "side": 1,
+      "message": "As we discussed yesterday, I\u0027m not sure that the replacement HOURLY_VALUE_NUMERIC_STATS is right for this one. But that can be considered in another CL.",
+      "range": {
+        "startLine": 296,
+        "startChar": 19,
+        "endLine": 296,
+        "endChar": 38
+      },
+      "revId": "25690c39a8b48717f061352d2f468585eeb7cf67",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7316f3c1_e1806499",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-08T18:41:07Z",
+      "side": 1,
+      "message": "This report is missing from the replacement metric. Intentional?",
+      "range": {
+        "startLine": 308,
+        "startChar": 19,
+        "endLine": 308,
+        "endChar": 38
+      },
+      "revId": "25690c39a8b48717f061352d2f468585eeb7cf67",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
