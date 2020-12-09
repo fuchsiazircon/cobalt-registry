@@ -111,6 +111,30 @@
       },
       "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dea0fec8_1e77466b",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-12-09T21:54:56Z",
+      "side": 1,
+      "message": "IIRC, the problem with checking if the field exists in the protobuf and omitting it for observations from older devices, is that causes our Flume pipeline to aggregate those results separately since dimensions are part of our Flume keys.  This causes quite a lot of headaches for us (both in data processing/report generation as well as in data visualization) that we\u0027d prefer to avoid since this case is pretty rare (I think this is only the second CL I\u0027ve seen where a dimension was added).",
+      "parentUuid": "fd3f05dc_863a858f",
+      "range": {
+        "startLine": 204,
+        "startChar": 8,
+        "endLine": 204,
+        "endChar": 20
+      },
+      "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
