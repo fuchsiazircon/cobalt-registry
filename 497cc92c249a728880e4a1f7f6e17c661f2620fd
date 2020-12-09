@@ -87,6 +87,30 @@
       },
       "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd3f05dc_863a858f",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2020-12-09T21:33:40Z",
+      "side": 1,
+      "message": "In the go link it mentioned the reason is protobuf default value being 0, but it is possible to check if a field exists in protobuf",
+      "parentUuid": "2f67cc31_e89f7da3",
+      "range": {
+        "startLine": 204,
+        "startChar": 8,
+        "endLine": 204,
+        "endChar": 20
+      },
+      "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
