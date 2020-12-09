@@ -63,6 +63,30 @@
       },
       "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f67cc31_e89f7da3",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-12-09T21:10:53Z",
+      "side": 1,
+      "message": "Can you pm me the link to where/how you\u0027re seeing that?  I suspect that when you see that, you\u0027re looking at data from days before our server pipeline picked up the registry change, when the dimensions array would be populated with just the single dimension.  Then when you query the data, if you\u0027re pulling the dimensions into their own columns using the SAFE_OFFSET function, that will return `null` when the offset doesn\u0027t exist in the array.  For any data processed after our server pipeline picked up the registry change, even from devices that are only sending up the one dimension in its observations, our server will interpret the missing dimension as having the 0-value of that missing dimension.  More details on this should be in the go link documented above.",
+      "parentUuid": "95852f2f_a9a086a7",
+      "range": {
+        "startLine": 204,
+        "startChar": 8,
+        "endLine": 204,
+        "endChar": 20
+      },
+      "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
