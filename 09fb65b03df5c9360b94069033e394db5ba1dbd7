@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "aaccf1bc_71ff5279",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 513,
+      "author": {
+        "id": 46344
+      },
+      "writtenOn": "2020-12-09T17:32:47Z",
+      "side": 1,
+      "message": "Currently, yes. Is this updatable if future thermal configs add more states? Otherwise, it may be smart to add more now, up to the potential maximum.",
+      "parentUuid": "a4dfd004_d31bb60f",
+      "revId": "09fb65b03df5c9360b94069033e394db5ba1dbd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "253999c8_b252d0d2",
         "filename": "fuchsia/media/metrics.yaml",
         "patchSetId": 1
@@ -31,6 +49,24 @@
       "writtenOn": "2020-12-08T21:32:58Z",
       "side": 1,
       "message": "Do we want to include all states here, i.e., use the same thermal_state dimension as above? Doing so seems more flexible.",
+      "revId": "09fb65b03df5c9360b94069033e394db5ba1dbd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c71ca3e0_b0cbbae2",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 540,
+      "author": {
+        "id": 46344
+      },
+      "writtenOn": "2020-12-09T17:32:47Z",
+      "side": 1,
+      "message": "Sure, done.",
+      "parentUuid": "253999c8_b252d0d2",
       "revId": "09fb65b03df5c9360b94069033e394db5ba1dbd7",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
