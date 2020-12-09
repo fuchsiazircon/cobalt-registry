@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69e0d24c_3281fcea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-12-09T08:56:36Z",
+      "side": 1,
+      "message": "+Griffin for privacy review of the new metrics",
+      "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20c2caf1_f310858c",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-12-09T08:56:36Z",
+      "side": 1,
+      "message": "Is this metric already being reported by devices?  If so, for devices that are already reporting the metric, would it make sense for those devices to be classified as using a monotonic clock?  If not, then you should likely reserved code 0 for \"Unset\", so that you can easily filter out earlier devices that did not know yet about this new dimension.  See go/cobalt-registry-changes#adding-dimensions-to-an-existing-metric for more details.",
+      "range": {
+        "startLine": 204,
+        "startChar": 8,
+        "endLine": 204,
+        "endChar": 20
+      },
+      "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
