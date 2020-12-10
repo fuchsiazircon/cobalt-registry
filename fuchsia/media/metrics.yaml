@@ -498,7 +498,7 @@ metric_definitions:
 #
 # Total amount of time (ns) spent in each 'thermal_state' since boot. The
 # 'thermal_state' dimension is used to select and identify which state the
-# device is in, with "normal" representing the baseline state, and consecutive
+# device is in, with "Normal" representing the baseline state, and consecutive
 # states representing the various thermal configuration states available.
 ################################################################################
 - id: 11
@@ -508,9 +508,9 @@ metric_definitions:
   metric_dimensions:
     - dimension: thermal_state
       event_codes: &thermal_state_event_codes
-        0: normal
-        1: state_1
-        2: state_2
+        0: Normal
+        1: State1
+        2: State2
 
   reports:
     - report_name: audio_thermal_state_duration_stats
