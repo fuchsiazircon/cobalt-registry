@@ -18,6 +18,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "771d8cef_dd397e1d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-12-10T03:49:16Z",
+      "side": 1,
+      "message": "(dropping my vote until we shift the dimension values up by one to account for 0 \u003d unreported.",
+      "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "20c2caf1_f310858c",
