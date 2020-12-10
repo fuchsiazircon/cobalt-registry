@@ -135,6 +135,30 @@
       },
       "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3cb64151_232f01a5",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 204,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-12-10T03:48:40Z",
+      "side": 1,
+      "message": "I think that the pipeline should treat missing dimensions as nulls, so that there\u0027s similar behavior between the existing devices and the existing reports when a dimension is added (even though it is a rare operation).\n\ni.e., I think that the dimensions should end up action like an Option\u003cfoo\u003e.\n\nI think for us, we ended up reworking our metrics because we realized that we wanted more dimensions once we started collecting some observations, and looking at the results.  I don\u0027t think that long-term, we\u0027ll be the only ones to do that, although the 1.0 -\u003e 1.1 conversion will be a time for people to make these sorts of changes.\n\nIn the meantime, I think it is easiest if we never use 0, except as a \"don\u0027t care\" value.",
+      "parentUuid": "dea0fec8_1e77466b",
+      "range": {
+        "startLine": 204,
+        "startChar": 8,
+        "endLine": 204,
+        "endChar": 20
+      },
+      "revId": "497cc92c249a728880e4a1f7f6e17c661f2620fd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
