@@ -33,6 +33,24 @@
       "message": "Fine with me but I don\u0027t think this is necessary, unless there is a cobalt style guide I\u0027m not aware of.",
       "revId": "d6a4cc1f4abdc8851d1db6c28f076745c90500eb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8953669f_0a953383",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46344
+      },
+      "writtenOn": "2020-12-10T22:17:41Z",
+      "side": 1,
+      "message": "Ah, I found some metrics that use this case. Forgoing this CL. Thanks :-)",
+      "parentUuid": "ea9f89f3_c600687c",
+      "revId": "d6a4cc1f4abdc8851d1db6c28f076745c90500eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
