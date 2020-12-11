@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a11832d_71a0558f",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2020-12-11T23:25:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "548f2d56_7384b585",
+      "range": {
+        "startLine": 58,
+        "startChar": 0,
+        "endLine": 64,
+        "endChar": 0
+      },
+      "revId": "26dc6291d91a6241f10538eea4968514676206cf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4fad4ad4_9d9062a6",
@@ -47,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0aaa220a_452746db",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 546,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2020-12-11T23:25:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4fad4ad4_9d9062a6",
+      "range": {
+        "startLine": 534,
+        "startChar": 5,
+        "endLine": 546,
+        "endChar": 17
+      },
+      "revId": "26dc6291d91a6241f10538eea4968514676206cf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c74366ef_80352e48",
@@ -60,6 +108,30 @@
       "writtenOn": "2020-12-11T21:23:51Z",
       "side": 1,
       "message": "Let\u0027s insert `0: Unknown` here as well.",
+      "range": {
+        "startLine": 590,
+        "startChar": 6,
+        "endLine": 590,
+        "endChar": 18
+      },
+      "revId": "26dc6291d91a6241f10538eea4968514676206cf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df7690e2_be42f73e",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 590,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2020-12-11T23:25:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c74366ef_80352e48",
       "range": {
         "startLine": 590,
         "startChar": 6,
