@@ -33,6 +33,24 @@
       "message": "Since old devices has Wall \u003d 1, how about keep that and make Monotonic \u003d 2?",
       "revId": "2533eb604df60d2e7f87b057399580317012165f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5cf3b69b_2987a4ad",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2020-12-11T23:53:11Z",
+      "side": 1,
+      "message": "+1",
+      "parentUuid": "ff496966_0aa2bf65",
+      "revId": "2533eb604df60d2e7f87b057399580317012165f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
