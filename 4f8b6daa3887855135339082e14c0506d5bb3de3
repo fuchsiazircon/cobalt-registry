@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f23e4ea7_0994a272",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2020-12-12T02:13:51Z",
+      "side": 1,
+      "message": "Fuchsia CL the requires this:\nhttps://fuchsia-review.googlesource.com/c/fuchsia/+/460916",
+      "revId": "4f8b6daa3887855135339082e14c0506d5bb3de3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
