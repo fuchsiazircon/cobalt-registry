@@ -47,6 +47,11 @@ metric_definitions:
         29: "BlobfsInactive"
         30: "ContiguousPoolFree"
         31: "ProtectedPoolFree"
+        32: "PagerTotal"
+        33: "PagerNewest"
+        34: "PagerOldest"
+        35: "DiscardableLocked"
+        36: "DiscardableUnlocked"
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/11/01"
