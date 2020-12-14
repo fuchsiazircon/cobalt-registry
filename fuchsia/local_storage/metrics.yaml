@@ -834,6 +834,33 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/10/08"
 
+################################################################################
+# Oldest on-disk version
+#
+# The component string field tracks the oldest on-disk version whilst a
+# dimension is used to track the real storage sub-component. This metric is
+# incremented upon every mount.
+################################################################################
+- id: 28
+  metric_name: version
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: component
+      event_codes:
+        0: unknown
+        1: fvm
+        2: blobfs
+        3: minfs
+  reports:
+    - report_name: version_mount_counts
+      id: 1
+      candidate_file: fuchsia/local_storage/versions.txt
+      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/14"
+
 # FTL Metrics
 # Reserved Range: [2000, 3000)
 
