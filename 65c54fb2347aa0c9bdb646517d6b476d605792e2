@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca9d1f95_cf00a058",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 47319
+      },
+      "writtenOn": "2020-12-15T21:57:47Z",
+      "side": 1,
+      "message": "Friendly ping.",
+      "revId": "65c54fb2347aa0c9bdb646517d6b476d605792e2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
