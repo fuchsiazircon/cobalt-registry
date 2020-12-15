@@ -35,6 +35,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba94a2e7_c17875f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 11
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2020-12-15T21:47:29Z",
+      "side": 1,
+      "message": "LGTM for privacy. The histogram buckets have an appropriately low limit.",
+      "revId": "2533eb604df60d2e7f87b057399580317012165f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ff496966_0aa2bf65",
