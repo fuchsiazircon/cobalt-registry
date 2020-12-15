@@ -96,7 +96,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/06/06"
+    expiration_date: "2021/06/06"
 
 #####################################################################
 # per_project_logger_calls_made
