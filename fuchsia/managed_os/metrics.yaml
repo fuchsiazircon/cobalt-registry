@@ -2,6 +2,30 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
+# NOTA BENE
+# Despite not being numerically indexed, a metric's dimensions are
+# sequentially ordered. When adding new dimensions to a metric, unreported
+# fields are back-filled with null values, but new reports will report the
+# dimension as having an empty value associated with its 0-index. When new
+# dimensions are added to a metric, one cannot discern between valid events
+# with a 0 value, and metrics reported from devices that did not know about
+# the new dimension.
+#
+# This was realized after already having added additional dimensions to
+# metrics in this file.
+#
+# To avoid invalidating absolutely all historical data, and because this is
+# not an issue for initial metrics -- every metric must measure at least one
+# dimension -- the first dimension may use its 0-indexed code to represent
+# something meaningful to the dimension.
+#
+# For consistency throughout the rest of the file, and to support
+# extensibility of metric dimensions in the future, all subsequent dimensions
+# use "Unreported" as the code for the 0-index of that dimension.
+#
+# Reviewers and contributors: please maintain this practice when adding new
+# metrics here.
+
 metric_definitions:
 
 #####################################################################
@@ -15,7 +39,7 @@ metric_definitions:
   metric_name: update_check_response_time
   metric_type: ELAPSED_TIME
   metric_dimensions:
-    - dimension: result
+    - dimension: Result
       event_codes:
         0: Success
         1: Failed
@@ -37,7 +61,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_check_interval
@@ -50,17 +74,19 @@ metric_definitions:
   metric_name: update_check_interval
   metric_type: ELAPSED_TIME
   metric_dimensions:
-    - dimension: result
+    - dimension: Result
       event_codes:
         0: Success
-    - dimension: clock
+    - dimension: Clock
       event_codes:
-        0: Monotonic
+        0: Unreported
         1: Wall
-    - dimension: initiator
+        2: Monotonic
+    - dimension: Initiator
       event_codes:
-        0: ScheduledTask
+        0: Unreported
         1: OnDemand
+        2: ScheduledTask
   reports:
     #####################################################################
     # update_check_interval_histogram
@@ -107,7 +133,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_duration
@@ -125,7 +151,7 @@ metric_definitions:
   metric_name: update_duration
   metric_type: ELAPSED_TIME
   metric_dimensions:
-    - dimension: result
+    - dimension: Result
       event_codes:
         0: Success
         1: Failed
@@ -148,7 +174,7 @@ metric_definitions:
     #####################################################################
     # update_duration_histogram_10sec_buckets
     #
-    # Linear histogram of 10sec buckets over the 0-15 minute range
+    # Linear histogram of 10sec buckets over a 0-15 minute range
     #####################################################################
     - report_name: update_duration_histogram_10sec_buckets
       id: 1
@@ -162,7 +188,7 @@ metric_definitions:
     #####################################################################
     # update_duration_histogram_1min_buckets
     #
-    # Linear histogram of 1 minute buckets over the 1-2 hour range
+    # Linear histogram of 1 minute buckets over a 1-2 hour range
     #####################################################################
     - report_name: update_duration_histogram_1min_buckets
       id: 2
@@ -175,7 +201,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_duration_from_first_seen
@@ -184,26 +210,31 @@ metric_definitions:
 # successfully applied it.
 #
 # Computed based on the elapsed time from when an update was "first
-# see" by the client (when the version was first received in an
-# "update" response from omaha to when the application of the update
+# seen" by the client (when the version was first received in an
+# "update" response from omaha) to when the application of the update
 # has completed, including all retries and waits, excluding the time
 # to reboot into the new version.
 #
 # Logged when an update has been successfully applied (staged for
-# booting into)
+# booting into).
 #####################################################################
 - id: 4
   metric_name: update_duration_from_first_seen
   metric_type: ELAPSED_TIME
   metric_dimensions:
-    - dimension: result
+    - dimension: Result
       event_codes:
         0: Success
+    - dimension: Clock
+      event_codes:
+        0: Unreported
+        1: Monotonic
+        2: Wall
   reports:
     #####################################################################
     # update_duration_from_first_seen_histogram
     #
-    # Exponential histogram starting from 10 seconds to 121 days.
+    # Exponential histogram starting from 10 seconds, extending to 121 days.
     #####################################################################
     - report_name: update_duration_from_first_seen_histogram
       id: 4083657128 # legacy long report_id
@@ -217,7 +248,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_check_failure
@@ -229,7 +260,7 @@ metric_definitions:
   metric_name: update_check_failure
   metric_type: EVENT_OCCURRED
   metric_dimensions:
-    - dimension: reason
+    - dimension: Reason
       event_codes:
         0: Omaha
         1: Network
@@ -251,31 +282,31 @@ metric_definitions:
     #####################################################################
     # update_check_failure_reason_device_count
     #
-    # count of number of devices that are seeing a given error each day
+    # Count of number of devices that see a given error each day/
     #####################################################################
     - report_name: update_check_failure_reason_device_count
       id: 1
       report_type: UNIQUE_N_DAY_ACTIVES
       local_privacy_noise_level: NONE
       window_size:
-       - 1
+       - 1 # day
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # requests_per_check
 #
 # Number of requests to omaha within a single update attempt to check
-# for the availability of an update. Logged when an update check is
-# done.
+# for the availability of an update.
+# Logged when an update check is performed.
 #####################################################################
 - id: 6
   metric_name: requests_per_check
   metric_type: EVENT_COUNT
   metric_dimensions:
-    - dimension: result
+    - dimension: Result
       event_codes:
         0: Success
         1: Failed
@@ -348,7 +379,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # attempts_to_successful_check
@@ -360,7 +391,7 @@ metric_definitions:
   metric_name: attempts_to_successful_check
   metric_type: EVENT_COUNT
   metric_dimensions:
-    - dimension: result
+    - dimension: Result
       event_codes:
         0: Success
   reports:
@@ -381,13 +412,13 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # waited_for_reboot_duration
 #
 # Elapsed microseconds from having finished applying the update to
-# when finally running that software, it is sent after the reboot
+# when finally running that software; this is sent after the reboot
 # (and includes the rebooting time).
 # Logged when we are running the new version after reboot.
 #####################################################################
@@ -395,7 +426,7 @@ metric_definitions:
   metric_name: waited_for_reboot_duration
   metric_type: ELAPSED_TIME
   metric_dimensions:
-    - dimension: result
+    - dimension: Result
       event_codes:
         0: Success
   reports:
@@ -416,20 +447,20 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # failed_boot_attempts
 #
 # Number of time an update failed to boot into new version.
-# Logged when we are running the new version after reboot or fallback
-# to the old version.
+# Logged when we are running the new version after reboot or when
+# we have reverted to the old version.
 #####################################################################
 - id: 9
   metric_name: failed_boot_attempts
   metric_type: EVENT_COUNT
   metric_dimensions:
-    - dimension: result
+    - dimension: Result
       event_codes:
         0: Success
   reports:
@@ -450,7 +481,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/01"
+    expiration_date: "2021/11/01"
 
 #####################################################################
 # update_check_failure_count
@@ -462,7 +493,7 @@ metric_definitions:
   metric_name: update_check_failure_count
   metric_type: EVENT_COUNT
   metric_dimensions:
-    - dimension: reason
+    - dimension: Reason
       event_codes:
         0: Omaha
         1: Network
@@ -487,7 +518,7 @@ metric_definitions:
           initial_step: 1
           step_multiplier: 2
       window_size:
-        - 1
+        - 1 # day
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     #####################################################################
     # per_device_linear_histogram
@@ -504,8 +535,192 @@ metric_definitions:
           num_buckets: 64
           step_size: 1
       window_size:
-        - 1
+        - 1 # day
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/11/01"
+
+#####################################################################
+# update_check_performed
+#
+# Records that an update check was performed and the disposition of
+# that check.
+# Logged when an update check is completed, regardless of
+# disposition.
+#####################################################################
+- id: 11
+  metric_name: update_check_performed
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: CheckResult
+      event_codes:
+        0: Success
+        1: Failed
+    - dimension: Initiator
+      event_codes:
+        0: Unreported
+        1: ScheduledTask
+        2: OnDemand
+    - dimension: Availability
+      event_codes:
+        0: Unreported
+        1: UpdateAvailable
+        2: NoUpdateAvailable
+    - dimension: UpdateResult
+      event_codes:
+        0: Unreported
+        1: None
+        2: Success
+        3: Failed
+  reports:
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of update checks performed per
+    # device per day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      aggregation_type: SUM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 64
+          step_size: 1
+      window_size:
+        - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+#####################################################################
+# omaha_event_lost
+#
+# Records that an Omaha event report was interrupted and lost, and
+# logged in this case.
+#####################################################################
+- id: 12
+  metric_name: omaha_event_lost
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: EventType
+      event_codes:
+        0: Unknown
+        1: DownloadComplete
+        2: InstallComplete
+        3: UpdateComplete
+        4: UpdateDownloadStarted
+        5: UpdateDownloadFinished
+        6: RebootedAfterUpdate
+    - dimension: EventResult
+      event_codes:
+        0: Unreported
+        1: Error
+        2: Success
+        3: SuccessAndRestartRequired
+        4: SuccessAndAppRestartRequired
+        5: Cancelled
+        6: ErrorInSystemInstaller
+        7: UpdateDeferred
+  reports:
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of lost Omaha events per device
+    # per day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      aggregation_type: SUM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 64
+          step_size: 1
+      window_size:
+        - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+#####################################################################
+# attempts_per_device_day
+#
+# Records the number of times omaha-client attempts to install an
+# update.
+# Logged after update attempt, regardless of disposition.
+#####################################################################
+- id: 13
+  metric_name: attempts_per_device_day
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: Result
+      event_codes:
+        0: Success
+        1: Failed
+  reports:
+    #####################################################################
+    # device_count_attempts_histogram
+    #
+    # Linear histogram of the number devices that have seen N consecutive
+    # failures applying an update per day.
+    #####################################################################
+    - report_name: device_count_attempts_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      aggregation_type: SUM
+      int_buckets:
+        linear:
+          floor: 1
+          num_buckets: 32
+          step_size: 1
+      window_size:
+        - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+#####################################################################
+# attempts_to_reach_success
+#
+# Records the number of times omaha-client attempts to perform an
+# installation before it succeeds.
+# Logged after update attempt, regardless of disposition.
+#####################################################################
+- id: 14
+  metric_name: attempts_to_reach_success
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    - dimension: Result
+      event_codes:
+        0: Success
+        1: Failed
+  reports:
+    #####################################################################
+    # device_count_attempts_histogram
+    #
+    # Linear histogram of the number devices that have seen N consecutive
+    # update attempts, rolling over each day.
+    #####################################################################
+    - report_name: device_count_attempts_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      aggregation_type: MAX
+      int_buckets:
+        linear:
+          floor: 1
+          num_buckets: 32
+          step_size: 1
+      window_size:
+        - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+
