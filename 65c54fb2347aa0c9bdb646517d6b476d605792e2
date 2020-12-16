@@ -16,6 +16,23 @@
       "message": "Friendly ping.",
       "revId": "65c54fb2347aa0c9bdb646517d6b476d605792e2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f301753b_81601cf1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2020-12-16T23:24:49Z",
+      "side": 1,
+      "message": "LGTM for privacy.",
+      "revId": "65c54fb2347aa0c9bdb646517d6b476d605792e2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
