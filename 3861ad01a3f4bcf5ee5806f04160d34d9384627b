@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8184960_923bb125",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2020-12-17T20:39:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "21d01b1b_b75bc65d",
+      "range": {
+        "startLine": 379,
+        "startChar": 54,
+        "endLine": 379,
+        "endChar": 59
+      },
+      "revId": "3861ad01a3f4bcf5ee5806f04160d34d9384627b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7c2eb63e_b425fba4",
@@ -37,6 +61,30 @@
       "writtenOn": "2020-12-17T19:09:55Z",
       "side": 1,
       "message": "Just to verify - it will be legal to send event codes between these, we just won\u0027t have friendly names defined?",
+      "range": {
+        "startLine": 383,
+        "startChar": 7,
+        "endLine": 383,
+        "endChar": 20
+      },
+      "revId": "3861ad01a3f4bcf5ee5806f04160d34d9384627b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b05ab4b1_f446d76a",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2020-12-17T20:39:48Z",
+      "side": 1,
+      "message": "Hmm - it\u0027s not explicitly disallowed by the rules here: https://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/metric_definition.proto#295\n\nZach, could you confirm?",
+      "parentUuid": "7c2eb63e_b425fba4",
       "range": {
         "startLine": 383,
         "startChar": 7,
