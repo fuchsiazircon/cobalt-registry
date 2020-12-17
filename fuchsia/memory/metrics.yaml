@@ -189,3 +189,78 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2020/11/01"
+
+################################################################################
+# Sysmem high Water memory usage
+#
+# The maximum amount of memory used in an allocator at any time since the
+# system was booted. Updated by Lapis (using the sysmem inspect data) once
+# every 5 minutes.
+################################################################################
+- id: 4
+  metric_name: memory_usage_high_water
+  metric_type: MEMORY_USAGE
+  metric_dimensions:
+    - dimension: allocator
+      event_codes: &allocator_event_codes
+        0: Ram
+        1: ContiguousRam
+        2: AmlogicSecure
+        3: AmlogicSecureVdec
+        4: GoldfishDeviceLocal
+        5: GoldfishHostVisible
+  reports:
+    - report_name: high_water_max_per_device
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: high_water_histogram_per_device
+      id: 2
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        linear:
+          # Each bucket is 1 MB.
+          floor: 0
+          num_buckets: 512
+          step_size: 1048576
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/17"
+
+################################################################################
+# Sysmem Memory usage
+#
+# The current memory consumption from a sysmem allocator. Updated by Lapis
+# (using the sysmem inspect data) once every 5 minutes.
+################################################################################
+- id: 5
+  metric_name: memory_usage
+  metric_type: MEMORY_USAGE
+  metric_dimensions:
+    - dimension: allocator
+      event_codes: *allocator_event_codes
+  reports:
+    - report_name: memory_usage_max_per_device
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: memory_usage_histogram_per_device
+      id: 2
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets:
+        linear:
+          # Each bucket is 1 MB.
+          floor: 0
+          num_buckets: 512
+          step_size: 1048576
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/17"
