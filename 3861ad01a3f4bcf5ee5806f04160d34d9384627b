@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21d01b1b_b75bc65d",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-12-17T19:09:55Z",
+      "side": 1,
+      "message": "optional, but the analysis might be a bit cleaner if the bin sizes were the same for the RTT and the offset.",
+      "range": {
+        "startLine": 379,
+        "startChar": 54,
+        "endLine": 379,
+        "endChar": 59
+      },
+      "revId": "3861ad01a3f4bcf5ee5806f04160d34d9384627b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c2eb63e_b425fba4",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2020-12-17T19:09:55Z",
+      "side": 1,
+      "message": "Just to verify - it will be legal to send event codes between these, we just won\u0027t have friendly names defined?",
+      "range": {
+        "startLine": 383,
+        "startChar": 7,
+        "endLine": 383,
+        "endChar": 20
+      },
+      "revId": "3861ad01a3f4bcf5ee5806f04160d34d9384627b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
