@@ -16,6 +16,23 @@
       "message": "Hi folks,\n\nI built this locally, specifically removing the generated file to ensure it would be re-created. This build worked, so I am hopeful this does not block integration.\n\nIn the interest of unblocking a few follow-on work items we have queued behind this, re-requesting review from y\u0027all. Sorry about that.",
       "revId": "0fc64b367608cdfb2d631daa31c3a92c524c0123",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41011606_cd8763b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-12-17T03:47:18Z",
+      "side": 1,
+      "message": "lgtm, and the new metrics/reports are nearly identical to http://fxrev.dev/457834 which this is relanding (only difference is capitalization of values), so also carrying over the privacy approval.",
+      "revId": "0fc64b367608cdfb2d631daa31c3a92c524c0123",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
