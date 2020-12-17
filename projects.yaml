@@ -99,3 +99,6 @@
     - project_name:    time
       project_id:      6
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    sysmem
+      project_id:      8
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
