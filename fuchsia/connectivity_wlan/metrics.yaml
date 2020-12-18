@@ -2034,7 +2034,8 @@ metric_definitions:
 # Disconnection at Policy layer
 #
 # On each disconnection at the Policy layer, log the reason for the
-# disconnection.
+# disconnection. This disconnect codes directly correspond to the
+# DisconnectReason enum defined in fuchsia.wlan.sme.
 ################################################################################
 - id: 318
   metric_name: policy_disconnection
@@ -2052,7 +2053,8 @@ metric_definitions:
         7: Startup
         8: NetworkUnsaved
         9: NetworkConfigUpdated
-      max_event_code: 9
+        10: Testing
+      max_event_code: 10
   reports:
     ############################################################################
     # We report the number of unique devices which had each disconnection reason
