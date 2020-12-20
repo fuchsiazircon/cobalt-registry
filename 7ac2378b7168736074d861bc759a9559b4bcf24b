@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ab96a3f_3a2882be",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 55824
+      },
+      "writtenOn": "2020-12-20T00:40:53Z",
+      "side": 1,
+      "message": "Comment removed by: Nicolas Sylvain; Reason:  ",
+      "revId": "7ac2378b7168736074d861bc759a9559b4bcf24b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
