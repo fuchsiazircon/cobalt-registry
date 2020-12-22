@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4aaa565b_d2c28e8d",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2020-12-22T16:09:16Z",
+      "side": 1,
+      "message": "I\u0027d imagine this would overflow on Astro.\n\n500 slices is only 32KiB * 500 \u003d\u003d 15.63MIB.\n\nFor Astro we almost want a bimodal distribution centered around the \"target\" sizes for minfs and blobfs respectively, with small steps either way around them. Does Cobalt support something like that? If not, we could blow this up into two metrics.",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
