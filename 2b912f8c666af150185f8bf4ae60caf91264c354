@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5a2f39d8_eb35a9ad",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1048,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2020-12-22T16:09:38Z",
+      "side": 1,
+      "message": "Can we log oldest_revision too?",
+      "range": {
+        "startLine": 1048,
+        "startChar": 15,
+        "endLine": 1048,
+        "endChar": 33
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4aaa565b_d2c28e8d",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 2
