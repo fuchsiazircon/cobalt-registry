@@ -93,6 +93,30 @@
       },
       "revId": "3861ad01a3f4bcf5ee5806f04160d34d9384627b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "daedd9fd_936a0eee",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 383,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2020-12-22T20:58:48Z",
+      "side": 1,
+      "message": "Yes, you can send any code values between these two numbers.  In the output report, it will replace non-enumerated event codes with \"\u003ccode N\u003e\" where N is the event code number.",
+      "parentUuid": "b05ab4b1_f446d76a",
+      "range": {
+        "startLine": 383,
+        "startChar": 7,
+        "endLine": 383,
+        "endChar": 20
+      },
+      "revId": "3861ad01a3f4bcf5ee5806f04160d34d9384627b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
