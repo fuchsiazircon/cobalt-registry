@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d66f8cbc_ca8b795a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-22T18:45:37Z",
+      "side": 1,
+      "message": "There\u0027s at least one existing set of memory metrics, created by davemoore@ and used by gracelaw@ to create the fuchsia memory dashboard at go/tq-memory-metrics:\nhttps://fuchsia.googlesource.com/cobalt-registry/+/refs/heads/master/fuchsia/memory/metrics.yaml\n\nI think etiennej@ and ambre@ are looking to improve on these existing memory metrics, and have plans to add new metrics to capture more fine grained data.\n\nPerhaps there\u0027s some overlap in this different work that can be done together?\n\nEven if not, I\u0027m concerned about the organization of the different projects relating to memory. Perhaps this new project should instead be merged into the existing memory project? At minimum, I think a more descriptive name is in order to differentiate it from the existing and future memory projects.",
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6de4af3_f3da908c",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-22T18:45:37Z",
+      "side": 1,
+      "message": "Please add to these comments a description of what triggers the logging to occur, and how frequently.",
+      "range": {
+        "startLine": 14,
+        "startChar": 13,
+        "endLine": 14,
+        "endChar": 19
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94e0f61d_22316cb5",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-22T18:45:37Z",
+      "side": 1,
+      "message": "There\u0027s a metric type specifically for memory usage: MEMORY_USAGE. Any reason not to use it?",
+      "range": {
+        "startLine": 18,
+        "startChar": 15,
+        "endLine": 18,
+        "endChar": 26
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2cdfe955_db1d1a13",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-22T18:45:37Z",
+      "side": 1,
+      "message": "I don\u0027t think you should have a space in the event code label.",
+      "range": {
+        "startLine": 23,
+        "startChar": 11,
+        "endLine": 23,
+        "endChar": 21
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "26aad98c_492ee00b",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-22T18:45:37Z",
+      "side": 1,
+      "message": "There\u0027s a lot of buckets here. Perhaps exponential buckets would be better?",
+      "range": {
+        "startLine": 39,
+        "startChar": 6,
+        "endLine": 39,
+        "endChar": 17
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc8c27f2_04844c8e",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-22T18:45:37Z",
+      "side": 1,
+      "message": "Please add to these comments a description of what triggers the logging to occur, and how frequently. Also, how does this differ from the metric above?",
+      "range": {
+        "startLine": 53,
+        "startChar": 6,
+        "endLine": 53,
+        "endChar": 13
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "83495b2e_a9d2795c",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2020-12-22T18:45:37Z",
+      "side": 1,
+      "message": "Update this comment, and follow the instructions.",
+      "range": {
+        "startLine": 29,
+        "startChar": 9,
+        "endLine": 29,
+        "endChar": 16
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
