@@ -861,6 +861,168 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/12/14"
 
+#####################################################################
+# Total inodes
+#
+# Total number of inodes, either free or in use, in the system.
+# The metrics will help us understand the size of inode table. This number in
+# might also help understand other fragmentation metrics, namely file_in_use and
+# extent_containers_in_use better.
+#####################################################################
+- id: 29
+  metric_name: total_inodes
+  metric_type: MEMORY_USAGE
+  reports:
+    - report_name: total_inodes_count
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/23"
+
+#####################################################################
+# Files in use
+#
+# Total number of files, (or blobs in case of blobfs), in use in the system.
+# This number may vary largely across builds or when the device has additional
+# packages installed other than system base packages.
+#####################################################################
+- id: 30
+  metric_name: file_in_use
+  metric_type: MEMORY_USAGE
+  reports:
+    - report_name: files_in_use_count
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/23"
+
+
+#####################################################################
+# Extent containers in use
+#
+# File/blob may use one or more extents, a pointer to a set of blocks. Extent
+# ontainers are collection of one or more extents. Large the number of extent
+# containers in use indicate higher fragmentation of the storage.
+#####################################################################
+- id: 31
+  metric_name: extent_containers_in_use
+  metric_type: MEMORY_USAGE
+  reports:
+    - report_name: extent_containers_in_use_count
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      aggregation_type: MAX
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/23"
+
+################################################################################
+# Extents per file fragmentation
+#
+# A histogram, aggregated in-process and logged to Cobalt every time filesystem
+# is mounted or unmounted, of extents used by a file/blob.
+# The histogram presents fragmentation at file/blob level. This metric will help
+# in understanding how defragmentation of certain files will help either to
+# recover extents or to improve read performance.
+################################################################################
+- id: 32
+  metric_name: extents_per_file
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: fragmentation_extents_per_file_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/23"
+
+################################################################################
+# In use block fragmentation
+#
+# A histogram, aggregated in-process and logged to Cobalt every time filesystem
+# is mounted or unmounted, of used contiguous blocks that represent contiguous
+# offset of a file.
+# The histogram shows used block fragmentation. This metric will help
+# in understand the effects of block allocation policy. The metric will also
+# help in targeting what blocks to move if we decide to defragment the system.
+################################################################################
+- id: 33
+  metric_name: in_use_fragments
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: fragmentation_in_use_fragments_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/23"
+
+################################################################################
+# Free fragments.
+#
+# A histogram, aggregated in-process and logged to Cobalt every time filesystem
+# is mounted or unmounted, of contiguous free blocks.
+# The histogram shows free block fragmentation. This metric will help
+# in understand likelyhood of running out of extents during a OTA.
+################################################################################
+- id: 34
+  metric_name: free_fragments
+  metric_type: INT_HISTOGRAM
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10
+      step_multiplier: 2
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: fragmentation_free_fragments_histogram
+      id: 1
+      report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/23"
+
+
 # FTL Metrics
 # Reserved Range: [2000, 3000)
 
