@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba6e3b82_0ff88bf2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28175
+      },
+      "writtenOn": "2020-12-23T20:38:00Z",
+      "side": 1,
+      "message": "I will add owners for review once you take look at this and related blobfs cl.",
+      "revId": "32309e1e8459f02bc3c9f576ccc14fb13f665735",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
