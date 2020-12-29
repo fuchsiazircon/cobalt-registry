@@ -69,6 +69,30 @@
       },
       "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efb94285_4cf6a686",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2020-12-29T18:31:52Z",
+      "side": 1,
+      "message": "There is going to be a rather particular distribution of the data for Astro devices.\n\n- Initially blobfs takes up about ~180MiB (about 5760 slices). There will be almost no variance here.\n- After a few OTAs, blobfs should take about ~388MiB (about 12400 slices). There will be almost no variance here.\n- Initially minfs takes up about ~3M (about 10 slices). There will be almost no variance here.\n- minfs can take an arbitrary amount between 3MiB-10MiB during normal use.\n\nGiven how different the distributions are, we should consider splitting this up into two distinct metrics, one for blobfs and one for minfs.\n\nBoth seem fine as linear, but they need different mins/maxes and steps.\n\nBlobfs could be something like (min: 5760, step: 32, buckets: 236) which covers the range [5760, 13312) (i.e. [180MiB, 416M)) in 1MiB chunks (32 slices \u003d\u003d 1MiB).\n\nMinfs could be something like (min: 0, step: 4, buckets: 128) which covers the range [0, 512) (i.e. [0MiB, 16MiB)) in 128K chunks.",
+      "parentUuid": "d0f4a767_47bb86b7",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
