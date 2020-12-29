@@ -45,6 +45,30 @@
       },
       "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0f4a767_47bb86b7",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2020-12-29T17:48:20Z",
+      "side": 1,
+      "message": "Are larger sizes more rare? Cobalt supports exponential histograms as well.\n\nFor use in Lapis w/ Inspect, btw, 500 is too many buckets. We support at most 250 buckets for a linear histogram and 249 buckets for an exponential histogram (to fit inside a 2048 byte block w/ 16 byte header, 8 byte entries, and 4 or 5 entries needed for metadata/over/underflow for linear or exponential histograms respectively).",
+      "parentUuid": "4aaa565b_d2c28e8d",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
