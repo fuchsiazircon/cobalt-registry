@@ -117,6 +117,30 @@
       },
       "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7a37037_34a343c6",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2021-01-05T18:57:02Z",
+      "side": 1,
+      "message": "Sorry for my naïvety, what is an INT_RANGE_HISTOGRAM v.s. an integer histogram?\n\nWhat I would like to see as output for this is a histogram telling us the number of devices which have some number (or a small range of numbers of) of slices allocated to blobfs and minfs respectively, based on the possible and likely value-ranges I detailed above.",
+      "parentUuid": "4287f3c2_38574ae1",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
