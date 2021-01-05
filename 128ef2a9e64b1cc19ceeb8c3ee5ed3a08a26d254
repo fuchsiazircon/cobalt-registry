@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9c44edb_c7cd8b9a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-05T18:39:33Z",
+      "side": 1,
+      "message": "Ok, I\u0027ve moved these metrics into the existing memory project. The most important addition with the new metrics is the \"high water mark\" for a pool, which is aggregated in sysmem at much finer granularity than the rest of the metrics system can possibly work at.",
+      "parentUuid": "d66f8cbc_ca8b795a",
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c6de4af3_f3da908c",
@@ -31,6 +49,30 @@
       "writtenOn": "2020-12-22T18:45:37Z",
       "side": 1,
       "message": "Please add to these comments a description of what triggers the logging to occur, and how frequently.",
+      "range": {
+        "startLine": 14,
+        "startChar": 13,
+        "endLine": 14,
+        "endChar": 19
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "889cf28b_2ccc8275",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-05T18:39:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c6de4af3_f3da908c",
       "range": {
         "startLine": 14,
         "startChar": 13,
@@ -64,6 +106,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "08eb1d17_9b8501a5",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-05T18:39:33Z",
+      "side": 1,
+      "message": "Ok, switched the metric to MEMORY_USAGE. The documentation mentioned that MEMORY_USAGE is deprecated and not included in cobalt 1.1, so I wasn\u0027t sure whether I should be using it.",
+      "parentUuid": "94e0f61d_22316cb5",
+      "range": {
+        "startLine": 18,
+        "startChar": 15,
+        "endLine": 18,
+        "endChar": 26
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2cdfe955_db1d1a13",
@@ -77,6 +143,30 @@
       "writtenOn": "2020-12-22T18:45:37Z",
       "side": 1,
       "message": "I don\u0027t think you should have a space in the event code label.",
+      "range": {
+        "startLine": 23,
+        "startChar": 11,
+        "endLine": 23,
+        "endChar": 21
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e6c5dff_835eb2ed",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-05T18:39:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2cdfe955_db1d1a13",
       "range": {
         "startLine": 23,
         "startChar": 11,
@@ -112,6 +202,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8f48763d_0b3bfc10",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-05T18:39:33Z",
+      "side": 1,
+      "message": "We really need the finest granularity when the pool is largest (and thus closest to out of memory). Is there an \"aggregation_type: MIN\"? If so we could record the free space in a pool instead of the used space, and use exponential buckets with that.\n\nAlso, how much of a cost is there to having 500 buckets rather than (for example) 20 buckets?",
+      "parentUuid": "26aad98c_492ee00b",
+      "range": {
+        "startLine": 39,
+        "startChar": 6,
+        "endLine": 39,
+        "endChar": 17
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bc8c27f2_04844c8e",
         "filename": "fuchsia/sysmem/metrics.yaml",
         "patchSetId": 1
@@ -123,6 +237,30 @@
       "writtenOn": "2020-12-22T18:45:37Z",
       "side": 1,
       "message": "Please add to these comments a description of what triggers the logging to occur, and how frequently. Also, how does this differ from the metric above?",
+      "range": {
+        "startLine": 53,
+        "startChar": 6,
+        "endLine": 53,
+        "endChar": 13
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a385e5ee_94bcada9",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-05T18:39:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc8c27f2_04844c8e",
       "range": {
         "startLine": 53,
         "startChar": 6,
@@ -146,6 +284,30 @@
       "writtenOn": "2020-12-22T18:45:37Z",
       "side": 1,
       "message": "Update this comment, and follow the instructions.",
+      "range": {
+        "startLine": 29,
+        "startChar": 9,
+        "endLine": 29,
+        "endChar": 16
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2fd5f1ba_97e01591",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-05T18:39:33Z",
+      "side": 1,
+      "message": "Removed new project, so not needed anymore.",
+      "parentUuid": "83495b2e_a9d2795c",
       "range": {
         "startLine": 29,
         "startChar": 9,
