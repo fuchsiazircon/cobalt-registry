@@ -93,6 +93,30 @@
       },
       "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4287f3c2_38574ae1",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2021-01-05T18:51:08Z",
+      "side": 1,
+      "message": "Luke pointed out that this is an INT_RANGE_HISTOGRAM report, and not an integer histogram metric (metric type here is event count).\n\nThis seems like it would work if you intend to sample every hour and get that turned into a histogram.",
+      "parentUuid": "efb94285_4cf6a686",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
