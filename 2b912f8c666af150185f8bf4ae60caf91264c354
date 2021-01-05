@@ -141,6 +141,30 @@
       },
       "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2cfb68d_56247e4c",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-01-05T19:11:59Z",
+      "side": 1,
+      "message": "In the above configuration, you\u0027ve defined a metric with a type EventCount. In V1.0 cobalt, EventCount is sort of a catch-all int type; in addition to being used to report the number-of-times a thing happened, it\u0027s also used to report raw integer types (you\u0027ll note that EventCount metrics have attributes available like \"median\"). \n\nthe \"fvm_slice_allocations\" metric is an EventCount metric that is using the EventCount type as a raw integer type. On device, every hour, the number of slice allocations is sampled and then sent to cobalt as a raw integer. \n\ncobalt offers configuration that acts on a metric and produces a new type of data; that is what this report is doing. the config being discussed is saying \"from the `fvm_slice_allocations` metric, build an integer histogram providing an integer histogram overview of the integers being uploaded",
+      "parentUuid": "b7a37037_34a343c6",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
