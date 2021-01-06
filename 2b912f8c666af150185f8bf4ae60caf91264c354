@@ -189,6 +189,30 @@
       },
       "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "012ed926_961bde37",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2021-01-06T16:49:37Z",
+      "side": 1,
+      "message": "Thanks Luke! So the INT_RANGE_HISTOGRAM is a report which takes in something like EventCount as input and generates a histogram of values.\n\nIs that based on combining all of the individual EventCounts from all clients, or is it locally aggregated? If it\u0027s locally aggregated this won\u0027t work for our needs. We want a histogram across all clients.",
+      "parentUuid": "8cafbbee_d12e2852",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
