@@ -237,6 +237,30 @@
       },
       "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c83c56fc_3764df08",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2021-01-06T18:40:31Z",
+      "side": 1,
+      "message": "Nice, then I think it matches my original understanding and I think the dimensions I suggested originally in this thread make sense, unless I\u0027m missing something still :)",
+      "parentUuid": "8da35130_711e71e0",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
