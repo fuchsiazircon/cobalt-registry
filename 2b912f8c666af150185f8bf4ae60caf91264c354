@@ -213,6 +213,30 @@
       },
       "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8da35130_711e71e0",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-01-06T17:58:05Z",
+      "side": 1,
+      "message": "It produces a single histogram for the metric, so its a fleetwide histogram. There is another report type called \"PER_DEVICE_HISTOGRAM\", which i\u0027m not too familiar with.",
+      "parentUuid": "012ed926_961bde37",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
