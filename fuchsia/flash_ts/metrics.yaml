@@ -40,7 +40,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2021/12/31"
 
 - id: 101
   metric_name: load_from_flash_migrated
@@ -55,7 +55,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2021/12/31"
 
 #####################################################################
 # cache_read
@@ -95,7 +95,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/01/21"
+    expiration_date: "2021/12/31"
 
 - id: 102
   metric_name: cache_read_migrated
@@ -110,7 +110,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/01/21"
+    expiration_date: "2021/12/31"
 
 #####################################################################
 # cache_write
@@ -147,7 +147,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/01/21"
+    expiration_date: "2021/12/31"
 
 - id: 103
   metric_name: cache_write_migrated
@@ -162,7 +162,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/01/21"
+    expiration_date: "2021/12/31"
 
 #####################################################################
 # parse_error
@@ -209,7 +209,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/01/21"
+    expiration_date: "2021/12/31"
 
 - id: 104
   metric_name: parse_error_migrated
@@ -224,7 +224,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/01/21"
+    expiration_date: "2021/12/31"
 
 #####################################################################
 # parse_warning
@@ -262,7 +262,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/01/21"
+    expiration_date: "2021/12/31"
 
 - id: 105
   metric_name: parse_warning_migrated
@@ -277,4 +277,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/01/21"
+    expiration_date: "2021/12/31"
