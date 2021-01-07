@@ -34,6 +34,24 @@
       "parentUuid": "b41f475e_aadb993e",
       "revId": "4804763253fafde5a90099988d997204f53e0c26",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5c8a5450_b7454221",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-07T19:48:50Z",
+      "side": 1,
+      "message": "Correct, I don\u0027t believe there is any issue with the source generator here, just the generated constant names will have a lot of extra underscores.",
+      "parentUuid": "f3904fb4_210f9368",
+      "revId": "4804763253fafde5a90099988d997204f53e0c26",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
