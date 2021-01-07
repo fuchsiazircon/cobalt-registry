@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71dfb19f_e30b5f7b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-01-07T02:00:45Z",
+      "side": 1,
+      "message": "At a glance, I think we\u0027re still sending all of the metrics from our prober and/or test_app2.  Although I didn\u0027t explicitly look at the prober and test_app2 code to confirm, as I expect we\u0027ll have to take a closer look at all the metrics later in the year anyway when we transition over to 1.1 metric types.  Let me know if you\u0027d prefer I take a closer look now anyway before we extend the date.\n\nI also chose to just extend by a year from the expired date, rather than a year from today, so that the next expiration comes during the middle of the year rather than right after next year\u0027s winter holidays.",
+      "revId": "8eb1c0a0906baaaa36d83024961b5897ec59a901",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
