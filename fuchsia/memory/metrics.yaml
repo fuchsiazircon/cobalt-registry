@@ -54,7 +54,7 @@ metric_definitions:
         36: "DiscardableUnlocked"
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/11/01"
+    expiration_date: "2022/01/07"
   reports:
     - report_name: memory_bucket_bytes
       id: 418864817 # legacy long report_id
@@ -122,7 +122,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/11/01"
+    expiration_date: "2022/01/07"
 
 #####################################################################
 # fuchsia memory usage with general breakdown and time-since-boot breakdown
@@ -188,4 +188,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/11/01"
+    expiration_date: "2022/01/07"
