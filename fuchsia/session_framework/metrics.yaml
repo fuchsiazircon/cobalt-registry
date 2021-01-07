@@ -38,7 +38,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/09/19"
+    expiration_date: "2022/01/07"
 
 #########################################################################################
 # element_launch_time
@@ -70,4 +70,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/09/19"
+    expiration_date: "2022/01/07"
