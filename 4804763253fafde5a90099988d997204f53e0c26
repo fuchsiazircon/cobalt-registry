@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b41f475e_aadb993e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-07T00:19:09Z",
+      "side": 1,
+      "message": "Adding Zach instead, as I\u0027m not sure what effect the use of square brackets will have in generated source files for the event code labels.\n\nzmbush@: should the registry validator allow this use of non-alphanumerics in the event code labels?",
+      "revId": "4804763253fafde5a90099988d997204f53e0c26",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
