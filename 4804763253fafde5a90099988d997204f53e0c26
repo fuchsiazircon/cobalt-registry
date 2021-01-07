@@ -16,6 +16,24 @@
       "message": "Adding Zach instead, as I\u0027m not sure what effect the use of square brackets will have in generated source files for the event code labels.\n\nzmbush@: should the registry validator allow this use of non-alphanumerics in the event code labels?",
       "revId": "4804763253fafde5a90099988d997204f53e0c26",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3904fb4_210f9368",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2021-01-07T19:44:17Z",
+      "side": 1,
+      "message": "FWIW I\u0027m able to build and test the dependent CL that uses the event code labels without any issues.\nhttps://fuchsia-review.googlesource.com/c/fuchsia/+/467360",
+      "parentUuid": "b41f475e_aadb993e",
+      "revId": "4804763253fafde5a90099988d997204f53e0c26",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
