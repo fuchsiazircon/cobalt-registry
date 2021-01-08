@@ -47,11 +47,11 @@ metric_definitions:
         29: "BlobfsInactive"
         30: "ContiguousPoolFree"
         31: "ProtectedPoolFree"
-        32: "[Addl]PagerTotal"
-        33: "[Addl]PagerNewest"
-        34: "[Addl]PagerOldest"
-        35: "[Addl]DiscardableLocked"
-        36: "[Addl]DiscardableUnlocked"
+        32: "PagerTotal"
+        33: "PagerNewest"
+        34: "PagerOldest"
+        35: "DiscardableLocked"
+        36: "DiscardableUnlocked"
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
