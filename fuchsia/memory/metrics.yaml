@@ -47,11 +47,17 @@ metric_definitions:
         29: "BlobfsInactive"
         30: "ContiguousPoolFree"
         31: "ProtectedPoolFree"
-        32: "PagerTotal"
-        33: "PagerNewest"
-        34: "PagerOldest"
-        35: "DiscardableLocked"
-        36: "DiscardableUnlocked"
+        32: "[Addl]PagerTotal"
+        33: "[Addl]PagerNewest"
+        34: "[Addl]PagerOldest"
+        35: "[Addl]DiscardableLocked"
+        36: "[Addl]DiscardableUnlocked"
+      event_code_aliases:
+        "[Addl]PagerTotal": "PagerTotal"
+        "[Addl]PagerNewest": "PagerNewest"
+        "[Addl]PagerOldest": "PagerOldest"
+        "[Addl]DiscardableLocked": "DiscardableLocked"
+        "[Addl]DiscardableUnlocked": "DiscardableUnlocked"
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
