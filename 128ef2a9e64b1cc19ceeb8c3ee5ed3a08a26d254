@@ -36,6 +36,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2a7bd47_fd1fd167",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-08T01:16:52Z",
+      "side": 1,
+      "message": "Adding Dave Moore as the current owner of the memory project, to approve this makes sense.\n\nIf it does, we should probably update go/cobalt-internal-registry-metadata for the memory project, as currently it only lists davemoore@ as the contact. Perhaps we should create a new group for this project if it is going to be used by multiple developers. (We can deal with that separate from this change.)",
+      "parentUuid": "d9c44edb_c7cd8b9a",
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c6de4af3_f3da908c",
@@ -130,6 +148,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0d57ffe_eaa20003",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-08T01:16:52Z",
+      "side": 1,
+      "message": "FYI, EVENT_COUNT is also deprecated and not included in Cobalt 1.1. In 1.1 there is just an INTEGER metric and the semantic type of the data is set in a different field.",
+      "parentUuid": "08eb1d17_9b8501a5",
+      "range": {
+        "startLine": 18,
+        "startChar": 15,
+        "endLine": 18,
+        "endChar": 26
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2cdfe955_db1d1a13",
@@ -214,6 +256,30 @@
       "side": 1,
       "message": "We really need the finest granularity when the pool is largest (and thus closest to out of memory). Is there an \"aggregation_type: MIN\"? If so we could record the free space in a pool instead of the used space, and use exponential buckets with that.\n\nAlso, how much of a cost is there to having 500 buckets rather than (for example) 20 buckets?",
       "parentUuid": "26aad98c_492ee00b",
+      "range": {
+        "startLine": 39,
+        "startChar": 6,
+        "endLine": 39,
+        "endChar": 17
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "52ce6b92_19608f21",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-08T01:16:52Z",
+      "side": 1,
+      "message": "There is an aggregation type of MIN:\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/report_definition.proto#705\nBut I think you would have to switch to PER_DEVICE_HISTOGRAM so you can use it.\n\nThe bandwidth cost would depend on how many unique values appear on a single device, as that will determine how many individual values are sent to the server. The privacy reviewer may also have a concern with the bucketing being too specific, and thus exposing individual values instead of aggregated values. Possibly there is also a cost for you as dealing with 500 buckets when querying the data can be onerous.",
+      "parentUuid": "8f48763d_0b3bfc10",
       "range": {
         "startLine": 39,
         "startChar": 6,
