@@ -54,6 +54,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ed38bd8_18f8f3da",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-01-08T02:11:25Z",
+      "side": 1,
+      "message": "The contact should be moved to a group anyway, as thats a requirement for how some  ACLs are managed in the Plx API when we generate visualizations.  I\u0027d filed a bug for that already: http://fxbug.dev/39569",
+      "parentUuid": "d2a7bd47_fd1fd167",
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c6de4af3_f3da908c",
