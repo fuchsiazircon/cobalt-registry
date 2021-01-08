@@ -34,6 +34,24 @@
       "parentUuid": "17ed48c6_8fb2540a",
       "revId": "2ccdc0e6ed1e1ee7be49cc90356dbe43d51cced6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15ad4bbb_00c9c4e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44717
+      },
+      "writtenOn": "2021-01-08T00:59:23Z",
+      "side": 1,
+      "message": "Excellent. Thanks Cameron!",
+      "parentUuid": "15e5dc82_1e95c362",
+      "revId": "2ccdc0e6ed1e1ee7be49cc90356dbe43d51cced6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
