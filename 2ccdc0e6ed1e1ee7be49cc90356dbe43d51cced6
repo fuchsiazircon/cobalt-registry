@@ -16,6 +16,24 @@
       "message": "Turns out I cannot simply rename the labels while memory monitor continues using the old generated event codes. I\u0027ll probably need to do this in two stages - add in the new event codes and land the memory monitor side changes, then remove the old event codes.",
       "revId": "2ccdc0e6ed1e1ee7be49cc90356dbe43d51cced6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "15e5dc82_1e95c362",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-08T00:58:01Z",
+      "side": 1,
+      "message": "You might be able to use aliases for the event codes:\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/metric_definition.proto#323",
+      "parentUuid": "17ed48c6_8fb2540a",
+      "revId": "2ccdc0e6ed1e1ee7be49cc90356dbe43d51cced6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
