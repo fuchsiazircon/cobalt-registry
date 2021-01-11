@@ -2078,3 +2078,57 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/12/02"
+
+################################################################################
+# Client functionality up-time at the policy layer.
+#
+# When client connections are disabled, log for how long they were enabled.
+################################################################################
+- id: 319
+  metric_name: client_connections_enabled_duration
+  metric_type: ELAPSED_TIME
+  reports:
+    - report_name: client_connections_enabled_duration
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      window_size:
+        - 1
+        - 7
+    - report_name: client_connections_enabled_toggles
+      id: 2
+      report_type: PER_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      window_size:
+        - 1
+        - 7
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/11"
+
+################################################################################
+# Access point up-time at the policy layer.
+#
+# When an AP is stopped, log for how long the AP was running.
+################################################################################
+- id: 320
+  metric_name: access_point_enabled_duration
+  metric_type: ELAPSED_TIME
+  reports:
+    - report_name: access_point_enabled_duration
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      window_size:
+        - 1
+        - 7
+    - report_name: access_point_enabled_toggles
+      id: 2
+      report_type: PER_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      window_size:
+        - 1
+        - 7
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/11"
