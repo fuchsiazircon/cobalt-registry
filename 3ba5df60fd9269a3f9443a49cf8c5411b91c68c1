@@ -16,6 +16,23 @@
       "message": "+Griffin for privacy review",
       "revId": "3ba5df60fd9269a3f9443a49cf8c5411b91c68c1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a9bdf16_2569b918",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-01-11T22:40:50Z",
+      "side": 1,
+      "message": "LGTM for privacy.",
+      "revId": "3ba5df60fd9269a3f9443a49cf8c5411b91c68c1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
