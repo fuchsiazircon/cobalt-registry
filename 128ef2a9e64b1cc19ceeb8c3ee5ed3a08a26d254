@@ -190,6 +190,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "349dcd35_4ffb198d",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-11T17:30:55Z",
+      "side": 1,
+      "message": "Actually switched this back to EVENT_COUNT, since it looks like lapis doesn\u0027t yet support reporting MEMORY_USAGE. In addition, since we\u0027re now measuring free memory I\u0027m not sure how well MEMORY_USAGE fits semantically.",
+      "parentUuid": "d0d57ffe_eaa20003",
+      "range": {
+        "startLine": 18,
+        "startChar": 15,
+        "endLine": 18,
+        "endChar": 26
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2cdfe955_db1d1a13",
@@ -298,6 +322,30 @@
       "side": 1,
       "message": "There is an aggregation type of MIN:\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/report_definition.proto#705\nBut I think you would have to switch to PER_DEVICE_HISTOGRAM so you can use it.\n\nThe bandwidth cost would depend on how many unique values appear on a single device, as that will determine how many individual values are sent to the server. The privacy reviewer may also have a concern with the bucketing being too specific, and thus exposing individual values instead of aggregated values. Possibly there is also a cost for you as dealing with 500 buckets when querying the data can be onerous.",
       "parentUuid": "8f48763d_0b3bfc10",
+      "range": {
+        "startLine": 39,
+        "startChar": 6,
+        "endLine": 39,
+        "endChar": 17
+      },
+      "revId": "128ef2a9e64b1cc19ceeb8c3ee5ed3a08a26d254",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80438b17_59885281",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-11T17:30:55Z",
+      "side": 1,
+      "message": "Ok, switched this to count free memory and have exponential buckets.",
+      "parentUuid": "52ce6b92_19608f21",
       "range": {
         "startLine": 39,
         "startChar": 6,
