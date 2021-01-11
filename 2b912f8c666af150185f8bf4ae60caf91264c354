@@ -26,6 +26,75 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6962d6c1_b47acd47",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1053,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-01-11T18:48:01Z",
+      "side": 1,
+      "message": "do you see these dimensions growing? if not, dimensions aren\u0027t required and you can leave this out if need be.",
+      "range": {
+        "startLine": 1050,
+        "startChar": 0,
+        "endLine": 1053,
+        "endChar": 17
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9b7c0fec_7150d15e",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1087,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-01-11T18:48:01Z",
+      "side": 1,
+      "message": "nit: generally want to provide report names that differ from metric, and provide info on how the report differs from the metric. eg \"fvm_slice_allocations_histogram\"\n\nthis link shows a good naming convention summary.\nhttps://source.corp.google.com/fuchsia/third_party/cobalt/src/logger/test_registries/all_report_types_test_registry.yaml;l\u003d25?q\u003dreport_type:%20INT_RANGE_HISTOGRAM\u0026sq\u003dpackage:%5Efuchsia",
+      "range": {
+        "startLine": 1087,
+        "startChar": 19,
+        "endLine": 1087,
+        "endChar": 40
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "259d877a_d0814318",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1093,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-01-11T18:48:01Z",
+      "side": 1,
+      "message": "not too familiar with the metric, but it seems like this histogram (with 500 buckets and a stepsize of 1) is assuming that every device will have between 0 and 500 slice allocations and will populate buckets accordingly. \n\ni believe that there can be significantly larger slice counts though, based on a comment by james? \n\none thing i may suggest is to just start collecting these metrics, without a histogram report, so that you can get a sense for data distribution. you can always update the config and start producing histogram reports later on.",
+      "range": {
+        "startLine": 1090,
+        "startChar": 7,
+        "endLine": 1093,
+        "endChar": 26
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4aaa565b_d2c28e8d",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 2
