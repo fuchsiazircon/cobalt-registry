@@ -133,7 +133,7 @@ metric_definitions:
         7: Wpa3Personal
         8: Wpa2Enterprise
         9: Wpa3Enterprise
-        10: Wpa2Legacy
+        # 10 removed by http://fxrev.dev/470379
         11: Wpa1Wpa2PersonalTkipOnly
         12: Wpa2PersonalTkipOnly
     - dimension: channel_band
