@@ -50,6 +50,23 @@
       "message": "Ping Griffin",
       "revId": "32309e1e8459f02bc3c9f576ccc14fb13f665735",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76a1091d_e5bbfcb8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28175
+      },
+      "writtenOn": "2021-01-12T22:02:38Z",
+      "side": 1,
+      "message": "Friendly ping Griffin ",
+      "revId": "32309e1e8459f02bc3c9f576ccc14fb13f665735",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
