@@ -22,6 +22,30 @@
       },
       "revId": "c61fb52453486ae301a83d85c1e5d21b618f78b7",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9843e0f4_f40d1afb",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 413,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-01-12T21:55:08Z",
+      "side": 1,
+      "message": "The legacy long report ID is from an earlier version of Cobalt, where we used to not explicitly specify the ID and would implicitly compute it from the report name.  For new reports, you can just use incrementing numbers starting at 1.",
+      "parentUuid": "3d9772d8_52d11008",
+      "range": {
+        "startLine": 413,
+        "startChar": 10,
+        "endLine": 413,
+        "endChar": 20
+      },
+      "revId": "c61fb52453486ae301a83d85c1e5d21b618f78b7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
