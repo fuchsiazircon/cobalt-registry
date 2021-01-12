@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d9772d8_52d11008",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 413,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2021-01-12T20:53:45Z",
+      "side": 1,
+      "message": "I just used the current unix timestamp for this, no idea if that\u0027s right but I think these just need to be unique.",
+      "range": {
+        "startLine": 413,
+        "startChar": 10,
+        "endLine": 413,
+        "endChar": 20
+      },
+      "revId": "c61fb52453486ae301a83d85c1e5d21b618f78b7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
