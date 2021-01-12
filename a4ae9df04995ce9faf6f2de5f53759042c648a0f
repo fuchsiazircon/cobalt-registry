@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcc56f8d_c6d0be67",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2021-01-12T21:17:45Z",
+      "side": 1,
+      "message": "This change can be submitted after http://fxrev.dev/468579 rolls.",
+      "revId": "a4ae9df04995ce9faf6f2de5f53759042c648a0f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
