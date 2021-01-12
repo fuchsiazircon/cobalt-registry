@@ -70,6 +70,30 @@
       },
       "revId": "c61fb52453486ae301a83d85c1e5d21b618f78b7",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e35cb201_ab744bf8",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 413,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-01-12T22:30:47Z",
+      "side": 1,
+      "message": "Yes, you can just change this report ID to 1.  Report IDs only need to be unique within each metric.",
+      "parentUuid": "e4e255c5_ab552175",
+      "range": {
+        "startLine": 413,
+        "startChar": 10,
+        "endLine": 413,
+        "endChar": 20
+      },
+      "revId": "c61fb52453486ae301a83d85c1e5d21b618f78b7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
