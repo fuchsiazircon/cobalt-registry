@@ -33,7 +33,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -61,7 +61,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 ################################################################################
 # Read Latency
@@ -88,7 +88,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -116,7 +116,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -144,7 +144,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -172,7 +172,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -200,7 +200,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -228,7 +228,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -256,7 +256,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -284,7 +284,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -312,7 +312,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 ################################################################################
 # Create Latency
@@ -339,7 +339,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 
 
 ################################################################################
@@ -367,7 +367,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2022/01/12"
 ################################################################################
 # Corruption Event
 #
@@ -405,9 +405,23 @@ metric_definitions:
       window_size:
         - 1
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+
+    # Tracks a per-device histogram of instances of corruption per day.
+    # Useful for tracking the number of devices which had a corruption event, across various
+    # channels or device configurations.
+    - report_name: corruption_per_device_histogram
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 64
+          step_size: 1
+      window_size:
+        - 1 # days
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/03/20"
+    expiration_date: "2021/01/12"
 
 # id: 15 deprecated.
 
@@ -458,7 +472,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/20"
+    expiration_date: "2022/01/12"
 ################################################################################
 # Page fault latency
 #
