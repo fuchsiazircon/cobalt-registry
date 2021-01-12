@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c51b5e5_8bcc8083",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-12T19:35:31Z",
+      "side": 1,
+      "message": "I\u0027m not sure this correctly describes the aggregation below. The minimum reported will be on a per device basis, and over the aggregation window period which you must specify (currently one day for the PER_DEVICE_NUMERIC_STATS report). It won\u0027t be since boot.\n\nOr does the system that logs this metric also hold onto the minimum value it has seen since boot? Perhaps it would be better to describe in this comment what the data being logged will be, and add comments to the reports below indicating what the expected values in the reports are after the report-specific aggregation is applied.",
+      "range": {
+        "startLine": 203,
+        "startChar": 2,
+        "endLine": 203,
+        "endChar": 19
+      },
+      "revId": "09c8f4a1c68693db1d36a15324c9f0fc29d08511",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b411c10_b1d5474a",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-12T19:35:31Z",
+      "side": 1,
+      "message": "Are you sure this is doing what you want? The aggregation type of MIN you added above will only apply to that report. This report does no aggregation. If you want to have an aggregation_type on this report, you would need to change its type to one that support aggregation, probably PER_DEVICE_HISTOGRAM.",
+      "range": {
+        "startLine": 228,
+        "startChar": 19,
+        "endLine": 228,
+        "endChar": 38
+      },
+      "revId": "09c8f4a1c68693db1d36a15324c9f0fc29d08511",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
