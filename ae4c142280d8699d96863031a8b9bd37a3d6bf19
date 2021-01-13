@@ -88,6 +88,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ccd501c2_9205183d",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-13T19:02:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fe958dc7_924280ef",
+      "range": {
+        "startLine": 201,
+        "startChar": 8,
+        "endLine": 201,
+        "endChar": 13
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "68132d1a_d1d93c11",
@@ -113,6 +137,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "da314287_79995e79",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 401,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-13T19:02:30Z",
+      "side": 1,
+      "message": "That feels out of scope for this CL.",
+      "parentUuid": "68132d1a_d1d93c11",
+      "range": {
+        "startLine": 401,
+        "startChar": 15,
+        "endLine": 401,
+        "endChar": 29
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c69c5d5d_d22d81f7",
         "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
         "patchSetId": 2
@@ -124,6 +172,30 @@
       "writtenOn": "2020-12-03T01:32:45Z",
       "side": 1,
       "message": "I don\u0027t think replacing one report with many makes sense in general. I think we need to identify what the current report is being used for and choose one aggregation procedure.",
+      "range": {
+        "startLine": 422,
+        "startChar": 35,
+        "endLine": 422,
+        "endChar": 48
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df9cd81e_af5621f9",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 422,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-13T19:02:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c69c5d5d_d22d81f7",
       "range": {
         "startLine": 422,
         "startChar": 35,
@@ -181,6 +253,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "af54c8e2_a774954e",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 556,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-13T19:02:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3a439121_48c3c869",
+      "range": {
+        "startLine": 556,
+        "startChar": 19,
+        "endLine": 556,
+        "endChar": 45
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f5c63302_ffc58878",
@@ -218,6 +314,30 @@
       "side": 1,
       "message": "We log at most 100 errors every 15 minutes, and for each error we send 64 bytes of its file name.",
       "parentUuid": "f5c63302_ffc58878",
+      "range": {
+        "startLine": 629,
+        "startChar": 21,
+        "endLine": 629,
+        "endChar": 24
+      },
+      "revId": "ae4c142280d8699d96863031a8b9bd37a3d6bf19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51e57e4c_f2a9927b",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 629,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-13T19:02:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "20c3be6b_28526ad5",
       "range": {
         "startLine": 629,
         "startChar": 21,
