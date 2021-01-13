@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "61159a6e_2f84c371",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-13T16:10:20Z",
+      "side": 1,
+      "message": "Yeah, the description was of the raw numbers reported from the device. I\u0027ve clarified it and added descriptions to each report.",
+      "parentUuid": "2c51b5e5_8bcc8083",
+      "range": {
+        "startLine": 203,
+        "startChar": 2,
+        "endLine": 203,
+        "endChar": 19
+      },
+      "revId": "09c8f4a1c68693db1d36a15324c9f0fc29d08511",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2b411c10_b1d5474a",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-12T19:35:31Z",
       "side": 1,
       "message": "Are you sure this is doing what you want? The aggregation type of MIN you added above will only apply to that report. This report does no aggregation. If you want to have an aggregation_type on this report, you would need to change its type to one that support aggregation, probably PER_DEVICE_HISTOGRAM.",
+      "range": {
+        "startLine": 228,
+        "startChar": 19,
+        "endLine": 228,
+        "endChar": 38
+      },
+      "revId": "09c8f4a1c68693db1d36a15324c9f0fc29d08511",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea1aa4f7_8c1f52c2",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 228,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-13T16:10:20Z",
+      "side": 1,
+      "message": "I\u0027d like both the aggregated summary statistics and the instantaneous histogram. I\u0027ll also add an aggregated histogram as well.\n\nAlso, what do the summary statistics go up to? I\u0027m interested in approximately 0.1th percentile, though the 1st percentile could also be interesting.",
+      "parentUuid": "2b411c10_b1d5474a",
       "range": {
         "startLine": 228,
         "startChar": 19,
