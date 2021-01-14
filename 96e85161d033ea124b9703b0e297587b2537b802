@@ -86,6 +86,23 @@
       "parentUuid": "e0d886cb_8a05d7a9",
       "revId": "96e85161d033ea124b9703b0e297587b2537b802",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8226abb5_1aaa6567",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2021-01-14T20:23:44Z",
+      "side": 1,
+      "message": "OK, I believe that is covered by Cobalt\u0027s delegation then.",
+      "revId": "96e85161d033ea124b9703b0e297587b2537b802",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
