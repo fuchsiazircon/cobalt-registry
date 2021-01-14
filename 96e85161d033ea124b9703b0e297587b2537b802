@@ -16,6 +16,24 @@
       "message": "LGTM from a WLAN perspective, though I\u0027m not familiar enough with the ELAPSED_TIME metric type to comment on that",
       "revId": "96e85161d033ea124b9703b0e297587b2537b802",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3521aed_57944d85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2021-01-14T18:33:50Z",
+      "side": 1,
+      "message": "I went rooting around and I found a bit more info about the report types.  The numeric aggregation report will give fleet-wide daily stats about number of occurrences of each event type and then broad overview of duration statistics (mean, median, min, max, and sum).  The per-device numeric stats looks like it breaks out the durations into percentiles for us.",
+      "parentUuid": "ecb86ac1_8c91b56f",
+      "revId": "96e85161d033ea124b9703b0e297587b2537b802",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
