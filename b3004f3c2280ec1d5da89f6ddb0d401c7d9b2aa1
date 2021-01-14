@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c06d50b6_b48f64cb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-14T19:16:28Z",
+      "side": 1,
+      "message": "This looks fine to me. I\u0027ll +1 for now, as I want davemoore@ to approve before I +2. And we still need privacy approval from Griffin.",
+      "revId": "b3004f3c2280ec1d5da89f6ddb0d401c7d9b2aa1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
