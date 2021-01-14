@@ -68,6 +68,24 @@
       "message": "To quickly clarify, reading the CL description, it looks like this is tracking events that are independent of user actions. Is that correct?",
       "revId": "96e85161d033ea124b9703b0e297587b2537b802",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2553a5a0_0a997228",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2021-01-14T20:06:41Z",
+      "side": 1,
+      "message": "I believe that is the case at the moment.  A user performs some initial configuration to provide their device with credentials and then there are various components that run in the background that do their best to keep the device associated with the network.  All of that happens automatically without any user intervention.  The toggling of the WLAN client mode on and off and the starting and stopping of the soft AP all happen without any user intervention.\n\nIn the future, if a device had a WLAN on/off toggle, some of the user\u0027s inputs might get blended in with the automated behavior.",
+      "parentUuid": "e0d886cb_8a05d7a9",
+      "revId": "96e85161d033ea124b9703b0e297587b2537b802",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
