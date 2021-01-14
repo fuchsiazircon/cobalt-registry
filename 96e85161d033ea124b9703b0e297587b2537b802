@@ -51,6 +51,23 @@
       "message": "Hi Griffin, I\u0027m hoping to add some metrics for tracking WLAN client and AP up times.  Could you please take a look for privacy review?",
       "revId": "96e85161d033ea124b9703b0e297587b2537b802",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0d886cb_8a05d7a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2021-01-14T19:31:53Z",
+      "side": 1,
+      "message": "To quickly clarify, reading the CL description, it looks like this is tracking events that are independent of user actions. Is that correct?",
+      "revId": "96e85161d033ea124b9703b0e297587b2537b802",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
