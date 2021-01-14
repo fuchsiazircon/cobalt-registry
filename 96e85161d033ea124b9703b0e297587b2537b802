@@ -34,6 +34,23 @@
       "parentUuid": "ecb86ac1_8c91b56f",
       "revId": "96e85161d033ea124b9703b0e297587b2537b802",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "769e3dda_f69ed4ad",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2021-01-14T18:48:32Z",
+      "side": 1,
+      "message": "Hi Griffin, I\u0027m hoping to add some metrics for tracking WLAN client and AP up times.  Could you please take a look for privacy review?",
+      "revId": "96e85161d033ea124b9703b0e297587b2537b802",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
