@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbe03960_e3eb0e5a",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1048,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-01-15T21:14:21Z",
+      "side": 1,
+      "message": "we get oldest revision from an existing metric",
+      "parentUuid": "5a2f39d8_eb35a9ad",
+      "range": {
+        "startLine": 1048,
+        "startChar": 15,
+        "endLine": 1048,
+        "endChar": 33
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6962d6c1_b47acd47",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-01-11T18:48:01Z",
       "side": 1,
       "message": "do you see these dimensions growing? if not, dimensions aren\u0027t required and you can leave this out if need be.",
+      "range": {
+        "startLine": 1050,
+        "startChar": 0,
+        "endLine": 1053,
+        "endChar": 17
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ea148bd_cdc42b6e",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1053,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-01-15T21:14:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6962d6c1_b47acd47",
       "range": {
         "startLine": 1050,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3df2c0c8_9be8e20c",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1087,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-01-15T21:14:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9b7c0fec_7150d15e",
+      "range": {
+        "startLine": 1087,
+        "startChar": 19,
+        "endLine": 1087,
+        "endChar": 40
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "259d877a_d0814318",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-01-11T18:48:01Z",
       "side": 1,
       "message": "not too familiar with the metric, but it seems like this histogram (with 500 buckets and a stepsize of 1) is assuming that every device will have between 0 and 500 slice allocations and will populate buckets accordingly. \n\ni believe that there can be significantly larger slice counts though, based on a comment by james? \n\none thing i may suggest is to just start collecting these metrics, without a histogram report, so that you can get a sense for data distribution. you can always update the config and start producing histogram reports later on.",
+      "range": {
+        "startLine": 1090,
+        "startChar": 7,
+        "endLine": 1093,
+        "endChar": 26
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d1859820_d0107a2f",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1093,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-01-15T21:14:21Z",
+      "side": 1,
+      "message": "I\u0027m going to take your advice and look at the data after we collect it for a bit to inform what the report should look like. This also unblocks setting up the lapis integration.",
+      "parentUuid": "259d877a_d0814318",
       "range": {
         "startLine": 1090,
         "startChar": 7,
@@ -322,6 +418,30 @@
       "side": 1,
       "message": "Nice, then I think it matches my original understanding and I think the dimensions I suggested originally in this thread make sense, unless I\u0027m missing something still :)",
       "parentUuid": "8da35130_711e71e0",
+      "range": {
+        "startLine": 1093,
+        "startChar": 0,
+        "endLine": 1094,
+        "endChar": 22
+      },
+      "revId": "2b912f8c666af150185f8bf4ae60caf91264c354",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bbeac66b_3d64abf3",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1094,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-01-15T21:14:21Z",
+      "side": 1,
+      "message": "Thanks everyone for there input here! For now I\u0027m going to set up the metric without a report so I can get a sense of the data we are seeing and use that to inform the details about what the buckets should look like, but I\u0027ll be referencing this comment thread when I have that data so I can get the right one set up.",
+      "parentUuid": "c83c56fc_3764df08",
       "range": {
         "startLine": 1093,
         "startChar": 0,
