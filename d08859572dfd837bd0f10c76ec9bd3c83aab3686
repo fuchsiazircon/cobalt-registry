@@ -16,6 +16,23 @@
       "message": "The latest version is somewhat simpler than the last one - I\u0027m just going to start the collection for the slice allocation counts, then I\u0027ll use that to inform the report details.\n\nI removed the format version for now because I think it\u0027ll be better to do something like the current oldest revision metric and collect it for all the filesystems with on-disk formats. The details about that are still a little up in the air and I decided it was out of scope for this cl.\n\nThis should be ready for review now.",
       "revId": "d08859572dfd837bd0f10c76ec9bd3c83aab3686",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c50552a2_08fe9bc5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-01-15T21:48:17Z",
+      "side": 1,
+      "message": "Adding griffin for privacy approval!",
+      "revId": "d08859572dfd837bd0f10c76ec9bd3c83aab3686",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
