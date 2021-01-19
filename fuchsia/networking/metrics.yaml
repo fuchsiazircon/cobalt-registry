@@ -20,7 +20,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: socket_count_max
       id: 1
@@ -56,7 +56,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: sockets_created
       id: 1
@@ -92,7 +92,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: sockets_destroyed
       id: 1
@@ -128,7 +128,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: packets_sent
       id: 1
@@ -154,7 +154,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: packets_received
       id: 1
@@ -180,7 +180,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: bytes_sent
       id: 1
@@ -206,7 +206,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: bytes_received
       id: 1
@@ -244,7 +244,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: tcp_connections_established_total
       id: 1
@@ -281,7 +281,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: tcp_connections_closed
       id: 1
@@ -318,7 +318,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: tcp_connections_reset
       id: 1
@@ -355,7 +355,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   reports:
     - report_name: tcp_connections_timed_out
       id: 1
@@ -392,7 +392,7 @@ metric_definitions:
   metric_type: EVENT_OCCURRED
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   metric_dimensions:
     - dimension: configuration_from_ndpra
       event_codes:
@@ -428,7 +428,7 @@ metric_definitions:
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/12/10"
+    expiration_date: "2022/01/19"
   metric_dimensions:
     - dimension: dynamic_ipv6_address_source
       event_codes:
