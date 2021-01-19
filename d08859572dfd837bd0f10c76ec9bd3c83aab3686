@@ -33,6 +33,23 @@
       "message": "Adding griffin for privacy approval!",
       "revId": "d08859572dfd837bd0f10c76ec9bd3c83aab3686",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d29ad42b_d10adf0b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-01-19T19:02:23Z",
+      "side": 1,
+      "message": "LGTM for privacy. ",
+      "revId": "d08859572dfd837bd0f10c76ec9bd3c83aab3686",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
