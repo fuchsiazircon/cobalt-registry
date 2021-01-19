@@ -16,6 +16,29 @@
       "message": "Grace, Saman, PTAL. ",
       "revId": "0c38af4ee3d5608b025d94334a637d7ef9a01daa",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "61907376_5da30b0a",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 47645
+      },
+      "writtenOn": "2021-01-19T22:08:42Z",
+      "side": 1,
+      "message": "Could you elaborate a bit how we arrived at this number? log-stats can (theoratically) report 100 new errors every 15 minutes. Are we assuming the buffer is flushed roughly every one hour?",
+      "range": {
+        "startLine": 727,
+        "startChar": 21,
+        "endLine": 727,
+        "endChar": 24
+      },
+      "revId": "0c38af4ee3d5608b025d94334a637d7ef9a01daa",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
