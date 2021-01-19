@@ -325,3 +325,50 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
+################################################################################
+# Schema Truncation Count
+#
+# The number of schemas the diagnostics platform truncated to avoid exceeding
+# size budget.
+#
+# Every minute we log a uint counter that increments each time a schema is truncated.
+#
+################################################################################
+- id: 8
+  metric_name: schema_truncation_count
+  metric_type: EVENT_COUNT
+  replacement_metric_id: 108
+  metric_dimensions: &stc_dimensions
+    - dimension: pipeline
+      event_codes:
+        0: All
+        1: Feedback
+        2: LegacyMetrics
+    - dimension: data_type
+      event_codes:
+        0: Inspect
+        1: Logs
+        2: Lifecycle
+  reports:
+    - report_name: schema_truncation_count
+      id: 8
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
+
+- id: 108
+  metric_name: schema_truncation_count_migrated
+  metric_dimensions: *stc_dimensions
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: schema_truncation_count
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/06/12"
