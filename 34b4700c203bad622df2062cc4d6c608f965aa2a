@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6ab582cc_ed2c512f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-20T20:51:43Z",
+      "side": 1,
+      "message": "This looks good from a format side, but I\u0027m not familiar enough with what triggers these events to be sure that they aren\u0027t indicative of user action. ",
+      "revId": "34b4700c203bad622df2062cc4d6c608f965aa2a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6a522b94_7e9bbce2",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-20T20:51:43Z",
+      "side": 1,
+      "message": "Is this something that could be indicative of user behavior?",
+      "range": {
+        "startLine": 331,
+        "startChar": 0,
+        "endLine": 332,
+        "endChar": 14
+      },
+      "revId": "34b4700c203bad622df2062cc4d6c608f965aa2a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "53466b68_18c447ec",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 361,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-20T20:51:43Z",
+      "side": 1,
+      "message": "Thank you for adding replacement metrics for your new metric.",
+      "range": {
+        "startLine": 361,
+        "startChar": 2,
+        "endLine": 361,
+        "endChar": 9
+      },
+      "revId": "34b4700c203bad622df2062cc4d6c608f965aa2a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
