@@ -63,6 +63,30 @@
       },
       "revId": "0c38af4ee3d5608b025d94334a637d7ef9a01daa",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6011afe3_bec7114a",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-20T19:23:55Z",
+      "side": 1,
+      "message": "I think it would be worth mentioning that in the comment. I also had this question while reviewing the change.",
+      "parentUuid": "c5ce6308_afd7a48d",
+      "range": {
+        "startLine": 727,
+        "startChar": 21,
+        "endLine": 727,
+        "endChar": 24
+      },
+      "revId": "0c38af4ee3d5608b025d94334a637d7ef9a01daa",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
