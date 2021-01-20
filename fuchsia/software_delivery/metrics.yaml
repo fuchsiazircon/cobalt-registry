@@ -306,6 +306,24 @@ metric_definitions:
         17: conflicting_blob_sources
         18: blob_header_deadline_exceeded
         19: blob_body_deadline_exceeded
+        20: http_bad_request
+        21: http_unauthorized
+        22: http_forbidden
+        23: http_not_found
+        24: http_method_not_allowed
+        25: http_request_timeout
+        26: http_precondition_failed
+        27: http_range_not_satisfiable
+        28: http_too_many_requests
+        29: http_internal_server_error
+        30: http_bad_gateway
+        31: http_service_unavailable
+        32: http_gateway_timeout
+        33: http_1xx
+        34: http_2xx
+        35: http_3xx
+        36: http_4xx
+        37: http_5xx
   reports:
     - report_name: fetch_blob_stats
       id: 1
@@ -552,6 +570,24 @@ metric_definitions:
         14: http
         15: hyper
         16: deadline_exceeded
+        17: http_bad_request
+        18: http_unauthorized
+        19: http_forbidden
+        20: http_not_found
+        21: http_method_not_allowed
+        22: http_request_timeout
+        23: http_precondition_failed
+        24: http_range_not_satisfiable
+        25: http_too_many_requests
+        26: http_internal_server_error
+        27: http_bad_gateway
+        28: http_service_unavailable
+        29: http_gateway_timeout
+        30: http_1xx
+        31: http_2xx
+        32: http_3xx
+        33: http_4xx
+        34: http_5xx
         32767: unexpected_tuf_error_variant
   reports:
     - report_name: create_tuf_client_stats
