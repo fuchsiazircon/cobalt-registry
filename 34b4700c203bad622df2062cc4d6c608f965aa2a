@@ -43,6 +43,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "9131ff42_08d4ea1e",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-01-20T20:53:05Z",
+      "side": 1,
+      "message": "nope. only indicitive of a components inspect hierarchy being too large to fit into its size budget for a crash report.",
+      "parentUuid": "6a522b94_7e9bbce2",
+      "range": {
+        "startLine": 331,
+        "startChar": 0,
+        "endLine": 332,
+        "endChar": 14
+      },
+      "revId": "34b4700c203bad622df2062cc4d6c608f965aa2a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "53466b68_18c447ec",
         "filename": "fuchsia/component_diagnostics/metrics.yaml",
         "patchSetId": 3
