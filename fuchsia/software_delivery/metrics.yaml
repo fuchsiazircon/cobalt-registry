@@ -306,6 +306,24 @@ metric_definitions:
         17: conflicting_blob_sources
         18: blob_header_deadline_exceeded
         19: blob_body_deadline_exceeded
+        20: http_bad_request
+        21: http_unauthorized
+        22: http_forbidden
+        23: http_not_found
+        24: http_method_not_allowed
+        25: http_request_timeout
+        26: http_conflict
+        27: http_gone
+        28: http_length_required
+        29: http_precondition_failed
+        30: http_payload_too_large
+        31: http_range_not_satisfiable
+        32: http_too_many_requests
+        33: http_client_closed_request
+        34: http_internal_server_error
+        35: http_bad_gateway
+        36: http_service_unavailable
+        37: http_gateway_timeout
   reports:
     - report_name: fetch_blob_stats
       id: 1
