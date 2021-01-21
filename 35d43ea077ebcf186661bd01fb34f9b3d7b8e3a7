@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41975762_d1205f87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:46:17Z",
+      "side": 1,
+      "message": "Please make sure that these replacement metrics will serve your needs as well as the existing ones do. They will become your only metrics when you migrate to Cobalt 1.1.\n\n",
+      "revId": "35d43ea077ebcf186661bd01fb34f9b3d7b8e3a7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c0c7713_6d85d4f2",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:46:17Z",
+      "side": 1,
+      "message": "Make sure that this local aggregation is acceptable. This will report the numeric stats for the max value per device-hour.",
+      "range": {
+        "startLine": 101,
+        "startChar": 35,
+        "endLine": 101,
+        "endChar": 48
+      },
+      "revId": "35d43ea077ebcf186661bd01fb34f9b3d7b8e3a7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d901c01a_96491892",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:46:17Z",
+      "side": 1,
+      "message": "Make sure that this local aggregation is acceptable. This will report the numeric stats for the max value per device-hour.",
+      "range": {
+        "startLine": 179,
+        "startChar": 35,
+        "endLine": 179,
+        "endChar": 48
+      },
+      "revId": "35d43ea077ebcf186661bd01fb34f9b3d7b8e3a7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3510da77_1b169b12",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:46:17Z",
+      "side": 1,
+      "message": "Make sure that this local aggregation is acceptable. This will report the numeric stats for the max value per device-hour.",
+      "range": {
+        "startLine": 272,
+        "startChar": 35,
+        "endLine": 272,
+        "endChar": 48
+      },
+      "revId": "35d43ea077ebcf186661bd01fb34f9b3d7b8e3a7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
