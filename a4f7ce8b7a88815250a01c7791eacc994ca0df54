@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "32035076_a4e1c904",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:28:36Z",
+      "side": 1,
+      "message": "Please make sure that these replacement metrics will serve your needs as well as the existing ones do. They will become your only metrics when you migrate to Cobalt 1.1.",
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c36f3a0d_9a562691",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:28:36Z",
+      "side": 1,
+      "message": "Please check which fields of the numeric aggregation you were using. This assumes you were only using sum and count. We can also make this a HOURLY_VALUE_NUMERIC_STATS or UNIQUE_DEVICE_NUMERIC_STATS if that suits your needs better.",
+      "range": {
+        "startLine": 72,
+        "startChar": 19,
+        "endLine": 72,
+        "endChar": 34
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b7126ea_5f31fa74",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:28:36Z",
+      "side": 1,
+      "message": "Same as above comment. Verify which fields of the NUMERIC_AGGREGATION you need.",
+      "range": {
+        "startLine": 132,
+        "startChar": 19,
+        "endLine": 132,
+        "endChar": 34
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a789476_29344acf",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:28:36Z",
+      "side": 1,
+      "message": "Verify which fields of the NUMERIC_AGGREGATION you need.",
+      "range": {
+        "startLine": 184,
+        "startChar": 19,
+        "endLine": 184,
+        "endChar": 34
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "657a98a7_c34655cd",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 664,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:28:36Z",
+      "side": 1,
+      "message": "Be aware that this metric cannot be migrated to Cobalt 1.1. If you need data of this type, consider if you can collect the same data using a metric of type STRING.",
+      "range": {
+        "startLine": 659,
+        "startChar": 0,
+        "endLine": 664,
+        "endChar": 81
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f880e5c4_bfb9bb20",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 710,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:28:36Z",
+      "side": 1,
+      "message": "Not 100% sure if this is how you want the values aggregated on-device.",
+      "range": {
+        "startLine": 710,
+        "startChar": 35,
+        "endLine": 710,
+        "endChar": 48
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
