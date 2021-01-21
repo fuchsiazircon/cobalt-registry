@@ -50,6 +50,24 @@
       "message": "Could you please update the expiration date to 2022? Thanks!",
       "revId": "8e3154dbb5d48817148310d2440b99c1618c2d37",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5695156_534dac6b",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T23:12:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c9e435a4_f93a6948",
+      "revId": "8e3154dbb5d48817148310d2440b99c1618c2d37",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
