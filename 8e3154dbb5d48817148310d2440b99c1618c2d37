@@ -16,6 +16,40 @@
       "message": "LGTM",
       "revId": "8e3154dbb5d48817148310d2440b99c1618c2d37",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2c130dac_991535cb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35832
+      },
+      "writtenOn": "2021-01-21T23:07:20Z",
+      "side": 1,
+      "message": "Nit on expiration date.",
+      "revId": "8e3154dbb5d48817148310d2440b99c1618c2d37",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9e435a4_f93a6948",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 503,
+      "author": {
+        "id": 35832
+      },
+      "writtenOn": "2021-01-21T23:07:20Z",
+      "side": 1,
+      "message": "Could you please update the expiration date to 2022? Thanks!",
+      "revId": "8e3154dbb5d48817148310d2440b99c1618c2d37",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
