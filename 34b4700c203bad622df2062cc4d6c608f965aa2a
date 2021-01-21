@@ -67,6 +67,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "19c69ccc_1f825355",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 332,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-21T21:31:06Z",
+      "side": 1,
+      "message": "Sounds good, thanks for confirming that.",
+      "parentUuid": "9131ff42_08d4ea1e",
+      "range": {
+        "startLine": 331,
+        "startChar": 0,
+        "endLine": 332,
+        "endChar": 14
+      },
+      "revId": "34b4700c203bad622df2062cc4d6c608f965aa2a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "53466b68_18c447ec",
         "filename": "fuchsia/component_diagnostics/metrics.yaml",
         "patchSetId": 3
