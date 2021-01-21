@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "028eb1f2_a0360a45",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2021-01-21T23:56:54Z",
+      "side": 1,
+      "message": "LG with a nit, except Dustin should look at stream_processor_events",
+      "revId": "9a74b48f1321eb73e292b625df266468251f3cd0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e2538aab_1f06e28a",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2021-01-21T23:56:54Z",
+      "side": 1,
+      "message": "nanoseconds",
+      "revId": "9a74b48f1321eb73e292b625df266468251f3cd0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
