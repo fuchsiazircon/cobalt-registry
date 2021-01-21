@@ -38,7 +38,8 @@ metric_definitions:
 - id: 1
   metric_name: update_check_response_time
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  replacement_metric_id: 101
+  metric_dimensions: &ucrt_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -52,13 +53,40 @@ metric_definitions:
     - report_name: update_check_response_timing_histogram
       id: 1631481055 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &ucrth_buckets
         exponential:
           floor: 0
           num_buckets: 20
           initial_step: 1000
           step_multiplier: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 101
+  metric_name: update_check_response_time_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY]
+  metric_dimensions: *ucrt_dimensions
+  metric_units: MILLISECONDS
+  reports:
+    #####################################################################
+    # update_check_response_timing_histogram
+    #
+    # Exponential histogram starting from 1ms to 1048576ms (about 17min)
+    #####################################################################
+    - report_name: update_check_response_timing_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 1
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/11/01"
@@ -73,7 +101,8 @@ metric_definitions:
 - id: 2
   metric_name: update_check_interval
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  replacement_metric_id: 102
+  metric_dimensions: &uci_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -135,6 +164,63 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/11/01"
 
+- id: 102
+  metric_name: update_check_interval_migrated
+  metric_type: INTEGER
+  metric_units: SECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions: *uci_dimensions
+  reports:
+    #####################################################################
+    # update_check_interval_histogram
+    #
+    # Exponential histogram starting from 1 seconds to 12.13 days.
+    #####################################################################
+    - report_name: update_check_interval_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 1
+          step_multiplier: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # linear_histogram_1min_buckets
+    #
+    # linear histogram covering 2 hours
+    #####################################################################
+    - report_name: linear_histogram_1min_buckets
+      id: 2
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 120
+          step_size: 60
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # linear_histogram_10min_buckets
+    #
+    # linear histogram covering 24 hours in 10-minute-sized buckets
+    #####################################################################
+    - report_name: linear_histogram_10min_buckets
+      id: 3
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 144
+          step_size: 600
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
 #####################################################################
 # update_duration
 #
@@ -148,9 +234,10 @@ metric_definitions:
 # Logged when an update is finished or when an update attempt fails.
 #####################################################################
 - id: 3
+  replacement_metric_id: 103
   metric_name: update_duration
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &ud_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -164,7 +251,7 @@ metric_definitions:
     - report_name: update_duration_histogram
       id: 4031733934 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &udh_buckets
         exponential:
           floor: 0
           num_buckets: 10
@@ -179,7 +266,7 @@ metric_definitions:
     - report_name: update_duration_histogram_10sec_buckets
       id: 1
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &udh10_buckets
         linear:
           floor: 0
           num_buckets: 90
@@ -193,12 +280,70 @@ metric_definitions:
     - report_name: update_duration_histogram_1min_buckets
       id: 2
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &udh1_buckets
         linear:
           floor: 0
           num_buckets: 120
           step_size: 60000000
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 103
+  metric_name: update_duration_migrated
+  metric_type: INTEGER
+  metric_units: SECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions: *ud_dimensions
+  reports:
+    #####################################################################
+    # update_duration_histogram
+    #
+    # Exponential histogram starting from 10 seconds to 170 minutes.
+    #####################################################################
+    - report_name: update_duration_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 10
+          step_multiplier: 2
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # update_duration_histogram_10sec_buckets
+    #
+    # Linear histogram of 10sec buckets over a 0-15 minute range
+    #####################################################################
+    - report_name: update_duration_histogram_10sec_buckets
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 90
+          step_size: 10
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # update_duration_histogram_1min_buckets
+    #
+    # Linear histogram of 1 minute buckets over a 1-2 hour range
+    #####################################################################
+    - report_name: update_duration_histogram_1min_buckets
+      id: 3
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 120
+          step_size: 60
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/11/01"
@@ -219,9 +364,10 @@ metric_definitions:
 # booting into).
 #####################################################################
 - id: 4
+  replacement_metric_id: 104
   metric_name: update_duration_from_first_seen
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &udffs_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -239,12 +385,39 @@ metric_definitions:
     - report_name: update_duration_from_first_seen_histogram
       id: 4083657128 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &udffs_buckets
         exponential:
           floor: 0
           num_buckets: 20
           initial_step: 10000000
           step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 104
+  metric_name: update_duration_from_first_seen_migrated
+  metric_type: INTEGER
+  metric_units: SECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions: *udffs_dimensions
+  reports:
+    #####################################################################
+    # update_duration_from_first_seen_histogram
+    #
+    # Exponential histogram starting from 10 seconds, extending to 121 days.
+    #####################################################################
+    - report_name: update_duration_from_first_seen_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 10
+          step_multiplier: 2
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -257,9 +430,10 @@ metric_definitions:
 # Logged when an update check is failed.
 #####################################################################
 - id: 5
+  replacement_metric_id: 105
   metric_name: update_check_failure
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &ucf_dimensions
     - dimension: Reason
       event_codes:
         0: Omaha
@@ -295,6 +469,38 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/11/01"
 
+- id: 105
+  metric_name: update_check_failure_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING] # TODO(http://fxbug.dev/69217): Replace this with a more appropriate semantic
+  metric_dimensions: *ucf_dimensions
+  reports:
+    #####################################################################
+    # update_check_failure_reason_count
+    #
+    # Occurrence count for each failure reason.
+    #####################################################################
+    - report_name: update_check_failure_reason_count
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # update_check_failure_reason_device_count
+    #
+    # Count of number of devices that see a given error each day/
+    #####################################################################
+    - report_name: update_check_failure_reason_device_count
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
 #####################################################################
 # requests_per_check
 #
@@ -303,9 +509,10 @@ metric_definitions:
 # Logged when an update check is performed.
 #####################################################################
 - id: 6
+  replacement_metric_id: 106
   metric_name: requests_per_check
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &rpc_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -319,7 +526,7 @@ metric_definitions:
     - report_name: requests_per_check_exponential_histogram
       id: 3306701443 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &rpceh_dimensions
         exponential:
           floor: 0
           num_buckets: 10
@@ -335,7 +542,7 @@ metric_definitions:
     - report_name: requests_per_check_linear_histogram
       id: 2
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &rpclh_dimensions
         linear:
           floor: 1
           num_buckets: 8
@@ -351,7 +558,7 @@ metric_definitions:
       id: 3
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MIN
-      int_buckets:
+      int_buckets: &rpcpdmh_dimensions
         linear:
           floor: 1
           num_buckets: 8
@@ -369,13 +576,75 @@ metric_definitions:
       id: 4
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      int_buckets:
+      int_buckets: &rpcpdmh_dimensions
         linear:
           floor: 1
           num_buckets: 8
           step_size: 1
       window_size:
         - 1 # 1 day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 106
+  metric_name: requests_per_check_migrated
+  metric_type: INTEGER
+  metric_dimensions: *rpc_dimensions
+  metric_units_other: "requests"
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    #####################################################################
+    # requests_per_check_exponential_histogram
+    #
+    # Exponential histogram starting from 1 to 1024.
+    #####################################################################
+    - report_name: requests_per_check_exponential_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *rpceh_dimensions
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
+    #####################################################################
+    # requests_per_check_linear_histogram
+    #
+    # Linear histogram starting from 1 to 8.
+    #####################################################################
+    - report_name: requests_per_check_linear_histogram
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *rpclh_dimensions
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
+    #####################################################################
+    # requests_per_check_per_device_min_histogram
+    #
+    # Linear histogram min aggregated starting from 1 to 8.
+    #####################################################################
+    - report_name: requests_per_check_per_device_min_histogram
+      id: 3
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *rpcpdmh_dimensions
+      local_aggregation_procedure: MIN_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
+    #####################################################################
+    # requests_per_check_per_device_max_histogram
+    #
+    # Per device Linear histogram max aggregated starting from 1 to 8.
+    #####################################################################
+    - report_name: requests_per_check_per_device_max_histogram
+      id: 4
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *rpcpdmh_dimensions
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -388,9 +657,10 @@ metric_definitions:
 # Logged when a response has been received.
 #####################################################################
 - id: 7
+  replacement_metric_id: 107
   metric_name: attempts_to_successful_check
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &atsc_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -403,12 +673,34 @@ metric_definitions:
     - report_name: attempts_to_successful_check_histogram
       id: 2840086323 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &atsch_buckets
         exponential:
           floor: 0
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 107
+  metric_name: attempts_to_successful_check_migrated
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: "attempts"
+  metric_dimensions: *atsc_dimensions
+  reports:
+    #####################################################################
+    # attempts_to_successful_check_histogram
+    #
+    # Exponential histogram starting from 1 to 1024.
+    #####################################################################
+    - report_name: attempts_to_successful_check_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *atsch_buckets
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -423,9 +715,10 @@ metric_definitions:
 # Logged when we are running the new version after reboot.
 #####################################################################
 - id: 8
+  replacement_metric_id: 108
   metric_name: waited_for_reboot_duration
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &wfrd_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -438,12 +731,39 @@ metric_definitions:
     - report_name: waited_for_reboot_duration_histogram
       id: 97126065 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &wfrdh_buckets
         exponential:
           floor: 0
           num_buckets: 20
           initial_step: 1000000
           step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 108
+  metric_name: waited_for_reboot_duration_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY]
+  metric_units: SECONDS
+  metric_dimensions: *wfrd_dimensions
+  reports:
+    #####################################################################
+    # waited_for_reboot_duration_histogram
+    #
+    # Exponential histogram starting from 1 seconds to 12.13 days.
+    #####################################################################
+    - report_name: waited_for_reboot_duration_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 1
+          step_multiplier: 2
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -457,9 +777,10 @@ metric_definitions:
 # we have reverted to the old version.
 #####################################################################
 - id: 9
+  replacement_metric_id: 109
   metric_name: failed_boot_attempts
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &fba_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -472,12 +793,34 @@ metric_definitions:
     - report_name: failed_boot_attempts_histogram
       id: 3468066989 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &fbah_buckets
         exponential:
           floor: 0
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 109
+  metric_name: failed_boot_attempts_migrated
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: "attempts"
+  metric_dimensions: *fba_dimensions
+  reports:
+    #####################################################################
+    # failed_boot_attempts_histogram
+    #
+    # Exponential histogram starting from 1 to 1024.
+    #####################################################################
+    - report_name: failed_boot_attempts_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *fbah_buckets
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -490,9 +833,10 @@ metric_definitions:
 # Logged when an update check is failed.
 #####################################################################
 - id: 10
+  replacement_metric_id: 110
   metric_name: update_check_failure_count
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ucfc_dimensions
     - dimension: Reason
       event_codes:
         0: Omaha
@@ -511,7 +855,7 @@ metric_definitions:
     - report_name: per_device_exponential_histogram
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &pdeh_buckets
         exponential:
           floor: 0
           num_buckets: 10
@@ -529,13 +873,49 @@ metric_definitions:
     - report_name: per_device_linear_histogram
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &pdlh_buckets
         linear:
           floor: 0
           num_buckets: 64
           step_size: 1
       window_size:
         - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 110
+  metric_name: update_check_failure_count_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *ucfc_dimensions
+  reports:
+    #####################################################################
+    # per_device_exponential_histogram
+    #
+    # Exponential histogram of the number of devices that have seen the
+    # bucketed number of failures each day.
+    #####################################################################
+    - report_name: per_device_exponential_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *pdeh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of devices that have seen the
+    # bucketed number of failures each day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *pdlh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -550,9 +930,10 @@ metric_definitions:
 # disposition.
 #####################################################################
 - id: 11
+  replacement_metric_id: 111
   metric_name: update_check_performed
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ucp_dimensions
     - dimension: CheckResult
       event_codes:
         0: Success
@@ -584,13 +965,36 @@ metric_definitions:
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: SUM
-      int_buckets:
+      int_buckets: &ucp_pdlh_buckets
         linear:
           floor: 0
           num_buckets: 64
           step_size: 1
       window_size:
         - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 111
+  metric_name: update_check_performed_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *ucp_dimensions
+  reports:
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of update checks performed per
+    # device per day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *ucp_pdlh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -603,9 +1007,10 @@ metric_definitions:
 # logged in this case.
 #####################################################################
 - id: 12
+  replacement_metric_id: 112
   metric_name: omaha_event_lost
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &oel_dimensions
     - dimension: EventType
       event_codes:
         0: Unknown
@@ -636,13 +1041,36 @@ metric_definitions:
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: SUM
-      int_buckets:
+      int_buckets: &oel_pdlh_buckets
         linear:
           floor: 0
           num_buckets: 64
           step_size: 1
       window_size:
         - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
+- id: 112
+  metric_name: omaha_event_lost_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *oel_dimensions
+  reports:
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of lost Omaha events per device
+    # per day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *oel_pdlh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -656,9 +1084,10 @@ metric_definitions:
 # Logged after update attempt, regardless of disposition.
 #####################################################################
 - id: 13
+  replacement_metric_id: 113
   metric_name: attempts_per_device_day
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &apdd_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -674,7 +1103,7 @@ metric_definitions:
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: SUM
-      int_buckets:
+      int_buckets: &dcah_buckets
         linear:
           floor: 1
           num_buckets: 32
@@ -685,6 +1114,30 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/11/01"
+
+- id: 113
+  metric_name: attempts_per_device_day_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *apdd_dimensions
+  reports:
+    #####################################################################
+    # device_count_attempts_histogram
+    #
+    # Linear histogram of the number devices that have seen N consecutive
+    # failures applying an update per day.
+    #####################################################################
+    - report_name: device_count_attempts_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *dcah_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
+
 #####################################################################
 # attempts_to_reach_success
 #
@@ -693,9 +1146,10 @@ metric_definitions:
 # Logged after update attempt, regardless of disposition.
 #####################################################################
 - id: 14
+  replacement_metric_id: 114
   metric_name: attempts_to_reach_success
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &atrs_dimensions
     - dimension: Result
       event_codes:
         0: Success
@@ -711,7 +1165,7 @@ metric_definitions:
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: MAX
-      int_buckets:
+      int_buckets: &atrs_dcah_buckets
         linear:
           floor: 1
           num_buckets: 32
@@ -723,4 +1177,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/11/01"
 
-
+- id: 114
+  metric_name: attempts_to_reach_success_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *atrs_dimensions
+  reports:
+    #####################################################################
+    # device_count_attempts_histogram
+    #
+    # Linear histogram of the number devices that have seen N consecutive
+    # update attempts, rolling over each day.
+    #####################################################################
+    - report_name: device_count_attempts_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *atrs_dcah_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/11/01"
