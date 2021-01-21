@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a4976c9_cd5890e4",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 12
+      },
+      "lineNbr": 723,
+      "author": {
+        "id": 47645
+      },
+      "writtenOn": "2021-01-21T19:12:12Z",
+      "side": 1,
+      "message": "I guess this is a question about Cobalt 1.1 and not about this particular CL, but does this metric take a string only or string + event code? A metric that doesn\u0027t take event codes cannot perfectly replace the original granuler_error_log_count.",
+      "revId": "17a53c7c994782b446fa40daa67571837409ed31",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
