@@ -10,9 +10,10 @@ metric_definitions:
 # Every five minutes, we log the current memory usage in bytes, divided into buckets:
 #####################################################################
 - id: 1
+  replacement_metric_id: 101
   metric_name: memory
   metric_type: MEMORY_USAGE
-  metric_dimensions:
+  metric_dimensions: &m_buckets
     - dimension: bucket
       event_codes:
         0: TotalBytes
@@ -70,7 +71,7 @@ metric_definitions:
     - report_name: memory_bucket_histograms
       id: 1374084281 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &mbh_buckets
         linear:
           floor: 0
           num_buckets: 100
@@ -84,6 +85,36 @@ metric_definitions:
         - 1
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
 
+- id: 101
+  metric_name: memory_migrated
+  metric_type: INTEGER
+  metric_semantics: [MEMORY_USAGE]
+  metric_units: BYTES
+  metric_dimensions: *m_buckets
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+  reports:
+    - report_name: memory_bucket_bytes_per_hour_max
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: memory_bucket_histograms
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *mbh_buckets
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: memory_bucket_per_device_max
+      id: 3
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+
 #####################################################################
 # fuchsia memory usage with general breakdown
 #
@@ -94,9 +125,10 @@ metric_definitions:
 # this one get enough data to be shown on dashboard.
 #####################################################################
 - id: 2
+  replacement_metric_id: 102
   metric_name: memory_general_breakdown
   metric_type: MEMORY_USAGE
-  metric_dimensions:
+  metric_dimensions: &mgb_dimensions
     - dimension: general_breakdown
       event_codes: &general_breakdown_event_codes
         0: TotalBytes
@@ -130,6 +162,34 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
+- id: 102
+  metric_name: memory_general_breakdown_migrated
+  metric_type: INTEGER
+  metric_semantics: [MEMORY_USAGE]
+  metric_units: BYTES
+  metric_dimensions: *mgb_dimensions
+  reports:
+      #####################################################################
+      # fuchsia_memory_usage
+      #
+      #####################################################################
+    - report_name: numeric_aggr_per_hour_max
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: numeric_aggr_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
 #####################################################################
 # fuchsia memory usage with general breakdown and time-since-boot breakdown
 #
@@ -141,9 +201,10 @@ metric_definitions:
 # this one get enough data to be shown on dashboard.
 #####################################################################
 - id: 3
+  replacement_metric_id: 103
   metric_name: memory_leak
   metric_type: MEMORY_USAGE
-  metric_dimensions:
+  metric_dimensions: &ml_dimensions
     - dimension: general_breakdown
       event_codes: *general_breakdown_event_codes
     - dimension: time_since_boot
@@ -171,7 +232,7 @@ metric_definitions:
       id: 448373949 # legacy long report_id
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-      int_buckets:
+      int_buckets: &ml_h_buckets
         linear: &linear_buckets
           floor: 0
           num_buckets: 205    # 2 GiB / 10 MiB
@@ -191,6 +252,47 @@ metric_definitions:
         - 1
       int_buckets:
         linear: *linear_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+- id: 103
+  metric_name: memory_leak_migrated
+  metric_type: INTEGER
+  metric_semantics: [MEMORY_USAGE]
+  metric_units: BYTES
+  metric_dimensions: *ml_dimensions
+  reports:
+      #####################################################################
+      # fuchsia_memory_usage
+      #####################################################################
+    - report_name: numeric_aggr_per_hour_max
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: histogram
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      int_buckets: *ml_h_buckets
+    - report_name: numeric_aggr_per_device_max
+      id: 3
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: histogram_per_device_max
+      id: 4
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      int_buckets:
+        linear: *linear_buckets
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
