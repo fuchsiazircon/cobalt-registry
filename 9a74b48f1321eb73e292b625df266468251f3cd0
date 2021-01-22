@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b126b9dc_55071c76",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-22T17:11:25Z",
+      "side": 1,
+      "message": "Just to make sure you saw them, can you please respond to my comments on patchset 1?",
+      "parentUuid": "028eb1f2_a0360a45",
+      "revId": "9a74b48f1321eb73e292b625df266468251f3cd0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e2538aab_1f06e28a",
