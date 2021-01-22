@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c6ee5882_f5ae428f",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2021-01-22T21:55:54Z",
+      "side": 1,
+      "message": "Just using sum and count, this is fine.",
+      "parentUuid": "c36f3a0d_9a562691",
+      "range": {
+        "startLine": 72,
+        "startChar": 19,
+        "endLine": 72,
+        "endChar": 34
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7b7126ea_5f31fa74",
@@ -64,6 +88,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "64d9a578_6b8c6314",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2021-01-22T21:55:54Z",
+      "side": 1,
+      "message": "Ditto.",
+      "parentUuid": "7b7126ea_5f31fa74",
+      "range": {
+        "startLine": 132,
+        "startChar": 19,
+        "endLine": 132,
+        "endChar": 34
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4a789476_29344acf",
@@ -77,6 +125,30 @@
       "writtenOn": "2021-01-21T21:28:36Z",
       "side": 1,
       "message": "Verify which fields of the NUMERIC_AGGREGATION you need.",
+      "range": {
+        "startLine": 184,
+        "startChar": 19,
+        "endLine": 184,
+        "endChar": 34
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73eb923b_18d8af32",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 184,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2021-01-22T21:55:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4a789476_29344acf",
       "range": {
         "startLine": 184,
         "startChar": 19,
@@ -123,6 +195,30 @@
       "writtenOn": "2021-01-21T21:28:36Z",
       "side": 1,
       "message": "Not 100% sure if this is how you want the values aggregated on-device.",
+      "range": {
+        "startLine": 710,
+        "startChar": 35,
+        "endLine": 710,
+        "endChar": 48
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "846e6972_012777e5",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 710,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2021-01-22T21:55:54Z",
+      "side": 1,
+      "message": "Sorry I missed this one, I would use FLEETWIDE_MEANS here. We don\u0027t want per-hour local aggregation for this stat. We can add a separate report with FLEETWIDE_HISTOGRAMS later if needed.",
+      "parentUuid": "f880e5c4_bfb9bb20",
       "range": {
         "startLine": 710,
         "startChar": 35,
