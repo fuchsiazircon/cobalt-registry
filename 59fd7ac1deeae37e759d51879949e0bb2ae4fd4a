@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "60a260eb_f097f31e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-22T17:20:03Z",
+      "side": 1,
+      "message": "Please make sure that these replacement metrics will serve your needs as well as the existing ones do. They will become your only metrics when you migrate to Cobalt 1.1.",
+      "revId": "59fd7ac1deeae37e759d51879949e0bb2ae4fd4a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
