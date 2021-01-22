@@ -58,6 +58,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "38eecf34_6fd046b2",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-22T17:07:52Z",
+      "side": 1,
+      "message": "I believe renaming the metrics later once the 1.0 metrics have been deleted shouldn\u0027t be a problem. (Though, it might need a few transitional CLs if you are using the auto-generated metric id constants)",
+      "parentUuid": "98e9095f_45444180",
+      "range": {
+        "startLine": 68,
+        "startChar": 15,
+        "endLine": 68,
+        "endChar": 50
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a08ff842_604f8cdd",
@@ -83,6 +107,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6d4bab6c_85fce7c8",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-22T17:07:52Z",
+      "side": 1,
+      "message": "I\u0027ve switched this metric to SECONDS (the conversion should be automatic). Would you like all of the MICROSECOND based metrics to be converted to SECONDS?",
+      "parentUuid": "a08ff842_604f8cdd",
+      "range": {
+        "startLine": 165,
+        "startChar": 16,
+        "endLine": 165,
+        "endChar": 28
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0384ce28_e546eb2a",
         "filename": "fuchsia/managed_os/metrics.yaml",
         "patchSetId": 8
@@ -94,6 +142,30 @@
       "writtenOn": "2021-01-22T02:18:46Z",
       "side": 1,
       "message": "Is there a different semantic that can be used for \"errors encountered\"?  I do\u0027t think that \"usage\" is the right model.",
+      "range": {
+        "startLine": 438,
+        "startChar": 21,
+        "endLine": 438,
+        "endChar": 35
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f64cad6e_b2e367c5",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-22T17:07:52Z",
+      "side": 1,
+      "message": "These are our currently available MetricSemantics: https://fuchsia.googlesource.com/cobalt/+/master/src/registry/metric_definition.proto#489\n\nIf you have a suggestion for more we could add, let me know.",
+      "parentUuid": "0384ce28_e546eb2a",
       "range": {
         "startLine": 438,
         "startChar": 21,
