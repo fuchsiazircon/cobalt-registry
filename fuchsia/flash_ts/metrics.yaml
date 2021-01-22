@@ -155,7 +155,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions: *cw_dimensions
   reports:
-    - report_name: cache_write_copunts
+    - report_name: cache_write_counts
       id: 1
       privacy_level: NO_ADDED_PRIVACY
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
