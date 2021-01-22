@@ -89,6 +89,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c08929b7_c3de118e",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 34592
+      },
+      "writtenOn": "2021-01-22T23:10:43Z",
+      "side": 1,
+      "message": "Short report name SGTM, as long as the full name with namespace is visible somewhere when viewing the report.",
+      "parentUuid": "65999217_e3becedc",
+      "range": {
+        "startLine": 80,
+        "startChar": 19,
+        "endLine": 80,
+        "endChar": 48
+      },
+      "revId": "b232094f555adfeed53d167991453aae63724109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8735e5b5_ddff350c",
         "filename": "fuchsia/modular/metrics.yaml",
         "patchSetId": 2
