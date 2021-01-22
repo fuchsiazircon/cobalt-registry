@@ -16,6 +16,29 @@
       "message": "Please make sure that these replacement metrics will serve your needs as well as the existing ones do. They will become your only metrics when you migrate to Cobalt 1.1.",
       "revId": "59fd7ac1deeae37e759d51879949e0bb2ae4fd4a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e7b013cf_1939a1de",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 138,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-22T17:21:02Z",
+      "side": 1,
+      "message": "I have changed this report to report the mean value per device per day, and then do numeric stats on the server. Let me know if this is not what you want.",
+      "range": {
+        "startLine": 133,
+        "startChar": 0,
+        "endLine": 138,
+        "endChar": 37
+      },
+      "revId": "59fd7ac1deeae37e759d51879949e0bb2ae4fd4a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
