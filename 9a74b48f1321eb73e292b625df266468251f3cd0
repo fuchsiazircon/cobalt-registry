@@ -33,6 +33,24 @@
       "message": "nanoseconds",
       "revId": "9a74b48f1321eb73e292b625df266468251f3cd0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d116f7e5_9fdb4a0b",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-22T17:10:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e2538aab_1f06e28a",
+      "revId": "9a74b48f1321eb73e292b625df266468251f3cd0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
