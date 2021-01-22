@@ -9,7 +9,7 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 5
+# Next Metric ID: 7
 #
 # Reserved: Metric ID 4 (deleted in fxr/384365)
 #####################################################################
@@ -22,9 +22,10 @@ metric_definitions:
 # CreateSession* event is expected per user session.
 #####################################################################
 - id: 1
+  replacement_metric_id: 5
   metric_name: modular_lifetime_events
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &mle_dimensions
     # What kind of event occurred?
     - dimension: event_type
       event_codes:
@@ -62,7 +63,29 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/24"
+    expiration_date: "2022/02/01"
+
+- id: 5
+  metric_name: modular_lifetime_events_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *mle_dimensions
+  reports:
+    #####################################################################
+    # counts
+    #
+    # The total number of occurrences of each event type across the
+    # fleet, for each day.
+    #####################################################################
+    - report_name: counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      # Don't add any noise to observations. Report exact counts.
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/01"
 
 #####################################################################
 # story_launch_time
@@ -71,9 +94,10 @@ metric_definitions:
 # microseconds.
 #####################################################################
 - id: 3
+  replacement_metric_id: 6
   metric_name: story_launch_time
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &slt_dimensions
     # What was the status of the launch?
     - dimension: status
       event_codes:
@@ -92,4 +116,27 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/24"
+    expiration_date: "2022/02/01"
+
+- id: 6
+  metric_name: story_launch_time_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions: *slt_dimensions
+  reports:
+    #####################################################################
+    # stats
+    #
+    # Statistics of the story launch time across the fleet, for each day.
+    #####################################################################
+    - report_name: stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MEAN
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/01"
