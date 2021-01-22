@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e058ed36_3a1f2c5c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-01-22T22:35:24Z",
+      "side": 1,
+      "message": "I worked with these metrics earlier in the year during a risky migration but really they are owned by the modular team. Adding Yegor and ccing Gabe.\n\nI also had a lot of questions about the process, timing, and next steps here. Please could you link the document that lays out the overall migration strategy. Is this following the RFC or LSC process given the number of teams impacted?\n\nMost of my questions are general rather than specific to modular, and they are probably more important for other areas than for the deprecated-and-hopefully-soon-to-be-deleted modular.",
+      "revId": "b232094f555adfeed53d167991453aae63724109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4e7606c_f06b5fbd",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-01-22T22:35:24Z",
+      "side": 1,
+      "message": "My preference from the long term maintenance of previous migrations would be don\u0027t try to encode any meaning (i.e. x and 10x are different versions of the same thing) in integer IDs, just use the next available numbers.",
+      "range": {
+        "startLine": 68,
+        "startChar": 6,
+        "endLine": 68,
+        "endChar": 9
+      },
+      "revId": "b232094f555adfeed53d167991453aae63724109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a52ed1dd_b0f18bcc",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-01-22T22:35:24Z",
+      "side": 1,
+      "message": "Whats the longer term plan for the namings with this migration?\n\nDoes the remaining metric end up going back to the original name? Thats usually best practice for this sort of thing, otherwise things get messy later down the road with a mix a metrics created at different versions, particularly when the next cobalt migration comes along.\n\nIf its unavoidable to have a remnant of this migration lingering in the namings forever my preference would be to use version suffixes like we do with zircon structs.",
+      "range": {
+        "startLine": 69,
+        "startChar": 15,
+        "endLine": 69,
+        "endChar": 47
+      },
+      "revId": "b232094f555adfeed53d167991453aae63724109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65999217_e3becedc",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 80,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-01-22T22:35:24Z",
+      "side": 1,
+      "message": "If we\u0027re going to need to change the reports anyway this could be a good opportunity to move to shorter report name that reflect the fact its namespaced inside the metric, i.e. \"counts\". Yegor or Gabe\u0027s call",
+      "range": {
+        "startLine": 80,
+        "startChar": 19,
+        "endLine": 80,
+        "endChar": 48
+      },
+      "revId": "b232094f555adfeed53d167991453aae63724109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8735e5b5_ddff350c",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 88,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-01-22T22:35:24Z",
+      "side": 1,
+      "message": "Can\u0027t we extend the imminent date here? This CL is getting the review of the relevant people.",
+      "range": {
+        "startLine": 88,
+        "startChar": 22,
+        "endLine": 88,
+        "endChar": 32
+      },
+      "revId": "b232094f555adfeed53d167991453aae63724109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
