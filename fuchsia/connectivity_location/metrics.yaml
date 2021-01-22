@@ -72,6 +72,7 @@ metric_definitions:
 # On average, this should be reported less than once per day.
 #####################################################################
 - id: 2
+  replacement_metric_id: 102
   metric_name: emergency_get_current_latency
   metric_type: ELAPSED_TIME
   reports:
