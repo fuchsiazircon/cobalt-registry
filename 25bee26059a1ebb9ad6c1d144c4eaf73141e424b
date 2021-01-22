@@ -33,6 +33,75 @@
       "message": "I don\u0027t have availability to do this review; passing to Aaron, who agreed to take a look. Thanks, Aaron!",
       "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98e9095f_45444180",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T02:18:46Z",
+      "side": 1,
+      "message": "will the \"migrated\" names stay, or is this a transitory thing that allows the logging to the previous name to also use the 1.1 metric, and then we later remove the v1.0 metrics and rename the 1.1 metrics to the old name in a single CL?",
+      "range": {
+        "startLine": 68,
+        "startChar": 15,
+        "endLine": 68,
+        "endChar": 50
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a08ff842_604f8cdd",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T02:18:46Z",
+      "side": 1,
+      "message": "Is there a way to make this a more-tractable unit, like seconds?  as you can see the step sizes on the buckets are rather large.",
+      "range": {
+        "startLine": 165,
+        "startChar": 16,
+        "endLine": 165,
+        "endChar": 28
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0384ce28_e546eb2a",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T02:18:46Z",
+      "side": 1,
+      "message": "Is there a different semantic that can be used for \"errors encountered\"?  I do\u0027t think that \"usage\" is the right model.",
+      "range": {
+        "startLine": 438,
+        "startChar": 21,
+        "endLine": 438,
+        "endChar": 35
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
