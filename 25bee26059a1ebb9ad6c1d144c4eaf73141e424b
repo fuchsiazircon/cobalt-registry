@@ -82,6 +82,53 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8df3b0c2_24badff4",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T18:50:58Z",
+      "side": 1,
+      "message": "We are, yes (we\u0027re using the generated Rust bindings).",
+      "parentUuid": "38eecf34_6fd046b2",
+      "range": {
+        "startLine": 68,
+        "startChar": 15,
+        "endLine": 68,
+        "endChar": 50
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be163534_52ed74ce",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T18:50:58Z",
+      "side": 1,
+      "message": "milliseconds for this one.",
+      "range": {
+        "startLine": 72,
+        "startChar": 16,
+        "endLine": 72,
+        "endChar": 28
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a08ff842_604f8cdd",
@@ -131,6 +178,76 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e01b00ef_f741f39f",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 165,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T18:50:58Z",
+      "side": 1,
+      "message": "Not all.  I\u0027ll mark a few as SECONDS with comments.\n\nHow does the conversion happen?  server-side in the buckets?  are the values just divided by 1000000 to go from µs to sec? and I assume with a `metric_type` of INTEGER, the sub-unit precision is truncated (which is fine).\n\nHowever, I assume that the report buckets will need to be scaled accordingly?",
+      "parentUuid": "6d4bab6c_85fce7c8",
+      "range": {
+        "startLine": 165,
+        "startChar": 16,
+        "endLine": 165,
+        "endChar": 28
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "abaa2367_271e4f2b",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 277,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T18:50:58Z",
+      "side": 1,
+      "message": "SECONDS applies better here.",
+      "range": {
+        "startLine": 277,
+        "startChar": 16,
+        "endLine": 277,
+        "endChar": 28
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef420fc2_c7249006",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 370,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T18:50:58Z",
+      "side": 1,
+      "message": "SECONDS.",
+      "range": {
+        "startLine": 370,
+        "startChar": 16,
+        "endLine": 370,
+        "endChar": 28
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0384ce28_e546eb2a",
         "filename": "fuchsia/managed_os/metrics.yaml",
         "patchSetId": 8
@@ -171,6 +288,53 @@
         "startChar": 21,
         "endLine": 438,
         "endChar": 35
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd8220ba_1084ff9a",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 438,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T18:50:58Z",
+      "side": 1,
+      "message": "I think a better semantic is \"task\", \"rate\", or \"event\"/\"occurence\", which may seem excessively generic, but these aren\u0027t \"usage\" based (which implies user), but are how often some task runs and succeeds/fails.",
+      "parentUuid": "f64cad6e_b2e367c5",
+      "range": {
+        "startLine": 438,
+        "startChar": 21,
+        "endLine": 438,
+        "endChar": 35
+      },
+      "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbb07360_e3b0e702",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 712,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-01-22T18:50:58Z",
+      "side": 1,
+      "message": "SECONDS",
+      "range": {
+        "startLine": 712,
+        "startChar": 16,
+        "endLine": 712,
+        "endChar": 28
       },
       "revId": "25bee26059a1ebb9ad6c1d144c4eaf73141e424b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
