@@ -51,6 +51,23 @@
       "message": "Drive-by: Is it good to report high_water metrics every five minutes? Isn\u0027t that going to make it hard to understand the distributions? Perhaps once a day would be better.",
       "revId": "b3004f3c2280ec1d5da89f6ddb0d401c7d9b2aa1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbfb7906_d319a3ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-01-23T03:23:22Z",
+      "side": 1,
+      "message": "LGTM",
+      "revId": "b3004f3c2280ec1d5da89f6ddb0d401c7d9b2aa1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
