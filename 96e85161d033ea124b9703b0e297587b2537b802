@@ -103,6 +103,23 @@
       "message": "OK, I believe that is covered by Cobalt\u0027s delegation then.",
       "revId": "96e85161d033ea124b9703b0e297587b2537b802",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a14999e0_cbbf3fa4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2021-01-25T19:09:08Z",
+      "side": 1,
+      "message": "FYI, you shouldn\u0027t need Griffin\u0027s approval. The Cobalt team is delegated to give privacy approval here.",
+      "revId": "96e85161d033ea124b9703b0e297587b2537b802",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
