@@ -85,6 +85,24 @@
       "message": "LGTM",
       "revId": "b3004f3c2280ec1d5da89f6ddb0d401c7d9b2aa1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "995891cc_95d5ab1c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-01-25T19:05:04Z",
+      "side": 1,
+      "message": "Most of the stats are aggregated over a 7-day window and are per-device, which should mean that what we get is information about the maximum high-water mark seen from a device for the last 7 days. That should be relatively easy to understand. There are also non-aggregated versions, but they might only be helpful when debugging transient changes.\n\nI want to keep the upload at every 5 minutes, since I want to ensure we upload highest values even if the device reboots soon afterwards. I don\u0027t think Lapis has a way to store the old values and upload them later.",
+      "parentUuid": "014de3ae_ba8da65f",
+      "revId": "b3004f3c2280ec1d5da89f6ddb0d401c7d9b2aa1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
