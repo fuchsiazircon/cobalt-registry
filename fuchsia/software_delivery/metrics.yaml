@@ -943,3 +943,98 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/08/04"
+
+#####################################################################
+# OTA Verification Duration
+#
+# Elapsed microseconds from starting the verifications to having
+# completing them or encountering a failure.
+#
+# Computed based on the elapsed time from when the verifications
+# were initiated to when either they all completed, or until one
+# of the verifications fails.
+#
+# Sampling Frequency: 1 sample per hour (though we will only
+# upload once).
+#####################################################################
+- id: 21
+  metric_name: ota_verification_duration
+  # We use EVENT_COUNT instead of ELAPSED_TIME because Lapis only
+  # supports the former.
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    # Did any verification fail? If so, what type of verification?
+    - dimension: result
+      event_codes: &ota_verification_result
+        0: success
+        1: failure_blobfs
+  reports:
+    #####################################################################
+    # ota_verification_duration_histogram
+    #
+    # Exponential histogram starting from .1 seconds to 110 minutes.
+    #####################################################################
+    - report_name: ota_verification_duration_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 16
+          initial_step: 100000
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      aggregation_type: MAX
+      window_size:
+        - 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/26"
+
+#####################################################################
+# OTA Verification Failure
+#
+# Why an OTA verification failed (e.g. timeout, fidl, etc).
+# Logged when an OTA verification failed.
+#
+# Sampling Frequency: 1 sample per hour (though we will only
+# upload once). It's acceptable to have a low sampling frequency
+# because when we trigger a reboot, Lapis will take a snapshot and
+# sample anyway.
+#####################################################################
+- id: 22
+  metric_name: ota_verification_failure
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+    # Which kind of verification failed?
+    - dimension: result
+      event_codes: *ota_verification_result
+    # Why did it fail?
+    - dimension: reason
+      event_codes:
+        0: unreported
+        1: verify
+        2: fidl
+        3: timeout
+  reports:
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of OTA verifications performed per
+    # device per day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      aggregation_type: SUM
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      window_size:
+        - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/26"
