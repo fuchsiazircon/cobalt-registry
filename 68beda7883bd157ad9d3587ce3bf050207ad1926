@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae0c423d_fafb16d4",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 982,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-27T22:06:38Z",
+      "side": 1,
+      "message": "Is this needed? This file currently contains build versions from 2019, so I don\u0027t think you\u0027re actually using this feature. Soon we will be migrating metrics to Cobalt 1.1, and there is no support for reports that include numeric histograms and component strings (the only metric that supports strings supports only counts of strings). You could use a MetricDimension for the build version in Cobalt 1.1, but as I don\u0027t think these build versions are used, it should be better to just remove them.",
+      "range": {
+        "startLine": 982,
+        "startChar": 47,
+        "endLine": 982,
+        "endChar": 48
+      },
+      "revId": "68beda7883bd157ad9d3587ce3bf050207ad1926",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
