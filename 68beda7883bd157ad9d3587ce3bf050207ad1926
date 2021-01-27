@@ -22,6 +22,30 @@
       },
       "revId": "68beda7883bd157ad9d3587ce3bf050207ad1926",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "99fda872_5255ffe0",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 982,
+      "author": {
+        "id": 45813
+      },
+      "writtenOn": "2021-01-27T23:03:03Z",
+      "side": 1,
+      "message": "good catch! They don\u0027t seem to be used so I\u0027ll remove them.",
+      "parentUuid": "ae0c423d_fafb16d4",
+      "range": {
+        "startLine": 982,
+        "startChar": 47,
+        "endLine": 982,
+        "endChar": 48
+      },
+      "revId": "68beda7883bd157ad9d3587ce3bf050207ad1926",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
