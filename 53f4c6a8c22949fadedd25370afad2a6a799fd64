@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7613b2da_782ff9fc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-01-28T20:52:40Z",
+      "side": 1,
+      "message": "Just needs privacy approval from Griffin.",
+      "revId": "53f4c6a8c22949fadedd25370afad2a6a799fd64",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
