@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9efff37f_bff61d77",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-01-29T16:24:36Z",
+      "side": 1,
+      "message": "I\u0027m not sure if this is a completely harmless change. \n\nCan you check with the flash_ts team to ensure that they aren\u0027t using the auto-generated tables with the current (misspelled) name?",
+      "revId": "bb62e128e4fd7ab2bde634b0c5266071ff309a51",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
