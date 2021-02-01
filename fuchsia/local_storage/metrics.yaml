@@ -1218,6 +1218,11 @@ metric_definitions:
      event_codes:
        0: Blobfs
        1: Minfs
+  reports:
+    - report_name: fvm_slice_allocations
+      id: 3000
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/13"
