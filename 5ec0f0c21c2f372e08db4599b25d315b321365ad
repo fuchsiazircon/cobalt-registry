@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "faa2bded_e047acc6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-02T19:43:26Z",
+      "side": 1,
+      "message": "This looks fine to me. Please keep in mind that component strings are deprecated in Cobalt 1.1 so you will need to find a replacement for them before long. ",
+      "revId": "5ec0f0c21c2f372e08db4599b25d315b321365ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
