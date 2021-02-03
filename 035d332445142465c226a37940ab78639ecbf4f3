@@ -16,6 +16,24 @@
       "message": "As noted in b/176940138, we \"should evaluate whether each should be extended or deleted\". Have you looked at each to determine if they are still useful?",
       "revId": "035d332445142465c226a37940ab78639ecbf4f3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59194903_a0f039b4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-03T19:25:26Z",
+      "side": 1,
+      "message": "I was not aware a bug had been opened since no progress had been made since last month. I\u0027ll close this and comment on the bug instead.",
+      "parentUuid": "561b43ce_a7e37aed",
+      "revId": "035d332445142465c226a37940ab78639ecbf4f3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
