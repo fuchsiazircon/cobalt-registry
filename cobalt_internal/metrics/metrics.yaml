@@ -37,7 +37,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/06"
+    expiration_date: "2021/05/06"
 - id: 12
   metric_name: "bytes_uploaded"
   metric_type: OCCURRENCE
@@ -97,7 +97,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/06/06"
+    expiration_date: "2021/06/06"
 
 #####################################################################
 # per_project_logger_calls_made
@@ -148,7 +148,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/06/06"
+    expiration_date: "2021/06/06"
 
 #####################################################################
 # inaccurate_clock_events_cached
@@ -177,7 +177,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/09/06"
+    expiration_date: "2021/09/06"
 
 - id: 106
   metric_name: inaccurate_clock_events_cached_migrated
@@ -197,7 +197,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/09/06"
+    expiration_date: "2021/09/06"
 
 
 
@@ -228,7 +228,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/09/06"
+    expiration_date: "2021/09/06"
 
 - id: 107
   metric_name: inaccurate_clock_events_dropped_migrated
@@ -248,7 +248,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/09/06"
+    expiration_date: "2021/09/06"
 
 #####################################################################
 # per_project_bytes_uploaded
@@ -302,7 +302,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/05/06"
+    expiration_date: "2021/05/06"
 
 #####################################################################
 # logger_calls_made
@@ -332,7 +332,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/11/20"
+    expiration_date: "2021/11/20"
 
 - id: 109
   metric_name: logger_calls_made_migrated
@@ -353,7 +353,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/11/20"
+    expiration_date: "2021/11/20"
 
 #####################################################################
 # set_software_distribution_info_called
