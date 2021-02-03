@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "561b43ce_a7e37aed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-02-03T19:11:15Z",
+      "side": 1,
+      "message": "As noted in b/176940138, we \"should evaluate whether each should be extended or deleted\". Have you looked at each to determine if they are still useful?",
+      "revId": "035d332445142465c226a37940ab78639ecbf4f3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
