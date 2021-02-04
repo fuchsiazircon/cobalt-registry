@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a5161511_aeb05b35",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2021-02-04T20:14:30Z",
+      "side": 1,
+      "message": "Can we additionally track http_1xx, http_2xx, http_3xx, http_4xx, and http_5xx for statuses in those ranges that we are not explicitly matching? At that point bad_http_status tracks 600-999, which don\u0027t exist per spec, but are sometimes used in CDN configurations for state tracking and occasionally leak.",
+      "revId": "feb74ad107c46e4c2c43e4771139c7a2df316b03",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65009058_649ba639",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 321,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2021-02-04T20:14:30Z",
+      "side": 1,
+      "message": "Not one for 418 http_im_a_teapot? XD",
+      "revId": "feb74ad107c46e4c2c43e4771139c7a2df316b03",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
