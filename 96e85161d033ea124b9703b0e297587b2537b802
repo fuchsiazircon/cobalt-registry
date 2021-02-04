@@ -120,6 +120,24 @@
       "message": "FYI, you shouldn\u0027t need Griffin\u0027s approval. The Cobalt team is delegated to give privacy approval here.",
       "revId": "96e85161d033ea124b9703b0e297587b2537b802",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90b1943e_262328a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2021-02-04T00:40:11Z",
+      "side": 1,
+      "message": "Thanks for letting me know, Alexandre!  Do you mind taking a look for owners\u0027 approval?",
+      "parentUuid": "a14999e0_cbbf3fa4",
+      "revId": "96e85161d033ea124b9703b0e297587b2537b802",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
