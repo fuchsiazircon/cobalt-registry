@@ -323,6 +323,7 @@ metric_definitions:
         15: FactoryDataReset
         16: CriticalComponentFailure
         17: RetrySystemUpdate
+        18: ZbiSwap
   reports:
       #####################################################################
       # histogram
