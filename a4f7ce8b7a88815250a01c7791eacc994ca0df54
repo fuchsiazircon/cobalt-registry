@@ -251,6 +251,30 @@
       },
       "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "50fa411a_cd23e23c",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 710,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-04T19:22:05Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "846e6972_012777e5",
+      "range": {
+        "startLine": 710,
+        "startChar": 35,
+        "endLine": 710,
+        "endChar": 48
+      },
+      "revId": "a4f7ce8b7a88815250a01c7791eacc994ca0df54",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
