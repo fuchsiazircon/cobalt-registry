@@ -114,6 +114,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d10b5090_3ff087f0",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-02-05T01:02:55Z",
+      "side": 1,
+      "message": "I wrote a patchset comment last time but those are really easy to miss - I had a number of questions about the process, timing, and next steps here. Please could you link the document that lays out the overall migration strategy. Is this following the RFC or LSC process?\n\nSo specifically for the renaming could you say more (or point to something that says more) about how that would work? Is it just creating a third 1.1 metric with the original name once the 1.0 metric has been deleted and if so does that mean losing historical data again? Is there any support for name aliases so the same data could temporarily be available under two sets of PLX assets through a transition?",
+      "parentUuid": "93aa18a4_93b84888",
+      "range": {
+        "startLine": 69,
+        "startChar": 15,
+        "endLine": 69,
+        "endChar": 47
+      },
+      "revId": "b232094f555adfeed53d167991453aae63724109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "65999217_e3becedc",
         "filename": "fuchsia/modular/metrics.yaml",
         "patchSetId": 2
