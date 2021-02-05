@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fcd74183_82d01b2c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 9
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-02-05T22:08:53Z",
+      "side": 1,
+      "message": "Chatted with Yegor offline, I can do the +2",
+      "revId": "6b8201eb149388e7568c3545aa05b501ae298e6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
