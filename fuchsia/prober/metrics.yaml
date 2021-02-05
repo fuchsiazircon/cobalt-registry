@@ -11,6 +11,7 @@ metric_definitions:
 # We log each time an error occurs, noting the type of error.
 #####################################################################
 - id: 1
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: error_occurred
   metric_type: EVENT_OCCURRED
   metric_dimensions:
@@ -47,6 +48,7 @@ metric_definitions:
 # We log each time an error occurs, noting the type of error.
 #####################################################################
 - id: 12
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: error_occurred_new
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
@@ -86,6 +88,7 @@ metric_definitions:
 # component that it occurred on.
 #####################################################################
 - id: 22
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: error_occurred_components
   metric_type: STRING
   metric_semantics: [USAGE_COUNTING]
@@ -124,6 +127,7 @@ metric_definitions:
 # We log how many times a cache miss occurs, noting the type of FS.
 #####################################################################
 - id: 2
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: file_system_cache_misses
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -206,6 +210,7 @@ metric_definitions:
 # We log how many times a cache miss occurs, noting the type of FS.
 #####################################################################
 - id: 13
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: file_system_cache_misses_new
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
@@ -274,6 +279,7 @@ metric_definitions:
 # We record the time it takes to respond to a fictional query.
 #####################################################################
 - id: 3
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: query_response
   metric_type: CUSTOM
   proto_name: "cobalt.CustomMetricTestProto"
@@ -300,6 +306,7 @@ metric_definitions:
 # Each time we use one of our skills, we log the skill type.
 #####################################################################
 - id: 4
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: features_active
   metric_type: EVENT_OCCURRED
   metric_dimensions:
@@ -339,6 +346,7 @@ metric_definitions:
 # Each time we use one of our skills, we log the skill type.
 #####################################################################
 - id: 14
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: features_active_new
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
@@ -379,6 +387,7 @@ metric_definitions:
 # steps in updating a device.
 #####################################################################
 - id: 5
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: update_duration
   metric_type: ELAPSED_TIME
   metric_dimensions:
@@ -463,6 +472,7 @@ metric_definitions:
 # steps in updating a device.
 #####################################################################
 - id: 15
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: update_duration_new
   metric_type: INTEGER
   metric_semantics: [LATENCY]
@@ -505,6 +515,7 @@ metric_definitions:
 # in different environments.
 #####################################################################
 - id: 6
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: game_frame_rate
   metric_type: FRAME_RATE
   metric_dimensions:
@@ -590,6 +601,7 @@ metric_definitions:
 # in different environments.
 #####################################################################
 - id: 16
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: game_frame_rate_new
   metric_type: INTEGER
   metric_semantics: [FRAME_RENDERING]
@@ -674,6 +686,7 @@ metric_definitions:
 # system.
 #####################################################################
 - id: 7
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: application_memory
   metric_type: MEMORY_USAGE
   metric_dimensions:
@@ -762,6 +775,7 @@ metric_definitions:
 # system.
 #####################################################################
 - id: 17
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: application_memory_new
   metric_type: INTEGER
   metric_semantics: [MEMORY_USAGE]
@@ -850,6 +864,7 @@ metric_definitions:
 # application's power usage in mAh over the last hour.
 #####################################################################
 - id: 8
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: power_usage
   metric_type: INT_HISTOGRAM
   metric_dimensions:
@@ -897,6 +912,7 @@ metric_definitions:
 # application's power usage in mAh over the last hour.
 #####################################################################
 - id: 18
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: power_usage_new
   metric_type: INTEGER_HISTOGRAM
   metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
@@ -940,6 +956,7 @@ metric_definitions:
 # application's bandwidth usage in KB over the last hour.
 #####################################################################
 - id: 9
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: bandwidth_usage
   metric_type: INT_HISTOGRAM
   metric_dimensions:
@@ -981,6 +998,7 @@ metric_definitions:
 # application's bandwidth usage in KB over the last hour.
 #####################################################################
 - id: 19
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: bandwidth_usage_new
   metric_type: INTEGER_HISTOGRAM
   metric_semantics: [NETWORK_COMMUNICATION]
@@ -1024,6 +1042,7 @@ metric_definitions:
 # for each host, once per minute.
 #####################################################################
 - id: 10
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: connection_attempts
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -1065,6 +1084,7 @@ metric_definitions:
 # for each host, once per minute.
 #####################################################################
 - id: 20
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: connection_attempts_new
   metric_type: OCCURRENCE
   metric_semantics: [NETWORK_COMMUNICATION]
@@ -1106,6 +1126,7 @@ metric_definitions:
 # duration.
 #####################################################################
 - id: 11
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: streaming_time
   metric_type: ELAPSED_TIME
   metric_dimensions:
@@ -1148,6 +1169,7 @@ metric_definitions:
 # duration.
 #####################################################################
 - id: 21
+  no_replacement_metric: "test_app/prober metrics test metrics directly, and should not be migrated"
   metric_name: streaming_time_new
   metric_type: INTEGER
   metric_semantics: [LATENCY]
