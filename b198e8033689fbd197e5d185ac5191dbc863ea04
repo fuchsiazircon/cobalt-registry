@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82d78f18_156b74d7",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-05T20:58:16Z",
+      "side": 1,
+      "message": "Please take a close look at these replacement metrics to verify that the new metrics will meet the same need as the old. Please comment with any questions or concerns.",
+      "range": {
+        "startLine": 8,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 49
+      },
+      "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20e87393_77592edc",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-05T20:58:16Z",
+      "side": 1,
+      "message": "I wasn\u0027t completely clear from the registry what your intention for this report is, so I wrote it as the numeric stats of the per-device mean value. If this doesn\u0027t make sense please let me know.",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 89
+      },
+      "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
