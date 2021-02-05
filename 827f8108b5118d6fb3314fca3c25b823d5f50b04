@@ -16,6 +16,23 @@
       "message": "s/ELAPSED_TIME/EVENT_COUNT because we\u0027re using Lapis\n\nGriffin, PTAL!",
       "revId": "827f8108b5118d6fb3314fca3c25b823d5f50b04",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3f2947d9_7664811d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-02-05T05:38:58Z",
+      "side": 1,
+      "message": "Great, looks good to me.",
+      "revId": "827f8108b5118d6fb3314fca3c25b823d5f50b04",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
