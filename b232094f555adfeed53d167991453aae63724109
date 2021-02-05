@@ -160,6 +160,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "741df07b_ce1c889a",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-02-05T20:43:58Z",
+      "side": 1,
+      "message": "Thanks for the explanation. Left a couple of comments in the doc but I\u0027m OK with this now, leaving the +2 to Yegor.",
+      "parentUuid": "442a8b4f_0013e2ed",
+      "range": {
+        "startLine": 69,
+        "startChar": 15,
+        "endLine": 69,
+        "endChar": 47
+      },
+      "revId": "b232094f555adfeed53d167991453aae63724109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "65999217_e3becedc",
