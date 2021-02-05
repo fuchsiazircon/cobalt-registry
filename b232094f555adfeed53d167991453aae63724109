@@ -138,6 +138,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "442a8b4f_0013e2ed",
+        "filename": "fuchsia/modular/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-05T20:21:40Z",
+      "side": 1,
+      "message": "This is the migration plan doc: https://docs.google.com/document/d/1AbIPeCYEAhFhAsegaacPQ9TjgmtwUJDhkuU1MzJPUqI/edit#\n\nWith respect to renaming metrics:\nRenaming is supported by cobalt and does not involve creating a new metric. In the backend, the data is stored by metric/report ID rather than by name, so renaming the tables will not create data loss. As far as name aliases are concerned, I believe that is something we could create relatively easily, but we do not currently have it implemented.",
+      "parentUuid": "d10b5090_3ff087f0",
+      "range": {
+        "startLine": 69,
+        "startChar": 15,
+        "endLine": 69,
+        "endChar": 47
+      },
+      "revId": "b232094f555adfeed53d167991453aae63724109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "65999217_e3becedc",
         "filename": "fuchsia/modular/metrics.yaml",
         "patchSetId": 2
