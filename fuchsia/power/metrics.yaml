@@ -17,6 +17,7 @@ metric_definitions:
 # mitigation or system shutdown.
 #####################################################################
 - id: 1
+  replacement_metric_id: 101
   metric_name: thermal_limiting_elapsed_time
   metric_type: ELAPSED_TIME
   reports:
@@ -30,11 +31,34 @@ metric_definitions:
       window_size:
       - 1
       aggregation_type: MAX
-      int_buckets:
+      int_buckets: &tleth_buckets
         linear:
           floor: 0
           step_size: 10   # 10 seconds
           num_buckets: 360   # 1 hour
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/02/13"
+
+- id: 101
+  metric_name: thermal_limiting_elapsed_time_migrated
+  metric_type: INTEGER
+  metric_units_other: "seconds"
+  metric_semantics: [LATENCY]
+  reports:
+    - report_name: thermal_limiting_elapsed_time_fleetwide_hist
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *tleth_buckets
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: thermal_limiting_elapsed_time_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *tleth_buckets
+      privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/02/13"
@@ -52,9 +76,10 @@ metric_definitions:
 # on frequency.
 #####################################################################
 - id: 5
+  replacement_metric_id: 105
   metric_name: thermal_limit_result
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &tlr_dimensions
     - dimension: result
       event_codes:
         0: Mitigated
@@ -70,6 +95,21 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/02/13"
 
+- id: 105
+  metric_name: thermal_limit_result_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [OUTSIDE_ENVIRONMENT, USAGE_COUNTING]
+  metric_dimensions: *tlr_dimensions
+  reports:
+    - report_name: thermal_limit_result_count
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/02/13"
+
 
 #####################################################################
 # raw_temperature
@@ -81,15 +121,16 @@ metric_definitions:
 # (100 seconds).
 #####################################################################
 - id: 6
+  replacement_metric_id: 106
   metric_name: raw_temperature
   metric_type: INT_HISTOGRAM
-  metric_dimensions:
+  metric_dimensions: &rt_dimensions
     - dimension: sensor
       event_codes:
         0: Ambient
         1: ThermalPolicyInput1
       max_event_code: 15
-  int_buckets:
+  int_buckets: &rt_buckets
     linear:
       floor: 20         # 20C
       num_buckets: 80   # 20C - 100C
@@ -98,6 +139,23 @@ metric_definitions:
     - report_name: raw_temperature_histogram
       id: 1
       report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/02/13"
+
+- id: 106
+  metric_name: raw_temperature_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units_other: "°C"
+  metric_semantics: [OUTSIDE_ENVIRONMENT]
+  metric_dimensions: *rt_dimensions
+  int_buckets: *rt_buckets
+  reports:
+    - report_name: raw_temperature_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
