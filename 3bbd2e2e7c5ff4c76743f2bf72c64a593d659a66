@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19e5e296_99a37b9f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2021-02-08T22:44:42Z",
+      "side": 1,
+      "message": "Can you help me understand what is functionally changing? Also, the \u0027raw_temperature\u0027 metric is load bearing for a dashboard that we have, so let\u0027s make sure that won\u0027t break with this change: https://plx.corp.google.com/scripts2/script_5d._03eeff_0000_2b5a_bcf7_94eb2c08b21a",
+      "revId": "3bbd2e2e7c5ff4c76743f2bf72c64a593d659a66",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
