@@ -33,6 +33,74 @@
       "message": "Dave, Grace, I\u0027d would either of you be able to take a look at this CL?",
       "revId": "0024e201c006c1851dbcba2d87e914d5f91705c8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1952efb3_e5df2b55",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 14
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35832
+      },
+      "writtenOn": "2021-02-08T22:14:13Z",
+      "side": 1,
+      "message": "Looks good to me except for the percentile aggregation reports.",
+      "revId": "0024e201c006c1851dbcba2d87e914d5f91705c8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f8c9c50_3a49a141",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 14
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 35832
+      },
+      "writtenOn": "2021-02-08T22:14:13Z",
+      "side": 1,
+      "message": "It doesn\u0027t match with the original memory_bucket_bytes report. Or did Dave request a per hour max? \nWill we still get the percentiles?",
+      "revId": "0024e201c006c1851dbcba2d87e914d5f91705c8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36b6a022_a6a18d88",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 14
+      },
+      "lineNbr": 176,
+      "author": {
+        "id": 35832
+      },
+      "writtenOn": "2021-02-08T22:14:13Z",
+      "side": 1,
+      "message": "Same question as above.",
+      "revId": "0024e201c006c1851dbcba2d87e914d5f91705c8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d6159da_e9fa7fb7",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 14
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 35832
+      },
+      "writtenOn": "2021-02-08T22:14:13Z",
+      "side": 1,
+      "message": "Same question as above.",
+      "revId": "0024e201c006c1851dbcba2d87e914d5f91705c8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
