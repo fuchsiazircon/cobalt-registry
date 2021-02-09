@@ -71,6 +71,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0b82304e_16a231ac",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 14
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-09T19:57:27Z",
+      "side": 1,
+      "message": "The only ways to get numeric stats out of Cobalt 1.1 is to either have HOURLY_VALUE_NUMERIC_STATS with some kind of local aggregation procedure (Here I chose MAX, but it could be something else) or do UNIQUE_DEVICE_NUMERIC_STATS, which you already do below.\n\nCobalt 1.1 does not support immediate observations so for numeric stats there needs to be some kind of local aggregation, whether it be over 1 hour or over 1 day.",
+      "parentUuid": "8f8c9c50_3a49a141",
+      "revId": "0024e201c006c1851dbcba2d87e914d5f91705c8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "36b6a022_a6a18d88",
         "filename": "fuchsia/memory/metrics.yaml",
         "patchSetId": 14
