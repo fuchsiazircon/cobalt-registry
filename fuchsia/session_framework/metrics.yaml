@@ -16,9 +16,10 @@ metric_definitions:
 # microseconds together with the launch's success status and the URL of the session.
 #########################################################################################
 - id: 1
+  replacement_metric_id: 101
   metric_name: session_launch_time
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &slt_dimensions
     # What was the status of the launch?
     - dimension: status
       event_codes:
@@ -40,6 +41,28 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
+- id: 101
+  metric_name: session_launch_time_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions: *slt_dimensions
+  reports:
+    #########################################################################################
+    # session_launch_time_stats
+    #
+    # Statistics of the launch time of each session, across all launches
+    # of that session, for each day.
+    #########################################################################################
+    - report_name: session_launch_time_stats
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
 #########################################################################################
 # element_launch_time
 #
@@ -48,9 +71,10 @@ metric_definitions:
 # microseconds together with the launch's success status and the URL of the element.
 #########################################################################################
 - id: 2
+  replacement_metric_id: 102
   metric_name: element_launch_time
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &elt_dimensions
     # What was the status of the launch?
     - dimension: status
       event_codes:
@@ -67,6 +91,28 @@ metric_definitions:
     - report_name: element_launch_time_stats
       id: 3858855329 # legacy long report_id
       report_type: NUMERIC_AGGREGATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/07"
+
+- id: 102
+  metric_name: element_launch_time_migrated
+  metric_type: INTEGER
+  metric_dimensions: *elt_dimensions
+  metric_units: MICROSECONDS
+  metric_semantics: [LATENCY]
+  reports:
+    #########################################################################################
+    # element_launch_time_stats
+    #
+    # Statistics of the launch time of each element, across all launches
+    # of that element, for each day.
+    #########################################################################################
+    - report_name: element_launch_time_stats
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
