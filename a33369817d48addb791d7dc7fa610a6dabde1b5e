@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44ecc39c_e4e989e3",
+        "filename": "fuchsia/session_framework/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 59,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-09T19:53:32Z",
+      "side": 1,
+      "message": "I changed this to fleetwide means, which essentially gets you the sum and count of the values logged. If this does not match how you are currently using the NUMERIC_AGGREGATION report please let me know.",
+      "range": {
+        "startLine": 59,
+        "startChar": 19,
+        "endLine": 59,
+        "endChar": 34
+      },
+      "revId": "a33369817d48addb791d7dc7fa610a6dabde1b5e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "94ce8a66_10acc524",
+        "filename": "fuchsia/session_framework/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-09T19:53:32Z",
+      "side": 1,
+      "message": "I changed this to fleetwide means, which essentially gets you the sum and count of the values logged. If this does not match how you are currently using the NUMERIC_AGGREGATION report please let me know.",
+      "range": {
+        "startLine": 114,
+        "startChar": 19,
+        "endLine": 114,
+        "endChar": 34
+      },
+      "revId": "a33369817d48addb791d7dc7fa610a6dabde1b5e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
