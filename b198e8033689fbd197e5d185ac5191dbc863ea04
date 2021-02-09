@@ -45,6 +45,30 @@
       },
       "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62798a0b_9dd5f997",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2021-02-09T21:37:12Z",
+      "side": 1,
+      "message": "TBH I\u0027m not positive what the original intent was either. What is the behavior the way it\u0027s currently configured?",
+      "parentUuid": "20e87393_77592edc",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 89
+      },
+      "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
