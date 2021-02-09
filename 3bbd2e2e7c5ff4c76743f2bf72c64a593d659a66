@@ -16,6 +16,24 @@
       "message": "Can you help me understand what is functionally changing? Also, the \u0027raw_temperature\u0027 metric is load bearing for a dashboard that we have, so let\u0027s make sure that won\u0027t break with this change: https://plx.corp.google.com/scripts2/script_5d._03eeff_0000_2b5a_bcf7_94eb2c08b21a",
       "revId": "3bbd2e2e7c5ff4c76743f2bf72c64a593d659a66",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbd283fc_2d5cd029",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-09T19:59:31Z",
+      "side": 1,
+      "message": "This change is part of a migration plan to move from Cobalt 1.0 to Cobalt 1.1. (See https://docs.google.com/document/d/1AbIPeCYEAhFhAsegaacPQ9TjgmtwUJDhkuU1MzJPUqI/edit# for more details)\n\nYour existing metrics/reports should continue to be collected as normal at this state. This change merely duplicates these metrics to similarly shaped Cobalt 1.1 metrics. Once there is enough data in the Cobalt 1.1 reports, you can switch your dashboards to the new report data.",
+      "parentUuid": "19e5e296_99a37b9f",
+      "revId": "3bbd2e2e7c5ff4c76743f2bf72c64a593d659a66",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
