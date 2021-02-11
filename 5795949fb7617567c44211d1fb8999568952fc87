@@ -18,6 +18,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7f502ad_5493fc07",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2021-02-11T22:50:55Z",
+      "side": 1,
+      "message": "Kiet is probably a better reviewer for this change. I also may not be able to provide a good review of this change this week.",
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b7d4b03b_89acc6e1",
