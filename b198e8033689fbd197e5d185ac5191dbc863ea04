@@ -69,6 +69,30 @@
       },
       "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22801bc6_412b30be",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-11T19:04:06Z",
+      "side": 1,
+      "message": "As written, this new report will give you the numeric stats across the 1 day mean value of each device. (We could also do it across the 1 hour mean value as well)\n\nThe existing report would give you numeric stats over *all* individual values collected across the entire fleet.",
+      "parentUuid": "62798a0b_9dd5f997",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 89
+      },
+      "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
