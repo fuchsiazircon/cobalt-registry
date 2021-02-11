@@ -16,11 +16,12 @@ metric_definitions:
 # once per minute.
 ################################################################################
 - id: 6
+  replacement_metric_id: 14
   metric_name: client_assoc_rssi
   # RSSI histogram for the client association frames in dBm. The buckets are
   # -128, -127, ..., 0.
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &car_buckets
     linear:
       # Bucket 0 is the underflow bucket: (-infinity, -128]
       # Bucket 1: -127
@@ -42,6 +43,27 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 14
+  metric_name: client_assoc_rssi_migrated
+  # RSSI histogram for the client association frames in dBm. The buckets are
+  # -128, -127, ..., 0.
+  metric_type: INTEGER_HISTOGRAM
+  metric_units_other: "dBm"
+  metric_semantics: [OUTSIDE_ENVIRONMENT, NETWORK_COMMUNICATION]
+  int_buckets: *car_buckets
+  reports:
+    ############################################################################
+    # Fleet-wide histogram of the client association RSSI in dBm.
+    ############################################################################
+    - report_name: client_assoc_rssi_fleetwide_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Client Beacon RSSI [dBm]
 #
@@ -49,11 +71,12 @@ metric_definitions:
 # once per minute.
 ################################################################################
 - id: 7
+  replacement_metric_id: 15
   metric_name: client_beacon_rssi
   # RSSI histogram for the client beacon frames in dBm. The buckets are
   # -128, -127, ..., 0.
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &cbr_buckets
     linear:
       # Bucket 0 is the underflow bucket: (-infinity, -128]
       # Bucket 1: -127
@@ -75,6 +98,27 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 15
+  metric_name: client_beacon_rssi_migrated
+  # RSSI histogram for the client beacon frames in dBm. The buckets are
+  # -128, -127, ..., 0.
+  metric_type: INTEGER_HISTOGRAM
+  metric_units_other: "dBm"
+  metric_semantics: [OUTSIDE_ENVIRONMENT, NETWORK_COMMUNICATION]
+  int_buckets: *cbr_buckets
+  reports:
+    ############################################################################
+    # Fleet-wide histogram of the client beacon RSSI in dBm.
+    ############################################################################
+    - report_name: client_beacon_rssi_fleetwide_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 # IDs 8-13 were already used
 
 ################################################################################
@@ -84,6 +128,7 @@ metric_definitions:
 # have been made to the same SSID since boot or the last connection success.
 ################################################################################
 - id: 100
+  replacement_metric_id: 102
   metric_name: connection_attempts
   metric_type: EVENT_COUNT
   reports:
@@ -91,6 +136,20 @@ metric_definitions:
       id: 3217187570 # legacy long report_id
       report_type: NUMERIC_AGGREGATION
       percentiles: [90, 95, 99]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
+- id: 102
+  metric_name: connection_attempts_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  reports:
+    - report_name: connection_attempts
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -106,9 +165,10 @@ metric_definitions:
 # and which channel band the network is on).
 ################################################################################
 - id: 101
+  replacement_metric_id: 103
   metric_name: connection_success_with_attempts_breakdown
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &cswab_dimensions
     - dimension: attempts
       event_codes:
         0: One
@@ -149,6 +209,21 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 103
+  metric_name: connection_success_with_attempts_breakdown_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *cswab_dimensions
+  reports:
+    - report_name: connection_attempts
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Connection result
 #
@@ -157,9 +232,10 @@ metric_definitions:
 # connect to (if connection attempt has found a candidate network)
 ################################################################################
 - id: 110
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: connection_result
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &cr_dimensions
     - dimension: result
       event_codes: &connection_result
         0: Success
@@ -202,6 +278,7 @@ metric_definitions:
 # attempts to connect to.
 ################################################################################
 - id: 111
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: connection_result_post_network_selection
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -230,6 +307,7 @@ metric_definitions:
 # dimension instead of AP profile.
 ################################################################################
 - id: 112
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: connection_result_per_rssi
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -267,6 +345,7 @@ metric_definitions:
 # to (if connection attempt has found a candidate network).
 ################################################################################
 - id: 113
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: connection_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -299,6 +378,7 @@ metric_definitions:
 # dimension instead of AP profile.
 ################################################################################
 - id: 114
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: connection_result_per_snr
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -331,6 +411,7 @@ metric_definitions:
 # candidate network).
 ################################################################################
 - id: 120
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: successive_connection_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -366,6 +447,7 @@ metric_definitions:
 # of failure.
 ################################################################################
 - id: 121
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: successive_connection_failure_breakdown
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -415,9 +497,10 @@ metric_definitions:
 # during a connection attempt.
 ################################################################################
 - id: 130
+  replacement_metric_id: 132
   metric_name: scan_result
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &sr_dimensions
     - dimension: scan_result
       event_codes: &scan_result
         0: Success
@@ -441,6 +524,21 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 132
+  metric_name: scan_result_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *sr_dimensions
+  reports:
+    - report_name: scan_result
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Scan failure
 #
@@ -448,9 +546,10 @@ metric_definitions:
 # happens during a connection attempt.
 ################################################################################
 - id: 131
+  replacement_metric_id: 134
   metric_name: scan_failure
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &sf_dimensions
     - dimension: error_code
       event_codes:
         0: NotSupported
@@ -471,6 +570,21 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 134
+  metric_name: scan_failure_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *sf_dimensions
+  reports:
+    - report_name: scan_failure
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Network selection failure
 #
@@ -478,6 +592,7 @@ metric_definitions:
 # Also log OUI if a candidate network is found.
 ################################################################################
 - id: 140
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: network_selection_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -504,6 +619,7 @@ metric_definitions:
 # found, log count=1 and the first group cipher used by the candidate network.
 ################################################################################
 - id: 141
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: no_compatible_network_failure_group_cipher
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -540,6 +656,7 @@ metric_definitions:
 # found, log count=1 and the AKM used by the candidate network.
 ################################################################################
 - id: 142
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: no_compatible_network_failure_akm
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -577,6 +694,7 @@ metric_definitions:
 # network.
 ################################################################################
 - id: 143
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: no_compatible_network_failure_pairwise_cipher
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -601,6 +719,7 @@ metric_definitions:
 # only a subset of ciphers and AKMs is specified in this metric.
 ################################################################################
 - id: 144
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: no_compatible_network_failure_suites
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -642,6 +761,7 @@ metric_definitions:
 # error code, AP profiles, and OUI of AP.
 ################################################################################
 - id: 150
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: authentication_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -676,6 +796,7 @@ metric_definitions:
 # Like "authentication_failure" metric, but focus on RSSI breakdown instead.
 ################################################################################
 - id: 151
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: authentication_failure_per_rssi
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -704,6 +825,7 @@ metric_definitions:
 # error code, AP profiles, and OUI of AP.
 ################################################################################
 - id: 160
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: association_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -737,6 +859,7 @@ metric_definitions:
 # Like "association_failure" metric, but focus on RSSI breakdown instead.
 ################################################################################
 - id: 161
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: association_failure_per_rssi
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -765,6 +888,7 @@ metric_definitions:
 # OUI of AP.
 ################################################################################
 - id: 170
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: establish_rsna_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -790,6 +914,7 @@ metric_definitions:
 # Like establish_rsna_failure, but with high-level error reason.
 ################################################################################
 - id: 171
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: establish_rsna_failure_high_level_error
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -817,6 +942,7 @@ metric_definitions:
 # Like establish_rsna_failure, but with low-level error reason.
 ################################################################################
 - id: 172
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: establish_rsna_failure_low_level_error
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -901,6 +1027,7 @@ metric_definitions:
 # establish_rsna_failure_low_level_error.
 ################################################################################
 - id: 173
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: establish_rsna_failure_msg_specific_error
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -943,6 +1070,7 @@ metric_definitions:
 # succeeded.
 ################################################################################
 - id: 174
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: establish_rsna_failure_progress
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -972,6 +1100,7 @@ metric_definitions:
 # Once a connection attempt finishes, log amount of time it takes to complete.
 ################################################################################
 - id: 200
+  replacement_metric_id: 205
   metric_name: connection_setup_time
   metric_type: ELAPSED_TIME
   reports:
@@ -994,6 +1123,22 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 205
+  metric_name: connection_setup_time_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  reports:
+    - report_name: connection_setup_time
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Connection setup time per result (unit: microseconds)
 #
@@ -1001,9 +1146,10 @@ metric_definitions:
 # and whether it succeeds or fails.
 ################################################################################
 - id: 201
+  replacement_metric_id: 206
   metric_name: connection_setup_time_per_result
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &cstpr_dimensions
     - dimension: connection_result
       event_codes: *connection_result
   reports:
@@ -1026,6 +1172,23 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 206
+  metric_name: connection_setup_time_per_result_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *cstpr_dimensions
+  reports:
+    - report_name: connection_setup_time_per_result
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Connection setup time without scan (unit: microseconds)
 #
@@ -1033,6 +1196,7 @@ metric_definitions:
 # from Join step (i.e., excluding the join scan and network selection time)
 ################################################################################
 - id: 202
+  replacement_metric_id: 207
   metric_name: connection_setup_time_without_scan
   metric_type: ELAPSED_TIME
   reports:
@@ -1055,15 +1219,32 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 207
+  metric_name: connection_setup_time_without_scan_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  reports:
+    - report_name: connection_setup_time_without_scan
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Connection setup time without scan per result (unit: microseconds)
 #
 # Like "connection_time_without_scan", but with breakdown on connection result
 ################################################################################
 - id: 203
+  replacement_metric_id: 208
   metric_name: connection_setup_time_without_scan_per_result
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &cstwspr_dimensions
     - dimension: connection_result
       event_codes: *connection_result
   reports:
@@ -1086,15 +1267,33 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 208
+  metric_name: connection_setup_time_without_scan_per_result_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *cstwspr_dimensions
+  reports:
+    - report_name: connection_setup_time_without_scan_per_result
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Connection time without scan per RSSI (unit: microseconds)
 #
 # Like "connection_time_without_scan", but with breakdown on RSSI
 ################################################################################
 - id: 204
+  replacement_metric_id: 209
   metric_name: connection_setup_time_without_scan_per_rssi
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &cstwsprssi_dimensions
     - dimension: rssi
       event_codes: *rssis
   reports:
@@ -1117,6 +1316,23 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 209
+  metric_name: connection_setup_time_without_scan_per_rssi_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *cstwsprssi_dimensions
+  reports:
+    - report_name: connection_setup_time_without_scan_per_rssi
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Scan time (unit: microseconds)
 #
@@ -1125,6 +1341,7 @@ metric_definitions:
 # provided that the join scan isn't canceled.
 ################################################################################
 - id: 210
+  replacement_metric_id: 215
   metric_name: scan_time
   metric_type: ELAPSED_TIME
   reports:
@@ -1147,15 +1364,32 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 215
+  metric_name: scan_time_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  reports:
+    - report_name: scan_time
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Scan time per scan result (unit: microseconds)
 #
 # Like "scan_time", but with breakdown on scan result
 ################################################################################
 - id: 211
+  replacement_metric_id: 216
   metric_name: scan_time_per_result
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &stpr_dimensions
     - dimension: scan_result
       event_codes: *scan_result
   reports:
@@ -1178,15 +1412,33 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 216
+  metric_name: scan_time_per_result_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *stpr_dimensions
+  reports:
+    - report_name: scan_time_per_result
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Scan time per scan type (unit: microseconds)
 #
 # Like "scan_time", but with breakdown on scan type (active vs passive scan).
 ################################################################################
 - id: 212
+  replacement_metric_id: 217
   metric_name: scan_time_per_scan_type
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &stpst_dimensions
     - dimension: scan_type
       event_codes: *scan_types
   reports:
@@ -1209,6 +1461,23 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 217
+  metric_name: scan_time_per_scan_type_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *stpst_dimensions
+  reports:
+    - report_name: scan_time_per_scan_type
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Scan time per join or discovery (unit: microseconds)
 #
@@ -1216,9 +1485,10 @@ metric_definitions:
 # scan.
 ################################################################################
 - id: 213
+  replacement_metric_id: 218
   metric_name: scan_time_per_join_or_discovery
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &stpjod_dimensions
     - dimension: is_join_scan
       event_codes: *yes_no
   reports:
@@ -1241,15 +1511,33 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 218
+  metric_name: scan_time_per_join_or_discovery_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *stpjod_dimensions
+  reports:
+    - report_name: scan_time_per_join_or_discovery
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Scan time per client state (unit: microseconds)
 #
 # Like "scan_time", but with breakdown on client state when scan starts.
 ################################################################################
 - id: 214
+  replacement_metric_id: 219
   metric_name: scan_time_per_client_state
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &stpcs_dimensions
     - dimension: client_state
       event_codes: *client_state_during_scan
   reports:
@@ -1272,6 +1560,23 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 219
+  metric_name: scan_time_per_client_state_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *stpcs_dimensions
+  reports:
+    - report_name: scan_time_per_client_state
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Authentication time (unit: microseconds)
 #
@@ -1279,6 +1584,7 @@ metric_definitions:
 # authentication step to complete.
 ################################################################################
 - id: 220
+  replacement_metric_id: 222
   metric_name: authentication_time
   metric_type: ELAPSED_TIME
   reports:
@@ -1301,15 +1607,32 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 222
+  metric_name: authentication_time_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  reports:
+    - report_name: authentication_time
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Authentication time per RSSI (unit: microseconds)
 #
 # Like "authentication_time", but with breakdown on RSSI.
 ################################################################################
 - id: 221
+  replacement_metric_id: 223
   metric_name: authentication_time_per_rssi
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &atpr_dimensions
     - dimension: rssi
       event_codes: *rssis
   reports:
@@ -1332,12 +1655,30 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 223
+  metric_name: authentication_time_per_rssi_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *atpr_dimensions
+  reports:
+    - report_name: authentication_time_per_rssi
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Association time (unit: microseconds)
 #
 # Log amount of time it takes for an association step to complete.
 ################################################################################
 - id: 230
+  replacement_metric_id: 232
   metric_name: association_time
   metric_type: ELAPSED_TIME
   reports:
@@ -1360,17 +1701,32 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 232
+  metric_name: association_time_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  reports:
+    - report_name: association_time
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Association time per RSSI (unit: microseconds)
 #
 # Like "association_time", but with breakdown on RSSI.
 ################################################################################
 - id: 231
+  replacement_metric_id: 233
   metric_name: association_time_per_rssi
   metric_type: ELAPSED_TIME
-  metric_dimensions:
-    - dimension: rssi
-      event_codes: *rssis
+  metric_dimensions: &atprssi_dimensions
   reports:
     - report_name: association_time_per_rssi
       id: 3701848732 # legacy long report_id
@@ -1391,6 +1747,23 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 233
+  metric_name: association_time_per_rssi_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *atprssi_dimensions
+  reports:
+    - report_name: association_time_per_rssi
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 
 ################################################################################
 # Establish RSNA time (unit: microseconds)
@@ -1398,6 +1771,7 @@ metric_definitions:
 # Log amount of time it takes for an establish RSNA step to complete
 ################################################################################
 - id: 240
+  replacement_metric_id: 243
   metric_name: establish_rsna_time
   metric_type: ELAPSED_TIME
   metric_dimensions:
@@ -1421,15 +1795,33 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 243
+  metric_name: establish_rsna_time_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions:
+  reports:
+    - report_name: establish_rsna_time
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Establish RSNA time per RSSI (unit: microseconds)
 #
 # Like "establish_rsna_time", but with breakdown on RSSI.
 ################################################################################
 - id: 241
+  replacement_metric_id: 244
   metric_name: establish_rsna_time_per_rssi
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &ertpr_dimensions
     - dimension: rssi
       event_codes: *rssis
   reports:
@@ -1452,6 +1844,23 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 244
+  metric_name: establish_rsna_time_per_rssi_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *ertpr_dimensions
+  reports:
+    - report_name: establish_rsna_time_per_rssi
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Start supplicant time (unit: microseconds)
 #
@@ -1461,6 +1870,7 @@ metric_definitions:
 # setup can proceed).
 ################################################################################
 - id: 242
+  replacement_metric_id: 245
   metric_name: start_supplicant_time
   metric_type: ELAPSED_TIME
   reports:
@@ -1483,6 +1893,22 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 245
+  metric_name: start_supplicant_time_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  reports:
+    - report_name: numeric_aggregation
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Connection queued time (unit: microseconds)
 #
@@ -1491,6 +1917,7 @@ metric_definitions:
 # attempt to when it actually starts (with the join scan step)
 ################################################################################
 - id: 250
+  replacement_metric_id: 251
   metric_name: connection_queued_time
   metric_type: ELAPSED_TIME
   reports:
@@ -1513,6 +1940,22 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 251
+  metric_name: connection_queued_time_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  reports:
+    - report_name: connection_queued_time
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Connection gap time (unit: microseconds)
 #
@@ -1527,6 +1970,7 @@ metric_definitions:
 # future.
 ################################################################################
 - id: 260
+  replacement_metric_id: 262
   metric_name: connection_gap_time
   metric_type: ELAPSED_TIME
   reports:
@@ -1539,6 +1983,22 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 262
+  metric_name: connection_gap_time_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  reports:
+    - report_name: numeric_aggregation
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Connection gap time breakdown (unit: microseconds)
 #
@@ -1546,9 +2006,10 @@ metric_definitions:
 # happens on same SSID and what the previous disconnect was.
 ################################################################################
 - id: 261
+  replacement_metric_id: 263
   metric_name: connection_gap_time_breakdown
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &cgtb_dimensions
     - dimension: ssids
       event_codes:
         0: SameSsid
@@ -1567,6 +2028,23 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 263
+  metric_name: connection_gap_time_breakdown_migrated
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: MICROSECONDS
+  metric_dimensions: *cgtb_dimensions
+  reports:
+    - report_name: numeric_aggregation
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: []
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Connection count by duration
 #
@@ -1574,9 +2052,10 @@ metric_definitions:
 # log count=1.
 ################################################################################
 - id: 300
+  replacement_metric_id: 305
   metric_name: connection_count_by_duration
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ccbd_dimensions
     - dimension: connected_time
       event_codes: &connected_milestones
         0: Connected
@@ -1607,6 +2086,33 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 305
+  metric_name: connection_count_by_duration_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *ccbd_dimensions
+  reports:
+    - report_name: connection_count_by_duration
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: connection_count_by_duration_per_device_1_day
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: connection_count_by_duration_per_device_7_days
+      id: 3
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Lost connection counts
 #
@@ -1614,6 +2120,7 @@ metric_definitions:
 # on how long that connection has lasted.
 ################################################################################
 - id: 301
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: lost_connection_count
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -1652,9 +2159,10 @@ metric_definitions:
 # This metric is primarily intended for per-device stats.
 ################################################################################
 - id: 302
+  replacement_metric_id: 306
   metric_name: connection_uptime_ping
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &cup_dimensions
     - dimension: connected_time
       event_codes: *connected_milestones
       max_event_code: 10
@@ -1671,12 +2179,37 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 306
+  metric_name: connection_uptime_ping_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *cup_dimensions
+  reports:
+    - report_name: unique_n_day_actives_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: unique_n_day_actives_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/29"
+
 ################################################################################
 # Disconnect counts
 #
 # Whenever client sees a disconnect, log count=1.
 ################################################################################
 - id: 303
+  replacement_metric_id: 307
   metric_name: disconnect_count
   metric_type: EVENT_COUNT
   reports:
@@ -1692,6 +2225,27 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/10/02"
 
+- id: 307
+  metric_name: disconnect_count_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  reports:
+    - report_name: disconnect_count_per_device_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: disconnect_count_per_device_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/02"
+
 ################################################################################
 # Disconnect counts breakdown
 #
@@ -1699,6 +2253,7 @@ metric_definitions:
 # on how long that connection has lasted, disconnect source, and SNR.
 ################################################################################
 - id: 304
+  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: disconnect_count_breakdown
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -1732,9 +2287,10 @@ metric_definitions:
 # that scan.
 ################################################################################
 - id: 310
+  replacement_metric_id: 321
   metric_name: scan_results_received
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &srr_dimensions
     - dimension: saved_networks_count
       event_codes:
         0: Zero
@@ -1762,6 +2318,35 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/07/30"
 
+- id: 321
+  metric_name: scan_results_received_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *srr_dimensions
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of saved
+    # network in scan results" was observed during rolling windows of 1 and 7
+    # days.
+    ############################################################################
+    - report_name: saved_networks_in_scan_results_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: saved_networks_in_scan_results_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/30"
+
 ################################################################################
 # Saved network observed in scan result
 #
@@ -1769,9 +2354,10 @@ metric_definitions:
 # for that saved network.
 ################################################################################
 - id: 311
+  replacement_metric_id: 322
   metric_name: saved_network_in_scan_result
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &snisr_dimensions
     - dimension: bss_count
       event_codes:
         0: Zero
@@ -1799,15 +2385,45 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/07/30"
 
+- id: 322
+  metric_name: saved_network_in_scan_result_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *snisr_dimensions
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of bss per
+    # saved network in scan results" was observed during rolling windows of 1 and
+    # 7 days.
+    ############################################################################
+    - report_name: bss_per_saved_network_in_scan_result_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: bss_per_saved_network_in_scan_result_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/30"
+
 ################################################################################
 # Saved networks
 #
 # Periodically record the count of networks saved on the device every 24h.
 ################################################################################
 - id: 312
+  replacement_metric_id: 323
   metric_name: saved_networks
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &sn_dimensions
     - dimension: saved_networks
       event_codes:
         0: Zero
@@ -1834,6 +2450,34 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/07/30"
 
+- id: 323
+  metric_name: saved_networks_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *sn_dimensions
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of saved
+    # networks" was observed during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: saved_networks_on_device_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: saved_networks_on_device_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/30"
+
 ################################################################################
 # Saved configuration for saved network
 #
@@ -1841,9 +2485,10 @@ metric_definitions:
 # on the device every 24h.
 ################################################################################
 - id: 313
+  replacement_metric_id: 324
   metric_name: saved_configurations_for_saved_network
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &scfsn_dimensions
     - dimension: saved_configurations
       event_codes:
         0: Zero
@@ -1870,6 +2515,34 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/07/30"
+- id: 324
+  metric_name: saved_configurations_for_saved_network_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *scfsn_dimensions
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of
+    # configurations per saved network" was observed during rolling windows of
+    # 1 and 7 days.
+    ############################################################################
+    - report_name: saved_configurations_per_saved_network_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: saved_configurations_per_saved_network_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/07/30"
 
 ################################################################################
 # Last successful scan age when performing a scan
@@ -1879,17 +2552,34 @@ metric_definitions:
 # attempts because we have a recent-enough scan result in our cache.
 ################################################################################
 - id: 314
+  replacement_metric_id: 325
   metric_name: last_scan_age_when_scan_requested
   metric_type: ELAPSED_TIME
   reports:
     - report_name: last_scan_age_when_scan_requested_histogram
       id: 1
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &lsawsrh_buckets
         linear:
           floor: 0
           num_buckets: 60  # combined with the step size, 5 minutes of buckets
           step_size: 5000000  # 5 seconds in microsends
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/14"
+
+- id: 325
+  metric_name: last_scan_age_when_scan_requested_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports:
+    - report_name: last_scan_age_when_scan_requested_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *lsawsrh_buckets
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -1902,9 +2592,10 @@ metric_definitions:
 # automated network selection.
 ################################################################################
 - id: 315
+  replacement_metric_id: 326
   metric_name: active_scan_requested_for_network_selection
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &asrfns_dimensions
     - dimension: active_scan_ssids_requested
       event_codes:
         0: Zero
@@ -1941,6 +2632,42 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/10/14"
 
+- id: 326
+  metric_name: active_scan_requested_for_network_selection_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *asrfns_dimensions
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which attempted an active scan
+    # to find a saved network during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # We report the total number of active scan attempts to find a saved network.
+    ############################################################################
+    - report_name: active_scan_requested_for_network_selection_ssid_count
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/14"
+
 ################################################################################
 # Saved network observed in active scan result
 #
@@ -1948,9 +2675,10 @@ metric_definitions:
 # for that saved network that were found via an active scan.
 ################################################################################
 - id: 316
+  replacement_metric_id: 327
   metric_name: saved_network_in_scan_result_with_active_scan
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &snisrwas_dimensions
     - dimension: active_scan_ssids_observed
       event_codes:
         0: Zero
@@ -1988,6 +2716,43 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/10/14"
 
+- id: 327
+  metric_name: saved_network_in_scan_result_with_active_scan_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *snisrwas_dimensions
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which used an active scan to
+    # find a saved network during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # We report the total number of active scan successes in finding a saved
+    # network.
+    ############################################################################
+    - report_name: active_scan_results_for_network_selection_ssid_count
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/10/14"
+
 ################################################################################
 # Connection attempt at Policy layer
 #
@@ -1995,9 +2760,10 @@ metric_definitions:
 # connection attempt and its success.
 ################################################################################
 - id: 317
+  replacement_metric_id: 329
   metric_name: policy_connection_attempt
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &pca_dimensions
     - dimension: reason
       event_codes:
         0: RetryAfterDisconnectDetected
@@ -2032,6 +2798,41 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/12/02"
 
+- id: 329
+  metric_name: policy_connection_attempt_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *pca_dimensions
+  reports:
+    ############################################################################
+    # We report the number of unique devices which had each connection reason
+    ############################################################################
+    - report_name: policy_connection_reasons_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: policy_connection_reasons_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # We report the total number of connection reasons
+    ############################################################################
+    - report_name: policy_connection_reasons_count
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/02"
+
 ################################################################################
 # Disconnection at Policy layer
 #
@@ -2039,9 +2840,10 @@ metric_definitions:
 # disconnection.
 ################################################################################
 - id: 318
+  replacement_metric_id: 330
   metric_name: policy_disconnection
   metric_type: EVENT_OCCURRED
-  metric_dimensions:
+  metric_dimensions: &pd_dimensions
     - dimension: reason
       event_codes:
         0: Unknown
@@ -2079,12 +2881,48 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/12/02"
 
+- id: 330
+  metric_name: policy_disconnection_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *pd_dimensions
+  reports:
+    ############################################################################
+    # We report the number of unique devices which had each disconnection reason
+    ############################################################################
+    - report_name: policy_disconnection_reasons_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: policy_disconnection_reasons_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # We report the total number of disconnection reasons
+    ############################################################################
+    - report_name: policy_disconnection_reasons_count
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/02"
+
 ################################################################################
 # Client functionality up-time at the policy layer.
 #
 # When client connections are disabled, log for how long they were enabled.
 ################################################################################
 - id: 319
+  replacement_metric_id: 331
   metric_name: client_connections_enabled_duration
   metric_type: ELAPSED_TIME
   reports:
@@ -2106,12 +2944,37 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/11"
 
+- id: 331
+  metric_name: client_connections_enabled_duration_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports:
+    - report_name: client_connections_enabled_duration_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: client_connections_enabled_duration_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/11"
+
 ################################################################################
 # Access point up-time at the policy layer.
 #
 # When an AP is stopped, log for how long the AP was running.
 ################################################################################
 - id: 320
+  replacement_metric_id: 332
   metric_name: access_point_enabled_duration
   metric_type: ELAPSED_TIME
   reports:
@@ -2129,6 +2992,30 @@ metric_definitions:
       window_size:
         - 1
         - 7
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/11"
+
+- id: 332
+  metric_name: access_point_enabled_duration_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports:
+    - report_name: access_point_enabled_duration_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: access_point_enabled_duration_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/11"
