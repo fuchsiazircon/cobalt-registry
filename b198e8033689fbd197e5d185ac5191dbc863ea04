@@ -117,6 +117,30 @@
       },
       "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "072dcac7_fb34a0e8",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-12T21:02:44Z",
+      "side": 1,
+      "message": "Unfortunately, maintaining the original behavior is not possible. \n\nYou have a few options:\n1. You can use a different local_aggregation_procedure (SUM, MAX, MIN, MEAN, MEDIAN, PERCENTILE_N) that better preserves the data you want, while still reporting numeric stats\n2. You can instead report FLEETWIDE_MEANS, which would report the sum and count from each device\n3. You can instead report FLEETWIDE_HISTOGRAMS, which buckets each measurement into a histogram that is then aggregated on the server.\n\nLet me know if any of those options sound better.",
+      "parentUuid": "23aef84e_50959649",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 89
+      },
+      "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
