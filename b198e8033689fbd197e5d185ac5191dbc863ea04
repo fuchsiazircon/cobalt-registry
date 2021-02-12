@@ -93,6 +93,30 @@
       },
       "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23aef84e_50959649",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2021-02-12T16:23:32Z",
+      "side": 1,
+      "message": "Is there a way to preserve the original behavior?\n\nCollapsing each individual value to the mean seems to be removing some potentially interesting information and doesn\u0027t quite tell us the true nature of the data (for example, is it many short intervals and one long one, or just a one or two medium intervals?)",
+      "parentUuid": "22801bc6_412b30be",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 55,
+        "endChar": 89
+      },
+      "revId": "b198e8033689fbd197e5d185ac5191dbc863ea04",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
