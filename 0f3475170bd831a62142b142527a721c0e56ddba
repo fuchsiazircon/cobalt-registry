@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81005710_59a499dd",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-02-12T23:06:50Z",
+      "side": 1,
+      "message": "What\u0027s the effect of USAGE_COUNTING semantic? How come the ones above have it but this and later ones below don\u0027t?",
+      "revId": "0f3475170bd831a62142b142527a721c0e56ddba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
