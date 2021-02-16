@@ -52,8 +52,6 @@ metric_definitions:
     privacy_level: LOW_PRIVACY
     system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     max_value: 20
-    # TODO(https://fxbug.dev/70382): remove max_count once validation fix has landed.
-    max_count: 20
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
