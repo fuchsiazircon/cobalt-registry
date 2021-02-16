@@ -65,16 +65,13 @@ metric_definitions:
     #
     # This is a fictional report used for the development of Cobalt 1.1.
     # For each day, we count the total number of occurrences over the
-    # fleet of each error type. This report uses local differential
-    # privacy, so the counts are approximate and are reported with a
-    # standard error.
+    # fleet of each error type.
     #####################################################################
     - report_name: error_counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-      max_count: 20
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
