@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c7535e1_09cc1b78",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2021-02-16T16:28:10Z",
+      "side": 1,
+      "message": "LGTM for the Policy metrics (ID 310 - approx 330)",
+      "revId": "d858c968fbd0baf20a91c3209b2846acb81b3b91",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
