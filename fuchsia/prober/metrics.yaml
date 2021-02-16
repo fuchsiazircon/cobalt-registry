@@ -110,7 +110,6 @@ metric_definitions:
       report_type: STRING_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-      max_count: 30
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
