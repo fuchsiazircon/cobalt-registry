@@ -80,6 +80,30 @@
       },
       "revId": "92e67f8a914a6ca554cc98863a586f2155580131",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec24eb2e_ba85e6c7",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:44:34Z",
+      "side": 1,
+      "message": "Ohh, I somehow missed the max_count line directly below this comment.",
+      "parentUuid": "1bd67997_5f6238f4",
+      "range": {
+        "startLine": 55,
+        "startChar": 44,
+        "endLine": 55,
+        "endChar": 53
+      },
+      "revId": "92e67f8a914a6ca554cc98863a586f2155580131",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
