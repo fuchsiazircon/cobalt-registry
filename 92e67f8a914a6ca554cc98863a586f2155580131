@@ -56,6 +56,30 @@
       },
       "revId": "92e67f8a914a6ca554cc98863a586f2155580131",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bd67997_5f6238f4",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2021-02-17T18:41:11Z",
+      "side": 1,
+      "message": "I did mean max_count. For this report type, max_count is currently required by the config validator but isn\u0027t used; max_value is used instead. After changing the validator to stop requiring max_count, I want to remove it from this config.\n\nSlightly longer term I\u0027d like to switch the privacy encoder to use max_count for this report type instead, since that\u0027s more obvious given the name of the report type, but I\u0027m not sure if I\u0027ll have time to do that in the next ~week so for now I\u0027m just aligning the validation with what is required in practice.",
+      "parentUuid": "6cb57301_c2d9d484",
+      "range": {
+        "startLine": 55,
+        "startChar": 44,
+        "endLine": 55,
+        "endChar": 53
+      },
+      "revId": "92e67f8a914a6ca554cc98863a586f2155580131",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
