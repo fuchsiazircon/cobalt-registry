@@ -33,6 +33,29 @@
       "message": "Hi Zach, ptal.",
       "revId": "92e67f8a914a6ca554cc98863a586f2155580131",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cb57301_c2d9d484",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:25:32Z",
+      "side": 1,
+      "message": "max_value?",
+      "range": {
+        "startLine": 55,
+        "startChar": 44,
+        "endLine": 55,
+        "endChar": 53
+      },
+      "revId": "92e67f8a914a6ca554cc98863a586f2155580131",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
