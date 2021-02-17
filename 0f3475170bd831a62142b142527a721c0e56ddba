@@ -16,6 +16,24 @@
       "message": "What\u0027s the effect of USAGE_COUNTING semantic? How come the ones above have it but this and later ones below don\u0027t?",
       "revId": "0f3475170bd831a62142b142527a721c0e56ddba",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "89627dc6_a51df707",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 530,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Technically, there\u0027s no effect. It\u0027s mostly for documentation purposes. I\u0027ve added USAGE_COUNTING here as well.",
+      "parentUuid": "81005710_59a499dd",
+      "revId": "0f3475170bd831a62142b142527a721c0e56ddba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

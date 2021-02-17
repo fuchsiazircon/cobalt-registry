@@ -240,6 +240,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d7680b57_8323ba7f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1134,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "770e0110_d338a82e",
+      "range": {
+        "startLine": 1134,
+        "startChar": 19,
+        "endLine": 1134,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "067c7ecc_103f98c3",
@@ -253,6 +277,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 1196,
+        "startChar": 19,
+        "endLine": 1196,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac698a39_b57b7e88",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1196,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "067c7ecc_103f98c3",
       "range": {
         "startLine": 1196,
         "startChar": 19,
@@ -286,6 +334,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c5cc6f2_00968e8d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1254,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "65e991cb_5ab230b9",
+      "range": {
+        "startLine": 1254,
+        "startChar": 19,
+        "endLine": 1254,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e9efb8bb_cdaaf016",
@@ -299,6 +371,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 1315,
+        "startChar": 19,
+        "endLine": 1315,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "42165bdc_c536c4c5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1315,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e9efb8bb_cdaaf016",
       "range": {
         "startLine": 1315,
         "startChar": 19,
@@ -332,6 +428,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "76cbf2d7_3717f267",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1376,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d80e739d_4b849d03",
+      "range": {
+        "startLine": 1376,
+        "startChar": 19,
+        "endLine": 1376,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "38461dd1_e0bf7532",
@@ -345,6 +465,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 1435,
+        "startChar": 19,
+        "endLine": 1435,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a71c8fd6_f8f9bd03",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1435,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "38461dd1_e0bf7532",
       "range": {
         "startLine": 1435,
         "startChar": 19,
@@ -378,6 +522,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8fb238f7_0a1a1661",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1496,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bf12de33_b61d6c40",
+      "range": {
+        "startLine": 1496,
+        "startChar": 19,
+        "endLine": 1496,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6480da56_ff345b9d",
@@ -391,6 +559,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 1557,
+        "startChar": 19,
+        "endLine": 1557,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e86cd28_307002c5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1557,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6480da56_ff345b9d",
       "range": {
         "startLine": 1557,
         "startChar": 19,
@@ -424,6 +616,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4878a4c2_27a5e2e5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1619,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7a58ef9c_e7613b7b",
+      "range": {
+        "startLine": 1619,
+        "startChar": 19,
+        "endLine": 1619,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6ca0bea6_e0e1f002",
@@ -437,6 +653,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 1680,
+        "startChar": 19,
+        "endLine": 1680,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3464f96a_c645008c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1680,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6ca0bea6_e0e1f002",
       "range": {
         "startLine": 1680,
         "startChar": 19,
@@ -470,6 +710,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "64069b9c_f1125eed",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1738,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8841f624_19ba9045",
+      "range": {
+        "startLine": 1738,
+        "startChar": 19,
+        "endLine": 1738,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "989462db_c33f256c",
@@ -483,6 +747,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 1799,
+        "startChar": 19,
+        "endLine": 1799,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6c6ba83_c6ea2ec2",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1799,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "989462db_c33f256c",
       "range": {
         "startLine": 1799,
         "startChar": 19,
@@ -516,6 +804,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0c127646_a547c213",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1856,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "75209ca3_7adba786",
+      "range": {
+        "startLine": 1856,
+        "startChar": 19,
+        "endLine": 1856,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "55491879_f157df95",
@@ -529,6 +841,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 1915,
+        "startChar": 19,
+        "endLine": 1915,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71200445_905e78de",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1915,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "55491879_f157df95",
       "range": {
         "startLine": 1915,
         "startChar": 19,
@@ -562,6 +898,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d10f4a90_3397680f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1975,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3839da10_062eefd0",
+      "range": {
+        "startLine": 1975,
+        "startChar": 19,
+        "endLine": 1975,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bdb06d7a_8ba3e4a4",
@@ -575,6 +935,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 2036,
+        "startChar": 19,
+        "endLine": 2036,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a02bcf40_b9fccbd1",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2036,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bdb06d7a_8ba3e4a4",
       "range": {
         "startLine": 2036,
         "startChar": 19,
@@ -608,6 +992,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4432ca57_6904159f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2096,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "edf1702c_6979af86",
+      "range": {
+        "startLine": 2096,
+        "startChar": 19,
+        "endLine": 2096,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "59faaaa9_88d18107",
@@ -621,6 +1029,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 2155,
+        "startChar": 19,
+        "endLine": 2155,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18af895d_25e37669",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2155,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59faaaa9_88d18107",
       "range": {
         "startLine": 2155,
         "startChar": 19,
@@ -654,6 +1086,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f19ec725_5aa24714",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2210,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c6bb9a23_07252e11",
+      "range": {
+        "startLine": 2210,
+        "startChar": 19,
+        "endLine": 2210,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4f5b6cef_e1b562ed",
@@ -667,6 +1123,30 @@
       "writtenOn": "2021-02-11T22:16:25Z",
       "side": 1,
       "message": "This report has changed from numeric aggregation across all values to numeric stats of hourly means. Please make sure this is still okay for your use case.",
+      "range": {
+        "startLine": 2256,
+        "startChar": 19,
+        "endLine": 2256,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6470a75d_dea33840",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2256,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f5b6cef_e1b562ed",
       "range": {
         "startLine": 2256,
         "startChar": 19,
@@ -714,6 +1194,30 @@
       "side": 1,
       "message": "This is SUM local aggregation, not MEAN, right?",
       "parentUuid": "fec251a5_e6d9a80e",
+      "range": {
+        "startLine": 2313,
+        "startChar": 19,
+        "endLine": 2313,
+        "endChar": 45
+      },
+      "revId": "5795949fb7617567c44211d1fb8999568952fc87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fd854563_f26f0e9c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2313,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-17T18:38:47Z",
+      "side": 1,
+      "message": "Yes, OCCURRENCE metrics use SUM by default.",
+      "parentUuid": "c3bcbffe_813d186a",
       "range": {
         "startLine": 2313,
         "startChar": 19,
