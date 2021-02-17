@@ -4023,7 +4023,6 @@ src/ui/bin/activity/activity_tracker_connection.cc
 src/ui/bin/activity/ctl/activity_ctl.cc
 src/ui/bin/activity/main.cc
 src/ui/bin/activity/state_machine_driver.cc
-src/ui/bin/brightness_manager/brightness_command/src/main.rs
 src/ui/bin/brightness_manager/src/backlight.rs
 src/ui/bin/brightness_manager/src/control.rs
 src/ui/bin/brightness_manager/src/main.rs
