@@ -16,6 +16,23 @@
       "message": "Sorry Zach, I just added a couple more small changes to this (removing max_count from a couple of test metrics with no added privacy). Still look ok?",
       "revId": "d0d41515d2b9e56b9f2b23460c3a82b51ba50d3b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa9f3b03_00117129",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-18T19:11:10Z",
+      "side": 1,
+      "message": "Still LGTM",
+      "revId": "d0d41515d2b9e56b9f2b23460c3a82b51ba50d3b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
