@@ -270,6 +270,46 @@ metric_definitions:
     expiration_date: "2021/09/29"
 
 ################################################################################
+# Connection result
+#
+# When a connection attempt ends, log count=1 on whether it succeeds, fails,
+# or gets canceled, along with the AP profile and OUI of the network the user
+# attempts to connect to.
+################################################################################
+- id: 116
+  metric_name: connection_result_migrated
+  metric_type: STRING
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: result
+      event_codes: *connection_result
+    - dimension: is_multi_bss
+      event_codes: *yes_no
+    - dimension: protection
+      event_codes: *protections
+    - dimension: channel_band
+      event_codes: *channel_bands
+    - dimension: snr
+      event_codes: &snrs
+        0: "0"
+        1: From1To10
+        2: From11To15
+        3: From16To25
+        4: From26To40
+        5: MoreThan40
+  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  string_buffer_max: 20
+  reports:
+    - report_name: connection_result
+      id: 1
+      report_type: STRING_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/12"
+
+################################################################################
 # Connection result post network selection
 #
 # When a connection attempt ends, provided that it has proceeded beyond the
@@ -348,7 +388,7 @@ metric_definitions:
   no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: connection_failure
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &cf_dimensions
     - dimension: fail_at
       event_codes:
         0: Scan
@@ -371,6 +411,23 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/09/29"
 
+- id: 117
+  metric_name: connection_failure_migrated
+  metric_type: STRING
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *cf_dimensions
+  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  string_buffer_max: 20
+  reports:
+    - report_name: connection_failure
+      id: 1
+      report_type: STRING_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/12"
+
 ################################################################################
 # Connection result per SNR (post network selection)
 #
@@ -385,13 +442,7 @@ metric_definitions:
     - dimension: result
       event_codes: *connection_result
     - dimension: snr
-      event_codes: &snrs
-        0: "0"
-        1: From1To10
-        2: From11To15
-        3: From16To25
-        4: From26To40
-        5: MoreThan40
+      event_codes: *snrs
   reports:
     - report_name: connection_result_per_snr
       id: 1
@@ -2258,7 +2309,7 @@ metric_definitions:
   no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
   metric_name: disconnect_count_breakdown
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &dcb_dimensions
     - dimension: connected_time
       event_codes: *connected_times
     - dimension: disconnect_source
@@ -2281,6 +2332,23 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/10/02"
+
+- id: 308
+  metric_name: disconnect_count_breakdown_migrated
+  metric_type: STRING
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions: *dcb_dimensions
+  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  string_buffer_max: 20
+  reports:
+    - report_name: disconnect_count_breakdown
+      id: 1
+      report_type: STRING_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/12"
 
 ################################################################################
 # Scan results received
