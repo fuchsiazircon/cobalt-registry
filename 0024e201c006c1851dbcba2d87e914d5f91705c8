@@ -89,6 +89,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "45fd5c57_94b5f715",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 14
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 35832
+      },
+      "writtenOn": "2021-02-22T20:03:05Z",
+      "side": 1,
+      "message": "Ref: https://source.corp.google.com/fuchsia/third_party/cobalt/src/pb/report_row.proto;l\u003d156?q\u003dreport_row\u0026sq\u003dpackage:%5Efuchsia$\n\nThanks you Zach. I am not sure if it is better to have MAX or 99th or 95th percentile for local (device-level) aggregation. @davemoore what do you think?",
+      "parentUuid": "0b82304e_16a231ac",
+      "revId": "0024e201c006c1851dbcba2d87e914d5f91705c8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "36b6a022_a6a18d88",
         "filename": "fuchsia/memory/metrics.yaml",
         "patchSetId": 14
