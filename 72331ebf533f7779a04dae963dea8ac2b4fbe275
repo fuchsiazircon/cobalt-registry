@@ -16,6 +16,29 @@
       "message": "Aaron, PTAL. ",
       "revId": "72331ebf533f7779a04dae963dea8ac2b4fbe275",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfd5cc8b_2ae2a8db",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 24
+      },
+      "lineNbr": 206,
+      "author": {
+        "id": 31627
+      },
+      "writtenOn": "2021-02-22T23:58:36Z",
+      "side": 1,
+      "message": "nit: can we correct this while we\u0027re here?",
+      "range": {
+        "startLine": 206,
+        "startChar": 23,
+        "endLine": 206,
+        "endChar": 24
+      },
+      "revId": "72331ebf533f7779a04dae963dea8ac2b4fbe275",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
