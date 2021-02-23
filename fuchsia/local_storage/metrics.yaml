@@ -15,9 +15,10 @@ metric_definitions:
 # of the time a vnode spent to link a file, in nanoseconds.
 ################################################################################
 - id: 1
+  replacement_metric_id: 35
   metric_name: link_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &ll_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -35,6 +36,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 35
+  metric_name: link_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  int_buckets: *ll_buckets
+  metric_semantics: [LATENCY]
+  metric_units: NANOSECONDS
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: link_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # Close Latency
@@ -43,9 +63,10 @@ metric_definitions:
 # of the time a vnode spent to close an open file, in nanoseconds.
 ################################################################################
 - id: 2
+  replacement_metric_id: 36
   metric_name: close_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &cl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -63,6 +84,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 36
+  metric_name: close_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *cl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: close_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Read Latency
 #
@@ -70,9 +110,10 @@ metric_definitions:
 # of the time a vnode spent to read file contents, in nanoseconds.
 ################################################################################
 - id: 3
+  replacement_metric_id: 37
   metric_name: read_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &rl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -90,6 +131,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 37
+  metric_name: read_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *rl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: read_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # Write Latency
@@ -98,9 +158,10 @@ metric_definitions:
 # of the time a vnode spent to write a file, in nanoseconds.
 ################################################################################
 - id: 4
+  replacement_metric_id: 38
   metric_name: write_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &wl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -118,6 +179,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 38
+  metric_name: write_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *wl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: write_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # Append Latency
@@ -126,9 +206,10 @@ metric_definitions:
 # of the time a vnode spent appending to a file, in nanoseconds.
 ################################################################################
 - id: 5
+  replacement_metric_id: 39
   metric_name: append_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &al_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -146,6 +227,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 39
+  metric_name: append_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *al_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: append_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # Truncate Latency
@@ -154,9 +254,10 @@ metric_definitions:
 # of the time a vnode spent truncating a file's size, in nanoseconds.
 ################################################################################
 - id: 6
+  replacement_metric_id: 40
   metric_name: truncate_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &tl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -174,6 +275,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 40
+  metric_name: truncate_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *tl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: truncate_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # SetAttr Latency
@@ -182,9 +302,10 @@ metric_definitions:
 # of the time a vnode spent to update its attributes, in nanoseconds.
 ################################################################################
 - id: 7
+  replacement_metric_id: 41
   metric_name: set_attr_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &sal_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -202,6 +323,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 41
+  metric_name: set_attr_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *sal_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: set_attr_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # GetAttr Latency
@@ -210,9 +350,10 @@ metric_definitions:
 # of the time a vnode spent to return its attributes, in nanoseconds.
 ################################################################################
 - id: 8
+  replacement_metric_id: 42
   metric_name: get_attr_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &gal_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -230,6 +371,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 42
+  metric_name: get_attr_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *gal_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: get_attr_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # Sync Latency
@@ -238,9 +398,10 @@ metric_definitions:
 # of the time a vnode spent syncing its state to disk, in nanoseconds.
 ################################################################################
 - id: 9
+  replacement_metric_id: 43
   metric_name: sync_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &sl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -258,6 +419,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 43
+  metric_name: sync_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *sl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: sync_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # ReadDir Latency
@@ -266,9 +446,10 @@ metric_definitions:
 # of the time a vnode spent reading directory entries, in nanoseconds.
 ################################################################################
 - id: 10
+  replacement_metric_id: 44
   metric_name: read_dir_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &rdl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -286,6 +467,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 44
+  metric_name: read_dir_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *rdl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: read_dir_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # LookUp Latency
@@ -294,9 +494,10 @@ metric_definitions:
 # of the time a vnode spent looking up a child, in nanoseconds.
 ################################################################################
 - id: 11
+  replacement_metric_id: 45
   metric_name: lookup_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &lookupl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -314,6 +515,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 45
+  metric_name: lookup_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *lookupl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: lookup_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Create Latency
 #
@@ -321,9 +541,10 @@ metric_definitions:
 # of the the time spent creating a new vnode, in nanoseconds.
 ################################################################################
 - id: 12
+  replacement_metric_id: 46
   metric_name: create_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &createl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -341,6 +562,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 46
+  metric_name: create_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *createl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: create_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 ################################################################################
 # UnLink Latency
@@ -349,9 +589,10 @@ metric_definitions:
 # of the the time a vnode spent unlinking, in nanoseconds.
 ################################################################################
 - id: 13
+  replacement_metric_id: 47
   metric_name: unlink_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &ul_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -368,6 +609,25 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/02/16"
+
+- id: 47
+  metric_name: unlink_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *ul_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: unlink_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
 ################################################################################
 # Corruption Event
 #
@@ -375,10 +635,11 @@ metric_definitions:
 # can be either data or metadata corruption depending on the source.
 ################################################################################
 - id: 14
+  replacement_metric_id: 48
   metric_name: corruption_events
   # This will always log a single event (1).
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ce_dimensions
     - dimension: "source"
       event_codes:
         0: Unknown
@@ -409,6 +670,32 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 48
+  metric_name: corruption_events_migrated
+  # This will always log a single event (1).
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *ce_dimensions
+  reports:
+    ############################################################################
+    # A fleet-wide summary.
+    ############################################################################
+    # This metric relies on component strings, and cannot be automatically migrated to Cobalt 1.1
+    # - report_name: corruption_summary
+    #   id: 1
+    #   report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
+    #   system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+    - report_name: corruption_per_device
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 # id: 15 deprecated.
 
 ################################################################################
@@ -422,9 +709,10 @@ metric_definitions:
 #
 ################################################################################
 - id: 16
+  replacement_metric_id: 49
   metric_name: compression_format
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &cf_dimensions
     - dimension: "source"
       event_codes:
         0: Unknown
@@ -449,12 +737,38 @@ metric_definitions:
       # device reboots several times during the day.
       ##########################################################################
       aggregation_type: MAX
-      int_buckets:
+      int_buckets: &cpdh_buckets
         linear:
           step_size: 20971520 # 20MB
           num_buckets: 100
       window_size:
         - 1 # 1 day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
+- id: 49
+  metric_name: compression_format_migrated
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [DATA_SIZE]
+  metric_dimensions: *cf_dimensions
+  reports:
+    ############################################################################
+    # A per-device histogram report.
+    ############################################################################
+    - report_name: compression_per_device_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      ##########################################################################
+      # Since we only log the count once per boot, we use MAX here in case a
+      # device reboots several times during the day.
+      ##########################################################################
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *cpdh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -476,15 +790,16 @@ metric_definitions:
 #
 ################################################################################
 - id: 17
+  replacement_metric_id: 50
   metric_name: page_fault_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &pfl_buckets
     exponential:
       floor: 0
       num_buckets: 15
       initial_step: 10000
       step_multiplier: 2
-  metric_dimensions:
+  metric_dimensions: &pfl_dimensions
     - dimension: "source"
       event_codes:
         0: Unknown
@@ -518,6 +833,25 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/02/16"
+- id: 50
+  metric_name: page_fault_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *pfl_buckets
+  metric_dimensions: *pfl_dimensions
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: page_fault_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
 
 ################################################################################
 # Journal write data latency
@@ -531,9 +865,10 @@ metric_definitions:
 # underlying disk.
 ################################################################################
 - id: 18
+  replacement_metric_id: 51
   metric_name: journal_write_data_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &hwdl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -551,6 +886,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 51
+  metric_name: journal_write_data_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *hwdl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_write_data_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Journal write metadata latency
 #
@@ -563,9 +917,10 @@ metric_definitions:
 # underlying disk.
 ################################################################################
 - id: 19
+  replacement_metric_id: 52
   metric_name: journal_write_metadata_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &jwml_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -578,6 +933,25 @@ metric_definitions:
     - report_name: journal_write_metadata_latency_histogram
       id: 1
       report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
+- id: 52
+  metric_name: journal_write_metadata_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *jwml_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_write_metadata_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -597,9 +971,10 @@ metric_definitions:
 # underlying disk.
 ################################################################################
 - id: 20
+  replacement_metric_id: 53
   metric_name: journal_trim_data_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &jtdl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -617,6 +992,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 53
+  metric_name: journal_trim_data_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *jtdl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_trim_data_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Journal sync latency
 #
@@ -629,9 +1023,10 @@ metric_definitions:
 # underlying disk.
 ################################################################################
 - id: 21
+  replacement_metric_id: 54
   metric_name: journal_sync_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &jsl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -649,6 +1044,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 54
+  metric_name: journal_sync_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *jsl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_sync_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Journal schedule task latency
 #
@@ -658,9 +1072,10 @@ metric_definitions:
 # etc.). These operations are executed on background task.
 ################################################################################
 - id: 22
+  replacement_metric_id: 55
   metric_name: journal_schedule_task_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &jstl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -678,6 +1093,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 55
+  metric_name: journal_schedule_task_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *jstl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_schedule_task_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Journal writer write data latency
 #
@@ -690,9 +1124,10 @@ metric_definitions:
 # See comments for journal_write_data
 ################################################################################
 - id: 23
+  replacement_metric_id: 56
   metric_name: journal_writer_write_data_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &jwwdl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -710,6 +1145,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 56
+  metric_name: journal_writer_write_data_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *jwwdl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_write_data_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Journal writer write metadata latency
 #
@@ -721,9 +1175,10 @@ metric_definitions:
 # See comments for journal_write_metadata
 ################################################################################
 - id: 24
+  replacement_metric_id: 57
   metric_name: journal_writer_write_metadata_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &jwwml_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -741,6 +1196,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 57
+  metric_name: journal_writer_write_metadata_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *jwwml_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_write_metadata_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Journal trim data latency
 #
@@ -752,9 +1226,10 @@ metric_definitions:
 # See comments for journal_trim_data.
 ################################################################################
 - id: 25
+  replacement_metric_id: 58
   metric_name: journal_writer_trim_data_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &jwtdl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -772,6 +1247,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 58
+  metric_name: journal_writer_trim_data_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *jwtdl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_trim_data_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Journal writer sync latency
 #
@@ -783,9 +1277,10 @@ metric_definitions:
 # See comments for journal_sync.
 ################################################################################
 - id: 26
+  replacement_metric_id: 59
   metric_name: journal_writer_sync_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &jwsl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -803,6 +1298,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 59
+  metric_name: journal_writer_sync_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *jwsl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_sync_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Journal writer write info block latency
 #
@@ -814,9 +1328,10 @@ metric_definitions:
 # buffer running full). This metric tracks latency of such writes.
 ################################################################################
 - id: 27
+  replacement_metric_id: 60
   metric_name: journal_writer_write_info_block_latency
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &jwwibl_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -834,6 +1349,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 60
+  metric_name: journal_writer_write_info_block_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets: *jwwibl_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: journal_writer_write_info_block_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Oldest on-disk version
 #
@@ -842,9 +1376,10 @@ metric_definitions:
 # incremented upon every mount.
 ################################################################################
 - id: 28
+  replacement_metric_id: 61
   metric_name: version
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &v_dimensions
     - dimension: component
       event_codes:
         0: unknown
@@ -861,6 +1396,23 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 61
+  metric_name: version_migrated
+  metric_type: STRING
+  string_candidate_file: fuchsia/local_storage/versions.txt
+  string_buffer_max: 10
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *v_dimensions
+  reports:
+    - report_name: version_mount_counts
+      id: 1
+      report_type: STRING_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 #####################################################################
 # Total inodes
 #
@@ -870,6 +1422,7 @@ metric_definitions:
 # extent_containers_in_use better.
 #####################################################################
 - id: 29
+  replacement_metric_id: 62
   metric_name: total_inodes
   metric_type: MEMORY_USAGE
   reports:
@@ -885,6 +1438,24 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 62
+  metric_name: total_inodes_migrated
+  metric_type: INTEGER
+  metric_units_other: "inodes"
+  metric_semantics: [MEMORY_USAGE]
+  reports:
+    - report_name: total_inodes_count
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 #####################################################################
 # Files in use
 #
@@ -893,6 +1464,7 @@ metric_definitions:
 # packages installed other than system base packages.
 #####################################################################
 - id: 30
+  replacement_metric_id: 63
   metric_name: file_in_use
   metric_type: MEMORY_USAGE
   reports:
@@ -908,6 +1480,24 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 63
+  metric_name: file_in_use_migrated
+  metric_type: INTEGER
+  metric_units_other: "files"
+  metric_semantics: [MEMORY_USAGE]
+  reports:
+    - report_name: files_in_use_count
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 
 #####################################################################
 # Extent containers in use
@@ -917,6 +1507,7 @@ metric_definitions:
 # containers in use indicate higher fragmentation of the storage.
 #####################################################################
 - id: 31
+  replacement_metric_id: 64
   metric_name: extent_containers_in_use
   metric_type: MEMORY_USAGE
   reports:
@@ -926,6 +1517,24 @@ metric_definitions:
       aggregation_type: MAX
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
+- id: 64
+  metric_name: extent_containers_in_use_migrated
+  metric_type: INTEGER
+  metric_units_other: "extent containers"
+  metric_semantics: [MEMORY_USAGE]
+  reports:
+    - report_name: extent_containers_in_use_count
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
@@ -942,9 +1551,10 @@ metric_definitions:
 # recover extents or to improve read performance.
 ################################################################################
 - id: 32
+  replacement_metric_id: 65
   metric_name: extents_per_file
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &epf_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -962,6 +1572,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 65
+  metric_name: extents_per_file_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units_other: "extent containers"
+  metric_semantics: [MEMORY_USAGE]
+  int_buckets: *epf_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: fragmentation_extents_per_file_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # In use block fragmentation
 #
@@ -973,9 +1602,10 @@ metric_definitions:
 # help in targeting what blocks to move if we decide to defragment the system.
 ################################################################################
 - id: 33
+  replacement_metric_id: 66
   metric_name: in_use_fragments
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &iuf_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -993,6 +1623,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+- id: 66
+  metric_name: in_use_fragments_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units_other: "fragments"
+  metric_semantics: [MEMORY_USAGE]
+  int_buckets: *iuf_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: fragmentation_in_use_fragments_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
 ################################################################################
 # Free fragments.
 #
@@ -1002,9 +1651,10 @@ metric_definitions:
 # in understand likelyhood of running out of extents during a OTA.
 ################################################################################
 - id: 34
+  replacement_metric_id: 67
   metric_name: free_fragments
   metric_type: INT_HISTOGRAM
-  int_buckets:
+  int_buckets: &ff_buckets
     exponential:
       floor: 0
       num_buckets: 10
@@ -1017,6 +1667,25 @@ metric_definitions:
     - report_name: fragmentation_free_fragments_histogram
       id: 1
       report_type: INT_RANGE_HISTOGRAM
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
+- id: 67
+  metric_name: free_fragments_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units_other: "fragments"
+  metric_semantics: [MEMORY_USAGE]
+  int_buckets: *ff_buckets
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: fragmentation_free_fragments_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -1044,6 +1713,7 @@ metric_definitions:
 # Sampling Frequency: 1 sample per hour.
 ################################################################################
 - id: 2000
+  replacement_metric_id: 2003
   metric_name: ftl_wear_count
   # Current version of cobalt doesn't support logging an integer sample.
   # The closest is |MEMORY_USAGE|, which will be mapped to |Integer| once
@@ -1063,12 +1733,38 @@ metric_definitions:
     - report_name: ftl_wear_count_histogram_per_device
       id: 2
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &fwchpd_buckets
         exponential:
           floor: 0
           num_buckets: 20
           initial_step: 1
           step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
+- id: 2003
+  metric_name: ftl_wear_count_migrated
+  metric_type: INTEGER
+  metric_units_other: wear count
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    ############################################################################
+    # A fleet-wide summary.
+    ############################################################################
+    - report_name: ftl_wear_count_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_wear_count_histogram_per_device
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *fwchpd_buckets
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -1089,9 +1785,10 @@ metric_definitions:
 #
 ################################################################################
 - id: 2001
+  replacement_metric_id: 2004
   metric_name: ftl_block_operation_count
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &fboc_dimensions
    - dimension: operation_type
      event_codes:
        0: Unknown
@@ -1120,12 +1817,46 @@ metric_definitions:
     - report_name: ftl_block_operation_histogram_per_device
       id: 3
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &fbohpd_buckets
         exponential:
           floor: 0
           num_buckets: 20
           initial_step: 1
           step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
+- id: 2004
+  metric_name: ftl_block_operation_count_migrated
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: "block operations"
+  metric_dimensions: *fboc_dimensions
+  reports:
+    ############################################################################
+    # A fleet-wide summary.
+    ############################################################################
+    - report_name: ftl_block_operation_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: SUM_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_block_max_operations_per_device
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_block_operation_histogram_per_device
+      id: 3
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *fbohpd_buckets
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -1149,9 +1880,10 @@ metric_definitions:
 #
 ################################################################################
 - id: 2002
+  replacement_metric_id: 2005
   metric_name: ftl_nand_operation_count
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &fnoc_dimensions
    - dimension: operation_type
      event_codes:
        0: Unknown
@@ -1186,12 +1918,46 @@ metric_definitions:
     - report_name: ftl_nand_operation_histogram_per_device
       id: 3
       report_type: INT_RANGE_HISTOGRAM
-      int_buckets:
+      int_buckets: &fnohpd_buckets
         exponential:
           floor: 0
           num_buckets: 20
           initial_step: 1
           step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
+- id: 2005
+  metric_name: ftl_nand_operation_count_migrated
+  metric_type: INTEGER
+  metric_units_other: "nand operations"
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *fnoc_dimensions
+  reports:
+    ############################################################################
+    # A fleet-wide summary.
+    ############################################################################
+    - report_name: ftl_nand_operations_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: SUM_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_nand_operation_max_per_device
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: ftl_nand_operation_histogram_per_device
+      id: 3
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *fnohpd_buckets
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -1211,9 +1977,10 @@ metric_definitions:
 # |partition|: The partition allocating the slices.
 ################################################################################
 - id: 3000
+  replacement_metric_id: 3001
   metric_name: fvm_slice_allocations
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &fsa_buckets
    - dimension: partition
      event_codes:
        0: Blobfs
@@ -1222,6 +1989,21 @@ metric_definitions:
     - report_name: fvm_slice_allocations
       id: 3000
       report_type: NUMERIC_AGGREGATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/02/16"
+
+- id: 3001
+  metric_name: fvm_slice_allocations_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *fsa_buckets
+  reports:
+    - report_name: fvm_slice_allocations
+      id: 3000
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
