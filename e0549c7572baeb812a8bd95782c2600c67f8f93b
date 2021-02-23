@@ -136,6 +136,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "10b15527_25d770d9",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1401,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-02-23T22:44:07Z",
+      "side": 1,
+      "message": "ack. let\u0027s keep this as is for now and we can look at upgrading it in the future to handle arbitrary version numbers.",
+      "parentUuid": "d014e703_622573fd",
+      "range": {
+        "startLine": 1401,
+        "startChar": 15,
+        "endLine": 1401,
+        "endChar": 21
+      },
+      "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ac6469e4_2ece5013",
