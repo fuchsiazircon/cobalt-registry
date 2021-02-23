@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2fa365ee_3962aad4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-23T22:06:19Z",
+      "side": 1,
+      "message": "Please take a look at the replacement metrics and make sure they will meet your current use case. ",
+      "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
