@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1289401c_3961c235",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-23T23:39:28Z",
+      "side": 1,
+      "message": "Please take a close look at the replacement metrics to ensure that they will continue to support your use case. ",
+      "revId": "76ac45489342dbc2dcf0dc163e45fee2979c61b3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8f533dd_09e86e15",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-23T23:39:28Z",
+      "side": 1,
+      "message": "These metrics, if you want to continue using the build_version as a string will need to be replaced with STRING based metrics. \n\nAlternatively, if the build version can be encoded as an integer, it can be converted into a metric_dimension.",
+      "range": {
+        "startLine": 74,
+        "startChar": 0,
+        "endLine": 74,
+        "endChar": 95
+      },
+      "revId": "76ac45489342dbc2dcf0dc163e45fee2979c61b3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
