@@ -9,6 +9,7 @@
 #####################################################################
 metric_definitions:
 - id: 1
+  no_replacement_metric: "No need to migrate fictional metric"
   metric_name: event_occurred
   metric_type: EVENT_OCCURRED
   metric_dimensions:
@@ -28,6 +29,7 @@ metric_definitions:
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/08/01"
+
 - id: 2
   metric_name: error_occurred2
   metric_type: OCCURRENCE
