@@ -39,6 +39,52 @@
       "message": "Please take a look at the replacement metrics and make sure they will meet your current use case. ",
       "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef3af9d5_a393fba5",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1401,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-02-23T22:30:19Z",
+      "side": 1,
+      "message": "if this is just a mechanical conversion we don\u0027t have to do it here but I wonder if there is a better way to do this in cobalt 1.1? It would be nice if we could do arbitrary version numbers instead of having to enumerate them all in a versions.txt file (that has already bit us once)",
+      "range": {
+        "startLine": 1401,
+        "startChar": 15,
+        "endLine": 1401,
+        "endChar": 21
+      },
+      "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac6469e4_2ece5013",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1999,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-02-23T22:30:19Z",
+      "side": 1,
+      "message": "luke: does lapis support this metric type?",
+      "range": {
+        "startLine": 1999,
+        "startChar": 15,
+        "endLine": 1999,
+        "endChar": 25
+      },
+      "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
