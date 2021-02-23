@@ -85,6 +85,30 @@
       },
       "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80380e96_a5ecc4d8",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1999,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-02-23T22:33:02Z",
+      "side": 1,
+      "message": "yep! Lapis will handle this migration for you going forward; for now it will continue to be sent to the metric 3000. eventually, when cobalt1.1 migration happens, it will be sent to this new metric, but their replacement-metric work is such that you wont notice.",
+      "parentUuid": "ac6469e4_2ece5013",
+      "range": {
+        "startLine": 1999,
+        "startChar": 15,
+        "endLine": 1999,
+        "endChar": 25
+      },
+      "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
