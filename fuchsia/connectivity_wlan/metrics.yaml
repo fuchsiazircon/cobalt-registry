@@ -1727,6 +1727,8 @@ metric_definitions:
   metric_name: association_time_per_rssi
   metric_type: ELAPSED_TIME
   metric_dimensions: &atprssi_dimensions
+    - dimension: rssi
+      event_codes: *rssis
   reports:
     - report_name: association_time_per_rssi
       id: 3701848732 # legacy long report_id
