@@ -15,10 +15,11 @@ metric_definitions:
 # already running the latest version.
 ################################################################################
 - id: 1
+  replacement_metric_id: 101
   metric_name: system_up_to_date
   # The count will always be one.
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &sutd_dimensions
       # What initiated the update check?
     - dimension: initiator
       event_codes:
@@ -42,15 +43,38 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/03/31"
 
+- id: 101
+  metric_name: system_up_to_date_migrated
+  # The count will always be one.
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *sutd_dimensions
+  reports:
+    - report_name: system_up_to_date_counts
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: system_up_to_date_per_device_count
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/31"
+
 ################################################################################
 # OTA Start
 #
 # Used to log the fact that an update is available and is being applied.
 ################################################################################
 - id: 2
+  replacement_metric_id: 102
   metric_name: ota_start
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &otas_dimensions
       # What initiated the update check?
     - dimension: initiator
       event_codes:
@@ -60,12 +84,6 @@ metric_definitions:
     - dimension: hour_of_day
       max_event_code: 23
   reports:
-    - report_name: ota_start_counts
-      id: 276244619 # legacy long report_id
-      report_type: NUMERIC_AGGREGATION
-      # The |component| string is used to capture the target build version
-      candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_start_stats
       id: 1
       report_type: PER_DEVICE_NUMERIC_STATS
@@ -75,13 +93,36 @@ metric_definitions:
     - report_name: ota_start_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &osh_buckets
         linear:
           floor: 0
           num_buckets: 50
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/31"
+
+- id: 102
+  metric_name: ota_start_migrated
+  metric_type: OCCURRENCE
+  metric_dimensions: *otas_dimensions
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: ota_start_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: ota_start_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *osh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -94,10 +135,11 @@ metric_definitions:
 # ready to be booted, or an error was encountered during the update attempt
 ################################################################################
 - id: 3
+  replacement_metric_id: 103
   metric_name: ota_result_attempts
   # The value of the count will be the attempt number.
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ora_dimensions
       # What initiated the update check?
     - dimension: initiator
       event_codes:
@@ -120,23 +162,6 @@ metric_definitions:
         4: error_networking
         5: error_untrusted_tuf_repo
   reports:
-    - report_name: ota_result_attempts_histogram
-      id: 1235984927 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      # The |component| string is used to capture the target build version
-      candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 100
-          step_size: 1
-    - report_name: ota_result_attempts
-      id: 1004304452 # legacy long report_id
-      report_type: NUMERIC_AGGREGATION
-      # The |component| string is used to capture the target build version
-      candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_result_attempts_stats
       id: 1
       report_type: PER_DEVICE_NUMERIC_STATS
@@ -146,13 +171,37 @@ metric_definitions:
     - report_name: ota_result_attempts_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &orah_buckets
         linear:
           floor: 0
           num_buckets: 50
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/31"
+
+- id: 103
+  metric_name: ota_result_attempts_migrated
+  # The value of the count will be the attempt number.
+  metric_type: OCCURRENCE
+  metric_dimensions: *ora_dimensions
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: ota_result_attempts_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: ota_result_attempts_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *orah_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -167,11 +216,12 @@ metric_definitions:
 # update attempt
 ################################################################################
 - id: 4
+  replacement_metric_id: 104
   metric_name: ota_result_duration
   # How long the update took from start to finish (not counting any necessary
   # reboot), in microseconds
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &ord_dimensions
       # What initiated the update check?
     - dimension: initiator
       event_codes:
@@ -183,23 +233,6 @@ metric_definitions:
     - dimension: status_code
       event_codes: *ota_result_status_codes
   reports:
-    - report_name: ota_result_duration_histogram
-      id: 845188937 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      # The |component| string is used to capture the target build version
-      candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 100
-          step_size: 500
-    - report_name: ota_result_duration__stats
-      id: 3514494109 # legacy long report_id
-      report_type: NUMERIC_AGGREGATION
-      # The |component| string is used to capture the target build version
-      candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_result_duration_stats
       id: 1
       report_type: PER_DEVICE_NUMERIC_STATS
@@ -210,7 +243,7 @@ metric_definitions:
     - report_name: ota_result_duration_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &ordh_buckets
         exponential:
           floor: 0
           num_buckets: 17
@@ -223,7 +256,7 @@ metric_definitions:
     - report_name: ota_result_duration_hist2
       id: 3
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &ordh2_buckets
         exponential:
           floor: 0
           num_buckets: 30
@@ -232,6 +265,43 @@ metric_definitions:
       aggregation_type: MAX
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/31"
+
+- id: 104
+  metric_name: ota_result_duration_migrated
+  # How long the update took from start to finish (not counting any necessary
+  # reboot), in microseconds
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions: *ord_dimensions
+  reports:
+    - report_name: ota_result_duration_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SUM_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    # Replaced by ota_result_duration_hist2 around 2020-11-17 with more buckets
+    - report_name: ota_result_duration_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *ordh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: ota_result_duration_hist2
+      id: 3
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *ordh2_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -246,6 +316,7 @@ metric_definitions:
 # booted, or an error was encountered during the update attempt
 ################################################################################
 - id: 5
+  no_replacement_metric: Cannot log an integer and a component string in the same metric in Cobalt 1.1
   metric_name: ota_result_free_space_delta
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -270,6 +341,7 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/03/31"
 
+
 ################################################################################
 # Fetch Blob Result
 #
@@ -281,9 +353,10 @@ metric_definitions:
 # system update more than once per day.
 ################################################################################
 - id: 6
+  replacement_metric_id: 106
   metric_name: fetch_blob
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &fb_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -334,13 +407,36 @@ metric_definitions:
     - report_name: fetch_blob_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &fbh_buckets
         linear:
           floor: 0
           num_buckets: 50
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 106
+  metric_name: fetch_blob_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *fb_dimensions
+  reports:
+    - report_name: fetch_blob_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: fetch_blob_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *fbh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -356,9 +452,10 @@ metric_definitions:
 # requested from the font resolver so we should never log a not_font result.
 ################################################################################
 - id: 7
+  replacement_metric_id: 107
   metric_name: is_font_package_check
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ifpc_dimensions
     - dimension: result
       event_codes:
         0: font
@@ -373,13 +470,36 @@ metric_definitions:
     - report_name: is_font_package_check_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &ifpch_buckets
         linear:
           floor: 0
           num_buckets: 50
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 107
+  metric_name: is_font_package_check_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *ifpc_dimensions
+  reports:
+    - report_name: is_font_package_check_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: is_font_package_check_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *ifpch_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -393,9 +513,10 @@ metric_definitions:
 # per month.
 ################################################################################
 - id: 8
+  replacement_metric_id: 108
   metric_name: font_manager_load_static_registry
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &fmlsr_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -412,13 +533,36 @@ metric_definitions:
     - report_name: font_manager_load_static_registry_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &fmlsrh_buckets
         linear:
           floor: 0
           num_buckets: 20
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 108
+  metric_name: font_manager_load_static_registry_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *fmlsr_dimensions
+  reports:
+    - report_name: font_manager_load_static_registry_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: font_manager_load_static_registry_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *fmlsrh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -431,6 +575,7 @@ metric_definitions:
 # once per boot.
 ################################################################################
 - id: 9
+  replacement_metric_id: 109
   metric_name: pkg_resolver_startup_duration
   metric_type: ELAPSED_TIME
   reports:
@@ -438,7 +583,7 @@ metric_definitions:
     - report_name: pkg_resolver_startup_duration_hist
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &prsdh_buckets
         exponential:
           floor: 0
           num_buckets: 17
@@ -451,7 +596,7 @@ metric_definitions:
     - report_name: pkg_resolver_startup_duration_hist2
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &prsdh2_buckets
         exponential:
           floor: 0
           num_buckets: 30
@@ -465,6 +610,33 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/03/18"
 
+- id: 109
+  metric_name: pkg_resolver_startup_duration_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [LATENCY]
+  reports:
+    # Replaced by pkg_resolver_startup_duration_hist2 around 2020-11-17 with more buckets
+    - report_name: pkg_resolver_startup_duration_hist
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *prsdh_buckets
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: pkg_resolver_startup_duration_hist2
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *prsdh2_buckets
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
 
 ################################################################################
 # Repository Manager Load Static Configs
@@ -473,9 +645,10 @@ metric_definitions:
 # along with the load result. Occurs once per boot.
 ################################################################################
 - id: 10
+  replacement_metric_id: 110
   metric_name: repository_manager_load_static_configs
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &rmlsc_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -492,7 +665,7 @@ metric_definitions:
     - report_name: repository_manager_load_static_configs_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &rmlsch_buckets
         linear:
           floor: 0
           num_buckets: 30
@@ -500,6 +673,29 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       window_size:
         - 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 110
+  metric_name: repository_manager_load_static_configs_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *rmlsc_dimensions
+  reports:
+    - report_name: repository_manager_load_static_configs_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: repository_manager_load_static_configs_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *rmlsch_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/03/18"
@@ -512,9 +708,10 @@ metric_definitions:
 # boot.
 ################################################################################
 - id: 11
+  replacement_metric_id: 111
   metric_name: repository_manager_load_repository_for_channel
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &rmlrfc_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -529,13 +726,36 @@ metric_definitions:
     - report_name: repository_manager_load_repository_for_channel_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &rmlrfch_buckets
         linear:
           floor: 0
           num_buckets: 30
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 111
+  metric_name: repository_manager_load_repository_for_channel_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *rmlrfc_dimensions
+  reports:
+    - report_name: repository_manager_load_repository_for_channel_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: repository_manager_load_repository_for_channel_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *rmlrfch_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -548,9 +768,10 @@ metric_definitions:
 # of creating the TUF client. This happens once per boot.
 ################################################################################
 - id: 12
+  replacement_metric_id: 112
   metric_name: create_tuf_client
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ctc_dimensions
     - dimension: result
       event_codes: &rust_tuf_result_status_codes
         0: success
@@ -599,13 +820,36 @@ metric_definitions:
     - report_name: create_tuf_client_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &ctch_buckets
         linear:
           floor: 0
           num_buckets: 30
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 112
+  metric_name: create_tuf_client_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *ctc_dimensions
+  reports:
+    - report_name: create_tuf_client_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: create_tuf_client_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *ctch_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -618,9 +862,10 @@ metric_definitions:
 # This happens once per package resolve.
 ################################################################################
 - id: 13
+  replacement_metric_id: 113
   metric_name: update_tuf_client
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &utc_dimensions
     - dimension: result
       event_codes: *rust_tuf_result_status_codes
   reports:
@@ -633,13 +878,36 @@ metric_definitions:
     - report_name: update_tuf_client_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &utch_buckets
         linear:
           floor: 0
           num_buckets: 50
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 113
+  metric_name: update_tuf_client_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *utc_dimensions
+  reports:
+    - report_name: update_tuf_client_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: update_tuf_client_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *utch_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -654,9 +922,10 @@ metric_definitions:
 # for each package in the system image per system update.
 ################################################################################
 - id: 14
+  replacement_metric_id: 114
   metric_name: resolve
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &r_dimensions
     - dimension: result
       event_codes:
         0: zx_ok
@@ -720,13 +989,36 @@ metric_definitions:
     - report_name: resolve_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &rh_buckets
         linear:
           floor: 0
           num_buckets: 1000
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 114
+  metric_name: resolve_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *r_dimensions
+  reports:
+    - report_name: resolve_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: resolve_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *rh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -740,9 +1032,10 @@ metric_definitions:
 # seconds. Happens once per package resolve.
 ################################################################################
 - id: 15
+  replacement_metric_id: 115
   metric_name: resolve_duration
   metric_type: ELAPSED_TIME
-  metric_dimensions:
+  metric_dimensions: &rd_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -762,7 +1055,7 @@ metric_definitions:
     - report_name: resolve_duration_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &rdh_buckets
         exponential:
           floor: 0
           num_buckets: 17
@@ -775,7 +1068,7 @@ metric_definitions:
     - report_name: resolve_duration_hist2
       id: 3
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &rdh2_buckets
         exponential:
           floor: 0
           num_buckets: 30
@@ -789,6 +1082,41 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/03/18"
 
+- id: 115
+  metric_name: resolve_duration_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions: *rd_dimensions
+  reports:
+    - report_name: resolve_duration_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    # Replaced by resolve_duration_hist2 around 2020-11-17 with more buckets
+    - report_name: resolve_duration_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *rdh_buckets
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: resolve_duration_hist2
+      id: 3
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *rdh2_buckets
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
 ################################################################################
 # Package Cache Open
 #
@@ -796,9 +1124,10 @@ metric_definitions:
 # Happens once per package resolve.
 ################################################################################
 - id: 16
+  replacement_metric_id: 116
   metric_name: pkg_cache_open
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &pco_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -814,13 +1143,36 @@ metric_definitions:
     - report_name: pkg_cache_open_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &pcoh_buckets
         linear:
           floor: 0
           num_buckets: 1000
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 116
+  metric_name: pkg_cache_open_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *pco_dimensions
+  reports:
+    - report_name: pkg_cache_open_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: pkg_cache_open_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *pcoh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
@@ -833,9 +1185,10 @@ metric_definitions:
 # 1 and the result status. Happens once per package resolve.
 ################################################################################
 - id: 17
+  replacement_metric_id: 117
   metric_name: merkle_for_url
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &mfu_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -858,13 +1211,37 @@ metric_definitions:
     - report_name: merkle_for_url_hist
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &mfuh_buckets
         linear:
           floor: 0
           num_buckets: 1000
           step_size: 1
       window_size:
         - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/03/18"
+
+- id: 117
+  metric_name: merkle_for_url_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *mfu_dimensions
+  reports:
+    - report_name: merkle_for_url_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: merkle_for_url_hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *mfuh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
 
   meta_data:
@@ -878,9 +1255,10 @@ metric_definitions:
 # per method call.
 ################################################################################
 - id: 18
+  replacement_metric_id: 118
   metric_name: update_channel_control_set_target
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &uccst_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -895,13 +1273,36 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-      int_buckets:
+      int_buckets: &uccsth_buckets
         linear:
           floor: 0
           num_buckets: 100
           step_size: 1
       window_size:
         - 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/04"
+
+- id: 118
+  metric_name: update_channel_control_set_target_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *uccst_dimensions
+  reports:
+    - report_name: update_channel_control_set_target_count
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: update_channel_control_set_target_histogram
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *uccsth_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/08/04"
@@ -913,9 +1314,10 @@ metric_definitions:
 # call.
 ################################################################################
 - id: 19
+  replacement_metric_id: 119
   metric_name: update_manager_connection
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &umc_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -930,13 +1332,36 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-      int_buckets:
+      int_buckets: &umch_buckets
         linear:
           floor: 0
           num_buckets: 100
           step_size: 1
       window_size:
         - 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/04"
+
+- id: 119
+  metric_name: update_manager_connection_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *umc_dimensions
+  reports:
+    - report_name: update_manager_connection_count
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: update_manager_connection_histogram
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *umch_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/08/04"
@@ -948,9 +1373,10 @@ metric_definitions:
 # the check.
 ################################################################################
 - id: 20
+  replacement_metric_id: 120
   metric_name: update_manager_check_now
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &umcn_dimensions
     - dimension: result
       event_codes:
         0: success
@@ -969,13 +1395,36 @@ metric_definitions:
       id: 2
       report_type: PER_DEVICE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-      int_buckets:
+      int_buckets: &umcnh_buckets
         linear:
           floor: 0
           num_buckets: 100
           step_size: 1
       window_size:
         - 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/08/04"
+
+- id: 120
+  metric_name: update_manager_check_now_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *umcn_dimensions
+  reports:
+    - report_name: update_manager_check_now_count
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: update_manager_check_now_histogram
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *umcnh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/08/04"
@@ -994,11 +1443,12 @@ metric_definitions:
 # upload once).
 #####################################################################
 - id: 21
+  replacement_metric_id: 121
   metric_name: ota_verification_duration
   # We use EVENT_COUNT instead of ELAPSED_TIME because Lapis only
   # supports the former.
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ovd_dimensions
     # Did any verification fail? If so, what type of verification?
     - dimension: result
       event_codes: &ota_verification_result
@@ -1013,7 +1463,7 @@ metric_definitions:
     - report_name: ota_verification_duration_histogram
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
-      int_buckets:
+      int_buckets: &ovdh_buckets
         exponential:
           floor: 0
           num_buckets: 16
@@ -1023,6 +1473,30 @@ metric_definitions:
       aggregation_type: MAX
       window_size:
         - 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/26"
+
+- id: 121
+  metric_name: ota_verification_duration_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions: *ovd_dimensions
+  reports:
+    #####################################################################
+    # ota_verification_duration_histogram
+    #
+    # Exponential histogram starting from .1 seconds to 110 minutes.
+    #####################################################################
+    - report_name: ota_verification_duration_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *ovdh_buckets
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/26"
@@ -1039,9 +1513,10 @@ metric_definitions:
 # sample anyway.
 #####################################################################
 - id: 22
+  replacement_metric_id: 122
   metric_name: ota_verification_failure
   metric_type: EVENT_COUNT
-  metric_dimensions:
+  metric_dimensions: &ovf_dimensions
     # Which kind of verification failed?
     - dimension: result
       event_codes: *ota_verification_result
@@ -1063,13 +1538,36 @@ metric_definitions:
       id: 1
       report_type: PER_DEVICE_HISTOGRAM
       aggregation_type: SUM
-      int_buckets:
+      int_buckets: &ovf_pdlh_buckets
         linear:
           floor: 0
           num_buckets: 10
           step_size: 1
       window_size:
         - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/26"
+
+- id: 122
+  metric_name: ota_verification_failure_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *ovf_dimensions
+  reports:
+    #####################################################################
+    # per_device_linear_histogram
+    #
+    # Linear histogram of the number of OTA verifications performed per
+    # device per day.
+    #####################################################################
+    - report_name: per_device_linear_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *ovf_pdlh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
