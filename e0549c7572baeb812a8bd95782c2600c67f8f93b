@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5a514d0_b9bf0f15",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-02-23T22:37:16Z",
+      "side": 1,
+      "message": "this is just defining the replacement ids, no immediate changes are needed by clients. \n\neventually, changes will take place in the form of integrations with the new cobalt apis. some of these metrics are sent to cobalt via Lapis. Those will require no changes on Lapis clients\u0027 behalf.",
+      "parentUuid": "a32e9fa4_e1da0abf",
+      "range": {
+        "startLine": 13,
+        "startChar": 11,
+        "endLine": 14,
+        "endChar": 19
+      },
+      "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "2fa365ee_3962aad4",
