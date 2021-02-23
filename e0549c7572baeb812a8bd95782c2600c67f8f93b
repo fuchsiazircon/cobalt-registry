@@ -50,6 +50,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "923be9c7_ba78a27e",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 14,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-23T22:37:45Z",
+      "side": 1,
+      "message": "Not yet. I hope to have one completed by the end of the quarter. That being said, the change is essentially switching the FIDL service from fuchsia.cobalt.LoggerFactory to fuchsia.metrics.MetricEventLoggerFactory",
+      "parentUuid": "a32e9fa4_e1da0abf",
+      "range": {
+        "startLine": 13,
+        "startChar": 11,
+        "endLine": 14,
+        "endChar": 19
+      },
+      "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "2fa365ee_3962aad4",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
@@ -78,6 +102,30 @@
       "writtenOn": "2021-02-23T22:30:19Z",
       "side": 1,
       "message": "if this is just a mechanical conversion we don\u0027t have to do it here but I wonder if there is a better way to do this in cobalt 1.1? It would be nice if we could do arbitrary version numbers instead of having to enumerate them all in a versions.txt file (that has already bit us once)",
+      "range": {
+        "startLine": 1401,
+        "startChar": 15,
+        "endLine": 1401,
+        "endChar": 21
+      },
+      "revId": "e0549c7572baeb812a8bd95782c2600c67f8f93b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d014e703_622573fd",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1401,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-23T22:37:45Z",
+      "side": 1,
+      "message": "Looking at versions.txt, you may be able to accomplish this by using metric_dimensions, which you would have a dimension for major version and a dimension for minor version (or whatever the format of your version numbering is)\n\nFor this CL, I am only doing automatically migratable metrics (see go/tq-cobalt-1.1-migration).\n\nIf you want, I can either leave this metric here, and once you\u0027ve migrated your logging code to use Cobalt 1.1 add a new metric that encodes version information into the metric dimensions. Alternatively, I can mark the metric as not automatically migrating, and then you can still create the new metric once the logging code has migrated, whichever works for you.",
+      "parentUuid": "ef3af9d5_a393fba5",
       "range": {
         "startLine": 1401,
         "startChar": 15,
