@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2409d603_3fdac2ec",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 1729,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-02-23T17:48:16Z",
+      "side": 1,
+      "message": "I think this removed the dimension, causing logging errors now for the project. See fxb/70714.",
+      "revId": "050d10cfc3f4c6398b761b9cece27ba83e9a7ecd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
