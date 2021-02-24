@@ -16,6 +16,7 @@ metric_definitions:
 # during the previous minute-long period.
 ###############################################################################
 - id: 1
+  replacement_metric_id: 15
   metric_name: socket_count_max
   metric_type: EVENT_COUNT
   meta_data:
@@ -26,7 +27,7 @@ metric_definitions:
       id: 1
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
+      int_buckets: &scm_buckets
         exponential:
           floor: 0
           num_buckets: 8
@@ -39,12 +40,35 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &scpdm_buckets
         exponential:
           floor: 0
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+- id: 15
+  metric_name: socket_count_max_migrated
+  metric_type: INTEGER
+  metric_units_other: "sockets"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: socket_count_max
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *scm_buckets
+    - report_name: socket_count_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *scpdm_buckets
 
 ###############################################################################
 # sockets_created
@@ -52,6 +76,7 @@ metric_definitions:
 # Every minute we log the number of sockets created in the last minute.
 ###############################################################################
 - id: 2
+  replacement_metric_id: 16
   metric_name: sockets_created
   metric_type: EVENT_COUNT
   meta_data:
@@ -62,7 +87,7 @@ metric_definitions:
       id: 1
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
+      int_buckets: &screated_buckets
         exponential:
           floor: 0
           num_buckets: 8
@@ -75,12 +100,36 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &screatedpdm_buckets
         exponential:
           floor: 0
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+
+- id: 16
+  metric_name: sockets_created_migrated
+  metric_type: INTEGER
+  metric_units_other: "sockets"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: sockets_created
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *screated_buckets
+    - report_name: sockets_created_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *screatedpdm_buckets
 
 ################################################################################
 # sockets_destroyed
@@ -88,6 +137,7 @@ metric_definitions:
 # Every minute we log the number of sockets destroyed in the last minute.
 ################################################################################
 - id: 3
+  replacement_metric_id: 17
   metric_name: sockets_destroyed
   metric_type: EVENT_COUNT
   meta_data:
@@ -98,7 +148,7 @@ metric_definitions:
       id: 1
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
+      int_buckets: &sd_buckets
         exponential:
           floor: 0
           num_buckets: 8
@@ -111,12 +161,36 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &sdpdm_buckets
         exponential:
           floor: 0
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+
+- id: 17
+  metric_name: sockets_destroyed_migrated
+  metric_type: INTEGER
+  metric_units_other: "sockets"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: sockets_destroyed
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *sd_buckets
+    - report_name: sockets_destroyed_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *sdpdm_buckets
 
 ################################################################################
 # packets_sent
@@ -124,6 +198,7 @@ metric_definitions:
 # Every minute we log the number of packets sent in the last minute.
 ################################################################################
 - id: 4
+  replacement_metric_id: 18
   metric_name: packets_sent
   metric_type: EVENT_COUNT
   meta_data:
@@ -137,12 +212,30 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &ps_buckets
         exponential:
           floor: 0
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+
+- id: 18
+  metric_name: packets_sent_migrated
+  metric_type: INTEGER
+  metric_units_other: "packets"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: packets_sent
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *ps_buckets
 
 ################################################################################
 # packets_received
@@ -150,6 +243,7 @@ metric_definitions:
 # Every minute we log the number of packets received in the last period.
 ################################################################################
 - id: 5
+  replacement_metric_id: 19
   metric_name: packets_received
   metric_type: EVENT_COUNT
   meta_data:
@@ -163,12 +257,30 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &pr_buckets
         exponential:
           floor: 0
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+
+- id: 19
+  metric_name: packets_received_migrated
+  metric_type: INTEGER
+  metric_units_other: "packets"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: packets_received
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *pr_buckets
 
 ################################################################################
 # bytes_sent
@@ -176,6 +288,7 @@ metric_definitions:
 # Every minute we log the number of bytes sent in the last period.
 ################################################################################
 - id: 6
+  replacement_metric_id: 20
   metric_name: bytes_sent
   metric_type: EVENT_COUNT
   meta_data:
@@ -189,12 +302,30 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &bs_buckets
         exponential:
           floor: 0
           num_buckets: 16
           initial_step: 100
           step_multiplier: 10
+
+- id: 20
+  metric_name: bytes_sent_migrated
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: bytes_sent
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *bs_buckets
 
 ################################################################################
 # bytes_received
@@ -202,6 +333,7 @@ metric_definitions:
 # Every minute we log the number of bytes received in the last period.
 ################################################################################
 - id: 7
+  replacement_metric_id: 21
   metric_name: bytes_received
   metric_type: EVENT_COUNT
   meta_data:
@@ -215,12 +347,30 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &br_buckets
         exponential:
           floor: 0
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+
+- id: 21
+  metric_name: bytes_received_migrated
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: bytes_received
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *br_buckets
 
 ################################################################################
 # tcp_connections_established_total
@@ -240,6 +390,7 @@ metric_definitions:
 # connections actually linger in the stack.
 ################################################################################
 - id: 8
+  replacement_metric_id: 22
   metric_name: tcp_connections_established_total
   metric_type: EVENT_COUNT
   meta_data:
@@ -250,7 +401,7 @@ metric_definitions:
       id: 1
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
+      int_buckets: &tcet_buckets
         exponential:
           floor: 0
           num_buckets: 8
@@ -263,12 +414,36 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &tcetpdm_buckets
         exponential:
           floor: 0
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+
+- id: 22
+  metric_name: tcp_connections_established_total_migrated
+  metric_type: INTEGER
+  metric_units_other: "tcp connections"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: tcp_connections_established_total
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcet_buckets
+    - report_name: tcp_connections_established_total_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcetpdm_buckets
 
 ################################################################################
 # tcp_connections_closed
@@ -277,6 +452,7 @@ metric_definitions:
 # because of passive or active TCP close by applications in the last minute.
 ################################################################################
 - id: 9
+  replacement_metric_id: 23
   metric_name: tcp_connections_closed
   metric_type: EVENT_COUNT
   meta_data:
@@ -287,7 +463,7 @@ metric_definitions:
       id: 1
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
+      int_buckets: &tcc_buckets
         exponential:
           floor: 0
           num_buckets: 8
@@ -300,12 +476,36 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &tccpdm_buckets
         exponential:
           floor: 0
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+
+- id: 23
+  metric_name: tcp_connections_closed_migrated
+  metric_type: INTEGER
+  metric_units_other: "tcp connections"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: tcp_connections_closed
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcc_buckets
+    - report_name: tcp_connections_closed_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tccpdm_buckets
 
 ################################################################################
 # tcp_connections_reset
@@ -314,6 +514,7 @@ metric_definitions:
 # whenever a TCP RST was sent/received by the stack in the last period.
 ################################################################################
 - id: 10
+  replacement_metric_id: 24
   metric_name: tcp_connections_reset
   metric_type: EVENT_COUNT
   meta_data:
@@ -324,7 +525,7 @@ metric_definitions:
       id: 1
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
+      int_buckets: &tcr_buckets
         exponential:
           floor: 0
           num_buckets: 8
@@ -337,12 +538,36 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &tcrpdm_buckets
         exponential:
           floor: 0
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+
+- id: 24
+  metric_name: tcp_connections_reset_migrated
+  metric_type: INTEGER
+  metric_units_other: "tcp connections"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: tcp_connections_reset
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcr_buckets
+    - report_name: tcp_connections_reset_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcrpdm_buckets
 
 ################################################################################
 # tcp_connections_timed_out
@@ -351,6 +576,7 @@ metric_definitions:
 # because of TCP keepalive timeout expiry in the last period.
 ################################################################################
 - id: 11
+  replacement_metric_id: 25
   metric_name: tcp_connections_timed_out
   metric_type: EVENT_COUNT
   meta_data:
@@ -361,7 +587,7 @@ metric_definitions:
       id: 1
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
+      int_buckets: &tcto_buckets
         exponential:
           floor: 0
           num_buckets: 8
@@ -374,12 +600,36 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       window_size:
         - 1
-      int_buckets:
+      int_buckets: &tctopdm_buckets
         exponential:
           floor: 0
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+
+- id: 25
+  metric_name: tcp_connections_timed_out_migrated
+  metric_type: INTEGER
+  metric_units_other: "tcp connections"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  reports:
+    - report_name: tcp_connections_timed_out
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcto_buckets
+    - report_name: tcp_connections_timed_out_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tctopdm_buckets
 
 ###############################################################################
 # dhcp_v6_configuration
@@ -388,12 +638,13 @@ metric_definitions:
 # minute.
 ###############################################################################
 - id: 12
+  replacement_metric_id: 26
   metric_name: dhcp_v6_configuration
   metric_type: EVENT_OCCURRED
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/19"
-  metric_dimensions:
+  metric_dimensions: &dv6c_dimensions
     - dimension: configuration_from_ndpra
       event_codes:
         0: no_configuration
@@ -416,6 +667,30 @@ metric_definitions:
       window_size:
         - 7
 
+- id: 26
+  metric_name: dhcp_v6_configuration_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  metric_dimensions: *dv6c_dimensions
+  reports:
+    - report_name: dhcp_v6_configuration
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: dhcp_v6_configuration_7_day_actives
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
 # id 13 was used and should not be reused.
 
 ###############################################################################
@@ -424,12 +699,13 @@ metric_definitions:
 # Every hour, logs whether IPv6 addresses are available via DHCPv6 and SLAAC.
 ###############################################################################
 - id: 14
+  replacement_metric_id: 27
   metric_name: available_dynamic_ipv6_address_config
   metric_type: EVENT_COUNT
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/19"
-  metric_dimensions:
+  metric_dimensions: &adi6ac_dimensions
     - dimension: dynamic_ipv6_address_source
       event_codes:
         0: no_global_slaac_or_dhcpv6_managed_address
@@ -479,3 +755,28 @@ metric_definitions:
       aggregation_type: MAX
       window_size:
         - 7
+
+- id: 27
+  metric_name: available_dynamic_ipv6_address_config_migrated
+  metric_type: INTEGER
+  metric_units_other: "available ipv6 address configs"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/19"
+  metric_dimensions: *adi6ac_dimensions
+  reports:
+    - report_name: available_dynamic_ipv6_address_config
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: available_dynamic_ipv6_address_config_7_day_actives
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
