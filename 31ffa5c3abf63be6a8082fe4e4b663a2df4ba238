@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb91c9af_e7163229",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 708,
+      "author": {
+        "id": 36079
+      },
+      "writtenOn": "2021-02-24T21:29:41Z",
+      "side": 1,
+      "message": "these names are just used internal to this file right? They aren\u0027t exposed to cobalt in anyway?",
+      "range": {
+        "startLine": 708,
+        "startChar": 22,
+        "endLine": 708,
+        "endChar": 39
+      },
+      "revId": "31ffa5c3abf63be6a8082fe4e4b663a2df4ba238",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
