@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0670dcc6_4b1be463",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-24T21:08:01Z",
+      "side": 1,
+      "message": "Please take a look at these replacement metrics, and make sure they will still support your use case. ",
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9651766f_2113fa3f",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-24T21:08:01Z",
+      "side": 1,
+      "message": "This report could not be perfectly replicated from Cobalt 1.0\n\nThis report instead reports numeric stats over device-hour MEANS. Please make sure this can still support your use case. \n\nWe can also use a different local aggregation procedure (SUM, MIN, MAX, MEAN, MEDIAN, and PERCENTILE_N)",
+      "range": {
+        "startLine": 314,
+        "startChar": 19,
+        "endLine": 314,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76c8e133_df217b3f",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-24T21:08:01Z",
+      "side": 1,
+      "message": "This report could not be perfectly replicated from Cobalt 1.0\n\nThis report instead reports numeric stats over device-hour MEANS. Please make sure this can still support your use case. \n\nWe can also use a different local aggregation procedure (SUM, MIN, MAX, MEAN, MEDIAN, and PERCENTILE_N)",
+      "range": {
+        "startLine": 439,
+        "startChar": 19,
+        "endLine": 439,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "573153ac_e7a7f063",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-24T21:08:01Z",
+      "side": 1,
+      "message": "This report could not be perfectly replicated from Cobalt 1.0\n\nThis report instead reports numeric stats over device-hour MEANS. Please make sure this can still support your use case. \n\nWe can also use a different local aggregation procedure (SUM, MIN, MAX, MEAN, MEDIAN, and PERCENTILE_N)",
+      "range": {
+        "startLine": 512,
+        "startChar": 19,
+        "endLine": 512,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2208d456_c59a7aee",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 579,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-24T21:08:01Z",
+      "side": 1,
+      "message": "This report could not be perfectly replicated from Cobalt 1.0\n\nThis report instead reports numeric stats over device-hour MEANS. Please make sure this can still support your use case. \n\nWe can also use a different local aggregation procedure (SUM, MIN, MAX, MEAN, MEDIAN, and PERCENTILE_N)",
+      "range": {
+        "startLine": 579,
+        "startChar": 19,
+        "endLine": 579,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
