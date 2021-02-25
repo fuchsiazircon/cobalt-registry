@@ -39,7 +39,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 - id: 103
   metric_name: a2dp_codec_availability_migrated
@@ -54,7 +54,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 
 #####################################################################
@@ -90,7 +90,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 - id: 104
   metric_name: pairing_method_migrated
@@ -105,7 +105,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 
 
@@ -151,7 +151,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 - id: 105
   metric_name: pairing_result_migrated
@@ -166,7 +166,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 
 #####################################################################
@@ -196,7 +196,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 - id: 106
   metric_name: l2cap_open_channel_migrated
@@ -211,7 +211,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 
 #####################################################################
@@ -242,7 +242,7 @@ metric_definitions:
       local_privacy_noise_level: NONE
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 - id: 107
   metric_name: a2dp_remote_codec_availability_migrated
@@ -256,7 +256,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 
 #####################################################################
@@ -316,7 +316,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
 
 - id: 108
   metric_name: a2dp_stream_duration_in_seconds_migrated
@@ -341,4 +341,100 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/01/31"
+    expiration_date: "2021/12/29"
+
+#####################################################################
+# bt_host_adapter_event
+#
+# We log host adapter events and usage to understand adapter feature
+# usage
+#####################################################################
+- id: 9
+  metric_name: bt_host_adapter_event
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: "mode"
+      event_codes:
+        0: LE
+        1: BrEdr
+      max_event_code: 3
+    - dimension: "event"
+      event_codes:
+        0: OpenL2capChannelRequest
+        1: OutgoingConnectionRequest
+        2: PairRequest
+        3: RequestDiscoverable
+        4: RequestDiscovery
+        5: SetConnectableTrue
+        6: SetConnectableFalse
+        7: StartAdvertising
+        8: StopAdvertising
+        9: StartDiscovery
+  reports:
+    - report_name: bt_host_adapter_fleetwide_events
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/29"
+
+#####################################################################
+# bt_host_peer_bonding_event
+#
+# We log host peer bonding success and failures to understand feature
+# usage and detect unexpected failure rate deltas across versions
+#####################################################################
+- id: 10
+  metric_name: bt_host_peer_bonding_event
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: "mode"
+      event_codes:
+        0: LE
+        1: BrEdr
+    - dimension: "event"
+      event_codes:
+        0: Success
+        1: Failure
+  reports:
+    - report_name: bt_host_peer_bonding_fleetwide_events
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/29"
+
+#####################################################################
+# bt_host_peer_connection_event
+#
+# We log host peer connection success and failures to understand
+# usage and detect unexpected failure rate deltas across versions
+#####################################################################
+- id: 11
+  metric_name: bt_host_peer_connection_event
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: "mode"
+      event_codes:
+        0: LE
+        1: BrEdr
+    - dimension: "event"
+      event_codes:
+        0: Success
+        1: Failure
+  reports:
+    - report_name: bt_host_peer_connection_fleetwide_events
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/29"
