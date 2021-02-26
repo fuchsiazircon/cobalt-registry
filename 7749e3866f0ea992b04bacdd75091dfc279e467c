@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "4403bd91_55ff9425",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-26T18:46:58Z",
+      "side": 1,
+      "message": "Once this change is on devices, they will begin uploading observations to both the old 1.0 metrics as well as the 1.1 metrics. You can begin using the replacement metrics as soon as the data becomes available, but if you desire more history, you\u0027ll need to wait until that history becomes available.",
+      "parentUuid": "817fcbd9_a6cae194",
+      "range": {
+        "startLine": 12,
+        "startChar": 34,
+        "endLine": 13,
+        "endChar": 10
+      },
+      "revId": "7749e3866f0ea992b04bacdd75091dfc279e467c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "15a8d1b6_e2500e69",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 3
@@ -54,6 +78,30 @@
       "writtenOn": "2021-02-26T02:38:46Z",
       "side": 1,
       "message": "On all these that are based on a device hours aggregation \"percentiles\" doesn\u0027t sound like a sufficiently descriptive report name, how about something like \"hourly_device_maximum\"?",
+      "range": {
+        "startLine": 314,
+        "startChar": 6,
+        "endLine": 314,
+        "endChar": 17
+      },
+      "revId": "7749e3866f0ea992b04bacdd75091dfc279e467c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18fb72b0_57228acb",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-26T18:46:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "79712927_b1b45b49",
       "range": {
         "startLine": 314,
         "startChar": 6,

@@ -89,6 +89,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c658f572_82e3dbe7",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-26T18:46:58Z",
+      "side": 1,
+      "message": "Yes, the local aggregation would only apply to report 1. Report 2 will use a histogram to locally aggregate.",
+      "parentUuid": "d37fbc1e_924fe6ac",
+      "range": {
+        "startLine": 314,
+        "startChar": 19,
+        "endLine": 314,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "76c8e133_df217b3f",
@@ -126,6 +150,30 @@
       "side": 1,
       "message": "Here both the local minimums and maximums are interesting, but not really the mean.\n\nCould we have two reports for min and max?",
       "parentUuid": "76c8e133_df217b3f",
+      "range": {
+        "startLine": 439,
+        "startChar": 19,
+        "endLine": 439,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c221e941_ac6c248f",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-26T18:46:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b3dec1d5_1009c68d",
       "range": {
         "startLine": 439,
         "startChar": 19,
@@ -183,6 +231,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f87f1523_4c9aca6a",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-26T18:46:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "82c08da5_a2b8419a",
+      "range": {
+        "startLine": 512,
+        "startChar": 19,
+        "endLine": 512,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2208d456_c59a7aee",
@@ -220,6 +292,30 @@
       "side": 1,
       "message": "We\u0027re not actually running a monitor at the moment so there is no data here, but could we use max instead of mean.",
       "parentUuid": "2208d456_c59a7aee",
+      "range": {
+        "startLine": 579,
+        "startChar": 19,
+        "endLine": 579,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62b2a2ce_78f94803",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 579,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-02-26T18:46:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b1bfd72c_2116edc5",
       "range": {
         "startLine": 579,
         "startChar": 19,
