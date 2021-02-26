@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a21900b0_642762f3",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-02-26T02:38:46Z",
+      "side": 1,
+      "message": "Adding Satsuki to also comment. I don\u0027t think the device-hour means would be very useful to us since it would wash out the occasional extreme value which is really what we\u0027re trying to capture here.\n\nI think I\u0027d say lets capture the device max and let the histogram pick up information about the rest of the distribution. If we needed to in the future we could add additional report for the device mean or min.\n\nSatsuki, how does that sound to you?",
+      "parentUuid": "9651766f_2113fa3f",
+      "range": {
+        "startLine": 314,
+        "startChar": 19,
+        "endLine": 314,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "76c8e133_df217b3f",
         "filename": "fuchsia/time/metrics.yaml",
         "patchSetId": 1
@@ -54,6 +78,30 @@
       "writtenOn": "2021-02-24T21:08:01Z",
       "side": 1,
       "message": "This report could not be perfectly replicated from Cobalt 1.0\n\nThis report instead reports numeric stats over device-hour MEANS. Please make sure this can still support your use case. \n\nWe can also use a different local aggregation procedure (SUM, MIN, MAX, MEAN, MEDIAN, and PERCENTILE_N)",
+      "range": {
+        "startLine": 439,
+        "startChar": 19,
+        "endLine": 439,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3dec1d5_1009c68d",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 439,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-02-26T02:38:46Z",
+      "side": 1,
+      "message": "Here both the local minimums and maximums are interesting, but not really the mean.\n\nCould we have two reports for min and max?",
+      "parentUuid": "76c8e133_df217b3f",
       "range": {
         "startLine": 439,
         "startChar": 19,
@@ -89,6 +137,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "82c08da5_a2b8419a",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-02-26T02:38:46Z",
+      "side": 1,
+      "message": "Here it\u0027s mainly the local maximums that are interesting, I think we can get everything else from the histogram.",
+      "parentUuid": "573153ac_e7a7f063",
+      "range": {
+        "startLine": 512,
+        "startChar": 19,
+        "endLine": 512,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2208d456_c59a7aee",
         "filename": "fuchsia/time/metrics.yaml",
         "patchSetId": 1
@@ -100,6 +172,30 @@
       "writtenOn": "2021-02-24T21:08:01Z",
       "side": 1,
       "message": "This report could not be perfectly replicated from Cobalt 1.0\n\nThis report instead reports numeric stats over device-hour MEANS. Please make sure this can still support your use case. \n\nWe can also use a different local aggregation procedure (SUM, MIN, MAX, MEAN, MEDIAN, and PERCENTILE_N)",
+      "range": {
+        "startLine": 579,
+        "startChar": 19,
+        "endLine": 579,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b1bfd72c_2116edc5",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 579,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-02-26T02:38:46Z",
+      "side": 1,
+      "message": "We\u0027re not actually running a monitor at the moment so there is no data here, but could we use max instead of mean.",
+      "parentUuid": "2208d456_c59a7aee",
       "range": {
         "startLine": 579,
         "startChar": 19,
