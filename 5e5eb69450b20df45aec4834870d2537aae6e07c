@@ -67,6 +67,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d37fbc1e_924fe6ac",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 314,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2021-02-26T18:30:44Z",
+      "side": 1,
+      "message": "Just to clarify, would the local aggregation only apply to report 1? If that\u0027s the case using MAX as the local aggregate for the first report sgtm.",
+      "parentUuid": "a21900b0_642762f3",
+      "range": {
+        "startLine": 314,
+        "startChar": 19,
+        "endLine": 314,
+        "endChar": 30
+      },
+      "revId": "5e5eb69450b20df45aec4834870d2537aae6e07c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "76c8e133_df217b3f",
         "filename": "fuchsia/time/metrics.yaml",
         "patchSetId": 1

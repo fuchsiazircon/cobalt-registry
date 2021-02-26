@@ -1,6 +1,29 @@
 {
   "comments": [
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "817fcbd9_a6cae194",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 3
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2021-02-26T18:30:44Z",
+      "side": 1,
+      "message": "Sorry, could you clarify what this means? When should we begin using the replacement metrics?",
+      "range": {
+        "startLine": 12,
+        "startChar": 34,
+        "endLine": 13,
+        "endChar": 10
+      },
+      "revId": "7749e3866f0ea992b04bacdd75091dfc279e467c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "15a8d1b6_e2500e69",
