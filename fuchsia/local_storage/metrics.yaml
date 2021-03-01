@@ -1196,3 +1196,33 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/10/27"
+
+# FVM Metrics
+# Reserved Range: [3000, 4000)
+
+################################################################################
+# FVM: Slice Allocation Counts
+#
+# Collects per-partition slice allocation counts from fvm. This assumes there are two fvm
+# partitions - blobfs and minfs.
+#
+# Sampling Frequency: 1 sample per hour.
+#
+# |partition|: The partition allocating the slices.
+################################################################################
+- id: 3000
+  metric_name: fvm_slice_allocations
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+   - dimension: partition
+     event_codes:
+       0: Blobfs
+       1: Minfs
+  reports:
+    - report_name: fvm_slice_allocations
+      id: 3000
+      report_type: NUMERIC_AGGREGATION
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/01/13"
