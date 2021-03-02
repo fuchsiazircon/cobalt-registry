@@ -3021,3 +3021,243 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/11"
+
+### Connection stability & recovery metrics
+
+################################################################################
+# WLAN connection downtime ratio
+#
+# Log the ratio of time that WLAN connection has been down. Log every hour
+# for the first 24 hours, and afterward once every 24 hours. WLAN connection
+# downtime does not include the time before first connection is established.
+################################################################################
+- id: 1000
+  metric_name: wlan_connection_downtime_ratio
+  metric_type: INTEGER
+  metric_units_other: “Thousandth”
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: device_uptime
+      event_codes:
+        0: 1Hr
+        1: 2Hr
+        2: 3Hr
+        3: 4Hr
+        4: 5Hr
+        5: 6Hr
+        6: 7Hr
+        7: 8Hr
+        8: 9Hr
+        9: 10Hr
+        10: 11Hr
+        11: 12Hr
+        12: 13Hr
+        13: 14Hr
+        14: 15Hr
+        15: 16Hr
+        16: 17Hr
+        17: 18Hr
+        18: 19Hr
+        19: 20Hr
+        20: 21Hr
+        21: 22Hr
+        22: 23Hr
+        23: Every24Hr
+  reports:
+    - report_name: device_histograms_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0  # bucket 0 is 0%-0.1%
+          step_size: 1
+          num_buckets: 1000  # TODO: change this to exponential?
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/08"
+
+################################################################################
+# WLAN connected seconds before disconnect
+#
+# When a device disconnects from WLAN, log the number of seconds it has been
+# connected.
+################################################################################
+- id: 1001
+  metric_name: wlan_connected_duration_secs_before_disconnect
+  metric_type: INTEGER
+  metric_units: SECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: disconnect_source
+      event_codes: &disconnect_source
+        0: user
+        1: mlme
+        2: ap
+  reports:
+    - report_name: device_histograms_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 12 # last bucket ~= 17-34 hours
+          initial_step: 60 # 1 minute
+          step_multiplier: 2
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/08"
+
+################################################################################
+# WLAN connected seconds before disconnect
+#
+# When a device disconnects from WLAN, log the number of seconds it has been
+# connected.
+################################################################################
+- id: 1002
+  metric_name: wlan_duration_msecs_before_reconnect
+  metric_type: INTEGER
+  metric_units: MILLISECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: prev_disconnect_source
+      event_codes: *disconnect_source
+  reports:
+    - report_name: device_histograms_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 18 # last bucket ~= 18-36 hours
+          initial_step: 1000 # 1 second
+          step_multiplier: 2
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/08"
+
+################################################################################
+# WLAN device number of disconnects
+#
+# When a device disconnects from WLAN, log an occurrence.
+################################################################################
+- id: 1003
+  metric_name: wlan_disconnect_count
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: disconnect_source
+      event_codes: *disconnect_source
+  reports:
+    - report_name: device_histograms_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SUM
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 30
+          step_size: 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/08"
+
+### Estabilishing connection metrics
+
+################################################################################
+# WLAN duration to connect first time
+#
+# The first time that a device connects, log the number of seconds it takes
+# to establish a connection
+################################################################################
+- id: 1100
+  metric_name: wlan_duration_msecs_to_connect_first_time
+  metric_type: INTEGER
+  metric_units: MILLISECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports:
+    - report_name: device_histograms_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 300
+          step_size: 1000 # 1 second
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/08"
+
+################################################################################
+# WLAN duration to connect
+#
+# When a device tries to establish a connection, log the number of seconds
+# it takes
+################################################################################
+- id: 1101
+  metric_name: wlan_duration_msecs_to_connect
+  metric_type: INTEGER
+  metric_units: MILLISECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports:
+    - report_name: device_histograms_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 300
+          step_size: 60 # 1 second
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/08"
+
+################################################################################
+# WLAN num tries before connect
+#
+# When a device establishes connection successfully, log the number of tries
+# it took.
+################################################################################
+- id: 1102
+  metric_name: wlan_connect_num_tries
+  metric_type: INTEGER
+  metric_units_other: "attempts"
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  reports:
+    - report_name: device_histograms_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 30
+          step_size: 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/08"
