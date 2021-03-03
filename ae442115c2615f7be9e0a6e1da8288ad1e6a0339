@@ -87,6 +87,24 @@
       "message": "optional, but in order to easier differentiate data from older versions of devices that do not know about this new dimension, you may want to use dimension code 0 for \"unset\" and bump the codes for true/false: http://go/cobalt-registry-changes#adding-dimensions-to-an-existing-metric.",
       "revId": "ae442115c2615f7be9e0a6e1da8288ad1e6a0339",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "edd62f74_c25db70a",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-03-03T23:55:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "35cd7e8b_145fe447",
+      "revId": "ae442115c2615f7be9e0a6e1da8288ad1e6a0339",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
