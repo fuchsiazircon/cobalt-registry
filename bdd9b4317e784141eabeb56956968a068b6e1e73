@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b5b73d3_f2fd38f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2021-03-03T19:07:08Z",
+      "side": 1,
+      "message": "Adding a few folks from cobalt-registry OWNERS",
+      "revId": "bdd9b4317e784141eabeb56956968a068b6e1e73",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
