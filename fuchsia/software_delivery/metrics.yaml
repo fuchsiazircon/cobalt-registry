@@ -324,6 +324,17 @@ metric_definitions:
         35: http_3xx
         36: http_4xx
         37: http_5xx
+        38: expected_http_status_206
+        39: missing_content_range_header
+        40: malformed_content_range_header
+        41: invalid_content_range_header
+        42: exceeded_resumption_attempt_limit
+        43: content_length_content_range_mismatch
+    - dimension: resumed
+      event_codes:
+        0: unset
+        1: "false"
+        2: "true"
   reports:
     - report_name: fetch_blob_stats
       id: 1
