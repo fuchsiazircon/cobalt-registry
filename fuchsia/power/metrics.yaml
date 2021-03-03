@@ -38,7 +38,7 @@ metric_definitions:
           num_buckets: 360   # 1 hour
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/02/13"
+    expiration_date: "2022/02/13"
 
 - id: 101
   metric_name: thermal_limiting_elapsed_time_migrated
@@ -61,7 +61,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/02/13"
+    expiration_date: "2022/02/13"
 
 
 #####################################################################
@@ -93,7 +93,7 @@ metric_definitions:
       local_privacy_noise_level: NONE
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/02/13"
+    expiration_date: "2022/02/13"
 
 - id: 105
   metric_name: thermal_limit_result_migrated
@@ -108,7 +108,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/02/13"
+    expiration_date: "2022/02/13"
 
 
 #####################################################################
@@ -142,7 +142,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/02/13"
+    expiration_date: "2022/02/13"
 
 - id: 106
   metric_name: raw_temperature_migrated
@@ -159,4 +159,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/02/13"
+    expiration_date: "2022/02/13"
