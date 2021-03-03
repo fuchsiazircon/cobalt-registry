@@ -22,6 +22,30 @@
       },
       "revId": "ae442115c2615f7be9e0a6e1da8288ad1e6a0339",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0403bccc_3cf4472c",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 334,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-03-03T19:16:50Z",
+      "side": 1,
+      "message": "if i remove the quotes, i get\n\nFailed to parse registry:\nError reading config for fuchsia software_delivery: Error while parsing yaml: json: cannot unmarshal bool into Go value of type string",
+      "parentUuid": "3e98c336_64524de7",
+      "range": {
+        "startLine": 334,
+        "startChar": 11,
+        "endLine": 334,
+        "endChar": 12
+      },
+      "revId": "ae442115c2615f7be9e0a6e1da8288ad1e6a0339",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
