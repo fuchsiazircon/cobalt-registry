@@ -104,6 +104,30 @@
       },
       "revId": "434b30dc7a2162d68e91a495e6ae3d9321818e20",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5383d49a_1cee5d1e",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-03-04T23:31:08Z",
+      "side": 1,
+      "message": "oh excellent, i wasn\u0027t aware! ill start the switch now.",
+      "parentUuid": "4c3e72a4_73df2639",
+      "range": {
+        "startLine": 424,
+        "startChar": 15,
+        "endLine": 424,
+        "endChar": 25
+      },
+      "revId": "434b30dc7a2162d68e91a495e6ae3d9321818e20",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
