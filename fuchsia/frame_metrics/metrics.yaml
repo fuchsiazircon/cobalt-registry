@@ -38,7 +38,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/10/17"
+    expiration_date: "2022/03/04"
 
 - id: 101
   metric_name: scenic_latch_to_actual_presentation_migrated
@@ -55,7 +55,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/10/17"
+    expiration_date: "2022/03/04"
 
 
 #####################################################################
@@ -86,7 +86,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/10/17"
+    expiration_date: "2022/03/04"
 
 - id: 102
   metric_name: scenic_render_time_migrated
@@ -102,7 +102,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2020/10/17"
+    expiration_date: "2022/03/04"
 
 #####################################################################
 # Records the occurrence of rare events.  The expected frequencies vary
@@ -128,7 +128,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/02/06"
+    expiration_date: "2022/03/04"
 
 - id: 103
   metric_name: scenic_rare_event_migrated
@@ -143,4 +143,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/02/06"
+    expiration_date: "2022/03/04"
