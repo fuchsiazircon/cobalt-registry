@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "838c1a98_7c327298",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-04T23:27:11Z",
+      "side": 1,
+      "message": "Please remove all the reviewers except for Zach and myself.",
+      "revId": "434b30dc7a2162d68e91a495e6ae3d9321818e20",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "87d7212e_f0062859",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 3
@@ -55,6 +72,30 @@
       "side": 1,
       "message": "heres an example event_count metric:\nhttps://source.corp.google.com/fuchsia/third_party/cobalt_config/fuchsia/component_diagnostics/metrics.yaml;l\u003d66",
       "parentUuid": "87d7212e_f0062859",
+      "range": {
+        "startLine": 424,
+        "startChar": 15,
+        "endLine": 424,
+        "endChar": 25
+      },
+      "revId": "434b30dc7a2162d68e91a495e6ae3d9321818e20",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c3e72a4_73df2639",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-04T23:27:11Z",
+      "side": 1,
+      "message": "Cobalt 1.1 is ready to use with Cobalt. Is it not ready in Lapis yet?",
+      "parentUuid": "49170531_deefc483",
       "range": {
         "startLine": 424,
         "startChar": 15,
