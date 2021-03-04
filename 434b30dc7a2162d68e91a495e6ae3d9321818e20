@@ -16,6 +16,29 @@
       "message": "I\u0027m adding new metrics that will make use of the lapis sampler to relay metrics from the bt drivers. wasn\u0027t sure who was best to send the CL too. ",
       "revId": "434b30dc7a2162d68e91a495e6ae3d9321818e20",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87d7212e_f0062859",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-03-04T23:21:39Z",
+      "side": 1,
+      "message": "occurence is a v1.1 cobalt (and lapis) concept. in cobalt v1.0 these metrics are called EVENT_COUNT. \n\ncobalt v1.1 is not in use yet.",
+      "range": {
+        "startLine": 424,
+        "startChar": 15,
+        "endLine": 424,
+        "endChar": 25
+      },
+      "revId": "434b30dc7a2162d68e91a495e6ae3d9321818e20",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
