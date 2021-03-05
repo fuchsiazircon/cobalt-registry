@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06bf2912_b5377fcf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-05T19:37:16Z",
+      "side": 1,
+      "message": "Looks good with 1 nit. ",
+      "revId": "83f85fb6c19c43667d1e09c3b53c34e77d27419e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ce5741e_6d2a788f",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-05T19:37:16Z",
+      "side": 1,
+      "message": "max_event_code is not necessary when event codes are enumerated. If you do want to include it, common practice is to include space for mare event_codes to be added later that you may have missed.",
+      "range": {
+        "startLine": 374,
+        "startChar": 0,
+        "endLine": 374,
+        "endChar": 24
+      },
+      "revId": "83f85fb6c19c43667d1e09c3b53c34e77d27419e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
