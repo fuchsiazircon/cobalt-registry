@@ -39,6 +39,30 @@
       },
       "revId": "83f85fb6c19c43667d1e09c3b53c34e77d27419e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "413c7aad_c918f7fc",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 374,
+      "author": {
+        "id": 5095
+      },
+      "writtenOn": "2021-03-08T18:11:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8ce5741e_6d2a788f",
+      "range": {
+        "startLine": 374,
+        "startChar": 0,
+        "endLine": 374,
+        "endChar": 24
+      },
+      "revId": "83f85fb6c19c43667d1e09c3b53c34e77d27419e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
