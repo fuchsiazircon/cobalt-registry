@@ -87,6 +87,30 @@
       },
       "revId": "76ac45489342dbc2dcf0dc163e45fee2979c61b3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad5a277d_50b1301e",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-08T21:20:39Z",
+      "side": 1,
+      "message": "I\u0027ve made that change for all metrics except 5, which we still cannot support.",
+      "parentUuid": "5b01586f_ebdd7f4b",
+      "range": {
+        "startLine": 74,
+        "startChar": 0,
+        "endLine": 74,
+        "endChar": 95
+      },
+      "revId": "76ac45489342dbc2dcf0dc163e45fee2979c61b3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
