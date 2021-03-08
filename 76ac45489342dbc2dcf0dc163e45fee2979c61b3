@@ -39,6 +39,30 @@
       },
       "revId": "76ac45489342dbc2dcf0dc163e45fee2979c61b3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e9d794c_c1b8edd9",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-03-08T20:05:57Z",
+      "side": 1,
+      "message": "we are not using these components. is it possible to generate 1.1 versions without the component part? (possibly if we deleted the component from source metric first?)",
+      "parentUuid": "b8f533dd_09e86e15",
+      "range": {
+        "startLine": 74,
+        "startChar": 0,
+        "endLine": 74,
+        "endChar": 95
+      },
+      "revId": "76ac45489342dbc2dcf0dc163e45fee2979c61b3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
