@@ -487,3 +487,84 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/05/01"
+
+############################################################################
+# store_usage
+#
+# Whenever Cobalt writes data to disk, we log the estimated number of bytes
+# stored for that class.
+############################################################################
+- id: 13
+  metric_name: store_usage
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [DATA_SIZE]
+  metric_dimensions: &disk_usage_dimensions
+    - dimension: storage_class
+      event_codes:
+        1: ObservationStore
+        2: LocalAggregateStorage
+        3: AggregateStore
+        4: ObservationHistory
+  reports:
+    - id: 1
+      report_name: per_device_max
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - id: 2
+      report_name: per_device_histogram
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets:
+        # Powers of 2 from 2^0 -> 2^21
+        exponential:
+          floor: 0
+          num_buckets: 23
+          initial_step: 2
+          step_multiplier: 2
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/09"
+
+############################################################################
+# store_fullness
+#
+# Whenever Cobalt writes data to disk, we log the estimated fullness of that
+# store in per mille. If the store does not have a max size set, this metric
+# will not be logged.
+############################################################################
+- id: 14
+  metric_name: store_fullness
+  metric_type: INTEGER
+  metric_units_other: "per mille"
+  metric_semantics: [DATA_SIZE]
+  metric_dimensions: *disk_usage_dimensions
+  reports:
+    - id: 1
+      report_name: per_device_max
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - id: 2
+      report_name: per_device_histogram
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 1000
+          step_size: 1
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/09"
