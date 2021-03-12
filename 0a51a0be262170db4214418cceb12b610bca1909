@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38283484_5d6d3819",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-12T01:07:33Z",
+      "side": 1,
+      "message": "What happened to 12?",
+      "range": {
+        "startLine": 491,
+        "startChar": 6,
+        "endLine": 491,
+        "endChar": 8
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "22916b45_a312a382",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-12T01:07:33Z",
+      "side": 1,
+      "message": "Add comments to describe the metric\u0027s purpose and when it is logged.",
+      "range": {
+        "startLine": 492,
+        "startChar": 15,
+        "endLine": 492,
+        "endChar": 25
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8dd5e3d4_cd10f069",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-12T01:07:33Z",
+      "side": 1,
+      "message": "From the proto comments:\n\n    // If an event code for a dimension is not passed to the Cobalt logger for\n    // an event that occurred, the value zero will be used. Therefore, it is\n    // not recommended to associate the zero event code with a meaningful\n    // label. Instead, omit the zero event code and your reports will contain\n    // event code labels of `\u003ccode 0\u003e` when the event code was not specified,\n    // or specify an explict zero value with a label of `Unknown` or `Unset`.",
+      "range": {
+        "startLine": 499,
+        "startChar": 8,
+        "endLine": 499,
+        "endChar": 9
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e687c506_ac980109",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-12T01:07:33Z",
+      "side": 1,
+      "message": "Also CHANNEL?",
+      "range": {
+        "startLine": 510,
+        "startChar": 55,
+        "endLine": 510,
+        "endChar": 69
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b1cf754_8f607ef1",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-12T01:07:33Z",
+      "side": 1,
+      "message": "This name suggests it reflects the fullness of the disk itself. Perhaps store_fullness or store_capacity_usage?",
+      "range": {
+        "startLine": 516,
+        "startChar": 15,
+        "endLine": 516,
+        "endChar": 28
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e36bf4c3_8a635177",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-12T01:07:33Z",
+      "side": 1,
+      "message": "Another Cobalt user was going to use \"per mille\" for this type of measurement.",
+      "range": {
+        "startLine": 518,
+        "startChar": 27,
+        "endLine": 518,
+        "endChar": 35
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
