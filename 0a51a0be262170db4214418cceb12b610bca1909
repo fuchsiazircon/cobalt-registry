@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4363879e_4b0029d6",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 491,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-12T18:42:08Z",
+      "side": 1,
+      "message": "It\u0027s metric \u0027bytes_uploaded\u0027 near the top of the file.",
+      "parentUuid": "38283484_5d6d3819",
+      "range": {
+        "startLine": 491,
+        "startChar": 6,
+        "endLine": 491,
+        "endChar": 8
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "22916b45_a312a382",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-03-12T01:07:33Z",
       "side": 1,
       "message": "Add comments to describe the metric\u0027s purpose and when it is logged.",
+      "range": {
+        "startLine": 492,
+        "startChar": 15,
+        "endLine": 492,
+        "endChar": 25
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59576530_1d25eb17",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-12T18:42:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "22916b45_a312a382",
       "range": {
         "startLine": 492,
         "startChar": 15,
@@ -70,6 +118,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "88c7a67a_f719bb53",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 499,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-12T18:42:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8dd5e3d4_cd10f069",
+      "range": {
+        "startLine": 499,
+        "startChar": 8,
+        "endLine": 499,
+        "endChar": 9
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e687c506_ac980109",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-03-12T01:07:33Z",
       "side": 1,
       "message": "Also CHANNEL?",
+      "range": {
+        "startLine": 510,
+        "startChar": 55,
+        "endLine": 510,
+        "endChar": 69
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8223adc5_4fe351ca",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 510,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-12T18:42:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e687c506_ac980109",
       "range": {
         "startLine": 510,
         "startChar": 55,
@@ -116,6 +212,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b890fb48_808ab1b1",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 516,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-12T18:42:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3b1cf754_8f607ef1",
+      "range": {
+        "startLine": 516,
+        "startChar": 15,
+        "endLine": 516,
+        "endChar": 28
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e36bf4c3_8a635177",
@@ -129,6 +249,30 @@
       "writtenOn": "2021-03-12T01:07:33Z",
       "side": 1,
       "message": "Another Cobalt user was going to use \"per mille\" for this type of measurement.",
+      "range": {
+        "startLine": 518,
+        "startChar": 27,
+        "endLine": 518,
+        "endChar": 35
+      },
+      "revId": "0a51a0be262170db4214418cceb12b610bca1909",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "635b1b90_3515d3d5",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-12T18:42:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e36bf4c3_8a635177",
       "range": {
         "startLine": 518,
         "startChar": 27,
