@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd492c22_5f473508",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-12T21:08:31Z",
+      "side": 1,
+      "message": "The goal here is to have this populated via Lapis from appmgr\u0027s Inspect data in fxr/497663 . Please let me know if you see any red flags based on that intention.\n\nThanks",
+      "revId": "fdc39ba7dd58e99e2638acc3258d0d1f262a2025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
