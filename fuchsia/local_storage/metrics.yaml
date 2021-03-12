@@ -1691,6 +1691,77 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/02/16"
 
+################################################################################
+# Bytes stored as persistent data for each component.
+#
+# This is populated via Lapis from Appmgr's inspect metrics. The values in
+# inspect are populated by an hourly poll of the disk.
+################################################################################
+- id: 68
+  metric_name: persistant_mutable_storage_bytes
+  metric_type: INTEGER
+  metric_semantics: [DATA_SIZE]
+  metric_units: BYTES
+  metric_dimensions: &storage_components
+    - dimension: component
+      # These are sort of placeholders for now. Unsure of the final format so
+      # starting with a couple of known storage users in the expected format.
+      event_codes:
+        1: "fuchsia-pkg://fuchsia.com/cobalt#meta/cobalt.cmx"
+        2: "fuchsia-pkg://fuchsia.com/netcfg#meta/netcfg.cmx"
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/08"
+  reports:
+    ############################################################################
+    # A unique-device histogram of byte usage per component.
+    ############################################################################
+    - report_name: mutable_storage_bytes_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 1000
+          # Minfs block size.
+          step_size: 8192
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+################################################################################
+# Inodes used by persistent data for each component.
+#
+# This is populated via Lapis from Appmgr's inspect metrics. The values in
+# inspect are populated by an hourly poll of the disk.
+################################################################################
+- id: 69
+  metric_name: persistant_mutable_storage_inodes
+  metric_type: INTEGER
+  metric_semantics: [DATA_SIZE]
+  metric_units_other: "inodes"
+  metric_dimensions: *storage_components
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/08"
+  reports:
+    ############################################################################
+    # A unique-device histogram of inode usage per component.
+    ############################################################################
+    - report_name: mutable_storage_inodes_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 1000
+          step_size: 1
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
 
 # FTL Metrics
 # Reserved Range: [2000, 3000)
