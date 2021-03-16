@@ -22,6 +22,30 @@
       },
       "revId": "53303df595803c23db5974490e81a18448912025",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "984674c6_493b98df",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 545,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-16T21:54:48Z",
+      "side": 1,
+      "message": "I don\u0027t know why, but the test logs a negative value for this metric:\n\nhttps://source.corp.google.com/fuchsia/fuchsia-mirror/src/cobalt/bin/testapp/test_constants.h;rcl\u003dac3cae2814b5a878659efaf550f49a11cf2841fb;l\u003d33",
+      "parentUuid": "d14a69d5_4ecd5ca5",
+      "range": {
+        "startLine": 545,
+        "startChar": 6,
+        "endLine": 545,
+        "endChar": 22
+      },
+      "revId": "53303df595803c23db5974490e81a18448912025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
