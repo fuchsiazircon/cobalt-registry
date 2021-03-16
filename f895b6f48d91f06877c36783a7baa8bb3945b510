@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4da761e_6d6f3c5d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-16T15:40:34Z",
+      "side": 1,
+      "message": "Also, the inspect node that we\u0027re looking to populate from is a LazyNode that will just have a bunch of fields attached named for each component. I\u0027m vaguely concerned that I might be wandering off in the wrong direction to properly support that, so let me know if that sounds problematic in general or based on what I have here for the metric.\n\nThanks",
+      "revId": "f895b6f48d91f06877c36783a7baa8bb3945b510",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
