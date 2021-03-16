@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "47703d4d_06d0f6a9",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1694,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-16T15:36:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7b227ef4_7e89aeef",
+      "range": {
+        "startLine": 1694,
+        "startChar": 2,
+        "endLine": 1694,
+        "endChar": 4
+      },
+      "revId": "fdc39ba7dd58e99e2638acc3258d0d1f262a2025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0606076c_646fa7a0",
@@ -64,6 +88,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb5d1c64_59326aaf",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1695,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-16T15:36:01Z",
+      "side": 1,
+      "message": "For now we\u0027re just looking at the \"persistent\" data. I\u0027ve updated the names and description for both to make this more clear.",
+      "parentUuid": "0606076c_646fa7a0",
+      "range": {
+        "startLine": 1695,
+        "startChar": 15,
+        "endLine": 1695,
+        "endChar": 36
+      },
+      "revId": "fdc39ba7dd58e99e2638acc3258d0d1f262a2025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "670a9c0c_08b0d171",
@@ -77,6 +125,30 @@
       "writtenOn": "2021-03-16T00:26:09Z",
       "side": 1,
       "message": "These comments don\u0027t add much to the config. Perhaps describe the purpose of the report like you are doing in the CL description?",
+      "range": {
+        "startLine": 1710,
+        "startChar": 8,
+        "endLine": 1710,
+        "endChar": 13
+      },
+      "revId": "fdc39ba7dd58e99e2638acc3258d0d1f262a2025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f4951c4_5344adf4",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1710,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-16T15:36:01Z",
+      "side": 1,
+      "message": "Tried to update this a bit, hopefully it is a little better.",
+      "parentUuid": "670a9c0c_08b0d171",
       "range": {
         "startLine": 1710,
         "startChar": 8,
@@ -112,6 +184,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f1412cac_232c5fc3",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1718,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-16T15:36:01Z",
+      "side": 1,
+      "message": "The 8K size is chosen because that is the minfs page size (added a comment for that), so size usage in reality (and as it will be reported here) will go up in 8K increments. So I started with exponential buckets but I was hoping to get preciseness. I had trouble trying to find a good trade-off between a bunch of impossible buckets being produced at the low end and not having really wide ranges in the medium and upper end. This is why I set the limit at 1000 buckets because I was worried about making that too big, I\u0027m unsure at what point that might become a problem on your infrastructure and 1000 seemed high based on other metrics that I looked at.\n\nI\u0027m happy to change this based on any guidance you might have about number of buckets, like if they\u0027re actually much cheaper than I worry about, or maybe having buckets in the lower end that are impossible to use don\u0027t actually consume any space if they never get any values.",
+      "parentUuid": "6c5890a1_4aedb477",
+      "range": {
+        "startLine": 1718,
+        "startChar": 23,
+        "endLine": 1718,
+        "endChar": 27
+      },
+      "revId": "fdc39ba7dd58e99e2638acc3258d0d1f262a2025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "942e0d72_3269da18",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 1
@@ -123,6 +219,30 @@
       "writtenOn": "2021-03-16T00:26:09Z",
       "side": 1,
       "message": "Is there a reason for the maximum to be 8MB?",
+      "range": {
+        "startLine": 1719,
+        "startChar": 21,
+        "endLine": 1719,
+        "endChar": 25
+      },
+      "revId": "fdc39ba7dd58e99e2638acc3258d0d1f262a2025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59bf06ea_df85e6eb",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1719,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-16T15:36:01Z",
+      "side": 1,
+      "message": "I was concerned about the bucket usage I suppose based on other metrics that I looked at. This discussion is probably best merged with the above one since it is around my weak understanding of the bucketing.",
+      "parentUuid": "942e0d72_3269da18",
       "range": {
         "startLine": 1719,
         "startChar": 21,
@@ -146,6 +266,30 @@
       "writtenOn": "2021-03-16T00:26:09Z",
       "side": 1,
       "message": "Is 800k a lot of inodes? I\u0027m not too familiar with how storage works in Fuchsia, but this number seems large to me, especially given the 8MB limit above.",
+      "range": {
+        "startLine": 1743,
+        "startChar": 21,
+        "endLine": 1743,
+        "endChar": 25
+      },
+      "revId": "fdc39ba7dd58e99e2638acc3258d0d1f262a2025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2aefece7_eaaeb474",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1743,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-16T15:36:01Z",
+      "side": 1,
+      "message": "Yeah, this was just a mistake in copying from above as I debugged my compilation errors. So thanks for catching this!",
+      "parentUuid": "885b894e_091447e0",
       "range": {
         "startLine": 1743,
         "startChar": 21,
