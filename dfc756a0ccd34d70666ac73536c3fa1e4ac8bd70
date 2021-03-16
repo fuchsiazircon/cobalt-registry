@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80bf09f3_3fcd5b24",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 495,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-16T00:38:39Z",
+      "side": 1,
+      "message": "I think we need to use a different term than \"component\" (also below). This has a specific meaning on Fuchsia, which I think is not correct here. Also, fxr/500882 is adding storage usage tracking per component, which is confusing. Perhaps \"file\" instead?",
+      "range": {
+        "startLine": 495,
+        "startChar": 18,
+        "endLine": 495,
+        "endChar": 27
+      },
+      "revId": "dfc756a0ccd34d70666ac73536c3fa1e4ac8bd70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63371159_031b6504",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-16T00:38:39Z",
+      "side": 1,
+      "message": "You might consider fxr/500882 which is choosing to report a very similar metric using FLEETWIDE_HISTOGRAMS. I don\u0027t think they\u0027re quite correct in the choice of reports, but in general a histogram might be more useful for this. Did you consider using UNIQUE_DEVICE_HISTOGRAMS?",
+      "range": {
+        "startLine": 512,
+        "startChar": 19,
+        "endLine": 512,
+        "endChar": 46
+      },
+      "revId": "dfc756a0ccd34d70666ac73536c3fa1e4ac8bd70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
