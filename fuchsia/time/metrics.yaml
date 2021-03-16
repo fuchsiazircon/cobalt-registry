@@ -537,6 +537,75 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2021/10/25"
 ################################################################################
+# Timekeeper frequency estimates, as a parts per million deviation.
+#
+# Records a change to the estimated local oscillator frequency as calculated by
+# Timekeeper for a particular time track. Values are expressed as a ppm
+# deviation from the nominal one utc nanosecond per monotonic nanosecond, with
+# positive values indicating a higher than 1,000,000ppm tick rate,
+# i.e. compensation for an oscillator that is running slow.
+################################################################################
+- id: 21
+  replacement_metric_id: 22
+  metric_name: timekeeper_frequency_estimate
+  metric_type: EVENT_COUNT
+  metric_dimensions: &tfe_dimensions
+    - dimension: iteration
+      event_codes:
+        # The first time a frequency could be estimated.
+        0: First
+        # The second time a frequency could be estimated, also incorporating data
+        # from the initial estimate.
+        1: Second
+        # The third or greater time a frequency could be estimated, also
+        # incorporating data from all previous estimates.
+        2: Subsequent
+    - dimension: track
+      event_codes: *tracks
+    - dimension: experiment
+      event_codes: *experiments
+  reports:
+    - report_name: percentiles
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      percentiles: [50, 90, 95, 99]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: histogram
+      id: 2
+      report_type: INT_RANGE_HISTOGRAM
+      int_buckets: &tfe_buckets
+        linear:
+          floor: -200
+          num_buckets: 400
+          step_size: 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/15"
+
+- id: 22
+  metric_name: timekeeper_frequency_estimate_migrated
+  metric_type: INTEGER
+  metric_units_other: ppm
+  metric_semantics: [OUTSIDE_ENVIRONMENT]
+  metric_dimensions: *tfe_dimensions
+  reports:
+    - report_name: hourly_device_average
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: histogram
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets: *tfe_buckets
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/15"
+################################################################################
 # Timekeeper monitor to primary difference, in microseconds.
 #
 # When timekeeper is maintaining two independant tracks, this records the
