@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "525453d2_d60e0285",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-03-16T22:19:48Z",
+      "side": 1,
+      "message": "Perhaps also update the CL description to change component to class.",
+      "revId": "701dbf8c56c7611f9c0f1913eca3c01addef55b5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
