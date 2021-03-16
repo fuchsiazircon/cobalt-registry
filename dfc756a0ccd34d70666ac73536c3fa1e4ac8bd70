@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "80a88ec8_e6a13eda",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 495,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-16T20:59:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "80bf09f3_3fcd5b24",
+      "range": {
+        "startLine": 495,
+        "startChar": 18,
+        "endLine": 495,
+        "endChar": 27
+      },
+      "revId": "dfc756a0ccd34d70666ac73536c3fa1e4ac8bd70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "63371159_031b6504",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-03-16T00:38:39Z",
       "side": 1,
       "message": "You might consider fxr/500882 which is choosing to report a very similar metric using FLEETWIDE_HISTOGRAMS. I don\u0027t think they\u0027re quite correct in the choice of reports, but in general a histogram might be more useful for this. Did you consider using UNIQUE_DEVICE_HISTOGRAMS?",
+      "range": {
+        "startLine": 512,
+        "startChar": 19,
+        "endLine": 512,
+        "endChar": 46
+      },
+      "revId": "dfc756a0ccd34d70666ac73536c3fa1e4ac8bd70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e9e35f28_8dec53ff",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 512,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-16T20:59:00Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "63371159_031b6504",
       "range": {
         "startLine": 512,
         "startChar": 19,
