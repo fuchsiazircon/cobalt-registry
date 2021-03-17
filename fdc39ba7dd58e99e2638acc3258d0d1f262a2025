@@ -230,6 +230,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "206afbf3_a4a0f66c",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1718,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-03-17T00:27:31Z",
+      "side": 1,
+      "message": "Also to note, that in Cobalt\u0027s output reports, there will be a separate row for every bucket for every system profile-dimension combination seen, for every day.  This will result in a really large output data set, which will make your queries and dashboards pretty slow, unless you either (1) add a separate processing step to materialize your common queries or (2) if your data is sparsely populated among the buckets, you can filter out 0-value buckets",
+      "parentUuid": "46880f9e_95566073",
+      "range": {
+        "startLine": 1718,
+        "startChar": 23,
+        "endLine": 1718,
+        "endChar": 27
+      },
+      "revId": "fdc39ba7dd58e99e2638acc3258d0d1f262a2025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "942e0d72_3269da18",
