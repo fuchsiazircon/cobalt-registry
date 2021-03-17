@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a403fbb_af7279cf",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1698,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-17T16:13:43Z",
+      "side": 1,
+      "message": "Right now it only does an hourly aggregation, this is unlikely to change until we have better mechanisms for tracking usage. I\u0027ve updated to be more specific.",
+      "parentUuid": "2f741e1f_fdadf4d9",
+      "range": {
+        "startLine": 1698,
+        "startChar": 0,
+        "endLine": 1698,
+        "endChar": 55
+      },
+      "revId": "f895b6f48d91f06877c36783a7baa8bb3945b510",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1e12cad5_5767d992",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-03-16T23:38:13Z",
       "side": 1,
       "message": "What is the plan for these? Will you just list the components that have claimed quota for disk usage in your spreadsheet? Perhaps with an OTHER component for any others? Another possibility is to use the numeric event codes to have some meaning, if there is a mapping of component name to some numeric code.",
+      "range": {
+        "startLine": 1707,
+        "startChar": 68,
+        "endLine": 1707,
+        "endChar": 74
+      },
+      "revId": "f895b6f48d91f06877c36783a7baa8bb3945b510",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2f9b4fa8_2f175d90",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1707,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-17T16:13:43Z",
+      "side": 1,
+      "message": "Well right now, they\u0027re exporting as hex strings which is their instance ids (the spreadsheet is basically everyone with an instance id right now) but I don\u0027t actually want that for the final result. I\u0027m working now on translating them to their component name within Appmgr, which will probably be a component url. I\u0027m unsure if this is going to work out though, so there\u0027s a chance that we just end up using the instance id going forward, which will either mean an ugly dashboard or some kind of translation done at a later layer. I\u0027ve updated them to be urls for now so that they have a chance at being right at least. Seeing data pop up in the zero bucket for now will be helpful for me to know that it is at least finding my data, even if my labels aren\u0027t squared away yet.",
+      "parentUuid": "1e12cad5_5767d992",
       "range": {
         "startLine": 1707,
         "startChar": 68,
@@ -87,6 +135,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aff57f73_99ee6376",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1709,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-17T16:13:43Z",
+      "side": 1,
+      "message": "Ah thanks. Updated.",
+      "parentUuid": "c837661b_5e46e9a4",
+      "range": {
+        "startLine": 1709,
+        "startChar": 9,
+        "endLine": 1709,
+        "endChar": 10
+      },
+      "revId": "f895b6f48d91f06877c36783a7baa8bb3945b510",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "89a969fb_78415c7b",
@@ -100,6 +172,30 @@
       "writtenOn": "2021-03-16T23:38:13Z",
       "side": 1,
       "message": "I\u0027m not sure if this is the right report type for the data you are trying to collect, though I\u0027m guessing a bit as I don\u0027t know how frequently you\u0027re going to log this information. For example, let\u0027s assume Lapis logs 10KB for the amount of disk space used by Cobalt every 5 minutes. Then from our report output, for a single device that is on all of one day, you will see a count of 288 (1d/5min\u003d288) in the 10KB bucket for Cobalt for that day and that device\u0027s system profile. If there is another device with the same system profile that logs 1MB once in that day, because it is only up for 5 minutes and then shuts down, now you have a histogram with a count of 288 in the 10KB bucket and 1 in the 1MB bucket. You might then try dividing each histogram bucket by 288, which can give you something like a weighted average by uptime of the disk usage.\n\nI think the FLEETWIDE_HISTOGRAMS report type is more suitable to logging a value when an event occurs, where you are interested in the histogram of values seen for each event. When there is no event, but instead an arbitrary periodic writing of the data, I\u0027m not sure this is the right report type. Perhaps it would be better to use UNIQUE_DEVICE_HISTOGRAMS, with an aggregation period of 1 day and an aggregation procedure of MAX. Then for the scenario above, each device would report a single value per day that represents the maximum storage usage that was reported by Lapis for a component on that device.\n\nAnyway, just some thoughts on this choice of report type. If you\u0027re sure this is the right one for your use case, I have no problem with it.",
+      "range": {
+        "startLine": 1720,
+        "startChar": 19,
+        "endLine": 1720,
+        "endChar": 39
+      },
+      "revId": "f895b6f48d91f06877c36783a7baa8bb3945b510",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f4ce8fc_f0041f5b",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1720,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-17T16:13:43Z",
+      "side": 1,
+      "message": "Ah, that\u0027s a great point about the uptime bias. I think you\u0027re absolutely right about this. Daily trends is really what I\u0027m interested in seeing, and gathering the peak per-device is perfect. Thanks for taking the time here to figure out what I\u0027m actually aiming for. I think I\u0027ve updated things to reflect your suggestion.",
+      "parentUuid": "89a969fb_78415c7b",
       "range": {
         "startLine": 1720,
         "startChar": 19,

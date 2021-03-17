@@ -254,6 +254,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "aca1508b_68a3511d",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1718,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-03-17T16:13:43Z",
+      "side": 1,
+      "message": "Thanks for those details! I\u0027m expecting the latter to be the case, where the data will be sparsely populated among the buckets. We only really expect to have \u003c50 components exporting for now, and a large fraction of those will be in the 8K and 16K buckets.",
+      "parentUuid": "206afbf3_a4a0f66c",
+      "range": {
+        "startLine": 1718,
+        "startChar": 23,
+        "endLine": 1718,
+        "endChar": 27
+      },
+      "revId": "fdc39ba7dd58e99e2638acc3258d0d1f262a2025",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "942e0d72_3269da18",
