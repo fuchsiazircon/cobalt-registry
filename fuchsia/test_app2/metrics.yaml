@@ -72,6 +72,14 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: error_counts_privacy
+      id: 2
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: LOW_PRIVACY
+      # Max is 1 error per second.
+      min_value: 0
+      max_value: 3600
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
@@ -231,6 +239,14 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: file_system_cache_miss_counts_privacy
+      id: 4
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: LOW_PRIVACY
+      # Max is one per millisecond.
+      min_value: 0
+      max_value: 3600000
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
     # file_system_cache_miss_histograms
     #
@@ -249,6 +265,17 @@ metric_definitions:
           initial_step: 1
           step_multiplier: 2
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: file_system_cache_miss_histograms_privacy
+      id: 5
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      privacy_level: LOW_PRIVACY
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 1
+          step_multiplier: 2
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     #####################################################################
     # file_system_cache_miss_stats
     #
@@ -260,6 +287,14 @@ metric_definitions:
       id: 3
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: file_system_cache_miss_stats_privacy
+      id: 6
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: LOW_PRIVACY
+      # Max is one per millisecond.
+      min_value: 0
+      max_value: 3600000
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
@@ -364,6 +399,13 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: features_active_unique_devices_privacy
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: LOW_PRIVACY
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
@@ -493,6 +535,16 @@ metric_definitions:
       id: 3
       report_type: FLEETWIDE_MEANS
       privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: update_duration_timing_stats_privacy
+      id: 4
+      report_type: FLEETWIDE_MEANS
+      privacy_level: LOW_PRIVACY
+      # Max is one update per second.
+      max_count: 3600
+      min_value: -1000
+      # Max is one hour in milliseconds.
+      max_value: 3600000
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
@@ -631,6 +683,19 @@ metric_definitions:
           initial_step: 1000
           step_multiplier: 2
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: game_frame_rate_histograms_privacy
+      id: 4
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: LOW_PRIVACY
+      # Max is one logged value per second.
+      max_count: 3600
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 1000
+          step_multiplier: 2
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     #####################################################################
     # game_frame_rate_histograms_linear_constant_width
     #
@@ -651,6 +716,18 @@ metric_definitions:
           num_buckets: 120
           step_size: 1000
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: game_frame_rate_histograms_linear_constant_width_privacy
+      id: 5
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: LOW_PRIVACY
+      # Max is one logged value per second.
+      max_count: 3600
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 120
+          step_size: 1000
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
     # game_frame_rate_stats
     #
@@ -663,6 +740,16 @@ metric_definitions:
       id: 3
       report_type: FLEETWIDE_MEANS
       privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: game_frame_rate_stats_privacy
+      id: 6
+      report_type: FLEETWIDE_MEANS
+      privacy_level: LOW_PRIVACY
+      # Max is one logged value per second.
+      max_count: 3600
+      min_value: 0
+      # Max is exponential bucket max of 1023000, times 3600.
+      max_value: 3682800000
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
@@ -807,6 +894,19 @@ metric_definitions:
           initial_step: 1000
           step_multiplier: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: application_memory_histograms_privacy
+      id: 4
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: LOW_PRIVACY
+      # Max is one logged value per second.
+      max_count: 3600
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 1000
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
     # application_memory_histograms_linear_constant_width
     #
@@ -827,6 +927,18 @@ metric_definitions:
           num_buckets: 50
           step_size: 5000
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: application_memory_histograms_linear_constant_width_privacy
+      id: 5
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: LOW_PRIVACY
+      # Max is one logged value per second.
+      max_count: 3600
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 50
+          step_size: 5000
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
     # application_memory_stats
     #
@@ -839,6 +951,16 @@ metric_definitions:
       id: 3
       report_type: FLEETWIDE_MEANS
       privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: application_memory_stats_privacy
+      id: 6
+      report_type: FLEETWIDE_MEANS
+      privacy_level: LOW_PRIVACY
+      # Max is one logged value per second.
+      max_count: 3600
+      min_value: 0
+      # Max is exponential bucket max of 1023000, times 3600.
+      max_value: 3682800000
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
@@ -931,6 +1053,12 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: power_usage_histograms_privacy
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: LOW_PRIVACY
+      max_count: 3600
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
@@ -1017,6 +1145,12 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: bandwidth_usage_histograms_privacy
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: LOW_PRIVACY
+      max_count: 3600
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2021/02/27"
@@ -1098,6 +1232,15 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_period: WINDOW_7_DAYS
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: connection_attempts_per_device_count_privacy
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: LOW_PRIVACY
+      # Up to 10000 attempts per day.
+      min_value: 0
+      max_value: 70000
       local_aggregation_period: WINDOW_7_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
@@ -1184,6 +1327,16 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: SUM_PROCEDURE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: streaming_time_per_device_total_privacy
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: LOW_PRIVACY
+      # Max is 7 days in seconds.
+      min_value: 0
+      max_value: 604800
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: SUM_PROCEDURE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
