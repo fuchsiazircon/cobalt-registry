@@ -341,7 +341,7 @@ metric_definitions:
           initial_step: 60000000 # 1 minute
           step_multiplier: 2
       local_privacy_noise_level: NONE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/09/02"
@@ -358,7 +358,7 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       int_buckets: *lru_buckets
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/09/02"
