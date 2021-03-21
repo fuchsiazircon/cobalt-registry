@@ -16,6 +16,23 @@
       "message": "Comment removed by: Nicolas Sylvain; Reason:  ",
       "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "385f5461_8e72439f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-03-21T02:36:03Z",
+      "side": 1,
+      "message": "CC\u0027ing Laura, as I think two of her scripts also read from this table.",
+      "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
