@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1985e348_16b665fc",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1500,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-03-22T23:00:21Z",
+      "side": 1,
+      "message": "i think making this 20 costs very little and gives a lot of slack",
+      "range": {
+        "startLine": 1500,
+        "startChar": 23,
+        "endLine": 1500,
+        "endChar": 25
+      },
+      "revId": "616358b235cf6763b0278afb41f02c46810cda87",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
