@@ -33,6 +33,29 @@
       "message": "CC\u0027ing Laura, as I think two of her scripts also read from this table.",
       "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d3818aa_b8a0ce96",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2021-03-22T16:35:26Z",
+      "side": 1,
+      "message": "maybe offline if it\u0027s easier – I\u0027d like to understand if it changes the report bucketing now that we change the dimensions",
+      "range": {
+        "startLine": 344,
+        "startChar": 0,
+        "endLine": 344,
+        "endChar": 96
+      },
+      "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
