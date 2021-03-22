@@ -1470,6 +1470,8 @@ metric_definitions:
     # ota_verification_duration_histogram
     #
     # Exponential histogram starting from .1 seconds to 110 minutes.
+    # Replaced by ota_verification_duration_histogram2 around 2021-03-22
+    # with more accurate buckets.
     #####################################################################
     - report_name: ota_verification_duration_histogram
       id: 1
@@ -1479,6 +1481,24 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 100000
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      aggregation_type: MAX
+      window_size:
+        - 1
+    #####################################################################
+    # ota_verification_duration_histogram2
+    #
+    # Exponential histogram starting from .01 seconds to ~1.5 hours.
+    #####################################################################
+    - report_name: ota_verification_duration_histogram2
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets: &ovdh2_buckets
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 10000
           step_multiplier: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       aggregation_type: MAX
@@ -1499,11 +1519,26 @@ metric_definitions:
     # ota_verification_duration_histogram
     #
     # Exponential histogram starting from .1 seconds to 110 minutes.
+    # Replaced by ota_verification_duration_histogram2 around 2021-03-22
+    # with more accurate buckets.
     #####################################################################
     - report_name: ota_verification_duration_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       int_buckets: *ovdh_buckets
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # ota_verification_duration_histogram2
+    #
+    # Exponential histogram starting from .01 seconds to ~1.5 hours.
+    #####################################################################
+    - report_name: ota_verification_duration_histogram2
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *ovdh2_buckets
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
