@@ -56,6 +56,30 @@
       },
       "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0432ee47_b76de1c6",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 55824
+      },
+      "writtenOn": "2021-03-22T16:50:50Z",
+      "side": 1,
+      "message": "It will change the bucketing, it will result in finer grained more buckets. But it will not change any of charts on go/tq-sys-metrics for example. Because the scripts generating such charts aggregate (sum) bucket counts by grouping by the dimensions they care about. Hope this makes sense.",
+      "parentUuid": "2d3818aa_b8a0ce96",
+      "range": {
+        "startLine": 344,
+        "startChar": 0,
+        "endLine": 344,
+        "endChar": 96
+      },
+      "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
