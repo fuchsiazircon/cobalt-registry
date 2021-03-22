@@ -80,6 +80,30 @@
       },
       "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f01c3d54_a1a7ea26",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2021-03-22T18:07:33Z",
+      "side": 1,
+      "message": "I\u0027ll let Daniel comment on this for our own dashboard.",
+      "parentUuid": "0432ee47_b76de1c6",
+      "range": {
+        "startLine": 344,
+        "startChar": 0,
+        "endLine": 344,
+        "endChar": 96
+      },
+      "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
