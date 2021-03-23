@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e17a6dc_5763c141",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-03-23T22:46:44Z",
+      "side": 1,
+      "message": "nit: can you update the `Connection result` doc string above to describe the migrated metric (or add a new doc string above this one, since the behavior seems to be somewhat different).",
+      "revId": "68de21dbc72f070b527b3c6c73631a7d79ac7b34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
