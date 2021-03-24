@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b82a0be_21594815",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 35833
+      },
+      "writtenOn": "2021-03-24T18:41:13Z",
+      "side": 1,
+      "message": "From the docs, timekeeper will only compute frequency once every 24 hours on a device. Is there any information we can gain by sampling an average more than daily?",
+      "range": {
+        "startLine": 569,
+        "startChar": 19,
+        "endLine": 571,
+        "endChar": 45
+      },
+      "revId": "f6591786dbdfb91c3d529e76b4c95a6d22e4be4c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
