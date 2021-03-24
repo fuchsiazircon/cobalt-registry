@@ -128,6 +128,30 @@
       },
       "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "66f46177_dc97dd5c",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-03-24T20:10:55Z",
+      "side": 1,
+      "message": "I think it is best to make a new report that has these new dimensions, I learned that the amount of data can increase ~ 4x-10x thus it can impact performance.",
+      "parentUuid": "5f12bfa2_d8beac04",
+      "range": {
+        "startLine": 344,
+        "startChar": 0,
+        "endLine": 344,
+        "endChar": 96
+      },
+      "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
