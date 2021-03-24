@@ -152,6 +152,30 @@
       },
       "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a130a27_202f7b11",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2021-03-24T20:35:27Z",
+      "side": 1,
+      "message": "Can you elaborate more on the performance impact and how it compares the current state? It\u0027s not clear to me why we need to make a new report that\u0027s identical, except for the \"system_profile_field\".",
+      "parentUuid": "66f46177_dc97dd5c",
+      "range": {
+        "startLine": 344,
+        "startChar": 0,
+        "endLine": 344,
+        "endChar": 96
+      },
+      "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
