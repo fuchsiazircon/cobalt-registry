@@ -16,6 +16,23 @@
       "message": "nit: can you update the `Connection result` doc string above to describe the migrated metric (or add a new doc string above this one, since the behavior seems to be somewhat different).",
       "revId": "68de21dbc72f070b527b3c6c73631a7d79ac7b34",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d4006fe_fc25cf55",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2021-03-24T19:28:27Z",
+      "side": 1,
+      "message": "There are some more OUI based metrics that don\u0027t appear to be migrated in this change. Did you mean to take care of all of them? If not, could you explicitly document in the commit message which OUI based metrics are migrated in this change?",
+      "revId": "68de21dbc72f070b527b3c6c73631a7d79ac7b34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
