@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7f2efbd_11adf418",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 272,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-03-24T20:40:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0e17a6dc_5763c141",
+      "revId": "68de21dbc72f070b527b3c6c73631a7d79ac7b34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0d4006fe_fc25cf55",
@@ -31,6 +49,24 @@
       "writtenOn": "2021-03-24T19:28:27Z",
       "side": 1,
       "message": "There are some more OUI based metrics that don\u0027t appear to be migrated in this change. Did you mean to take care of all of them? If not, could you explicitly document in the commit message which OUI based metrics are migrated in this change?",
+      "revId": "68de21dbc72f070b527b3c6c73631a7d79ac7b34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0745ac3_225dd433",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-03-24T20:40:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0d4006fe_fc25cf55",
       "revId": "68de21dbc72f070b527b3c6c73631a7d79ac7b34",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
