@@ -22,6 +22,30 @@
       },
       "revId": "f6591786dbdfb91c3d529e76b4c95a6d22e4be4c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7630fec_f82ce0d1",
+        "filename": "fuchsia/time/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 571,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-03-24T19:05:39Z",
+      "side": 1,
+      "message": "Exactly! The mean should not come into play here because the device will never generate more than one event per hour, but we still need to specify the rate at which data is reported by the device.\n\nAsking devices to reporting daily would usually also work but would mean we occasionally have to combine two events in the same report and increases the chances that we either miss an event completely or receive an event tagged with the wrong software version. Since the other time metrics are reported hourly I\u0027d prefer to keep this hourly also to avoid those problems.",
+      "parentUuid": "3b82a0be_21594815",
+      "range": {
+        "startLine": 569,
+        "startChar": 19,
+        "endLine": 571,
+        "endChar": 45
+      },
+      "revId": "f6591786dbdfb91c3d529e76b4c95a6d22e4be4c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
