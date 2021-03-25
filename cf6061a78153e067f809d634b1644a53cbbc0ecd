@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e987f1a_e2471ed7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2021-03-25T15:14:21Z",
+      "side": 1,
+      "message": "Hi Cameron, this is ready for review. There\u0027s some more context in the bug linked in the CL description. Thanks!",
+      "revId": "cf6061a78153e067f809d634b1644a53cbbc0ecd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
