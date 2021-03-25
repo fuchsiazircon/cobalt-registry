@@ -176,6 +176,30 @@
       },
       "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf4dcfe7_f40b7f0f",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 344,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-03-25T20:37:35Z",
+      "side": 1,
+      "message": "After a closer look, we will still have the migrated version to compare to.\nIf the performance does not degrade, then we can change the migrated metric in ~1 month issue 73161.\nSo, I think we can go ahead and accept this change.",
+      "parentUuid": "7a130a27_202f7b11",
+      "range": {
+        "startLine": 344,
+        "startChar": 0,
+        "endLine": 344,
+        "endChar": 96
+      },
+      "revId": "dc05b903375e4941d43ae267416d78d9feecd408",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
