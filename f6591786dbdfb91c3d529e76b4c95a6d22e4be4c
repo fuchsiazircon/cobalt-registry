@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f373bc9a_c5f39a9f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2021-03-25T17:53:33Z",
+      "side": 1,
+      "message": "Adding Griffin for privacy review due to the high granularity of the reports.",
+      "revId": "f6591786dbdfb91c3d529e76b4c95a6d22e4be4c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3b82a0be_21594815",
