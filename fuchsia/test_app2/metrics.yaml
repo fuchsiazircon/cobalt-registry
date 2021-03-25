@@ -692,9 +692,9 @@ metric_definitions:
       int_buckets:
         exponential:
           floor: 0
-          num_buckets: 10
+          num_buckets: 5
           initial_step: 1000
-          step_multiplier: 2
+          step_multiplier: 4
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     #####################################################################
     # game_frame_rate_histograms_linear_constant_width
@@ -725,8 +725,8 @@ metric_definitions:
       int_buckets:
         linear:
           floor: 0
-          num_buckets: 120
-          step_size: 1000
+          num_buckets: 8
+          step_size: 15000
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
     # game_frame_rate_stats
@@ -903,9 +903,9 @@ metric_definitions:
       int_buckets:
         exponential:
           floor: 0
-          num_buckets: 10
+          num_buckets: 4
           initial_step: 1000
-          step_multiplier: 2
+          step_multiplier: 4
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
     # application_memory_histograms_linear_constant_width
@@ -936,8 +936,8 @@ metric_definitions:
       int_buckets:
         linear:
           floor: 0
-          num_buckets: 50
-          step_size: 5000
+          num_buckets: 4
+          step_size: 50000
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
     # application_memory_stats
@@ -1034,6 +1034,7 @@ metric_definitions:
         1: Background
     - dimension: application_name
       event_codes: *application_names
+  event_code_buffer_max: 2
   int_buckets:
     linear:
       floor: 0
@@ -1125,6 +1126,7 @@ metric_definitions:
         1: Background
     - dimension: application_name
       event_codes: *application_names
+  event_code_buffer_max: 5
   int_buckets:
     exponential:
       floor: 0
