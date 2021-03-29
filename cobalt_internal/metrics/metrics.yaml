@@ -131,6 +131,7 @@ metric_definitions:
         11: LogIntegerHistogram
         7: LogString
         8: LogCustomEvent
+        12: LogSerializedCustomEvent
         198: LogMetricEvents
       max_event_code: 200
   reports:
