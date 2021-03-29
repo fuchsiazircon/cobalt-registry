@@ -18,6 +18,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "190e6620_b63e50a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-03-29T21:28:58Z",
+      "side": 1,
+      "message": "This looks good, just keep in mind that this will require using the new fuchisa.metrics FIDL service.",
+      "revId": "f6591786dbdfb91c3d529e76b4c95a6d22e4be4c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3b82a0be_21594815",
