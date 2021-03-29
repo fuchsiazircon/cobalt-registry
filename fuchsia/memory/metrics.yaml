@@ -5,7 +5,7 @@
 metric_definitions:
 
 #####################################################################
-# fuchsia memory_usage with VMO owner breakdown
+# fuchsia memory_usage with VMO owner bucket breakdown
 #
 # Every five minutes, we log the current memory usage in bytes, divided into buckets:
 #####################################################################
@@ -461,3 +461,109 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/12/17"
+
+
+#####################################################################
+# fuchsia memory_usage with owner process breakdown
+#
+# Every five minutes, we log the current memory usage in bytes, divided per process.
+# The `hashed_process_name` dimension is obtained by filtering process names to avoid
+# names that could contain PII, then hashing them.
+#####################################################################
+- id: 6
+  metric_name: memory_per_process
+  metric_type: INTEGER
+  metric_dimensions:
+    - dimension: hashed_process_name
+      max_event_code: 4294967295
+  metric_semantics: [MEMORY_USAGE]
+  metric_units: BYTES
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/15"
+  reports:
+    - report_name: memory_per_process_means
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+    - report_name: memory_per_process_peak_histogram
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 10485760 # 10 MiB*mbh_buckets
+    - report_name: memory_per_process_peak_stats
+      id: 3
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+    - report_name: memory_per_process_median_histogram
+      id: 4
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      local_aggregation_procedure: MEDIAN
+      local_aggregation_period: WINDOW_1_DAY
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 10485760 # 10 MiB *mbh_buckets
+      privacy_level: NO_ADDED_PRIVACY
+    - report_name: memory_per_process_median_stats
+      id: 5
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      local_aggregation_procedure: MEDIAN
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+    - report_name: memory_per_process_p95_histogram
+      id: 6
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 95
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 10485760 # 10 MiB*mbh_buckets
+    - report_name: memory_per_process_p95_stats
+      id: 7
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 95
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+    - report_name: memory_per_process_p99_histogram
+      id: 8
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 99
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 10485760 # 10 MiB*mbh_buckets
+    - report_name: memory_per_process_p99_stats
+      id: 9
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 99
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
