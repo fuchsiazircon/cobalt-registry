@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c33d6e7_92be41f9",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 467,
+      "author": {
+        "id": 5390
+      },
+      "writtenOn": "2021-03-29T14:19:26Z",
+      "side": 1,
+      "message": "I don\u0027t think we care about individual VMOs here.",
+      "range": {
+        "startLine": 467,
+        "startChar": 23,
+        "endLine": 467,
+        "endChar": 55
+      },
+      "revId": "fffee9dc7fee32193ef42dbf3849f609612c19cc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
