@@ -16,6 +16,23 @@
       "message": "Ping for owner review and privacy approval.",
       "revId": "dc3e404a8b962335234d9c74892fdeee2b433b7b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c573c478_cecfeeae",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-03-31T20:57:11Z",
+      "side": 1,
+      "message": "Ping glamrock@: Need privacy approval",
+      "revId": "dc3e404a8b962335234d9c74892fdeee2b433b7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
