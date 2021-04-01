@@ -41,7 +41,7 @@ metric_definitions:
         - 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/31"
+    expiration_date: "2022/03/30"
 
 - id: 101
   metric_name: system_up_to_date_migrated
@@ -63,7 +63,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/31"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # OTA Start
@@ -103,7 +103,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/31"
+    expiration_date: "2022/03/30"
 
 - id: 102
   metric_name: ota_start_migrated
@@ -126,7 +126,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/31"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # OTA Result Attempts
@@ -181,7 +181,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/31"
+    expiration_date: "2022/03/30"
 
 - id: 103
   metric_name: ota_result_attempts_migrated
@@ -205,7 +205,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/31"
+    expiration_date: "2022/03/30"
 
 
 ################################################################################
@@ -268,7 +268,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/31"
+    expiration_date: "2022/03/30"
 
 - id: 104
   metric_name: ota_result_duration_migrated
@@ -305,7 +305,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/31"
+    expiration_date: "2022/03/30"
 
 
 ################################################################################
@@ -339,7 +339,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/31"
+    expiration_date: "2022/03/30"
 
 
 ################################################################################
@@ -428,7 +428,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 106
   metric_name: fetch_blob_migrated
@@ -451,7 +451,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Is Font Package Check
@@ -491,7 +491,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 107
   metric_name: is_font_package_check_migrated
@@ -514,7 +514,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Font Manager Load Static Registry
@@ -554,7 +554,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 108
   metric_name: font_manager_load_static_registry_migrated
@@ -577,7 +577,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Package Resolver Startup Duration
@@ -619,7 +619,7 @@ metric_definitions:
         - 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 109
   metric_name: pkg_resolver_startup_duration_migrated
@@ -646,7 +646,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 
 ################################################################################
@@ -686,7 +686,7 @@ metric_definitions:
         - 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 110
   metric_name: repository_manager_load_static_configs_migrated
@@ -709,7 +709,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Repository Manager Load Repository for Channel
@@ -747,7 +747,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 111
   metric_name: repository_manager_load_repository_for_channel_migrated
@@ -770,7 +770,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Create TUF Client
@@ -841,7 +841,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 112
   metric_name: create_tuf_client_migrated
@@ -864,7 +864,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Update TUF Client
@@ -899,7 +899,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 113
   metric_name: update_tuf_client_migrated
@@ -922,7 +922,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Resolve
@@ -1010,7 +1010,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 114
   metric_name: resolve_migrated
@@ -1033,7 +1033,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Resolve Duration
@@ -1091,7 +1091,7 @@ metric_definitions:
       aggregation_type: MAX
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 115
   metric_name: resolve_duration_migrated
@@ -1126,7 +1126,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Package Cache Open
@@ -1164,7 +1164,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 116
   metric_name: pkg_cache_open_migrated
@@ -1187,7 +1187,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # Merkle For Url
@@ -1233,7 +1233,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 - id: 117
   metric_name: merkle_for_url_migrated
@@ -1257,7 +1257,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/03/18"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # update_channel_control_set_target
@@ -1293,7 +1293,7 @@ metric_definitions:
         - 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/04"
+    expiration_date: "2022/03/30"
 
 - id: 118
   metric_name: update_channel_control_set_target_migrated
@@ -1316,7 +1316,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/04"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # update_manager_connection
@@ -1352,7 +1352,7 @@ metric_definitions:
         - 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/04"
+    expiration_date: "2022/03/30"
 
 - id: 119
   metric_name: update_manager_connection_migrated
@@ -1375,7 +1375,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/04"
+    expiration_date: "2022/03/30"
 
 ################################################################################
 # update_manager_check_now
@@ -1415,7 +1415,7 @@ metric_definitions:
         - 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/04"
+    expiration_date: "2022/03/30"
 
 - id: 120
   metric_name: update_manager_check_now_migrated
@@ -1438,7 +1438,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/04"
+    expiration_date: "2022/03/30"
 
 #####################################################################
 # OTA Verification Duration
@@ -1486,7 +1486,7 @@ metric_definitions:
         - 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/26"
+    expiration_date: "2022/03/30"
 
 - id: 121
   metric_name: ota_verification_duration_migrated
@@ -1510,7 +1510,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/26"
+    expiration_date: "2022/03/30"
 
 #####################################################################
 # OTA Verification Failure
@@ -1559,7 +1559,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/26"
+    expiration_date: "2022/03/30"
 
 - id: 122
   metric_name: ota_verification_failure_migrated
@@ -1582,4 +1582,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/26"
+    expiration_date: "2022/03/30"
