@@ -35,6 +35,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dffb8d0c_81d13dd4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-04-01T00:40:54Z",
+      "side": 1,
+      "message": "Thats a great point, I\u0027ve not looked enough at 1.1 to know how big the client changes will be to have a mix of metrics across the two systems. I\u0027ll hold off submitting this until I\u0027ve done that research.",
+      "parentUuid": "190e6620_b63e50a2",
+      "revId": "f6591786dbdfb91c3d529e76b4c95a6d22e4be4c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3b82a0be_21594815",
