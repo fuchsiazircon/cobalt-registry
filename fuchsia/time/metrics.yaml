@@ -352,6 +352,8 @@ metric_definitions:
         9: ClockUpdateReduceError
         10: ClockUpdateIncreaseError
         11: ClockUpdateChangeFrequency
+        12: FrequencyWindowDiscardedSampleCount
+        13: FrequencyWindowDiscardedLeapSecond
       max_event_code: 31
     - dimension: track
       event_codes: &tracks
