@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ec776646_c89a0fc2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24921
+      },
+      "writtenOn": "2021-04-02T23:44:01Z",
+      "side": 1,
+      "message": "OK. We\u0027re still months away from having the data we\u0027ll need to move the other metrics to 1.1 and it looks like having a mix of client libraries and FIDL until then would be very painful so I\u0027d like to begin writing this from 1.0 same as the other metrics.\n\nI\u0027ve updated the CL to include the 1.0 equivalent, but I know its late on a Friday. If you see this and have the time great, if not no worries and I\u0027ll reach out next week.",
+      "parentUuid": "dffb8d0c_81d13dd4",
+      "revId": "f6591786dbdfb91c3d529e76b4c95a6d22e4be4c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3b82a0be_21594815",
         "filename": "fuchsia/time/metrics.yaml",
         "patchSetId": 3
