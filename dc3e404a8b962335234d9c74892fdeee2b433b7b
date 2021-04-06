@@ -33,6 +33,23 @@
       "message": "Ping glamrock@: Need privacy approval",
       "revId": "dc3e404a8b962335234d9c74892fdeee2b433b7b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8dbfeff4_c582c6b9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-04-06T19:05:25Z",
+      "side": 1,
+      "message": "LGTM. ",
+      "revId": "dc3e404a8b962335234d9c74892fdeee2b433b7b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
