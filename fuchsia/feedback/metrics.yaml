@@ -514,3 +514,53 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/09/02"
+
+#####################################################################
+# inspect_budget
+#
+# The inspect budget limits the inspect data included in the snapshots.
+# With this metric we can track if we are trimming too much data.
+#####################################################################
+- id: 111
+  metric_name: inspect_budget
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [DATA_SIZE, MEMORY_USAGE]
+  reports:
+    - report_name: stats_1
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stats_5
+      id: 2
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 5
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stats_median
+      id: 3
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MEDIAN
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stats_95
+      id: 4
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 95
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stats_99
+      id: 5
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 99
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/02"
