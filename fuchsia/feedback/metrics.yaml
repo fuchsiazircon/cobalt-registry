@@ -514,3 +514,26 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/09/02"
+
+#####################################################################
+# inspect_budget
+#
+# The inspect budget limits the amount of data that the inspect should
+# utilize when we include its data in a snapshot. This metric is logged
+# almost every time we create a new snapshot (every hour on average).
+#####################################################################
+- id: 111
+  metric_name: inspect_budget
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [DATA_SIZE, MEMORY_USAGE]
+  reports:
+    - report_name: stats_min
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MIN_PROCEDURE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/02"
