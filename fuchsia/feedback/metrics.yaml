@@ -514,3 +514,58 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/09/02"
+
+#####################################################################
+# inspect_budget_ratio
+#
+# Ratio = 1000 * new_budget / previous_budget.
+# Dimension = Previous snapshot size divided in exponential-sized
+# buckets.
+#####################################################################
+- id: 111
+  metric_name: inspect_budget_ratio
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [DATA_SIZE, MEMORY_USAGE]
+  metric_dimensions:
+    # Expoential bucket step size = cube_root(2).
+    # Note: The bucket covers values since the last bucket up to the indicated
+    # size (LE: less or equal to)
+    - dimension: snapshot_size
+      event_codes:
+        0: LE_512KB
+        1: LE_645KB # 512 * cube_root(2)
+        2: LE_813KB
+        3: LE_1MB
+        4: LE_1290KB
+        5: LE_1625KB
+        6: LE_2MB
+        7: LE_2580KB
+        8: LE_3251KB
+        9: LE_4MB
+        10: LE_5161KB
+        11: LE_6502KB
+        12: LE_8MB
+        13: LE_INF
+  reports:
+    - report_name: stats_max
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stats_min
+      id: 2
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MIN_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: stats_median
+      id: 3
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MEDIAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/02"
