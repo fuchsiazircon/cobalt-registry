@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f3b8a6a8_95a75fd2",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 519,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-08T20:10:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9abba163_fb89551a",
+      "range": {
+        "startLine": 519,
+        "startChar": 2,
+        "endLine": 519,
+        "endChar": 22
+      },
+      "revId": "c91455a36ab8c31314c42ed85eb09f69d3b7c99f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b55802e7_e0cce328",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-04-06T16:29:45Z",
       "side": 1,
       "message": "it would be good to explain a bit what we are measuring and how we intend to use it",
+      "range": {
+        "startLine": 521,
+        "startChar": 0,
+        "endLine": 523,
+        "endChar": 10
+      },
+      "revId": "c91455a36ab8c31314c42ed85eb09f69d3b7c99f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e57f02b_1847d366",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 523,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-08T20:10:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b55802e7_e0cce328",
       "range": {
         "startLine": 521,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "71f9013e_a86705dc",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 537,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-08T20:10:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "82719867_78af6679",
+      "range": {
+        "startLine": 537,
+        "startChar": 14,
+        "endLine": 537,
+        "endChar": 25
+      },
+      "revId": "c91455a36ab8c31314c42ed85eb09f69d3b7c99f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "13ca6bfd_0fc7dce6",
@@ -83,6 +155,30 @@
       "writtenOn": "2021-04-06T16:29:45Z",
       "side": 1,
       "message": "why are we going min/max/median and not percentile like with the others?",
+      "range": {
+        "startLine": 551,
+        "startChar": 0,
+        "endLine": 569,
+        "endChar": 0
+      },
+      "revId": "c91455a36ab8c31314c42ed85eb09f69d3b7c99f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "201bfbe0_62acaa73",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 569,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-08T20:10:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "13ca6bfd_0fc7dce6",
       "range": {
         "startLine": 551,
         "startChar": 0,
