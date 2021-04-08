@@ -3089,3 +3089,23 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/11"
+
+################################################################################
+# Firmware recovery occurrence in brcmfmac driver..
+#
+# When an instance of brcmfmac firmware recovery happened in any device,
+# increase the counter by 1.
+################################################################################
+- id: 340
+  metric_name: brcmfmac_firmware_recovery_occurrence
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: brcmfmac_firmware_recovery_total_count
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/08"
