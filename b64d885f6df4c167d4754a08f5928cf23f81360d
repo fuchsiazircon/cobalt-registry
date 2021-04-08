@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "675f2daa_e548a693",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44424
+      },
+      "writtenOn": "2021-04-08T23:42:58Z",
+      "side": 1,
+      "message": "This is the new metric added base on the Lapis change. Thanks!",
+      "revId": "b64d885f6df4c167d4754a08f5928cf23f81360d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
