@@ -39,7 +39,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # error_occurred_new
@@ -82,7 +82,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # error_occurred_components
@@ -120,7 +120,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # file_system_cache_misses
@@ -203,7 +203,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # file_system_cache_misses_new
@@ -298,7 +298,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # query_response
@@ -325,7 +325,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # features_active
@@ -365,7 +365,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # features_active_new
@@ -411,7 +411,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # update_duration
@@ -496,7 +496,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # update_duration_new
@@ -548,7 +548,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # game_frame_rate
@@ -634,7 +634,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # game_frame_rate_new
@@ -753,7 +753,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # application_memory
@@ -842,7 +842,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # application_memory_new
@@ -964,7 +964,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # power_usage
@@ -1012,7 +1012,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # power_usage_new
@@ -1062,7 +1062,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # bandwidth_usage
@@ -1104,7 +1104,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # bandwidth_usage_new
@@ -1155,7 +1155,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # connection_attempts
@@ -1197,7 +1197,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # connection_attempts_new
@@ -1247,7 +1247,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # streaming_time
@@ -1290,7 +1290,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/09/16"
+    expiration_date: "2022/04/08"
 
 #####################################################################
 # streaming_time_new
@@ -1344,4 +1344,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/02/27"
+    expiration_date: "2022/04/08"
