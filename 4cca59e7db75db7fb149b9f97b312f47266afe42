@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f299109c_bd688fa4",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 522,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-09T00:39:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5bf4d9f4_806697ed",
+      "range": {
+        "startLine": 522,
+        "startChar": 60,
+        "endLine": 522,
+        "endChar": 64
+      },
+      "revId": "4cca59e7db75db7fb149b9f97b312f47266afe42",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6951fe36_9aff1c8e",
@@ -54,6 +78,30 @@
       "writtenOn": "2021-04-08T22:47:04Z",
       "side": 1,
       "message": "I\u0027m not sure why you are specifying the 5 different local aggregation procedures for the 5 different reports in this metric. Usually users specify one local aggregation procedure such as MEAN or MAX, and then use the server calculated global percentiles that appear in the final report row:\n\nhttps://fuchsia.googlesource.com/cobalt/+/master/src/pb/report_row.proto#197\n\nCurrently you will end up with five reports, with which you might be able to see the Nth global percentile of the Nth local percentile. But something like the 1st local percentile may not be very interesting unless you are logging lots of values per hour.\n\nBased on the description of the metric, I would think a single report with a local aggregation procedure of MIN or MAX would be desirable (I can\u0027t tell if you are logging the budget remaining or budget used). Then you could use the global 1st percentile output of the report to tell you the 1st percentile of all the hourly measurements of the minimum budget remaining that day.",
+      "range": {
+        "startLine": 535,
+        "startChar": 6,
+        "endLine": 535,
+        "endChar": 46
+      },
+      "revId": "4cca59e7db75db7fb149b9f97b312f47266afe42",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af02f7f8_6569af78",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 535,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-09T00:39:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6951fe36_9aff1c8e",
       "range": {
         "startLine": 535,
         "startChar": 6,
