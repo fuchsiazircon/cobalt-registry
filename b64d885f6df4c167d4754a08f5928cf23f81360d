@@ -52,6 +52,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "564f3c8a_8e410d2a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3099,
+      "author": {
+        "id": 44424
+      },
+      "writtenOn": "2021-04-09T17:25:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c5d91f59_810d6a4f",
+      "revId": "b64d885f6df4c167d4754a08f5928cf23f81360d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f5a5532a_63889e9d",
@@ -65,6 +83,30 @@
       "writtenOn": "2021-04-09T07:26:17Z",
       "side": 1,
       "message": "typo",
+      "range": {
+        "startLine": 3100,
+        "startChar": 42,
+        "endLine": 3100,
+        "endChar": 51
+      },
+      "revId": "b64d885f6df4c167d4754a08f5928cf23f81360d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0f31c2d_82b05535",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3100,
+      "author": {
+        "id": 44424
+      },
+      "writtenOn": "2021-04-09T17:25:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f5a5532a_63889e9d",
       "range": {
         "startLine": 3100,
         "startChar": 42,
