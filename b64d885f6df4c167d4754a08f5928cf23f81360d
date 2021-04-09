@@ -16,6 +16,23 @@
       "message": "This is the new metric added base on the Lapis change. Thanks!",
       "revId": "b64d885f6df4c167d4754a08f5928cf23f81360d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc385ff0_73c7441c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43254
+      },
+      "writtenOn": "2021-04-09T00:18:43Z",
+      "side": 1,
+      "message": "Adding cobalt folks to review, this CL needs to land before the Lapis config lands. Thanks!",
+      "revId": "b64d885f6df4c167d4754a08f5928cf23f81360d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
