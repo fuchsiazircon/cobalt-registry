@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5d22a2c_6080cfe4",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 525,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-04-12T19:04:19Z",
+      "side": 1,
+      "message": "I\u0027m still not sure if the logged value is the current usage of the budget, or the budget that remains unused. If the former, is the total budget available the same on every device/build?",
+      "range": {
+        "startLine": 525,
+        "startChar": 2,
+        "endLine": 525,
+        "endChar": 6
+      },
+      "revId": "2d02aa0046eec02c1c54fb7986664dcc69e3ffc9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
