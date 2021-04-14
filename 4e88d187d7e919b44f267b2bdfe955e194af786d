@@ -22,6 +22,30 @@
       },
       "revId": "4e88d187d7e919b44f267b2bdfe955e194af786d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "492057f4_58ad9b1c",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 541,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-14T19:29:19Z",
+      "side": 1,
+      "message": "The 5th and 10th percentile are enough I think.",
+      "parentUuid": "9202f191_4f05b5ec",
+      "range": {
+        "startLine": 541,
+        "startChar": 6,
+        "endLine": 541,
+        "endChar": 17
+      },
+      "revId": "4e88d187d7e919b44f267b2bdfe955e194af786d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
