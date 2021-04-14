@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2c9272c6_17d95f97",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2021-04-14T17:00:42Z",
+      "side": 1,
+      "message": "add 1.0 metric for Inspect budget\n\nif that\u0027s the issue?",
+      "range": {
+        "startLine": 7,
+        "startChar": 12,
+        "endLine": 7,
+        "endChar": 32
+      },
+      "revId": "caf9054e3b25e8c5ced70047f80e576c284878c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0eb5424b_37ecb237",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2021-04-14T17:00:42Z",
+      "side": 1,
+      "message": "we should have a tracking issue for adapting our utility to 1.1 if it doesn\u0027t support it",
+      "revId": "caf9054e3b25e8c5ced70047f80e576c284878c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46c508a7_7e3220eb",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2021-04-14T17:00:42Z",
+      "side": 1,
+      "message": "can we name this one _migrated like the others instead of an \"_org\" for the legacy one?",
+      "range": {
+        "startLine": 549,
+        "startChar": 15,
+        "endLine": 549,
+        "endChar": 39
+      },
+      "revId": "caf9054e3b25e8c5ced70047f80e576c284878c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
