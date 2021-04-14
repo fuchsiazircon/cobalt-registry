@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9202f191_4f05b5ec",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 541,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-04-14T19:21:36Z",
+      "side": 1,
+      "message": "With this report type, you only get the percentiles listed here. I thought you previously wanted more than just 5 and 10, so if you still do you\u0027ll need to add them.",
+      "range": {
+        "startLine": 541,
+        "startChar": 6,
+        "endLine": 541,
+        "endChar": 17
+      },
+      "revId": "4e88d187d7e919b44f267b2bdfe955e194af786d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
