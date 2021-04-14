@@ -530,8 +530,23 @@ metric_definitions:
 # level frequency, with the potential for faster bursts in the
 # circumstance where programs crash repeatedly.
 #####################################################################
-- id: 111
+- id: 11
   metric_name: max_input_inspect_budget
+  metric_type: EVENT_COUNT
+  replacement_metric_id: 111
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: NUMERIC_AGGREGATION
+      percentiles: [5, 10]
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/09/02"
+
+- id: 111
+  metric_name: max_input_inspect_budget_migrated
   metric_type: INTEGER
   metric_units: BYTES
   metric_semantics: [DATA_SIZE, MEMORY_USAGE]
