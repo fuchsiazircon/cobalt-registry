@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3be9bcb2_667997ac",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-14T18:15:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2c9272c6_17d95f97",
+      "range": {
+        "startLine": 7,
+        "startChar": 12,
+        "endLine": 7,
+        "endChar": 32
+      },
+      "revId": "caf9054e3b25e8c5ced70047f80e576c284878c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0eb5424b_37ecb237",
@@ -41,6 +65,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0aceb206_4890a55c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-14T18:15:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0eb5424b_37ecb237",
+      "revId": "caf9054e3b25e8c5ced70047f80e576c284878c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "46c508a7_7e3220eb",
@@ -54,6 +96,30 @@
       "writtenOn": "2021-04-14T17:00:42Z",
       "side": 1,
       "message": "can we name this one _migrated like the others instead of an \"_org\" for the legacy one?",
+      "range": {
+        "startLine": 549,
+        "startChar": 15,
+        "endLine": 549,
+        "endChar": 39
+      },
+      "revId": "caf9054e3b25e8c5ced70047f80e576c284878c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9afa213c_04189525",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 549,
+      "author": {
+        "id": 47508
+      },
+      "writtenOn": "2021-04-14T18:15:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "46c508a7_7e3220eb",
       "range": {
         "startLine": 549,
         "startChar": 15,
