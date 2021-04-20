@@ -22,6 +22,30 @@
       },
       "revId": "66116657f7b45190bbc94e6e5dfd63e2af9f6b90",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9091644_823fc7a9",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2444,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-04-20T22:21:00Z",
+      "side": 1,
+      "message": "I think they don\u0027t have 1-hour window for local aggregation period.",
+      "parentUuid": "6c6e77ec_b76c994b",
+      "range": {
+        "startLine": 2444,
+        "startChar": 19,
+        "endLine": 2444,
+        "endChar": 61
+      },
+      "revId": "66116657f7b45190bbc94e6e5dfd63e2af9f6b90",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
