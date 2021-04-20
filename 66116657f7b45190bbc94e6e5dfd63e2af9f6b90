@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c6e77ec_b76c994b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2444,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2021-04-20T14:15:17Z",
+      "side": 1,
+      "message": "it might be interesting to have this for WINDOW_1_HOUR as well",
+      "range": {
+        "startLine": 2444,
+        "startChar": 19,
+        "endLine": 2444,
+        "endChar": 61
+      },
+      "revId": "66116657f7b45190bbc94e6e5dfd63e2af9f6b90",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
