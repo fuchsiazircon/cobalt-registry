@@ -2302,7 +2302,7 @@ metric_definitions:
 ################################################################################
 # Disconnect counts breakdown
 #
-# Whenever client sees an unexpected disconnect, log count=1, with breakdown
+# Whenever client sees a disconnect, log count=1, with breakdown
 # on how long that connection has lasted, disconnect source, and SNR.
 ################################################################################
 - id: 304
@@ -2312,7 +2312,8 @@ metric_definitions:
   metric_dimensions: &dcb_dimensions
     - dimension: connected_time
       event_codes: *connected_times
-    - dimension: disconnect_source
+    - &disconnect_sources_dim
+      dimension: disconnect_source
       event_codes:
         0: user
         1: mlme
@@ -2349,6 +2350,101 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/03/12"
+
+################################################################################
+# Disconnect reason code
+#
+# Whenever client sees a disconnect, log the reason code and its source
+################################################################################
+- id: 400
+  metric_name: disconnect_reason
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - &disconnect_reasons_dim
+      # Note: the meaning of reason_code depends on which `disconnect_source`
+      #       it comes from.
+      dimension: reason_code
+      max_event_code: 1000
+    - *disconnect_sources_dim
+  reports:
+    - report_name: disconnect_reason
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_most_common_disconnect_reason_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SELECT_MOST_COMMON
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL]
+    - report_name: device_most_common_disconnect_reason_weekly
+      id: 3
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: SELECT_MOST_COMMON
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL]
+    - report_name: device_most_common_disconnect_reason_daily_system_ver
+      id: 4
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SELECT_MOST_COMMON
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_most_common_disconnect_reason_weekly_system_ver
+      id: 5
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: SELECT_MOST_COMMON
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/19"
+
+################################################################################
+# Disconnect reason average population
+#
+# Every day, if the device has been on for long enough and has only had a
+# few disconnects on that day, log the reason codes and source of those
+# disconnects.
+#
+# This is an experimental metric (will be removed once it answers our question
+# or there's no longer need for it).
+################################################################################
+- id: 401
+  metric_name: disconnect_reason_average_population
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - *disconnect_reasons_dim
+    - *disconnect_sources_dim
+  reports:
+    - report_name: disconnect_reason_average_population
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_disconnect_reason_average_population_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SELECT_MOST_COMMON
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL]
+    - report_name: device_disconnect_reason_average_population_daily_system_ver
+      id: 3
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SELECT_MOST_COMMON
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/19"
 
 ################################################################################
 # Scan results received
