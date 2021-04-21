@@ -94,6 +94,30 @@
       },
       "revId": "66116657f7b45190bbc94e6e5dfd63e2af9f6b90",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81573d5f_2fe7fc48",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2444,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-04-21T22:38:55Z",
+      "side": 1,
+      "message": "@mnck: As Zach said, certain report types have hourly aggregation. But for report types where you can define `local_aggregation_period`, hourly isn\u0027t an option.",
+      "parentUuid": "cf330244_4a4614fb",
+      "range": {
+        "startLine": 2444,
+        "startChar": 19,
+        "endLine": 2444,
+        "endChar": 61
+      },
+      "revId": "66116657f7b45190bbc94e6e5dfd63e2af9f6b90",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
