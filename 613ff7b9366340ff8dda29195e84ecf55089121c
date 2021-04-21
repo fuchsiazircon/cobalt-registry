@@ -16,6 +16,23 @@
       "message": "I have made two adjustments in latest patchset:\n\n1. Reduce the event code value of Policy disconnect reason codes (Cobalt doesn\u0027t allow value \u003e\u003d 2^15)\n2. Add per-device reports that do not include system version",
       "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "badc3f8c_9d546556",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-04-21T22:40:19Z",
+      "side": 1,
+      "message": "Adding glamrock@ for privacy approval",
+      "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
