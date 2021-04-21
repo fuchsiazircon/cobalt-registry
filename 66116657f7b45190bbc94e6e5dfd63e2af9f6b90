@@ -70,6 +70,30 @@
       },
       "revId": "66116657f7b45190bbc94e6e5dfd63e2af9f6b90",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf330244_4a4614fb",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2444,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-04-21T17:30:03Z",
+      "side": 1,
+      "message": "We have separate report types for hour based metrics:\n\nFLEETWIDE_OCCURRENCE_COUNTS\nHOURLY_VALUE_NUMERIC_STATS\nSTRING_COUNTS\n\nAll of the other Cobalt 1.1 metrics are day based.\n\nSee: https://fuchsia.googlesource.com/cobalt/+/master/src/registry/report_definition.proto#229",
+      "parentUuid": "e9ea83a0_6942bf5d",
+      "range": {
+        "startLine": 2444,
+        "startChar": 19,
+        "endLine": 2444,
+        "endChar": 61
+      },
+      "revId": "66116657f7b45190bbc94e6e5dfd63e2af9f6b90",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
