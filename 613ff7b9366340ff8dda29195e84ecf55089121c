@@ -33,6 +33,23 @@
       "message": "Adding glamrock@ for privacy approval",
       "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a97cef1c_562c7979",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 2362,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2021-04-22T19:52:13Z",
+      "side": 1,
+      "message": "Please add a dimension for the amount of time since device boot. This will help determine how our disconnect reasons, and disconnects in general, correlate with boot time.",
+      "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
