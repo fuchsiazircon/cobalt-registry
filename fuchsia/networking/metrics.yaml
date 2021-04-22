@@ -109,8 +109,7 @@ metric_definitions:
 
 - id: 16
   metric_name: sockets_created_migrated
-  metric_type: INTEGER
-  metric_units_other: "sockets"
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
@@ -118,7 +117,7 @@ metric_definitions:
   reports:
     - report_name: sockets_created
       id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *screated_buckets
@@ -126,7 +125,6 @@ metric_definitions:
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *screatedpdm_buckets
@@ -170,8 +168,7 @@ metric_definitions:
 
 - id: 17
   metric_name: sockets_destroyed_migrated
-  metric_type: INTEGER
-  metric_units_other: "sockets"
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
@@ -179,7 +176,7 @@ metric_definitions:
   reports:
     - report_name: sockets_destroyed
       id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *sd_buckets
@@ -187,7 +184,6 @@ metric_definitions:
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *sdpdm_buckets
@@ -221,8 +217,7 @@ metric_definitions:
 
 - id: 18
   metric_name: packets_sent_migrated
-  metric_type: INTEGER
-  metric_units_other: "packets"
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
@@ -232,7 +227,6 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *ps_buckets
@@ -266,8 +260,7 @@ metric_definitions:
 
 - id: 19
   metric_name: packets_received_migrated
-  metric_type: INTEGER
-  metric_units_other: "packets"
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
@@ -277,7 +270,6 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *pr_buckets
@@ -311,8 +303,7 @@ metric_definitions:
 
 - id: 20
   metric_name: bytes_sent_migrated
-  metric_type: INTEGER
-  metric_units: BYTES
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
@@ -322,7 +313,6 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *bs_buckets
@@ -356,8 +346,7 @@ metric_definitions:
 
 - id: 21
   metric_name: bytes_received_migrated
-  metric_type: INTEGER
-  metric_units: BYTES
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
@@ -367,7 +356,6 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *br_buckets
@@ -485,8 +473,7 @@ metric_definitions:
 
 - id: 23
   metric_name: tcp_connections_closed_migrated
-  metric_type: INTEGER
-  metric_units_other: "tcp connections"
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
@@ -494,7 +481,7 @@ metric_definitions:
   reports:
     - report_name: tcp_connections_closed
       id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *tcc_buckets
@@ -502,7 +489,6 @@ metric_definitions:
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *tccpdm_buckets
@@ -547,8 +533,7 @@ metric_definitions:
 
 - id: 24
   metric_name: tcp_connections_reset_migrated
-  metric_type: INTEGER
-  metric_units_other: "tcp connections"
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
@@ -556,7 +541,7 @@ metric_definitions:
   reports:
     - report_name: tcp_connections_reset
       id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *tcr_buckets
@@ -564,7 +549,6 @@ metric_definitions:
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *tcrpdm_buckets
@@ -609,8 +593,7 @@ metric_definitions:
 
 - id: 25
   metric_name: tcp_connections_timed_out_migrated
-  metric_type: INTEGER
-  metric_units_other: "tcp connections"
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
@@ -618,7 +601,7 @@ metric_definitions:
   reports:
     - report_name: tcp_connections_timed_out
       id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *tcto_buckets
@@ -626,7 +609,6 @@ metric_definitions:
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *tctopdm_buckets
