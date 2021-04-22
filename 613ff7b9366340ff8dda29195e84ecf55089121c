@@ -68,6 +68,24 @@
       "parentUuid": "a97cef1c_562c7979",
       "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46faaedb_be24ad35",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 2362,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-04-22T21:12:35Z",
+      "side": 1,
+      "message": "There are two things we need to consider first.\n\nI recall camrdale@ mentioning that they would not like people logging time since device boot as dimension due to privacy. That said, uptime ping metrics are kinda like that, so we probably just need to make sure that the dimension is coarse enough. But we should check first whether it\u0027s okay.\n\nAnother issue is that this metric also feeds the per-device report. Say we have 3Hours, 6Hours, and 12Hours buckets for time since device boot, and a device has 2 UnspecifiedReason and 1 InvalidAuthentication in the first 3 Hours, and 1 InvalidAuthentication in the 6 Hours and again in the 12Hours. The SELECT_MOST_COMMON procedure would pick the (UnspecifiedReason, 3Hours) pair rather than the most common reason code InvalidAuthentication.",
+      "parentUuid": "5ea2d737_d9126595",
+      "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
