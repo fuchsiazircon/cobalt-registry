@@ -1371,9 +1371,10 @@ metric_definitions:
 ################################################################################
 # Oldest on-disk version
 #
-# The component string field tracks the oldest on-disk version whilst a
-# dimension is used to track the real storage sub-component. This metric is
-# incremented upon every mount.
+# The component string field tracks both the format version and the oldest on-disk version in the
+# format `<format>/<oldest-revision>`. A dimension is used to track the real storage sub-component.
+# The enumeration of possible version number combinations is tracked by versions.txt. This metric
+# is incremented upon every mount.
 ################################################################################
 - id: 28
   replacement_metric_id: 61
