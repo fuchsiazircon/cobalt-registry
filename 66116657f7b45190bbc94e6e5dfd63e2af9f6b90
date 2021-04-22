@@ -118,6 +118,30 @@
       },
       "revId": "66116657f7b45190bbc94e6e5dfd63e2af9f6b90",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5665f7fa_7038dcab",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2444,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2021-04-22T14:37:41Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "81573d5f_2fe7fc48",
+      "range": {
+        "startLine": 2444,
+        "startChar": 19,
+        "endLine": 2444,
+        "endChar": 61
+      },
+      "revId": "66116657f7b45190bbc94e6e5dfd63e2af9f6b90",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
