@@ -104,6 +104,24 @@
       "parentUuid": "46faaedb_be24ad35",
       "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "191a1951_d0071a24",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 2362,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-04-22T22:21:40Z",
+      "side": 1,
+      "message": "Other local_aggregation_procedure are AT_LEAST_ONCE and SELECT_FIRST. Using AT_LEAST_ONCE would make the per-device stats very similar to the fleetwise sum. And using SELECT_FIRST doesn\u0027t make too much sense.\n\nI think the crux of it is that the (reason code, time bucket) dimension pair does not fit per-device stats. We can define this metric with two dimensions and use it for fleetwise sum, and another metric with just reason code and use it for per-device stats.  Ideally, we could just source the same metric for multiple report types, but I think Cobalt doesn\u0027t support selecting dimension subset yet (fxb/3812, fxb/3854)",
+      "parentUuid": "5a1e1a22_b4acdc67",
+      "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
