@@ -122,6 +122,24 @@
       "parentUuid": "5a1e1a22_b4acdc67",
       "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "38f1ec22_64343092",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 2362,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2021-04-22T22:36:51Z",
+      "side": 1,
+      "message": "Got it. In that case, I\u0027ll make a separate CL to add this dimension in another metric. It really is too bad we can\u0027t report subsets of dimensions. That certainly prevents a kind of correlation I\u0027d like to do here.",
+      "parentUuid": "191a1951_d0071a24",
+      "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
