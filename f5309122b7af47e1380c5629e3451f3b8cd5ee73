@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97d7dc0d_38b2d623",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2021-04-22T15:43:10Z",
+      "side": 1,
+      "message": "Ooh, I bet we\u0027ve forgotten to update this versions.txt file for other revisions before. I assume that if we fail to update the file, we lose data for that version pair?\n\nEdit: Oh, I see that we have a nice big warning in blobfs/format.h: https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/blobfs/format.h;l\u003d52;drc\u003d2f820288888d91a10b5086fdd37b7fb11fb99dc6. Can you add an equivalent warning to FVM? https://cs.opensource.google/fuchsia/fuchsia/+/master:src/storage/fvm/format.h;l\u003d77;drc\u003d2f820288888d91a10b5086fdd37b7fb11fb99dc6",
+      "revId": "f5309122b7af47e1380c5629e3451f3b8cd5ee73",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
