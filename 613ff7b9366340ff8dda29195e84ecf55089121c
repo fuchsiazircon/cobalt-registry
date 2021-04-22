@@ -50,6 +50,24 @@
       "message": "Please add a dimension for the amount of time since device boot. This will help determine how our disconnect reasons, and disconnects in general, correlate with boot time.",
       "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ea2d737_d9126595",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 2362,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2021-04-22T20:01:34Z",
+      "side": 1,
+      "message": "I suppose local time of day could be a useful data point as well. Since Cobalt only supports buckets, perhaps we could divide the local day into 6 sectors and bucket that way.\n\nApologies for the late comments. Feel free to punt these to a later change. I would be more than happy to make the additions myself in CLs following these.",
+      "parentUuid": "a97cef1c_562c7979",
+      "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
