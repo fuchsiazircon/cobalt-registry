@@ -34,6 +34,24 @@
       "parentUuid": "97d7dc0d_38b2d623",
       "revId": "f5309122b7af47e1380c5629e3451f3b8cd5ee73",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f51e0c0_2303e288",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-04-22T23:52:39Z",
+      "side": 1,
+      "message": "\u003e We do only 3 days of backfill on the backend, so if you forget but update it quickly, you may not lose any data.\n\ngood to know! it looks like we\u0027ve managed to keep it updated enough that we haven\u0027t lost anything recently at least, but we are getting close on the blobfs version number.\n\n\u003e Can you add an equivalent warning to FVM?\n\ndone (in the relevant fuchsia cl)",
+      "parentUuid": "5ea89709_74c96267",
+      "revId": "f5309122b7af47e1380c5629e3451f3b8cd5ee73",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
