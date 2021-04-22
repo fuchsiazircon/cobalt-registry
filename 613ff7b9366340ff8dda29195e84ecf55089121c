@@ -86,6 +86,24 @@
       "parentUuid": "5ea2d737_d9126595",
       "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a1e1a22_b4acdc67",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 2362,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2021-04-22T21:50:42Z",
+      "side": 1,
+      "message": "I see. Could we add another report with a different `local_aggregation_procedure` to avoid that problem?",
+      "parentUuid": "46faaedb_be24ad35",
+      "revId": "613ff7b9366340ff8dda29195e84ecf55089121c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
