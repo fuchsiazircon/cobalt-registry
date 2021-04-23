@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cd611a69_96b61e19",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-04-23T03:38:23Z",
+      "side": 1,
+      "message": "ping zmbush@ stevefung@ for owner review\nping glamrock@ for privacy approval",
+      "revId": "db7c0d96a904a968ca89c1320f2f66e5bf66d878",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
