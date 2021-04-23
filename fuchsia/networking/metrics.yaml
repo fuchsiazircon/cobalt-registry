@@ -131,6 +131,28 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *screatedpdm_buckets
 
+- id: 28
+  metric_name: sockets_created_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  reports:
+    - report_name: sockets_created
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *screated_buckets
+    - report_name: sockets_created_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *screatedpdm_buckets
+
 ################################################################################
 # sockets_destroyed
 #
@@ -192,6 +214,28 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *sdpdm_buckets
 
+- id: 29
+  metric_name: sockets_destroyed_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  reports:
+    - report_name: sockets_destroyed
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *sd_buckets
+    - report_name: sockets_destroyed_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *sdpdm_buckets
+
 ################################################################################
 # packets_sent
 #
@@ -233,6 +277,22 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *ps_buckets
+
+- id: 30
+  metric_name: packets_sent_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  reports:
+    - report_name: packets_sent
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *ps_buckets
@@ -282,6 +342,22 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *pr_buckets
 
+- id: 31
+  metric_name: packets_received_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  reports:
+    - report_name: packets_received
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *pr_buckets
+
 ################################################################################
 # bytes_sent
 #
@@ -327,6 +403,22 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *bs_buckets
 
+- id: 32
+  metric_name: bytes_sent_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  reports:
+    - report_name: bytes_sent
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *bs_buckets
+
 ################################################################################
 # bytes_received
 #
@@ -368,6 +460,22 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *br_buckets
+
+- id: 33
+  metric_name: bytes_received_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  reports:
+    - report_name: bytes_received
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *br_buckets
@@ -507,6 +615,28 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *tccpdm_buckets
 
+- id: 34
+  metric_name: tcp_connections_closed_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  reports:
+    - report_name: tcp_connections_closed
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcc_buckets
+    - report_name: tcp_connections_closed_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tccpdm_buckets
+
 ################################################################################
 # tcp_connections_reset
 #
@@ -569,6 +699,28 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *tcrpdm_buckets
 
+- id: 35
+  metric_name: tcp_connections_reset_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  reports:
+    - report_name: tcp_connections_reset
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcr_buckets
+    - report_name: tcp_connections_reset_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcrpdm_buckets
+
 ################################################################################
 # tcp_connections_timed_out
 #
@@ -627,6 +779,28 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tctopdm_buckets
+
+- id: 36
+  metric_name: tcp_connections_timed_out_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  reports:
+    - report_name: tcp_connections_timed_out
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *tcto_buckets
+    - report_name: tcp_connections_timed_out_per_device_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *tctopdm_buckets
