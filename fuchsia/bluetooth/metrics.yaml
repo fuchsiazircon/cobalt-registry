@@ -377,6 +377,33 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: bt_host_adapter_daily_occurrence
+      id: 2
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: bt_host_adapter_weekly_occurrence
+      id: 3
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_7_DAYS
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: bt_host_adapter_event_histogram
+      id: 4
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets:
+        # Powers of 2 from 2^0 -> 2^21
+        exponential:
+          floor: 0
+          num_buckets: 23
+          initial_step: 2
+          step_multiplier: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/12/29"
@@ -406,6 +433,20 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: bt_host_peer_bonding_1_day_unique_actives
+      id: 2
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: bt_host_peer_bonding_7_day_unique_actives
+      id: 3
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_7_DAYS
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/12/29"
@@ -419,7 +460,7 @@ metric_definitions:
 - id: 11
   metric_name: bt_host_peer_connection_event
   metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   metric_dimensions:
     - dimension: "mode"
       event_codes:
@@ -431,6 +472,155 @@ metric_definitions:
         1: Failure
   reports:
     - report_name: bt_host_peer_connection_fleetwide_events
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: bt_host_peer_connections_1_day_unique_actives
+      id: 2
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: bt_host_peer_connections_7_day_unique_actives
+      id: 3
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_7_DAYS
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/29"
+
+
+#####################################################################
+# avrcp_peers
+# New (distinct) peers seen by AVRCP on a device since boot.
+# Logged on the first new connection over AVRCP to a perviously
+# unseen peer since boot.
+#####################################################################
+- id: 12
+  metric_name: avrcp_new_peers
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  reports:
+    - report_name: distinct_peer_connections
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/29"
+
+#####################################################################
+# avrcp_connections
+# Channel connections
+# Logged for each new channel connection with a remote peer over AVRCP.
+#####################################################################
+- id: 13
+  metric_name: avrcp_connections
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: "channel"
+      event_codes:
+        0: control
+        1: browse
+  reports:
+    - report_name: fleetwide_occurences
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: avrcp_1_day_actives
+      id: 2
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: avrcp_7_day_actives
+      id: 3
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_7_DAYS
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/29"
+
+#####################################################################
+# avrcp_errors
+# Channel connection errors
+# Logged when an error occurs connecting with a remote peer over 
+# AVRCP
+#####################################################################
+- id: 14
+  metric_name: avrcp_channel_errors
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: "type"
+      event_codes:
+        0: connection_error
+        1: control_channel_collision
+  reports:
+    - report_name: fleetwide_occurences
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/29"
+
+#####################################################################
+# avrcp_remote_peer_capabilities
+# Capabilities seen on remote devices.
+# Logged each time a device is connected to the local device 
+# over AVRCP.
+#####################################################################
+- id: 15
+  metric_name: avrcp_remote_peer_capabilities
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  metric_dimensions: &avrcp_capability_dimensions
+    - dimension: "remote_role"
+      event_codes:
+        0: target
+        1: controller
+    - dimension: "feature"
+      event_codes:
+        0: supports_browsing
+        1: supports_cover_art
+  reports:
+    - report_name: fleetwide_occurences
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2021/12/29"
+
+#####################################################################
+# avrcp_distinct_remote_peer_capabilities
+# Capabilities seen on remote devices
+# (distinct count see since boot, excluding peer reconnections).
+# Logged when a newly discovered device is connected to the local 
+# device over AVRCP.
+#####################################################################
+- id: 16
+  metric_name: avrcp_distinct_remote_peer_capabilities
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  metric_dimensions: *avrcp_capability_dimensions
+  reports:
+    - report_name: fleetwide_occurences
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
