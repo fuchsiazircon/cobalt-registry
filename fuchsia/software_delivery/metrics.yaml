@@ -1036,6 +1036,76 @@ metric_definitions:
     expiration_date: "2022/03/30"
 
 ################################################################################
+# Resolve status
+#
+# Triggers when resolving a package. Logs the result of the resolve.
+# In-progress migration from the id: 14, until font_resolver is also migrated.
+################################################################################
+- id: 23
+  replacement_metric_id: 123
+  metric_name: resolve_status
+  metric_type: EVENT_COUNT
+  metric_dimensions: &rs_dimensions
+    - dimension: result
+      event_codes:
+        0: unset
+        1: success
+        2: internal
+        3: access_denied
+        4: io
+        5: blob_not_found
+        6: package_not_found
+        7: repo_not_found
+        8: no_space
+        9: unavailable_blob
+        10: unavailable_repo_metadata
+        11: invalid_url
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: hist
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets: &rsh_buckets
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 1
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/30"
+
+- id: 123
+  metric_name: resolve_status_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *rs_dimensions
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *rsh_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/30"
+
+################################################################################
 # Resolve Duration
 #
 # Occurs after a package has finished resolving, successful or otherwise. Tracks
