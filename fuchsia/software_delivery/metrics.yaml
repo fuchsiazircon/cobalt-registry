@@ -1618,3 +1618,46 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/03/30"
+
+################################################################################
+# Resolve error
+#
+# Triggers when resolving a package. Logs the error of the resolve, if applicable.
+################################################################################
+- id: 23
+  metric_name: resolve_error
+  metric_type: EVENT_COUNT
+  metric_dimensions: &r_dimensions
+    - dimension: result
+      event_codes:
+        1: internal
+        2: access_denied
+        3: io
+        4: blob_not_found
+        5: package_not_found
+        6: repo_not_found
+        7: no_space
+        8: unavailable_blob
+        9: unavailable_repo_metadata
+        10: invalid_url
+  reports:
+    - report_name: resolve_stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: resolve_hist
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets: &rh_buckets
+        linear:
+          floor: 0
+          num_buckets: 1000
+          step_size: 1
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/30"
