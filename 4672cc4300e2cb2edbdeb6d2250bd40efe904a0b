@@ -16,6 +16,29 @@
       "message": "Not sure if I\u0027m doing this right, let me know if there\u0027s anything wrong with this.",
       "revId": "4672cc4300e2cb2edbdeb6d2250bd40efe904a0b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2184a1a_a5917dd8",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1628,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-04-29T07:10:57Z",
+      "side": 1,
+      "message": "could call this e.g. resolve2 and add an event_code of 0: success.\n\ni originally included a zx_ok event code in the \"resolve\" metric, id 14 (which i think this would be replacing), so that we would get signal even on success (largely because i was new to cobalt and afraid i might do something wrong but never notice).\n\nalternatively, could keep it like this, but maybe add \"0: unset\"\n\n\nthe rest of the metric looks good to me.\n\ni think we will need to create a replacement_metric_id and corresponding metric definition for this (cobalt is migrating to v1.1 currently and so makes duplicate metric definitions for 1.0 and 1.1 during the migration)",
+      "range": {
+        "startLine": 1628,
+        "startChar": 15,
+        "endLine": 1628,
+        "endChar": 28
+      },
+      "revId": "4672cc4300e2cb2edbdeb6d2250bd40efe904a0b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
