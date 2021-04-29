@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90dea918_6df23882",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5010
+      },
+      "writtenOn": "2021-04-29T18:00:28Z",
+      "side": 1,
+      "message": "Hi Zach, thanks for your review! Can we have a privacy approval from you as well?",
+      "revId": "7188a6383f6f61cf2ac1f5813aa2139e5e606013",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
