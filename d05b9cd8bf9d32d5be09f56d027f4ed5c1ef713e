@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60de63ff_43368536",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1624,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-05-04T03:39:06Z",
+      "side": 1,
+      "message": "mention that it is an in-progress (until the font resolver is migrated or deleted) replacement for metric \"resolve\" id 14",
+      "range": {
+        "startLine": 1624,
+        "startChar": 0,
+        "endLine": 1624,
+        "endChar": 1
+      },
+      "revId": "d05b9cd8bf9d32d5be09f56d027f4ed5c1ef713e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "62cd36a0_68cafc47",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1625,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-05-04T03:39:06Z",
+      "side": 1,
+      "message": "result",
+      "range": {
+        "startLine": 1625,
+        "startChar": 46,
+        "endLine": 1625,
+        "endChar": 51
+      },
+      "revId": "d05b9cd8bf9d32d5be09f56d027f4ed5c1ef713e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e78ca31_83b544ce",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1625,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-05-04T03:39:06Z",
+      "side": 1,
+      "message": "delete?",
+      "range": {
+        "startLine": 1625,
+        "startChar": 66,
+        "endLine": 1625,
+        "endChar": 81
+      },
+      "revId": "d05b9cd8bf9d32d5be09f56d027f4ed5c1ef713e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95c3e017_4bf5f024",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1631,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-05-04T03:39:06Z",
+      "side": 1,
+      "message": "i think these need to be unique? maybe \"rs_dimensions\", and then \"rsh_buckets\" for the other one",
+      "range": {
+        "startLine": 1631,
+        "startChar": 22,
+        "endLine": 1631,
+        "endChar": 34
+      },
+      "revId": "d05b9cd8bf9d32d5be09f56d027f4ed5c1ef713e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfe5f305_45b01769",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1634,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-05-04T03:39:06Z",
+      "side": 1,
+      "message": "what about code 0 solely for unset, code 1 for success, then shift the rest down one",
+      "range": {
+        "startLine": 1634,
+        "startChar": 11,
+        "endLine": 1634,
+        "endChar": 16
+      },
+      "revId": "d05b9cd8bf9d32d5be09f56d027f4ed5c1ef713e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b0c5ee10_8f296566",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1646,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-05-04T03:39:06Z",
+      "side": 1,
+      "message": "i included the metric name in the report names when i made these, but i shouldn\u0027t have, because the reports are namespaced to the applicable metric, so can just call this \"stats\", same for the other",
+      "range": {
+        "startLine": 1646,
+        "startChar": 19,
+        "endLine": 1646,
+        "endChar": 32
+      },
+      "revId": "d05b9cd8bf9d32d5be09f56d027f4ed5c1ef713e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "822d9560_870a3b03",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1671,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-05-04T03:39:06Z",
+      "side": 1,
+      "message": "update these with the renames from above",
+      "range": {
+        "startLine": 1671,
+        "startChar": 22,
+        "endLine": 1671,
+        "endChar": 34
+      },
+      "revId": "d05b9cd8bf9d32d5be09f56d027f4ed5c1ef713e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0734408d_4af7fdd9",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1673,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-05-04T03:39:06Z",
+      "side": 1,
+      "message": "can remove the metric from these names as well",
+      "range": {
+        "startLine": 1673,
+        "startChar": 19,
+        "endLine": 1673,
+        "endChar": 32
+      },
+      "revId": "d05b9cd8bf9d32d5be09f56d027f4ed5c1ef713e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
