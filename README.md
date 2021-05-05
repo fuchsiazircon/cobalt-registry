@@ -30,7 +30,7 @@ system. Within the Fuchsia customer there are several projects such
 as *connectivity_wlan* and *local_storage*.
 
 The list of customers and projects is in
-[projects.yaml](https://fuchsia.googlesource.com/cobalt-registry/+/refs/heads/master/projects.yaml).
+[projects.yaml](https://fuchsia.googlesource.com/cobalt-registry/+/refs/heads/main/projects.yaml).
 Add a new
 customer or project to that file as necessary.
 
@@ -38,7 +38,7 @@ Associated with each customer there is a directory in this repo and associated
 with each project there is a directory below the parent customer directory.
 For example associated with the *connectivity_wlan* project within the
 *fuchsia* customer is the directory
-[fuchsia/connectivity_wlan](https://fuchsia.googlesource.com/cobalt-registry/+/refs/heads/master/fuchsia/connectivity_wlan/).
+[fuchsia/connectivity_wlan](https://fuchsia.googlesource.com/cobalt-registry/+/refs/heads/main/fuchsia/connectivity_wlan/).
 If you create a new project you must also create a new project directory of the
 same name.
 
@@ -66,9 +66,9 @@ protocol buffer message. It is useful to know this because then you can use
 the definition of the proto messages as the specification for the corresponding
 fields in the yaml file. Each metric definition entry will be translated
 into a `MetricDefinition` proto message as defined in
-[metric_definition.proto](https://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/metric_definition.proto) and each report definition entry will be
+[metric_definition.proto](https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/metric_definition.proto) and each report definition entry will be
 translated into a `ReportDefinition` proto message as defined in
-[report_definition.proto](https://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/registry/report_definition.proto). This translation is accomplished at build
+[report_definition.proto](https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/report_definition.proto). This translation is accomplished at build
 time by Cobalt's
-[registry parser](https://fuchsia.googlesource.com/cobalt/+/refs/heads/master/src/bin/config_parser/src/).
+[registry parser](https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/bin/config_parser/src/).
 
