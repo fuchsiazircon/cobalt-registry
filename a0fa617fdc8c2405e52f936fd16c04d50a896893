@@ -127,6 +127,30 @@
       },
       "revId": "a0fa617fdc8c2405e52f936fd16c04d50a896893",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d43ca30_a7e289fe",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1660,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-05-05T22:40:09Z",
+      "side": 1,
+      "message": "i think we can comfortably decease this to 100",
+      "parentUuid": "7fb61b3f_e9f1dc33",
+      "range": {
+        "startLine": 1660,
+        "startChar": 23,
+        "endLine": 1660,
+        "endChar": 27
+      },
+      "revId": "a0fa617fdc8c2405e52f936fd16c04d50a896893",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
