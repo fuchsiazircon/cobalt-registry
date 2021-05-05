@@ -16,6 +16,69 @@
       "message": "Thanks for the review, Ben!\nCameron, is there anything I could help with for this change?",
       "revId": "a0fa617fdc8c2405e52f936fd16c04d50a896893",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1017c143_5970dcd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-05-05T21:29:09Z",
+      "side": 1,
+      "message": "Just a couple of optional suggestions, but looks fine.",
+      "revId": "a0fa617fdc8c2405e52f936fd16c04d50a896893",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00029a7e_90038a2b",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1626,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-05-05T21:29:09Z",
+      "side": 1,
+      "message": "You might consider moving these metrics up so they are below the metric 14 that it is replacing.",
+      "range": {
+        "startLine": 1626,
+        "startChar": 2,
+        "endLine": 1626,
+        "endChar": 4
+      },
+      "revId": "a0fa617fdc8c2405e52f936fd16c04d50a896893",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7cd31105_f7eee9c0",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1660,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-05-05T21:29:09Z",
+      "side": 1,
+      "message": "Do you find all these buckets to be useful with the existing metric? We create 0-count buckets for all the empty ones when writing to the report tables. So with a large number of buckets this can lead to a difficult to manage table query, or slower table queries, depending on your query implementation.",
+      "range": {
+        "startLine": 1660,
+        "startChar": 23,
+        "endLine": 1660,
+        "endChar": 27
+      },
+      "revId": "a0fa617fdc8c2405e52f936fd16c04d50a896893",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
