@@ -1059,6 +1059,7 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: LOW_PRIVACY
       max_count: 3600
+      event_vector_buffer_max: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
@@ -1152,6 +1153,7 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: LOW_PRIVACY
       max_count: 3600
+      event_vector_buffer_max: 5
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
