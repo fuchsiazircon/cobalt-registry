@@ -118,6 +118,12 @@ metric_definitions:
       report_type: STRING_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: error_counts_privacy
+      id: 2
+      report_type: STRING_COUNTS
+      privacy_level: LOW_PRIVACY
+      max_count: 10
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2022/04/08"
