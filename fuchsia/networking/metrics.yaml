@@ -954,3 +954,31 @@ metric_definitions:
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+- id: 37
+  metric_name: available_dynamic_ipv6_address_config_new
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/04/26"
+  metric_dimensions:
+    - dimension: dynamic_ipv6_address_source
+      event_codes:
+        0: no_global_slaac_or_dhcpv6_managed_address
+        1: global_slaac_only
+        2: dhcpv6_managed_address_only
+        3: global_slaac_and_dhcpv6_managed_address
+  reports:
+    - report_name: available_dynamic_ipv6_address_config
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: available_dynamic_ipv6_address_config_7_day_actives
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
