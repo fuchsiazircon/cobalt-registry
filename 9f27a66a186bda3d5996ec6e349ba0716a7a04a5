@@ -34,6 +34,24 @@
       "parentUuid": "9c91a87e_edfe75cf",
       "revId": "9f27a66a186bda3d5996ec6e349ba0716a7a04a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47965e55_8a6b82e6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20595
+      },
+      "writtenOn": "2021-05-06T00:11:17Z",
+      "side": 1,
+      "message": "Just making sure there isn\u0027t something required to be done manually, thanks for the update!",
+      "parentUuid": "ad9d9485_7e408cfd",
+      "revId": "9f27a66a186bda3d5996ec6e349ba0716a7a04a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
