@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "598216cc_169042f3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2021-05-06T22:18:57Z",
+      "side": 1,
+      "message": "Hi Cameron, ptal. I checked that the Fuchsia testapp tests pass with this change.",
+      "revId": "4c773b6214810c95d5757776535d28f5dc7416ff",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
