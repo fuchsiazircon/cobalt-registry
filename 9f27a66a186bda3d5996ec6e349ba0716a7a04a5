@@ -16,6 +16,24 @@
       "message": "Does this change need to be rolled manually? What\u0027s the procedure here?",
       "revId": "9f27a66a186bda3d5996ec6e349ba0716a7a04a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad9d9485_7e408cfd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-05-06T00:09:55Z",
+      "side": 1,
+      "message": "I don\u0027t think so, it should be rolled automatically.  The roller might be having some issues, though, as the current roll run has been running for over an hour (it normally only takes a few minutes).  I\u0027ll investigate.",
+      "parentUuid": "9c91a87e_edfe75cf",
+      "revId": "9f27a66a186bda3d5996ec6e349ba0716a7a04a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
