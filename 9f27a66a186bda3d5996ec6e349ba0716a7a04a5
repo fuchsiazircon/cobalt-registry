@@ -52,6 +52,24 @@
       "parentUuid": "ad9d9485_7e408cfd",
       "revId": "9f27a66a186bda3d5996ec6e349ba0716a7a04a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "903c0e22_88a3eb09",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-05-06T00:24:10Z",
+      "side": 1,
+      "message": "Ah, looks like the roll is expected to take a little over an hour, and we just haven\u0027t had any CLs committed to the registry in the past few days thus why the last few days of roller history are all short 1-minute no-ops.  The roller run looks like its nearly done, its just waiting on one last tryjob to finish, so should likely be rolled soon.",
+      "parentUuid": "47965e55_8a6b82e6",
+      "revId": "9f27a66a186bda3d5996ec6e349ba0716a7a04a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
