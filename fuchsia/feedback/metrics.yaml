@@ -324,6 +324,7 @@ metric_definitions:
         16: CriticalComponentFailure
         17: RetrySystemUpdate
         18: ZbiSwap
+        19: RootJobTermination
   reports:
       #####################################################################
       # histogram
