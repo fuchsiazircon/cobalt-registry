@@ -18,6 +18,14 @@ metric_definitions:
   replacement_metric_id: 35
   metric_name: link_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: &vnode_dimensions
+    - &source_dimension
+      dimension: source
+      event_codes:
+        0: unknown
+        1: fvm
+        2: blobfs
+        3: minfs
   int_buckets: &ll_buckets
     exponential:
       floor: 0
@@ -39,6 +47,7 @@ metric_definitions:
 - id: 35
   metric_name: link_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: *ll_buckets
   metric_semantics: [LATENCY]
   metric_units: NANOSECONDS
@@ -66,6 +75,7 @@ metric_definitions:
   replacement_metric_id: 36
   metric_name: close_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &cl_buckets
     exponential:
       floor: 0
@@ -87,6 +97,7 @@ metric_definitions:
 - id: 36
   metric_name: close_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *cl_buckets
@@ -113,6 +124,7 @@ metric_definitions:
   replacement_metric_id: 37
   metric_name: read_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &rl_buckets
     exponential:
       floor: 0
@@ -134,6 +146,7 @@ metric_definitions:
 - id: 37
   metric_name: read_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *rl_buckets
@@ -161,6 +174,7 @@ metric_definitions:
   replacement_metric_id: 38
   metric_name: write_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &wl_buckets
     exponential:
       floor: 0
@@ -182,6 +196,7 @@ metric_definitions:
 - id: 38
   metric_name: write_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *wl_buckets
@@ -209,6 +224,7 @@ metric_definitions:
   replacement_metric_id: 39
   metric_name: append_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &al_buckets
     exponential:
       floor: 0
@@ -230,6 +246,7 @@ metric_definitions:
 - id: 39
   metric_name: append_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *al_buckets
@@ -257,6 +274,7 @@ metric_definitions:
   replacement_metric_id: 40
   metric_name: truncate_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &tl_buckets
     exponential:
       floor: 0
@@ -278,6 +296,7 @@ metric_definitions:
 - id: 40
   metric_name: truncate_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *tl_buckets
@@ -305,6 +324,7 @@ metric_definitions:
   replacement_metric_id: 41
   metric_name: set_attr_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &sal_buckets
     exponential:
       floor: 0
@@ -326,6 +346,7 @@ metric_definitions:
 - id: 41
   metric_name: set_attr_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *sal_buckets
@@ -353,6 +374,7 @@ metric_definitions:
   replacement_metric_id: 42
   metric_name: get_attr_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &gal_buckets
     exponential:
       floor: 0
@@ -374,6 +396,7 @@ metric_definitions:
 - id: 42
   metric_name: get_attr_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *gal_buckets
@@ -401,6 +424,7 @@ metric_definitions:
   replacement_metric_id: 43
   metric_name: sync_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &sl_buckets
     exponential:
       floor: 0
@@ -422,6 +446,7 @@ metric_definitions:
 - id: 43
   metric_name: sync_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *sl_buckets
@@ -449,6 +474,7 @@ metric_definitions:
   replacement_metric_id: 44
   metric_name: read_dir_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &rdl_buckets
     exponential:
       floor: 0
@@ -470,6 +496,7 @@ metric_definitions:
 - id: 44
   metric_name: read_dir_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *rdl_buckets
@@ -497,6 +524,7 @@ metric_definitions:
   replacement_metric_id: 45
   metric_name: lookup_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &lookupl_buckets
     exponential:
       floor: 0
@@ -518,6 +546,7 @@ metric_definitions:
 - id: 45
   metric_name: lookup_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *lookupl_buckets
@@ -544,6 +573,7 @@ metric_definitions:
   replacement_metric_id: 46
   metric_name: create_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &createl_buckets
     exponential:
       floor: 0
@@ -565,6 +595,7 @@ metric_definitions:
 - id: 46
   metric_name: create_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *createl_buckets
@@ -592,6 +623,7 @@ metric_definitions:
   replacement_metric_id: 47
   metric_name: unlink_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   int_buckets: &ul_buckets
     exponential:
       floor: 0
@@ -613,6 +645,7 @@ metric_definitions:
 - id: 47
   metric_name: unlink_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *ul_buckets
@@ -868,6 +901,8 @@ metric_definitions:
   replacement_metric_id: 51
   metric_name: journal_write_data_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: &journal_dimensions
+    - *source_dimension
   int_buckets: &hwdl_buckets
     exponential:
       floor: 0
@@ -889,6 +924,7 @@ metric_definitions:
 - id: 51
   metric_name: journal_write_data_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *hwdl_buckets
@@ -920,6 +956,7 @@ metric_definitions:
   replacement_metric_id: 52
   metric_name: journal_write_metadata_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   int_buckets: &jwml_buckets
     exponential:
       floor: 0
@@ -941,6 +978,7 @@ metric_definitions:
 - id: 52
   metric_name: journal_write_metadata_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *jwml_buckets
@@ -974,6 +1012,7 @@ metric_definitions:
   replacement_metric_id: 53
   metric_name: journal_trim_data_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   int_buckets: &jtdl_buckets
     exponential:
       floor: 0
@@ -995,6 +1034,7 @@ metric_definitions:
 - id: 53
   metric_name: journal_trim_data_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *jtdl_buckets
@@ -1026,6 +1066,7 @@ metric_definitions:
   replacement_metric_id: 54
   metric_name: journal_sync_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   int_buckets: &jsl_buckets
     exponential:
       floor: 0
@@ -1047,6 +1088,7 @@ metric_definitions:
 - id: 54
   metric_name: journal_sync_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *jsl_buckets
@@ -1075,6 +1117,7 @@ metric_definitions:
   replacement_metric_id: 55
   metric_name: journal_schedule_task_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   int_buckets: &jstl_buckets
     exponential:
       floor: 0
@@ -1096,6 +1139,7 @@ metric_definitions:
 - id: 55
   metric_name: journal_schedule_task_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *jstl_buckets
@@ -1127,6 +1171,7 @@ metric_definitions:
   replacement_metric_id: 56
   metric_name: journal_writer_write_data_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   int_buckets: &jwwdl_buckets
     exponential:
       floor: 0
@@ -1148,6 +1193,7 @@ metric_definitions:
 - id: 56
   metric_name: journal_writer_write_data_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *jwwdl_buckets
@@ -1178,6 +1224,7 @@ metric_definitions:
   replacement_metric_id: 57
   metric_name: journal_writer_write_metadata_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   int_buckets: &jwwml_buckets
     exponential:
       floor: 0
@@ -1199,6 +1246,7 @@ metric_definitions:
 - id: 57
   metric_name: journal_writer_write_metadata_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *jwwml_buckets
@@ -1229,6 +1277,7 @@ metric_definitions:
   replacement_metric_id: 58
   metric_name: journal_writer_trim_data_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   int_buckets: &jwtdl_buckets
     exponential:
       floor: 0
@@ -1250,6 +1299,7 @@ metric_definitions:
 - id: 58
   metric_name: journal_writer_trim_data_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *jwtdl_buckets
@@ -1280,6 +1330,7 @@ metric_definitions:
   replacement_metric_id: 59
   metric_name: journal_writer_sync_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   int_buckets: &jwsl_buckets
     exponential:
       floor: 0
@@ -1301,6 +1352,7 @@ metric_definitions:
 - id: 59
   metric_name: journal_writer_sync_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *jwsl_buckets
@@ -1331,6 +1383,7 @@ metric_definitions:
   replacement_metric_id: 60
   metric_name: journal_writer_write_info_block_latency
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   int_buckets: &jwwibl_buckets
     exponential:
       floor: 0
@@ -1352,6 +1405,7 @@ metric_definitions:
 - id: 60
   metric_name: journal_writer_write_info_block_latency_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *journal_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
   int_buckets: *jwwibl_buckets
@@ -1381,12 +1435,7 @@ metric_definitions:
   metric_name: version
   metric_type: EVENT_COUNT
   metric_dimensions: &v_dimensions
-    - dimension: component
-      event_codes:
-        0: unknown
-        1: fvm
-        2: blobfs
-        3: minfs
+    - *source_dimension
   reports:
     - report_name: version_mount_counts
       id: 1
@@ -1426,6 +1475,8 @@ metric_definitions:
   replacement_metric_id: 62
   metric_name: total_inodes
   metric_type: MEMORY_USAGE
+  metric_dimensions: &fragmentation_dimensions
+    - *source_dimension
   reports:
     - report_name: total_inodes_count
       id: 1
@@ -1442,6 +1493,7 @@ metric_definitions:
 - id: 62
   metric_name: total_inodes_migrated
   metric_type: INTEGER
+  metric_dimensions: *fragmentation_dimensions
   metric_units_other: "inodes"
   metric_semantics: [MEMORY_USAGE]
   reports:
@@ -1468,6 +1520,7 @@ metric_definitions:
   replacement_metric_id: 63
   metric_name: file_in_use
   metric_type: MEMORY_USAGE
+  metric_dimensions: *fragmentation_dimensions
   reports:
     - report_name: files_in_use_count
       id: 1
@@ -1484,6 +1537,7 @@ metric_definitions:
 - id: 63
   metric_name: file_in_use_migrated
   metric_type: INTEGER
+  metric_dimensions: *fragmentation_dimensions
   metric_units_other: "files"
   metric_semantics: [MEMORY_USAGE]
   reports:
@@ -1504,13 +1558,14 @@ metric_definitions:
 # Extent containers in use
 #
 # File/blob may use one or more extents, a pointer to a set of blocks. Extent
-# ontainers are collection of one or more extents. Large the number of extent
+# containers are collection of one or more extents. Large the number of extent
 # containers in use indicate higher fragmentation of the storage.
 #####################################################################
 - id: 31
   replacement_metric_id: 64
   metric_name: extent_containers_in_use
   metric_type: MEMORY_USAGE
+  metric_dimensions: *fragmentation_dimensions
   reports:
     - report_name: extent_containers_in_use_count
       id: 1
@@ -1527,6 +1582,7 @@ metric_definitions:
 - id: 64
   metric_name: extent_containers_in_use_migrated
   metric_type: INTEGER
+  metric_dimensions: *fragmentation_dimensions
   metric_units_other: "extent containers"
   metric_semantics: [MEMORY_USAGE]
   reports:
@@ -1555,6 +1611,7 @@ metric_definitions:
   replacement_metric_id: 65
   metric_name: extents_per_file
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *fragmentation_dimensions
   int_buckets: &epf_buckets
     exponential:
       floor: 0
@@ -1576,6 +1633,7 @@ metric_definitions:
 - id: 65
   metric_name: extents_per_file_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *fragmentation_dimensions
   metric_units_other: "extent containers"
   metric_semantics: [MEMORY_USAGE]
   int_buckets: *epf_buckets
@@ -1606,6 +1664,7 @@ metric_definitions:
   replacement_metric_id: 66
   metric_name: in_use_fragments
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *fragmentation_dimensions
   int_buckets: &iuf_buckets
     exponential:
       floor: 0
@@ -1627,6 +1686,7 @@ metric_definitions:
 - id: 66
   metric_name: in_use_fragments_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *fragmentation_dimensions
   metric_units_other: "fragments"
   metric_semantics: [MEMORY_USAGE]
   int_buckets: *iuf_buckets
@@ -1655,6 +1715,7 @@ metric_definitions:
   replacement_metric_id: 67
   metric_name: free_fragments
   metric_type: INT_HISTOGRAM
+  metric_dimensions: *fragmentation_dimensions
   int_buckets: &ff_buckets
     exponential:
       floor: 0
@@ -1676,6 +1737,7 @@ metric_definitions:
 - id: 67
   metric_name: free_fragments_migrated
   metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: *fragmentation_dimensions
   metric_units_other: "fragments"
   metric_semantics: [MEMORY_USAGE]
   int_buckets: *ff_buckets
