@@ -22,6 +22,30 @@
       },
       "revId": "5b83974751d458391116ff60bfe5457f5f50b7f9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bd06fa1_bb7b01ad",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 49609
+      },
+      "writtenOn": "2021-05-11T19:46:00Z",
+      "side": 1,
+      "message": "These are anchor and alias nodes which are part of YAML. The anchor node (\u0026name) gives a node a name that can be referenced later with an alias node (*name). The alias node effectively expands to be the most recent value of the anchor node. I don\u0027t see anything in the YAML spec about declaring anchors at a top level.",
+      "parentUuid": "a4a7a75b_7064350c",
+      "range": {
+        "startLine": 22,
+        "startChar": 7,
+        "endLine": 22,
+        "endChar": 23
+      },
+      "revId": "5b83974751d458391116ff60bfe5457f5f50b7f9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
