@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4a7a75b_7064350c",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2021-05-11T16:56:01Z",
+      "side": 1,
+      "message": "Sorry, I\u0027m not versed in Cobalt syntax. How does this dimension get applied to all of the other metrics? Is \u0026vnode_dimensions a reusable declaration of a dimension and *vnode_dimensions a dereference of it? Is there any way that we can declare these at a top level outside of one of the metrics? I feel like it\u0027d be easier for me to understand.",
+      "range": {
+        "startLine": 22,
+        "startChar": 7,
+        "endLine": 22,
+        "endChar": 23
+      },
+      "revId": "5b83974751d458391116ff60bfe5457f5f50b7f9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
