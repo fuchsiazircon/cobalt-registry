@@ -46,6 +46,30 @@
       },
       "revId": "5b83974751d458391116ff60bfe5457f5f50b7f9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2865dca_7785e3b1",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2021-05-11T19:59:57Z",
+      "side": 1,
+      "message": "Thanks for explaining!",
+      "parentUuid": "1bd06fa1_bb7b01ad",
+      "range": {
+        "startLine": 22,
+        "startChar": 7,
+        "endLine": 22,
+        "endChar": 23
+      },
+      "revId": "5b83974751d458391116ff60bfe5457f5f50b7f9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
