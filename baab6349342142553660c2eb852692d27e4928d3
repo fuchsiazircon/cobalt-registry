@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "571b57cb_0fb5f5f2",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 972,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-05-12T18:16:05Z",
+      "side": 1,
+      "message": "If there may ever be more event codes added, I would recommend not setting max_event_code to 4.",
+      "range": {
+        "startLine": 972,
+        "startChar": 0,
+        "endLine": 972,
+        "endChar": 23
+      },
+      "revId": "baab6349342142553660c2eb852692d27e4928d3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
