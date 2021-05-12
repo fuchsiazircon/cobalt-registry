@@ -22,6 +22,30 @@
       },
       "revId": "baab6349342142553660c2eb852692d27e4928d3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02901400_68af8582",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 972,
+      "author": {
+        "id": 5010
+      },
+      "writtenOn": "2021-05-12T20:43:07Z",
+      "side": 1,
+      "message": "Looks like I can drop max_event_code? That allows us to add more event codes later? (Or were you actually suggesting to set a bigger number than 4? In that case I misunderstood) I think it is very unlikely we would need to add more event codes here.",
+      "parentUuid": "571b57cb_0fb5f5f2",
+      "range": {
+        "startLine": 972,
+        "startChar": 0,
+        "endLine": 972,
+        "endChar": 23
+      },
+      "revId": "baab6349342142553660c2eb852692d27e4928d3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
