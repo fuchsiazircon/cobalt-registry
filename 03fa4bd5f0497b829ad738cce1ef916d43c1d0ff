@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c94ca9fd_1c6ece06",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5010
+      },
+      "writtenOn": "2021-05-12T22:24:12Z",
+      "side": 1,
+      "message": "hi glamrock@, can I have a privacy approval on this change?",
+      "revId": "03fa4bd5f0497b829ad738cce1ef916d43c1d0ff",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
