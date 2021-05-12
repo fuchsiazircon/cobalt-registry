@@ -32,7 +32,7 @@ metric_definitions:
     - report_name: batch_iterator_get_next_requests
       id: 1
       report_type: NUMERIC_AGGREGATION
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -47,7 +47,7 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -80,7 +80,7 @@ metric_definitions:
     - report_name: batch_iterator_get_next_errors
       id: 2
       report_type: NUMERIC_AGGREGATION
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -95,7 +95,7 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -127,7 +127,7 @@ metric_definitions:
     - report_name: batch_iterator_get_next_result_count
       id: 3
       report_type: NUMERIC_AGGREGATION
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -142,7 +142,7 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -174,7 +174,7 @@ metric_definitions:
     - report_name: batch_iterator_get_next_result_errors
       id: 4
       report_type: NUMERIC_AGGREGATION
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -189,7 +189,7 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -222,7 +222,7 @@ metric_definitions:
     - report_name: component_timeouts_count
       id: 5
       report_type: NUMERIC_AGGREGATION
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -237,7 +237,7 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -264,7 +264,7 @@ metric_definitions:
     - report_name: archive_accessor_connections_opened
       id: 6
       report_type: NUMERIC_AGGREGATION
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -279,7 +279,7 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -306,7 +306,7 @@ metric_definitions:
     - report_name: lifecycle_events_observed
       id: 1
       report_type: NUMERIC_AGGREGATION
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -321,7 +321,7 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -353,7 +353,7 @@ metric_definitions:
     - report_name: schema_truncation_count
       id: 8
       report_type: NUMERIC_AGGREGATION
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
@@ -368,7 +368,7 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/06/12"
