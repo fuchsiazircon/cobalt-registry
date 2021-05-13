@@ -53,6 +53,18 @@ metric_definitions:
         34: "[Addl]PagerOldest"
         35: "[Addl]DiscardableLocked"
         36: "[Addl]DiscardableUnlocked"
+        37: "Perception"
+        38: "Camera"
+        39: "AppManager"
+        40: "ComponentManager"
+        41: "Comms"
+        42: "Resolvers"
+        43: "SoundPlayer"
+        44: "Ultrasound"
+        45: "Vision"
+        46: "Feedback"
+        47: "CompositeDrivers"
+        48: "OtherDrivers"
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
