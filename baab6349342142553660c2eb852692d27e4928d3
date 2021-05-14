@@ -46,6 +46,30 @@
       },
       "revId": "baab6349342142553660c2eb852692d27e4928d3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "29f27cf5_5a13f37d",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 972,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-05-14T17:22:32Z",
+      "side": 1,
+      "message": "I was saying that if there is any chance the amount of event codes may in future be changed, that you should set it larger that 4. If you don\u0027t believe it will ever increase beyond that, feel free to leave it at 4.",
+      "parentUuid": "02901400_68af8582",
+      "range": {
+        "startLine": 972,
+        "startChar": 0,
+        "endLine": 972,
+        "endChar": 23
+      },
+      "revId": "baab6349342142553660c2eb852692d27e4928d3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
