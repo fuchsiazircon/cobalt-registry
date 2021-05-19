@@ -58,6 +58,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed3eaf27_51abe380",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 436,
+      "author": {
+        "id": 5095
+      },
+      "writtenOn": "2021-05-19T21:36:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f1769852_d065754c",
+      "range": {
+        "startLine": 436,
+        "startChar": 46,
+        "endLine": 436,
+        "endChar": 52
+      },
+      "revId": "ad55a1451fe99ccd75c74a10160f0932d11a4020",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ac944f75_1bec722e",
@@ -81,6 +105,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8865968_f23210c5",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 443,
+      "author": {
+        "id": 5095
+      },
+      "writtenOn": "2021-05-19T21:36:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ac944f75_1bec722e",
+      "range": {
+        "startLine": 443,
+        "startChar": 46,
+        "endLine": 443,
+        "endChar": 52
+      },
+      "revId": "ad55a1451fe99ccd75c74a10160f0932d11a4020",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1ae4bcf9_0c3a8516",
@@ -94,6 +142,30 @@
       "writtenOn": "2021-05-19T21:00:20Z",
       "side": 1,
       "message": "nit: unique",
+      "range": {
+        "startLine": 479,
+        "startChar": 49,
+        "endLine": 479,
+        "endChar": 56
+      },
+      "revId": "ad55a1451fe99ccd75c74a10160f0932d11a4020",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df206c96_e2eaf17b",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 479,
+      "author": {
+        "id": 5095
+      },
+      "writtenOn": "2021-05-19T21:36:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1ae4bcf9_0c3a8516",
       "range": {
         "startLine": 479,
         "startChar": 49,
@@ -129,6 +201,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "d11958cb_690377af",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 5095
+      },
+      "writtenOn": "2021-05-19T21:36:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7ead9b51_3e78859a",
+      "range": {
+        "startLine": 486,
+        "startChar": 50,
+        "endLine": 486,
+        "endChar": 56
+      },
+      "revId": "ad55a1451fe99ccd75c74a10160f0932d11a4020",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "0b864cb9_319e788b",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 2
@@ -140,6 +236,30 @@
       "writtenOn": "2021-05-19T21:20:57Z",
       "side": 1,
       "message": "This is not necessarily an error, but I think it\u0027s reasonable to log it under this umbrella metric.",
+      "range": {
+        "startLine": 565,
+        "startChar": 11,
+        "endLine": 565,
+        "endChar": 36
+      },
+      "revId": "ad55a1451fe99ccd75c74a10160f0932d11a4020",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a74fa787_839cca97",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 5095
+      },
+      "writtenOn": "2021-05-19T21:36:50Z",
+      "side": 1,
+      "message": "yeah that was generally my thought too. it seemed to make sense adding it here than having a unique metric.",
+      "parentUuid": "0b864cb9_319e788b",
       "range": {
         "startLine": 565,
         "startChar": 11,
