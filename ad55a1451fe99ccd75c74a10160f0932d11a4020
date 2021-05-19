@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e1a07c8_f150a0ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2021-05-19T21:20:57Z",
+      "side": 1,
+      "message": "BT metrics LGTM % nits. Saving +2 for cobalt team.",
+      "revId": "ad55a1451fe99ccd75c74a10160f0932d11a4020",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f1769852_d065754c",
@@ -93,6 +110,29 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0b864cb9_319e788b",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 565,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2021-05-19T21:20:57Z",
+      "side": 1,
+      "message": "This is not necessarily an error, but I think it\u0027s reasonable to log it under this umbrella metric.",
+      "range": {
+        "startLine": 565,
+        "startChar": 11,
+        "endLine": 565,
+        "endChar": 36
+      },
+      "revId": "ad55a1451fe99ccd75c74a10160f0932d11a4020",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6eac5a1a_9db6e330",
@@ -106,6 +146,30 @@
       "writtenOn": "2021-05-19T21:00:20Z",
       "side": 1,
       "message": "Where is this pulled from?",
+      "range": {
+        "startLine": 612,
+        "startChar": 22,
+        "endLine": 612,
+        "endChar": 49
+      },
+      "revId": "ad55a1451fe99ccd75c74a10160f0932d11a4020",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4ae358e_e3d28019",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 612,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2021-05-19T21:20:57Z",
+      "side": 1,
+      "message": "Clarified offline. This is simply pulling metric ID #15\u0027s dimensions. Cool.",
+      "parentUuid": "6eac5a1a_9db6e330",
       "range": {
         "startLine": 612,
         "startChar": 22,
