@@ -1040,7 +1040,6 @@ metric_definitions:
         1: Background
     - dimension: application_name
       event_codes: *application_names
-  event_code_buffer_max: 2
   int_buckets:
     linear:
       floor: 0
@@ -1133,7 +1132,6 @@ metric_definitions:
         1: Background
     - dimension: application_name
       event_codes: *application_names
-  event_code_buffer_max: 5
   int_buckets:
     exponential:
       floor: 0
