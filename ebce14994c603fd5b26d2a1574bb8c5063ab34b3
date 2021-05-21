@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "30ed4614_0e5c586a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2021-05-21T17:24:30Z",
+      "side": 1,
+      "message": "Hi Zach, ptal. I\u0027ll deprecate the field in the MetricDefinition proto after this change rolls.",
+      "revId": "ebce14994c603fd5b26d2a1574bb8c5063ab34b3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
