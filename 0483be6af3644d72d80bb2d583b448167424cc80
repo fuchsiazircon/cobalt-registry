@@ -16,6 +16,75 @@
       "message": "Add azani@ and zmbush@ to get reviews from Cobalt team and for +Privacy-Approval.",
       "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5052aff9_3a4e493d",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-05-26T18:23:33Z",
+      "side": 1,
+      "message": "\"    // If an event code for a dimension is not passed to the Cobalt logger for\n    // an event that occurred, the value zero will be used. Therefore, it is\n    // not recommended to associate the zero event code with a meaningful\n    // label. Instead, omit the zero event code and your reports will contain\n    // event code labels of `\u003ccode 0\u003e` when the event code was not specified,\n    // or specify an explict zero value with a label of `Unknown` or `Unset`.\"\n\nSee: https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/metric_definition.proto#294",
+      "range": {
+        "startLine": 34,
+        "startChar": 11,
+        "endLine": 34,
+        "endChar": 26
+      },
+      "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d3f492a_78d7469d",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-05-26T18:23:33Z",
+      "side": 1,
+      "message": "Is it possible that this set will increase in size in future? Setting max_event_code to 9 here will make it harder to increase the size of the event_codes set in future.",
+      "range": {
+        "startLine": 41,
+        "startChar": 22,
+        "endLine": 41,
+        "endChar": 23
+      },
+      "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54c2ef72_c30dfe61",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-05-26T18:23:33Z",
+      "side": 1,
+      "message": "Is it possible that this set will increase in size in future? Setting max_event_code to 9 here will make it harder to increase the size of the event_codes set in future.",
+      "range": {
+        "startLine": 51,
+        "startChar": 22,
+        "endLine": 51,
+        "endChar": 23
+      },
+      "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
