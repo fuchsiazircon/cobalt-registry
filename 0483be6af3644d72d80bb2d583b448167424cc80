@@ -114,6 +114,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "96dc37f3_e086620f",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 58718
+      },
+      "writtenOn": "2021-05-26T18:46:17Z",
+      "side": 1,
+      "message": "I\u0027ve read proto file again and decided to remove \u0027max_event_code\u0027.  New patchset will be uploaded soon.",
+      "parentUuid": "8bef79b8_c8526721",
+      "range": {
+        "startLine": 41,
+        "startChar": 22,
+        "endLine": 41,
+        "endChar": 23
+      },
+      "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "54c2ef72_c30dfe61",
         "filename": "fuchsia/camera/metrics.yaml",
         "patchSetId": 1
