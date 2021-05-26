@@ -3205,3 +3205,402 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/04/08"
+
+
+##########################
+### 1XXX - Quality metrics
+##########################
+
+################################################################################
+# Total amount of time that WLAN is up and actively running
+#
+# Periodically, log the amount of time that WLAN has been up and actively
+# running. This means that a neighboring saved network is in the vicinity
+# and Policy tries to connect to it. This metric is used as the denominator
+# for the percentage of connected uptime.
+################################################################################
+- id: 1000
+  metric_name: total_wlan_active_uptime
+  # Setup for metrics that simply sum up the duration of all sessions, such as
+  # total device uptime or total WLAN-connected time. This metric is highly
+  # aggregratable, hence only one report that has all the system profiles
+  # is needed.
+  <<: &fleetwide_total_time_quality_metric_template
+    metric_type: INTEGER
+    metric_units: MICROSECONDS
+    metric_semantics: [NETWORK_COMMUNICATION]
+    reports:
+      - report_name: fleetwide_hourly_local_sum
+        id: 1
+        report_type: HOURLY_VALUE_NUMERIC_STATS
+        local_aggregation_procedure: SUM_PROCEDURE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/05/25"
+
+################################################################################
+# Total amount of time that the client is connected
+#
+# Periodically, log the amount of time that the client has been connected to
+# an AP.
+################################################################################
+- <<: *fleetwide_total_time_quality_metric_template
+  id: 1001
+  metric_name: total_connected_uptime
+
+################################################################################
+# Total number of disconnects
+#
+# Whenever a client has disconnected from an AP, log the occurrence.
+################################################################################
+- id: 1002
+  metric_name: total_disconnect_count
+  # Setup for metrics that simply sum up the number of times an event happens.
+  # This metric is highly aggregratable, hence only one report that has all
+  # the system profiles is needed. Additionally, there's no issue in using
+  # this template to specify a metric with multiple dimensions.
+  <<: &fleetwide_occurrence_counts_metric_template
+    metric_type: OCCURRENCE
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    reports:
+      - report_name: fleetwide_occurrence_counts
+        id: 1
+        report_type: FLEETWIDE_OCCURRENCE_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/05/25"
+
+################################################################################
+# Time to establish connection fleetwide
+#
+# Whenever a client has successfully established a connection to an AP, log
+# the time it has taken. This includes the time for scanning, network selection,
+# and all the retries.
+################################################################################
+- id: 1003
+  metric_name: time_to_establish_connection_fleetwide
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: fleetwide_hourly_local_avg
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+################################################################################
+# Time with high packet loss
+#
+# Periodically while a client is connected, log the amount of time when the
+# client has had high packet loss.
+################################################################################
+- <<: *fleetwide_total_time_quality_metric_template
+  id: 1004
+  metric_name: total_time_with_high_packet_loss
+
+################################################################################
+# Time with no rx
+#
+# Periodically while a client is connected, log the amount of time when the
+# client has had no rx.
+################################################################################
+- <<: *fleetwide_total_time_quality_metric_template
+  id: 1005
+  metric_name: total_time_with_no_rx
+
+#############################
+### 2XXX - Monitoring metrics
+#############################
+
+################################################################################
+# Connected uptime ratio
+#
+# Every day, before the end of the day UTC time, log the connected uptime ratio
+# for that day (time connected / time WLAN is actively running).
+################################################################################
+- id: 2000
+  metric_name: connected_uptime_ratio
+  # Setup for metrics where a device computes a ratio per day and log that
+  # ratio before the end of the day. Only daily reports can be generated
+  # (no weekly or monthly reports) because those ratios are only computed
+  # for the days. Because the measure is not aggregratable, two reports
+  # are generated, one with system version and one without.
+  <<: &device_log_local_ratio_once_daily_monitoring_metric_template
+    metric_type: INTEGER
+    metric_units_other: "TenThousandth"
+    metric_semantics: [NETWORK_COMMUNICATION]
+    reports: &device_daily_local_avg_stats_reports
+      - report_name: device_daily_local_avg_stats
+        id: 1
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: MEAN
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - report_name: device_daily_local_avg_stats_system_ver
+        id: 2
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: MEAN
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/05/25"
+
+################################################################################
+# Disconnect per day connected
+#
+# Every day, before the end of the day UTC time, log the disconnect per day
+# connected ratio for that day (# of disconnects / time connected in day).
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 2001
+  metric_name: disconnect_per_day_connected
+
+################################################################################
+# Time to establish connection per device
+#
+# Whenever a client has successfully established a connection to an AP, log
+# the time it has taken. This includes the time for scanning, network selection,
+# and all the retries.
+#
+# This is logged the same way as metric 1003, but this metric is used to
+# produce per-device output rather than fleetwide output.
+################################################################################
+- id: 2002
+  metric_name: time_to_establish_connection_per_device
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports: *device_daily_local_avg_stats_reports
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+################################################################################
+# Time ratio with high packet loss
+#
+# Every day, before the end of the day UTC time, log the time ratio with high
+# packet loss for that day (time with high packet loss / time connected)
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 2003
+  metric_name: time_ratio_with_high_packet_loss
+
+################################################################################
+# Time ratio with no RX
+#
+# Every day, before the end of the day UTC time, log the time ratio with no RX
+# for that day (time with high packet loss / time connected)
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 2004
+  metric_name: time_ratio_with_no_rx
+
+#############################################
+### 3XXX - Monitoring metrics (device counts)
+#############################################
+
+# These metrics will be added when we know what threshold to use for "low uptime",
+# "high disconnect rate", "high avg time to connect", and "frequent high packet loss".
+# 3000 - Count of devices with low uptime
+# 3001 - Count of devices with high disconnect rate
+# 3002 - Count of devices with high avg time to connect
+# 3003 - Count of devices with frequent high packet loss
+# 3004 - Count of devices that frequently has no RX
+
+#############################################
+### 4XXX - Statistics metrics (WLAN area)
+#############################################
+
+################################################################################
+# Device connected uptime ratio breakdown
+#
+# Every day, before the end of the day UTC time, compute the connected uptime
+# ratio for that day (time connected / time WLAN is actively running), and log
+# an occurrence with the appropriate dimension.
+################################################################################
+- id: 4000
+  metric_name: device_connected_uptime_ratio_breakdown
+  metric_dimensions:
+    - dimension: UptimeRatio
+      event_codes:
+        0: LessThan75Percent
+        1: 75ToLessThan90Percent
+        2: 90ToLessThan95Percent
+        3: 95ToLessThan99Percent
+        4: 99To100Percent
+  # Setup for metrics where a device computes a ratio per day and log an
+  # with that ratio as the dimension. Only daily reports can be generated
+  # (no weekly or monthly reports) because those ratios are only computed
+  # for the days. Because the measure is not aggregratable, two reports
+  # are generated, one with system version and one without.
+  <<: &device_one_daily_occurrence_metric_template
+    metric_type: OCCURRENCE
+    metric_semantics: [NETWORK_COMMUNICATION]
+    reports:
+      - report_name: device_daily_occurrence
+        id: 1
+        report_type: FLEETWIDE_OCCURRENCE_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - report_name: device_daily_occurrence_system_ver
+        id: 2
+        report_type: FLEETWIDE_OCCURRENCE_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/05/25"
+
+################################################################################
+# Device disconnects per day connected breakdown
+#
+# Every day, before the end of the day UTC time, compute the disconnect per day
+# connected ratio for that day (# of disconnects / time connected in day), and
+# log an occurrence with the appropriate dimension.
+################################################################################
+- <<: *device_one_daily_occurrence_metric_template
+  id: 4001
+  metric_name: device_disconnect_per_day_connected_breakdown
+  metric_dimensions:
+    - dimension: DpdcRatio
+      event_codes:
+        0: LessThan75Percent
+        1: 75ToLessThan90Percent
+        2: 90ToLessThan95Percent
+        3: 95ToLessThan99Percent
+        4: 99To100Percent
+
+################################################################################
+# Disconnect breakdown by device uptime
+#
+# When a client has disconnected from an AP, log an occurrence along with a
+# dimension based on how long the device has been up.
+################################################################################
+- <<: *fleetwide_occurrence_counts_metric_template
+  id: 4002
+  metric_name: disconnect_breakdown_by_device_uptime
+  metric_dimensions:
+    - dimension: DeviceUptime
+      event_codes:
+        0: LessThan1Hour
+        1: LessThan3Hours
+        2: LessThan12Hours
+        3: LessThan1Day
+        4: LessThan2Days
+        5: AtLeast2Days
+
+################################################################################
+# Disconnect breakdown by connected duration
+#
+# When a client has disconnected from an AP, log an occurrence along with a
+# dimension based on how long the connected session has been.
+################################################################################
+- <<: *fleetwide_occurrence_counts_metric_template
+  id: 4003
+  metric_name: disconnect_breakdown_by_connected_duration
+  metric_dimensions:
+    - dimension: connected_duration
+      event_codes: *connected_times
+
+################################################################################
+# Downtime breakdown by disconnect reason
+#
+# When a client reconnects, compute the downtime since the previous
+# disconnection. Log the downtime with the dimension based on the previous
+# disconnect reason code.
+################################################################################
+- id: 4004
+  metric_name: downtime_breakdown_by_disconnect_reason
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  metric_dimensions:
+    - *disconnect_reasons_dim
+    - *disconnect_sources_dim
+  reports:
+    - report_name: fleetwide_means
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+##################################################
+### 5XXX - Statistics metrics (Usage distribution)
+##################################################
+
+################################################################################
+# Number of WiFi-connected devices
+#
+# When a client connects to an AP, log the occurrence. The resulting report
+# is the number of connected device.
+################################################################################
+- id: 5000
+  metric_name: number_of_connected_devices
+  # Setup for metrics that count the number of devices where an event has
+  # occurred or a feature has been used at least once.
+  #
+  # Daily and weekly reports are generated. Additionally, for each aggregation
+  # period, reports with and without system version are generated because
+  # device count metrics are not aggregratable on system version.
+  <<: &device_usage_counts_metric_template
+    metric_type: OCCURRENCE
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    reports:
+      - report_name: device_daily_counts_at_least_once
+        id: 1
+        report_type: UNIQUE_DEVICE_COUNTS
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - report_name: device_daily_counts_at_least_once_system_ver
+        id: 2
+        report_type: UNIQUE_DEVICE_COUNTS
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - report_name: device_weekly_counts_at_least_once
+        id: 3
+        report_type: UNIQUE_DEVICE_COUNTS
+        local_aggregation_period: WINDOW_7_DAYS
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - report_name: device_weekly_counts_at_least_once_system_ver
+        id: 4
+        report_type: UNIQUE_DEVICE_COUNTS
+        local_aggregation_period: WINDOW_7_DAYS
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/05/25"
+
+################################################################################
+# Connected network security type
+#
+# When a client connects to an AP, log the security type of that network.
+################################################################################
+- <<: *device_usage_counts_metric_template
+  id: 5001
+  metric_name: connected_network_security_type
+  metric_dimensions:
+    - dimension: security_type
+      event_codes: *protections
