@@ -65,6 +65,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b9eed9b1_a9187695",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 58718
+      },
+      "writtenOn": "2021-05-26T18:46:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "07875e7a_38b46c60",
+      "range": {
+        "startLine": 34,
+        "startChar": 11,
+        "endLine": 34,
+        "endChar": 26
+      },
+      "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3d3f492a_78d7469d",
@@ -126,6 +150,30 @@
       "side": 1,
       "message": "I\u0027ve read proto file again and decided to remove \u0027max_event_code\u0027.  New patchset will be uploaded soon.",
       "parentUuid": "8bef79b8_c8526721",
+      "range": {
+        "startLine": 41,
+        "startChar": 22,
+        "endLine": 41,
+        "endChar": 23
+      },
+      "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c83337e5_a081bfc6",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 58718
+      },
+      "writtenOn": "2021-05-26T18:46:33Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "96dc37f3_e086620f",
       "range": {
         "startLine": 41,
         "startChar": 22,
