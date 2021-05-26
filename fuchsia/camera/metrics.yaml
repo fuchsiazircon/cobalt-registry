@@ -30,23 +30,28 @@ metric_definitions:
   metric_dimensions:
     - dimension: stream_type
       event_codes:
-        # See CameraStreamType in fuchsia.camera2.stream.fidl
-        1: Unknown
-        2: MachineLearning
-        3: Monitoring
-        4: FullResolution
-        5: DownscaledResolution
-        6: VideoConference
-        7: ExtendedFov
+        1: Stream 0
+        2: Stream 1
+        3: Stream 2
+        4: Stream 3
+        5: Stream 4
+        6: Stream 5
+        7: Stream 6
+        8: Stream 7
+        9: Stream 8
+      # Set the maximal code value as 99 to accommodate any value larger than 9.
+      max_event_code: 99
 
     - dimension: error_code
       event_codes:
-        1: Unknown
+        1: General
         2: InvalidFrame             # Corresponding to FrameStatus::ERROR_FRAME
         3: NoMemory                 # Corresponding to FrameStatus::ERROR_BUFFER_FULL
         4: FrameIdInUse
         5: InvalidTimestamp
         6: TooManyFramesInFlight
+        7: Muted
+        8: NoClient
 
   reports:
     - report_name: camera_stream_frame_drop_stat
