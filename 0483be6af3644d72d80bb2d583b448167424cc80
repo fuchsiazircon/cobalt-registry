@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "07875e7a_38b46c60",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 58718
+      },
+      "writtenOn": "2021-05-26T18:29:15Z",
+      "side": 1,
+      "message": "Thank you.  I\u0027ll make event_codes start from 1, instead of 0.",
+      "parentUuid": "5052aff9_3a4e493d",
+      "range": {
+        "startLine": 34,
+        "startChar": 11,
+        "endLine": 34,
+        "endChar": 26
+      },
+      "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3d3f492a_78d7469d",
         "filename": "fuchsia/camera/metrics.yaml",
         "patchSetId": 1
@@ -66,6 +90,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8bef79b8_c8526721",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 41,
+      "author": {
+        "id": 58718
+      },
+      "writtenOn": "2021-05-26T18:29:15Z",
+      "side": 1,
+      "message": "Thanks for comments.  I think 9 is fairly large enough for known use cases but it may be better to have a bit larger number unless it raises any concern.",
+      "parentUuid": "3d3f492a_78d7469d",
+      "range": {
+        "startLine": 41,
+        "startChar": 22,
+        "endLine": 41,
+        "endChar": 23
+      },
+      "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "54c2ef72_c30dfe61",
         "filename": "fuchsia/camera/metrics.yaml",
         "patchSetId": 1
@@ -77,6 +125,30 @@
       "writtenOn": "2021-05-26T18:23:33Z",
       "side": 1,
       "message": "Is it possible that this set will increase in size in future? Setting max_event_code to 9 here will make it harder to increase the size of the event_codes set in future.",
+      "range": {
+        "startLine": 51,
+        "startChar": 22,
+        "endLine": 51,
+        "endChar": 23
+      },
+      "revId": "0483be6af3644d72d80bb2d583b448167424cc80",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2feb1503_a646f3c8",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 58718
+      },
+      "writtenOn": "2021-05-26T18:29:15Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "54c2ef72_c30dfe61",
       "range": {
         "startLine": 51,
         "startChar": 22,
