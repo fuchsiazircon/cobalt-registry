@@ -30,18 +30,25 @@ metric_definitions:
   metric_dimensions:
     - dimension: stream_type
       event_codes:
-        # See CameraStreamType in fuchsia.camera2.stream.fidl
-        1: Unknown
-        2: MachineLearning
-        3: Monitoring
+        # The type of the stream is described by combining bit flags defined in
+        # fuchsia.camera2.stream.CameraStreamType.
+        1: MachineLearning
+        2: Monitoring
         4: FullResolution
-        5: DownscaledResolution
-        6: VideoConference
-        7: ExtendedFov
+        5: MachineLeanringFullResolution
+        8: DownScaledResolution
+        9: MachineLearningDownScaledResolution
+        16: VideoConference
+        21: MachineLearningFullResolutionVideoConference
+        32: ExtendedFov
+        48: VideoConferenceExtendedFov
+        53: MachineLearningFullResolutionVideoConferenceExtendedFov
+      # Set this as (2^32 - 1) to accommodate any 32-bit bitmap value.
+      max_event_code: 4294967295
 
     - dimension: error_code
       event_codes:
-        1: Unknown
+        1: General
         2: InvalidFrame             # Corresponding to FrameStatus::ERROR_FRAME
         3: NoMemory                 # Corresponding to FrameStatus::ERROR_BUFFER_FULL
         4: FrameIdInUse
