@@ -3205,3 +3205,305 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/04/08"
+
+
+
+- id: 1000
+  metric_name: total_connected_uptime
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: fleetwise_hourly_local_sum
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: SUM_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 1001
+  metric_name: total_disconnect_count
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  reports:
+    - report_name: fleetwise_occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 1002
+  metric_name: time_to_establish_connection_fleetwise
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: fleetwise_hourly_local_avg
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 1003
+  metric_name: total_time_with_bad_connection_quality
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: fleetwise_hourly_local_sum
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: SUM_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+
+- id: 2000
+  metric_name: connected_uptime_ratio
+  metric_type: INTEGER
+  metric_units_other: "TenThousandth"
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: device_daily_uptime_ratio_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL]
+    - report_name: device_daily_uptime_ratio_stats_system_ver
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 2001
+  metric_name: disconnect_per_day_connected
+  metric_type: INTEGER
+  metric_units_other: "TenThousandth"
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: device_daily_dpdc_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL]
+    - report_name: device_daily_dpdc_stats_system_ver
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 2002
+  metric_name: time_to_establish_connection_per_device
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports:
+    - report_name: device_daily_avg_connect_time_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL]
+    - report_name: device_daily_avg_connect_time_stats_system_ver
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 2003
+  metric_name: time_ratio_with_bad_connection_quality
+  metric_type: INTEGER
+  metric_units_other: "TenThousandth"
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: device_daily_bad_connection_quality_time_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL]
+    - report_name: device_daily_bad_connection_quality_time_stats_system_ver
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+# These metrics will be added when we know what threshold to use for "low uptime",
+# "high disconnect rate", "high avg time to connect", and "frequent bad connection quality".
+# 3000 - Count of devices with low uptime
+# 3001 - Count of devices with high disconnect rate
+# 3002 - Count of devices with high avg time to connect
+# 3003 - Count of devices with frequent bad connection quality
+
+- id: 4000
+  metric_name: connected_uptime_ratio_breakdown
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: UptimeRatio
+      event_codes:
+        0: LessThan75Percent
+        1: 75ToLessThan90Percent
+        2: 90ToLessThan95Percent
+        3: 95ToLessThan99Percent
+        4: 99To100Percent
+  reports:
+    - report_name: fleetwise_occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 4001
+  metric_name: disconnect_per_day_connected_breakdown
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: DpdcRatio
+      event_codes:
+        0: LessThan75Percent
+        1: 75ToLessThan90Percent
+        2: 90ToLessThan95Percent
+        3: 95ToLessThan99Percent
+        4: 99To100Percent
+  reports:
+    - report_name: fleetwise_occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 4002
+  metric_name: disconnect_breakdown_by_device_uptime
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: DeviceUptime
+      event_codes:
+        0: LessThan1Hour
+        1: LessThan3Hours
+        2: LessThan12Hours
+        3: LessThan1Day
+        4: LessThan2Days
+        5: AtLeast2Days
+  reports:
+    - report_name: fleetwise_occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 4003
+  metric_name: disconnect_breakdown_by_connected_duration
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: connected_duration
+      event_codes: *connected_times
+  reports:
+    - report_name: fleetwise_occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+# downtime following a disconnect
+- id: 4004
+  metric_name: downtime_breakdown_by_disconnect_reason
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: downtime
+      event_codes:
+        0: LessThan5Seconds
+        1: LessThan30Seconds
+        2: LessThan1Minute
+        3: LessThan2Minutes
+        4: LessThan5Minutes
+        5: AtLeast5Minutes
+    - *disconnect_reasons_dim
+    - *disconnect_sources_dim
+  reports:
+    - report_name: fleetwise_occurrence_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
+
+- id: 5000
+  metric_name: connected_network_security_type
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: security_type
+      event_codes: *protections
+  reports:
+    - report_name: device_daily_occurrence
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL]
+    - report_name: device_daily_occurrence_system_ver
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/25"
