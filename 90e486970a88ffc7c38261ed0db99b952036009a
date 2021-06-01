@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6a7c90e_064fc06e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-06-01T19:08:02Z",
+      "side": 1,
+      "message": "Ping glamrock@ for privacy approval",
+      "revId": "90e486970a88ffc7c38261ed0db99b952036009a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
