@@ -58,4 +58,3 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/05/18"
-    also_log_locally: true
