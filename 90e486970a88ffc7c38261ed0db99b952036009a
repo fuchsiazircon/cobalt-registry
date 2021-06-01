@@ -16,6 +16,23 @@
       "message": "Ping glamrock@ for privacy approval",
       "revId": "90e486970a88ffc7c38261ed0db99b952036009a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c921c7d_bc8ce884",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-06-01T19:12:40Z",
+      "side": 1,
+      "message": "LGTM for Privacy.",
+      "revId": "90e486970a88ffc7c38261ed0db99b952036009a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
