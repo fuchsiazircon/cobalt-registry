@@ -58,6 +58,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6869d204_6725eef7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 3226,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-06-07T19:29:38Z",
+      "side": 1,
+      "message": "I was going for an ambiguous name, partly because it\u0027s faster to say, partly because calculating it is a bit nuanced (e.g. we may not count the duration before being connected, even though the device can be said to be near saved network during that time). All things considered, though, I think what you suggest would be less confusing than the existing name.\n\nChanged to use `total_wlan_uptime_near_saved_network`.",
+      "parentUuid": "a5814209_c878c024",
+      "range": {
+        "startLine": 3226,
+        "startChar": 15,
+        "endLine": 3226,
+        "endChar": 39
+      },
+      "revId": "f3b876fbe7150aecb15a8d83f3c7a0ae64034f34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7a2a1c53_db66ac83",
@@ -104,6 +128,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "81980288_12cff0b8",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 3445,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-06-07T19:29:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "75dc8569_0a76be09",
+      "range": {
+        "startLine": 3444,
+        "startChar": 0,
+        "endLine": 3445,
+        "endChar": 25
+      },
+      "revId": "f3b876fbe7150aecb15a8d83f3c7a0ae64034f34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0ceda498_585e335d",
@@ -129,6 +177,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c785f146_d8df52e8",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 3486,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-06-07T19:29:38Z",
+      "side": 1,
+      "message": "Oops, these ratios are supposed to be different, not like the uptime ratio. Let me know what you think of the dimensions now.",
+      "parentUuid": "0ceda498_585e335d",
+      "range": {
+        "startLine": 3485,
+        "startChar": 0,
+        "endLine": 3486,
+        "endChar": 25
+      },
+      "revId": "f3b876fbe7150aecb15a8d83f3c7a0ae64034f34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1511f1a4_7cbe5b6d",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 13
@@ -140,6 +212,30 @@
       "writtenOn": "2021-06-07T14:58:23Z",
       "side": 1,
       "message": "we see a lot of disconnects that happen within the first 30 or so seconds (e.g. at 5 seconds). I wonder if we should breakdown the lower end of the range further, since a disconnect at 5 seconds is very different than a disconnect at 45 minutes. \n\nPerhaps:\n- LessThan30Seconds\n- LessThan5Minutes\n- LessThan1Hours\n- ... rest as you have them",
+      "range": {
+        "startLine": 3499,
+        "startChar": 0,
+        "endLine": 3499,
+        "endChar": 24
+      },
+      "revId": "f3b876fbe7150aecb15a8d83f3c7a0ae64034f34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "746cd0d6_739e9e4f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 3499,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-06-07T19:29:38Z",
+      "side": 1,
+      "message": "Before I make the change here, I want to check first whether you intend to comment on this one vs the metric with \"connected duration\" breakdown (metric 4003).  I have incorporated your suggestion to that metric instead.  My understand is that for this metric, the key breakdown is on the \u003c 1 day and \u003e\u003d 1 day bound, rather than the lower end?",
+      "parentUuid": "1511f1a4_7cbe5b6d",
       "range": {
         "startLine": 3499,
         "startChar": 0,
