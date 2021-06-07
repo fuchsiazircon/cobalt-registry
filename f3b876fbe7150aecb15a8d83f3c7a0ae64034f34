@@ -129,6 +129,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "78ad5140_e61d33e5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 3331,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2021-06-07T19:33:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4746548a_95f781d6",
+      "range": {
+        "startLine": 3331,
+        "startChar": 33,
+        "endLine": 3331,
+        "endChar": 62
+      },
+      "revId": "f3b876fbe7150aecb15a8d83f3c7a0ae64034f34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "75dc8569_0a76be09",
@@ -223,6 +247,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "005923b6_d450fb7e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 3486,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2021-06-07T19:33:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c785f146_d8df52e8",
+      "range": {
+        "startLine": 3485,
+        "startChar": 0,
+        "endLine": 3486,
+        "endChar": 25
+      },
+      "revId": "f3b876fbe7150aecb15a8d83f3c7a0ae64034f34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1511f1a4_7cbe5b6d",
@@ -260,6 +308,30 @@
       "side": 1,
       "message": "Before I make the change here, I want to check first whether you intend to comment on this one vs the metric with \"connected duration\" breakdown (metric 4003).  I have incorporated your suggestion to that metric instead.  My understand is that for this metric, the key breakdown is on the \u003c 1 day and \u003e\u003d 1 day bound, rather than the lower end?",
       "parentUuid": "1511f1a4_7cbe5b6d",
+      "range": {
+        "startLine": 3499,
+        "startChar": 0,
+        "endLine": 3499,
+        "endChar": 24
+      },
+      "revId": "f3b876fbe7150aecb15a8d83f3c7a0ae64034f34",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4f82d5e_401ad83f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 3499,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2021-06-07T19:33:29Z",
+      "side": 1,
+      "message": "Ah, yes, this makes sense, I had indeed misread it",
+      "parentUuid": "746cd0d6_739e9e4f",
       "range": {
         "startLine": 3499,
         "startChar": 0,
