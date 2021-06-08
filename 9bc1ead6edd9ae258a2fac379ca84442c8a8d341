@@ -50,6 +50,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "f15e7c23_a7fbdae6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 17
+      },
+      "lineNbr": 3230,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-06-08T21:39:20Z",
+      "side": 1,
+      "message": "Yea, I wanted to capture just a subset of values rather than all the values, especially since the YAML parser uses by Cobalt doesn\u0027t allow overwriting the key when merging, unlike some examples I have seen online.",
+      "parentUuid": "ea1ae6ed_e54cd6ac",
+      "range": {
+        "startLine": 3230,
+        "startChar": 2,
+        "endLine": 3230,
+        "endChar": 4
+      },
+      "revId": "9bc1ead6edd9ae258a2fac379ca84442c8a8d341",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "0b87c3b1_c8f50a16",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 17
@@ -61,6 +85,30 @@
       "writtenOn": "2021-06-08T20:14:00Z",
       "side": 1,
       "message": "Just a reminder that if the logging API is called without specifying a dimension, it implicitly gets cast to event code 0.  So if you for some reason expect any client code might do that, you might consider starting your event code numbering at 1.",
+      "range": {
+        "startLine": 3620,
+        "startChar": 8,
+        "endLine": 3620,
+        "endChar": 28
+      },
+      "revId": "9bc1ead6edd9ae258a2fac379ca84442c8a8d341",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1de54b36_bdeff19e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 17
+      },
+      "lineNbr": 3620,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-06-08T21:39:20Z",
+      "side": 1,
+      "message": "Done.\n\nThanks for the call out. I started these at 0 out of habit.",
+      "parentUuid": "0b87c3b1_c8f50a16",
       "range": {
         "startLine": 3620,
         "startChar": 8,
