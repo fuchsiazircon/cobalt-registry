@@ -26,6 +26,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "ea1ae6ed_e54cd6ac",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 17
+      },
+      "lineNbr": 3230,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-06-08T20:19:29Z",
+      "side": 1,
+      "message": "Nevermind, IIUC now it is required since the anchor is for the scope below, which in this metric definition is an indent level higher.",
+      "parentUuid": "8d1cebad_1c9db88a",
+      "range": {
+        "startLine": 3230,
+        "startChar": 2,
+        "endLine": 3230,
+        "endChar": 4
+      },
+      "revId": "9bc1ead6edd9ae258a2fac379ca84442c8a8d341",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "0b87c3b1_c8f50a16",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 17
