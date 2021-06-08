@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5039c265_f118bd82",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 16
+      },
+      "lineNbr": 3540,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-06-08T19:30:51Z",
+      "side": 1,
+      "message": "Some of these anchors aren\u0027t needed. You may want to remove them.",
+      "range": {
+        "startLine": 3540,
+        "startChar": 13,
+        "endLine": 3540,
+        "endChar": 51
+      },
+      "revId": "3bb1bf30f48a46b7c79b67bb4f6dbe4620dc145f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
