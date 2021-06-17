@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b3848d4_23104bef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 58718
+      },
+      "writtenOn": "2021-06-17T04:35:03Z",
+      "side": 1,
+      "message": "Trivially rebased on ToT.",
+      "revId": "53e0f537ce5f819ff9308b5f75827304821977fa",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
