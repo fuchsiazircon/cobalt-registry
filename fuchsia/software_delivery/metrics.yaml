@@ -1688,3 +1688,62 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/03/30"
+
+
+################################################################################
+# Package Cache Unexpected Pkgfs Needs
+#
+# Occurs whenever the package cache finishes staging the blobs for a package,
+# triggers pkgfs to start serving the package directory, and pkgfs determines
+# some content blobs are still needed. Logs an event per occurence. Expected to
+# never happen.
+################################################################################
+- id: 24
+  replacement_metric_id: 124
+  metric_name: pkg_cache_unexpected_pkgfs_needs
+  metric_type: EVENT_COUNT
+  metric_dimensions:
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: PER_DEVICE_NUMERIC_STATS
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: hist
+      id: 2
+      report_type: PER_DEVICE_HISTOGRAM
+      int_buckets: &upn_buckets
+        linear:
+          floor: 0
+          num_buckets: 50
+          step_size: 1
+      window_size:
+        - 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/30"
+
+- id: 124
+  metric_name: pkg_cache_unexpected_pkgfs_needs_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets: *upn_buckets
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/03/30"
