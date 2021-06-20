@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffce2575_aa732494",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1632,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2021-06-20T23:15:36Z",
+      "side": 1,
+      "message": "should I also be including legacy metric definitions for new ones?",
+      "range": {
+        "startLine": 1631,
+        "startChar": 1,
+        "endLine": 1632,
+        "endChar": 28
+      },
+      "revId": "2d592b396f1f4da96ffc6418538fd4ccd67aea1f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
