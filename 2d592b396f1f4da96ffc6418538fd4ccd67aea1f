@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d1104ed8_0e1da237",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1632,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2021-06-21T19:21:49Z",
+      "side": 1,
+      "message": "I\u0027d be fine with manual queries for this one as long as I have a way to do that.  This is a metric I hope to never see fire.",
+      "parentUuid": "5f1afdc9_c08c06b7",
+      "range": {
+        "startLine": 1631,
+        "startChar": 1,
+        "endLine": 1632,
+        "endChar": 28
+      },
+      "revId": "2d592b396f1f4da96ffc6418538fd4ccd67aea1f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ce67f3cc_e6b0fd13",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 1
@@ -61,6 +85,30 @@
       "writtenOn": "2021-06-21T06:55:21Z",
       "side": 1,
       "message": "the reports are namespaced to the metrics, so we don\u0027t need to prefix them. this is my fault from a long time ago.",
+      "range": {
+        "startLine": 1707,
+        "startChar": 19,
+        "endLine": 1707,
+        "endChar": 45
+      },
+      "revId": "2d592b396f1f4da96ffc6418538fd4ccd67aea1f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75282e13_cc6fe865",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1707,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2021-06-21T19:21:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ce67f3cc_e6b0fd13",
       "range": {
         "startLine": 1707,
         "startChar": 19,
