@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "578962fc_e3a766da",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1632,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-06-21T19:31:24Z",
+      "side": 1,
+      "message": "One thing to keep in mind, is that if you *don\u0027t* add a legacy metric definition, you will need to send this new metric to the new \u0027fuchsia.metrics\u0027 FIDL service, instead of \u0027fuchsia.cobalt\u0027. Here is some more detail about migrating fully to Cobalt 1.1: go/tq-cobalt-migrate-to-1.1",
+      "parentUuid": "d1104ed8_0e1da237",
+      "range": {
+        "startLine": 1631,
+        "startChar": 1,
+        "endLine": 1632,
+        "endChar": 28
+      },
+      "revId": "2d592b396f1f4da96ffc6418538fd4ccd67aea1f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ce67f3cc_e6b0fd13",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 1
