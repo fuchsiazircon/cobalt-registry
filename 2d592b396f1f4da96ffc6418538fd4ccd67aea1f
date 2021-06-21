@@ -22,6 +22,53 @@
       },
       "revId": "2d592b396f1f4da96ffc6418538fd4ccd67aea1f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5f1afdc9_c08c06b7",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1632,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-06-21T06:55:21Z",
+      "side": 1,
+      "message": "it looks like the tables for the v1.1 metrics are getting data but the automatically generated dashboards aren\u0027t created yet, so i think you should be making legacy definitions only if you want some pre-made dashboards in the short term. cobalt team can correct me if i\u0027m wrong, please :)",
+      "parentUuid": "ffce2575_aa732494",
+      "range": {
+        "startLine": 1631,
+        "startChar": 1,
+        "endLine": 1632,
+        "endChar": 28
+      },
+      "revId": "2d592b396f1f4da96ffc6418538fd4ccd67aea1f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce67f3cc_e6b0fd13",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1707,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2021-06-21T06:55:21Z",
+      "side": 1,
+      "message": "the reports are namespaced to the metrics, so we don\u0027t need to prefix them. this is my fault from a long time ago.",
+      "range": {
+        "startLine": 1707,
+        "startChar": 19,
+        "endLine": 1707,
+        "endChar": 45
+      },
+      "revId": "2d592b396f1f4da96ffc6418538fd4ccd67aea1f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
