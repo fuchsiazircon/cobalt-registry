@@ -96,6 +96,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "52a0ec51_2097082e",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1632,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2021-06-21T21:32:59Z",
+      "side": 1,
+      "message": "Ah, good to know, thanks.  We don\u0027t have that plumbing in place yet, so I added a legacy metric too.",
+      "parentUuid": "578962fc_e3a766da",
+      "range": {
+        "startLine": 1631,
+        "startChar": 1,
+        "endLine": 1632,
+        "endChar": 28
+      },
+      "revId": "2d592b396f1f4da96ffc6418538fd4ccd67aea1f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ce67f3cc_e6b0fd13",
