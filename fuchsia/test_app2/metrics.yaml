@@ -553,6 +553,41 @@ metric_definitions:
       # Max is one hour in milliseconds.
       max_value: 3600000
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    #####################################################################
+    # update_duration_device_histograms
+    #
+    # This is a fictional report used for the development of Cobalt 1.1.
+    # For each registered update stage and each error code, we report
+    # a histogram of the mean duration of that update stage for each day
+    # on each device.
+    #####################################################################
+    - report_name: update_duration_device_histograms
+      id: 5
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_procedure: MEAN
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 1
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: update_duration_device_histograms_privacy
+      id: 6
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_procedure: MEAN
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: LOW_PRIVACY
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 1
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2022/04/08"
