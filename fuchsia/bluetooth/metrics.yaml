@@ -39,7 +39,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 - id: 103
   metric_name: a2dp_codec_availability_migrated
@@ -54,7 +54,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 
 #####################################################################
@@ -90,7 +90,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 - id: 104
   metric_name: pairing_method_migrated
@@ -105,7 +105,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 
 
@@ -151,7 +151,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 - id: 105
   metric_name: pairing_result_migrated
@@ -166,7 +166,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 
 #####################################################################
@@ -196,7 +196,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 - id: 106
   metric_name: l2cap_open_channel_migrated
@@ -211,7 +211,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 
 #####################################################################
@@ -242,7 +242,7 @@ metric_definitions:
       local_privacy_noise_level: NONE
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 - id: 107
   metric_name: a2dp_remote_codec_availability_migrated
@@ -256,7 +256,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 
 #####################################################################
@@ -316,7 +316,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 - id: 108
   metric_name: a2dp_stream_duration_in_seconds_migrated
@@ -341,7 +341,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 #####################################################################
 # bt_host_adapter_event
@@ -406,7 +406,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 #####################################################################
 # bt_host_peer_bonding_event
@@ -449,7 +449,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 #####################################################################
 # bt_host_peer_connection_event
@@ -492,7 +492,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 
 #####################################################################
@@ -513,7 +513,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 #####################################################################
 # avrcp_connections
@@ -551,7 +551,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 #####################################################################
 # avrcp_errors
@@ -576,7 +576,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 #####################################################################
 # avrcp_remote_peer_capabilities
@@ -605,7 +605,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
 
 #####################################################################
 # avrcp_distinct_remote_peer_capabilities
@@ -627,4 +627,33 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/29"
+    expiration_date: "2022/06/29"
+
+#####################################################################
+# gatt_connections
+# Logged whenever a remote peer device connects to GATT. We log
+# unique devices that use GATT in a day (1_day_actives) and total
+# count of gatt connections across the fleet
+#####################################################################
+- id: 17
+  metric_name: gatt_connections
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  reports:
+    - report_name: fleetwide_occurences
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  - report_name: 1_day_active
+      id: 2
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      report_type: UNIQUE_DEVICE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/06/29"
+
+
