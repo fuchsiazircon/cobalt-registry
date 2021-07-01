@@ -35,7 +35,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 
 - id: 101
   metric_name: batch_iterator_get_next_requests_migrated
@@ -50,7 +50,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 ################################################################################
 # GetNext Errors
 #
@@ -83,7 +83,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 
 - id: 102
   metric_name: batch_iterator_get_next_errors_migrated
@@ -98,7 +98,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 ################################################################################
 # GetNext Result Count
 #
@@ -130,7 +130,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 
 - id: 103
   metric_name: batch_iterator_get_next_result_count_migrated
@@ -145,7 +145,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 ################################################################################
 # GetNext Result Errors
 #
@@ -177,7 +177,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 
 - id: 104
   metric_name: batch_iterator_get_next_result_errors_migrated
@@ -192,7 +192,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 ################################################################################
 # Component timeouts count
 #
@@ -225,7 +225,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 
 - id: 105
   metric_name: component_timeouts_count_migrated
@@ -240,7 +240,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 ################################################################################
 # Archive Accessor Connections
 #
@@ -267,7 +267,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 
 - id: 106
   metric_name: archive_accessor_connections_opened_migrated
@@ -282,7 +282,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 ################################################################################
 # Lifecycle Events Observed
 #
@@ -309,7 +309,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 
 - id: 107
   metric_name: lifecycle_events_observed_migrated
@@ -324,7 +324,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 ################################################################################
 # Schema Truncation Count
 #
@@ -356,7 +356,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
 
 - id: 108
   metric_name: schema_truncation_count_migrated
@@ -371,4 +371,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/12"
+    expiration_date: "2022/07/01"
