@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3da3ad38_afe23c28",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 21
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-07-20T14:40:38Z",
+      "side": 1,
+      "message": "ping glamrock@ or enoharemaien@ for privacy approval",
+      "revId": "24939553b4d540f858fde5d614acdb950d876093",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
