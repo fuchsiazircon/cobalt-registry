@@ -352,6 +352,13 @@ metric_definitions:
           num_buckets: 20  # max: 40K
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: unique_device_count
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [OS]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/05/06"
