@@ -188,6 +188,30 @@
       },
       "revId": "6f6c8bae4e31085239b50545159815dab65cf285",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d44f9313_809c4bec",
+        "filename": "projects.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 39465
+      },
+      "writtenOn": "2021-07-21T20:18:10Z",
+      "side": 1,
+      "message": "I already see e.g. connectivity_wlan and camera as projects, which have drivers, so maybe since we\u0027re proposing adding metrics initially to a specific driver, we should aim for a smaller category.\n\nIs there anything wrong with having e.g. i2c, usb, pci, etc. as projects with just a few metrics each?  I don\u0027t think we have a concept yet for metrics that would be common across all drivers, although if we come up with that later we could certainly add a project for that.",
+      "parentUuid": "71aae370_3a1a9445",
+      "range": {
+        "startLine": 105,
+        "startChar": 23,
+        "endLine": 105,
+        "endChar": 30
+      },
+      "revId": "6f6c8bae4e31085239b50545159815dab65cf285",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
