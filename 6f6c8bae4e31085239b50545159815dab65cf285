@@ -260,6 +260,30 @@
       },
       "revId": "6f6c8bae4e31085239b50545159815dab65cf285",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b422951_641ef941",
+        "filename": "projects.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 105,
+      "author": {
+        "id": 31868
+      },
+      "writtenOn": "2021-07-21T21:11:38Z",
+      "side": 1,
+      "message": "Great, using smaller projects sounds good to me -- changed this one from drivers to sdmmc",
+      "parentUuid": "9f8c8a05_4ed62edb",
+      "range": {
+        "startLine": 105,
+        "startChar": 23,
+        "endLine": 105,
+        "endChar": 30
+      },
+      "revId": "6f6c8bae4e31085239b50545159815dab65cf285",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
