@@ -49,6 +49,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3e935ad0_3231bafd",
+        "filename": "projects.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-07-21T18:10:41Z",
+      "side": 1,
+      "message": "To avoid breakage, this should be done before this CL lands.",
+      "parentUuid": "2df57e4a_4b38d4d5",
+      "range": {
+        "startLine": 28,
+        "startChar": 21,
+        "endLine": 28,
+        "endChar": 57
+      },
+      "revId": "6f6c8bae4e31085239b50545159815dab65cf285",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "30bcea70_0baa0c20",
         "filename": "projects.yaml",
         "patchSetId": 2
