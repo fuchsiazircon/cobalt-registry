@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "03d67ce7_b8d48327",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5395
+      },
+      "writtenOn": "2021-07-23T03:07:28Z",
+      "side": 1,
+      "message": "Hi Randall,\n\nI added a very simple metric to simply count the occurrences of when a vsync has not been observed for 10 seconds. Let me know if you think this is insufficient and more nuance is needed. FWIW we can always add additional metrics/histograms if you\u0027re interested in more numerical stats.",
+      "revId": "5aeebd11a5de937cf9bc01e349d7fee38bce7f42",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
