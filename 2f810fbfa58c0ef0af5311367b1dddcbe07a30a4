@@ -39,6 +39,30 @@
       },
       "revId": "2f810fbfa58c0ef0af5311367b1dddcbe07a30a4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84c6a2e6_f238936e",
+        "filename": "fuchsia/display/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 5395
+      },
+      "writtenOn": "2021-07-23T16:34:47Z",
+      "side": 1,
+      "message": "As you may have seen in the other CL, it\u0027s a stall count rather than a \"missed-vsyncs\" count. So if a device pauses for 10.035 seconds we should see the count increase by 1. If it continues to remain stalled then the counter won\u0027t go up unless a new vsync comes and another 10 seconds elapse with no vsyncs that follow.",
+      "parentUuid": "6655d87d_4bf3cc4c",
+      "range": {
+        "startLine": 11,
+        "startChar": 1,
+        "endLine": 11,
+        "endChar": 2
+      },
+      "revId": "2f810fbfa58c0ef0af5311367b1dddcbe07a30a4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
