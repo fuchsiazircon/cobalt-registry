@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fde374e0_f1a14af8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5395
+      },
+      "writtenOn": "2021-07-23T03:51:04Z",
+      "side": 1,
+      "message": "rlb@: Please review the metric definition and leave feedback\nstevefung@: cobalt OWNER review",
+      "revId": "2f810fbfa58c0ef0af5311367b1dddcbe07a30a4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
