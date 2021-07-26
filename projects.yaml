@@ -26,7 +26,11 @@
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
+<<<<<<< HEAD   (6727f4 Add report to track how many instances of Cobalt are running)
   # Next project ID:  9
+=======
+  # Next project ID:  11
+>>>>>>> CHANGE (37060d [display] Add fuchsia display project and metric)
   projects:
 
 ################################################################################
@@ -102,3 +106,12 @@
     - project_name:    camera
       project_id:      8
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
+<<<<<<< HEAD   (6727f4 Add report to track how many instances of Cobalt are running)
+=======
+    - project_name:    sdmmc
+      project_id:      9
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    display
+      project_id:      10
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+>>>>>>> CHANGE (37060d [display] Add fuchsia display project and metric)
