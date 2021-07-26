@@ -46,6 +46,30 @@
       },
       "revId": "9c8748f3a30a189bb45317a6545d0fe4fe591e14",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d58349e2_cf20ea35",
+        "filename": "projects.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 107,
+      "author": {
+        "id": 5395
+      },
+      "writtenOn": "2021-07-26T21:11:38Z",
+      "side": 1,
+      "message": "OK, in that case I\u0027ll remove it.",
+      "parentUuid": "2aa2715a_5517dd35",
+      "range": {
+        "startLine": 105,
+        "startChar": 4,
+        "endLine": 107,
+        "endChar": 65
+      },
+      "revId": "9c8748f3a30a189bb45317a6545d0fe4fe591e14",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
