@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d61bf66_ff94d335",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-07-29T23:14:36Z",
+      "side": 1,
+      "message": "Added Griffin for privacy review.",
+      "revId": "3d136fd653f3bbbda18677cbb146b3f4f282df67",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ada1515f_0a2b354f",
+        "filename": "fuchsia/input/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-07-29T23:14:36Z",
+      "side": 1,
+      "message": "Can you add to these comments how and how often this data is going to be sent to Cobalt? Also are you taking the maximum over some time period?",
+      "range": {
+        "startLine": 19,
+        "startChar": 2,
+        "endLine": 19,
+        "endChar": 11
+      },
+      "revId": "3d136fd653f3bbbda18677cbb146b3f4f282df67",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2fc8ec29_8a140a5d",
+        "filename": "fuchsia/input/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-07-29T23:14:36Z",
+      "side": 1,
+      "message": "I assume you are doing the averaging yourself. If so, does taking the MAX of the averages over the hour make sense? Perhaps a different aggregation procedure would be more suitable to averaged values, such as MEAN or MEDIAN?",
+      "range": {
+        "startLine": 67,
+        "startChar": 35,
+        "endLine": 67,
+        "endChar": 48
+      },
+      "revId": "3d136fd653f3bbbda18677cbb146b3f4f282df67",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
