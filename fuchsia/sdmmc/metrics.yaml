@@ -98,6 +98,14 @@ metric_definitions:
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *sdio_error_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: histogram_30day
+      id: 3
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_30_DAYS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *sdio_error_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/07/27"
@@ -113,7 +121,7 @@ metric_definitions:
   metric_type: INTEGER
   metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
   reports:
-    - report_name: INTEGER
+    - report_name: histogram
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
@@ -124,6 +132,14 @@ metric_definitions:
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *sdio_error_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: histogram_30day
+      id: 3
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_30_DAYS
       privacy_level: NO_ADDED_PRIVACY
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *sdio_error_buckets
