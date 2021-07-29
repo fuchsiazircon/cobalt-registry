@@ -113,7 +113,7 @@ metric_definitions:
   metric_type: INTEGER
   metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
   reports:
-    - report_name: INTEGER
+    - report_name: histogram
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
