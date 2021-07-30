@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c3e35776_cd581db8",
+        "filename": "fuchsia/input/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 31868
+      },
+      "writtenOn": "2021-07-30T16:29:52Z",
+      "side": 1,
+      "message": "The maximum isn\u0027t taken over some time period, it\u0027s just continuously updated while the device is running. Let me know if the new comment makes sense",
+      "parentUuid": "ada1515f_0a2b354f",
+      "range": {
+        "startLine": 19,
+        "startChar": 2,
+        "endLine": 19,
+        "endChar": 11
+      },
+      "revId": "3d136fd653f3bbbda18677cbb146b3f4f282df67",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2fc8ec29_8a140a5d",
         "filename": "fuchsia/input/metrics.yaml",
         "patchSetId": 1
@@ -54,6 +78,30 @@
       "writtenOn": "2021-07-29T23:14:36Z",
       "side": 1,
       "message": "I assume you are doing the averaging yourself. If so, does taking the MAX of the averages over the hour make sense? Perhaps a different aggregation procedure would be more suitable to averaged values, such as MEAN or MEDIAN?",
+      "range": {
+        "startLine": 67,
+        "startChar": 35,
+        "endLine": 67,
+        "endChar": 48
+      },
+      "revId": "3d136fd653f3bbbda18677cbb146b3f4f282df67",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05aac3e1_d97d5967",
+        "filename": "fuchsia/input/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 67,
+      "author": {
+        "id": 31868
+      },
+      "writtenOn": "2021-07-30T16:29:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2fc8ec29_8a140a5d",
       "range": {
         "startLine": 67,
         "startChar": 35,
