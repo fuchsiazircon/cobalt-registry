@@ -41,7 +41,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 14
   metric_name: client_assoc_rssi_migrated
@@ -62,7 +62,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Client Beacon RSSI [dBm]
@@ -96,7 +96,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 15
   metric_name: client_beacon_rssi_migrated
@@ -117,7 +117,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 # IDs 8-13 were already used
 
@@ -139,7 +139,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 102
   metric_name: connection_attempts_migrated
@@ -153,7 +153,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection success with attempts breakdown
@@ -207,7 +207,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 103
   metric_name: connection_success_with_attempts_breakdown_migrated
@@ -222,7 +222,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection result
@@ -267,7 +267,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection result
@@ -307,7 +307,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/12"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection result post network selection
@@ -338,7 +338,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection result per RSSI (post network selection)
@@ -375,7 +375,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection failure
@@ -409,7 +409,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 117
   metric_name: connection_failure_migrated
@@ -426,7 +426,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/12"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection result per SNR (post network selection)
@@ -451,7 +451,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/06"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Successive connection failure
@@ -489,7 +489,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Successive connection failure breakdown
@@ -539,7 +539,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Scan result
@@ -573,7 +573,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 132
   metric_name: scan_result_migrated
@@ -588,7 +588,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Scan failure
@@ -619,7 +619,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 134
   metric_name: scan_failure_migrated
@@ -634,7 +634,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Network selection failure
@@ -661,7 +661,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # No-compatible network failure - group cipher
@@ -698,7 +698,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # No-compatible network failure - AKM
@@ -735,7 +735,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # No-compatible network failure - pairwise cipher
@@ -759,7 +759,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # No-compatible network failure - suites
@@ -803,7 +803,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Authentication failure
@@ -839,7 +839,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Authentication failure per RSSI
@@ -867,7 +867,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Association failure
@@ -902,7 +902,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Association failure per RSSI
@@ -930,7 +930,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Establish RSNA failure
@@ -957,7 +957,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Establish RSNA failure high-level error
@@ -985,7 +985,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Establish RSNA failure low-level error
@@ -1068,7 +1068,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Establish RSNA failure msg-specific error
@@ -1112,7 +1112,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Establish RSNA failure progress
@@ -1143,7 +1143,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection setup time (unit: microseconds)
@@ -1172,7 +1172,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 205
   metric_name: connection_setup_time_migrated
@@ -1188,7 +1188,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection setup time per result (unit: microseconds)
@@ -1221,7 +1221,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 206
   metric_name: connection_setup_time_per_result_migrated
@@ -1238,7 +1238,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection setup time without scan (unit: microseconds)
@@ -1268,7 +1268,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 207
   metric_name: connection_setup_time_without_scan_migrated
@@ -1284,7 +1284,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection setup time without scan per result (unit: microseconds)
@@ -1316,7 +1316,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 208
   metric_name: connection_setup_time_without_scan_per_result_migrated
@@ -1333,7 +1333,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection time without scan per RSSI (unit: microseconds)
@@ -1365,7 +1365,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 209
   metric_name: connection_setup_time_without_scan_per_rssi_migrated
@@ -1382,7 +1382,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Scan time (unit: microseconds)
@@ -1413,7 +1413,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 215
   metric_name: scan_time_migrated
@@ -1429,7 +1429,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Scan time per scan result (unit: microseconds)
@@ -1461,7 +1461,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 216
   metric_name: scan_time_per_result_migrated
@@ -1478,7 +1478,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Scan time per scan type (unit: microseconds)
@@ -1510,7 +1510,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 217
   metric_name: scan_time_per_scan_type_migrated
@@ -1527,7 +1527,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Scan time per join or discovery (unit: microseconds)
@@ -1560,7 +1560,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 218
   metric_name: scan_time_per_join_or_discovery_migrated
@@ -1577,7 +1577,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Scan time per client state (unit: microseconds)
@@ -1609,7 +1609,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 219
   metric_name: scan_time_per_client_state_migrated
@@ -1626,7 +1626,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Authentication time (unit: microseconds)
@@ -1656,7 +1656,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 222
   metric_name: authentication_time_migrated
@@ -1672,7 +1672,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Authentication time per RSSI (unit: microseconds)
@@ -1704,7 +1704,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 223
   metric_name: authentication_time_per_rssi_migrated
@@ -1721,7 +1721,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Association time (unit: microseconds)
@@ -1750,7 +1750,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 232
   metric_name: association_time_migrated
@@ -1766,7 +1766,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Association time per RSSI (unit: microseconds)
@@ -1798,7 +1798,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 233
   metric_name: association_time_per_rssi_migrated
@@ -1815,7 +1815,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 
 ################################################################################
@@ -1846,7 +1846,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 243
   metric_name: establish_rsna_time_migrated
@@ -1863,7 +1863,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Establish RSNA time per RSSI (unit: microseconds)
@@ -1895,7 +1895,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 244
   metric_name: establish_rsna_time_per_rssi_migrated
@@ -1912,7 +1912,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Start supplicant time (unit: microseconds)
@@ -1944,7 +1944,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 245
   metric_name: start_supplicant_time_migrated
@@ -1960,7 +1960,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection queued time (unit: microseconds)
@@ -1991,7 +1991,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 251
   metric_name: connection_queued_time_migrated
@@ -2007,7 +2007,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection gap time (unit: microseconds)
@@ -2034,7 +2034,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 262
   metric_name: connection_gap_time_migrated
@@ -2050,7 +2050,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection gap time breakdown (unit: microseconds)
@@ -2079,7 +2079,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 263
   metric_name: connection_gap_time_breakdown_migrated
@@ -2096,7 +2096,7 @@ metric_definitions:
       system_profile_field: []
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection count by duration
@@ -2137,7 +2137,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 305
   metric_name: connection_count_by_duration_migrated
@@ -2164,7 +2164,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Lost connection counts
@@ -2196,7 +2196,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection uptime ping
@@ -2230,7 +2230,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 - id: 306
   metric_name: connection_uptime_ping_migrated
@@ -2254,7 +2254,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/29"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Disconnect counts
@@ -2276,7 +2276,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/02"
+    expiration_date: "2022/08/01"
 
 - id: 307
   metric_name: disconnect_count_migrated
@@ -2297,7 +2297,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/02"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Disconnect counts breakdown
@@ -2332,7 +2332,7 @@ metric_definitions:
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/02"
+    expiration_date: "2022/08/01"
 
 - id: 308
   metric_name: disconnect_count_breakdown_migrated
@@ -2349,7 +2349,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/12"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Disconnect reason code
@@ -2403,7 +2403,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/04/19"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Disconnect reason average population
@@ -2444,7 +2444,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/04/19"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Scan results received
@@ -2482,7 +2482,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/07/30"
+    expiration_date: "2022/08/01"
 
 - id: 321
   metric_name: scan_results_received_migrated
@@ -2511,7 +2511,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/07/30"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Saved network observed in scan result
@@ -2549,7 +2549,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/07/30"
+    expiration_date: "2022/08/01"
 
 - id: 322
   metric_name: saved_network_in_scan_result_migrated
@@ -2578,7 +2578,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/07/30"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Saved networks
@@ -2614,7 +2614,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/07/30"
+    expiration_date: "2022/08/01"
 
 - id: 323
   metric_name: saved_networks_migrated
@@ -2642,7 +2642,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/07/30"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Saved configuration for saved network
@@ -2680,7 +2680,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/07/30"
+    expiration_date: "2022/08/01"
 - id: 324
   metric_name: saved_configurations_for_saved_network_migrated
   metric_type: OCCURRENCE
@@ -2708,7 +2708,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/07/30"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Last successful scan age when performing a scan
@@ -2733,7 +2733,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/14"
+    expiration_date: "2022/08/01"
 
 - id: 325
   metric_name: last_scan_age_when_scan_requested_migrated
@@ -2749,7 +2749,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/14"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Active scan requested
@@ -2796,7 +2796,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/14"
+    expiration_date: "2022/08/01"
 
 - id: 326
   metric_name: active_scan_requested_for_network_selection_migrated
@@ -2832,7 +2832,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/14"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Saved network observed in active scan result
@@ -2880,7 +2880,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/14"
+    expiration_date: "2022/08/01"
 
 - id: 327
   metric_name: saved_network_in_scan_result_with_active_scan_migrated
@@ -2917,7 +2917,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/14"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Connection attempt at Policy layer
@@ -2962,7 +2962,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/02"
+    expiration_date: "2022/08/01"
 
 - id: 329
   metric_name: policy_connection_attempt_migrated
@@ -2997,7 +2997,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/02"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Disconnection at Policy layer
@@ -3045,7 +3045,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/02"
+    expiration_date: "2022/08/01"
 
 - id: 330
   metric_name: policy_disconnection_migrated
@@ -3080,7 +3080,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/02"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Client functionality up-time at the policy layer.
@@ -3108,7 +3108,7 @@ metric_definitions:
         - 7
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/11"
+    expiration_date: "2022/08/01"
 
 - id: 331
   metric_name: client_connections_enabled_duration_migrated
@@ -3132,7 +3132,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/11"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Access point up-time at the policy layer.
@@ -3160,7 +3160,7 @@ metric_definitions:
         - 7
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/11"
+    expiration_date: "2022/08/01"
 
 - id: 332
   metric_name: access_point_enabled_duration_migrated
@@ -3184,7 +3184,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/11"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Firmware recovery occurrence in brcmfmac driver..
@@ -3204,7 +3204,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/04/08"
+    expiration_date: "2022/08/01"
 
 
 ##########################
@@ -3240,7 +3240,7 @@ metric_definitions:
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
     meta_data:
       max_release_stage: GA
-      expiration_date: "2022/05/25"
+      expiration_date: "2022/08/01"
 
 ################################################################################
 # Total amount of time that the client is connected
@@ -3274,7 +3274,7 @@ metric_definitions:
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/25"
+    expiration_date: "2022/08/01"
 
 ################################################################################
 # Time with high RX packet drop
@@ -3344,7 +3344,7 @@ metric_definitions:
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
     meta_data:
       max_release_stage: GA
-      expiration_date: "2022/05/25"
+      expiration_date: "2022/08/01"
 
 ################################################################################
 # Disconnect per day connected
@@ -3442,7 +3442,7 @@ metric_definitions:
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
     meta_data:
       max_release_stage: GA
-      expiration_date: "2022/05/25"
+      expiration_date: "2022/08/01"
 
 ################################################################################
 # Device disconnects per day connected breakdown
@@ -3580,7 +3580,7 @@ metric_definitions:
           system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
     meta_data:
       max_release_stage: GA
-      expiration_date: "2022/05/25"
+      expiration_date: "2022/08/01"
 
 ################################################################################
 # Disconnect breakdown by connected duration
@@ -3650,7 +3650,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/25"
+    expiration_date: "2022/08/01"
 
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
@@ -3684,7 +3684,7 @@ metric_definitions:
         id: 4
     meta_data:
       max_release_stage: GA
-      expiration_date: "2022/05/25"
+      expiration_date: "2022/08/01"
 
 ################################################################################
 # Connected network security type
