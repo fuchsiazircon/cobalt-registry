@@ -111,6 +111,9 @@
     - project_name:    input
       project_id:      11
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    radar
+      project_id:      12
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    component_metrics
       project_id:      13
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
