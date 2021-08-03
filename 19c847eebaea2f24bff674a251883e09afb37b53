@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d40bf3f1_14fa1dfb",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-08-03T20:45:21Z",
+      "side": 1,
+      "message": "I\u0027m not sure I see why this report needs this many system_profile_fields. It\u0027s not a huge deal since FLEETWIDE_MEANS rows can be recombined using the sum and count fields, but I\u0027m still curious about the reasons.",
+      "range": {
+        "startLine": 187,
+        "startChar": 6,
+        "endLine": 187,
+        "endChar": 26
+      },
+      "revId": "19c847eebaea2f24bff674a251883e09afb37b53",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
