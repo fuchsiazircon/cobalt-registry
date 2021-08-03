@@ -161,3 +161,31 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/05/18"
+
+- id: 5
+  metric_name: camera_stream_memory_bandwidth_in_kbytes
+  metric_type: INTEGER
+  metric_units: KILOBYTES
+  metric_semantics: [MEMORY_USAGE]
+
+  metric_dimensions:
+    - dimension: stream_type
+      event_codes: *stream_types
+
+    - dimension: channels
+      event_codes:
+        1: CPU
+        2: ISP
+        3: GPU
+        4: GE2D
+
+  reports:
+    - report_name: camera_stream_average_memory_bandwidth
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/18"
