@@ -26,7 +26,7 @@
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
-  # Next project ID:  12
+  # Next project ID:  13
   projects:
 
 ################################################################################
@@ -110,4 +110,7 @@
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    input
       project_id:      11
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    radar
+      project_id:      12
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
