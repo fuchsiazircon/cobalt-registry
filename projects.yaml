@@ -108,6 +108,9 @@
     - project_name:    display
       project_id:      10
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    radar
+      project_id:      12
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    component_metrics
       project_id:      13
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
