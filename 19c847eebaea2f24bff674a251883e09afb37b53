@@ -22,6 +22,30 @@
       },
       "revId": "19c847eebaea2f24bff674a251883e09afb37b53",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d9fa40c4_4ace6ec7",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 187,
+      "author": {
+        "id": 58718
+      },
+      "writtenOn": "2021-08-03T20:57:23Z",
+      "side": 1,
+      "message": "Thank you for comments.  I intended to use these fields to filter the result and interpret a stream type, which may have different configurations on each targets; we only have Sherlock at the moment though.",
+      "parentUuid": "d40bf3f1_14fa1dfb",
+      "range": {
+        "startLine": 187,
+        "startChar": 6,
+        "endLine": 187,
+        "endChar": 26
+      },
+      "revId": "19c847eebaea2f24bff674a251883e09afb37b53",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
