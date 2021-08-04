@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e576a4f_d0532dbd",
+        "filename": "fuchsia/radar/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-04T18:30:32Z",
+      "side": 1,
+      "message": "If I understand this correctly, I think that Lapis will regularly tell Cobalt how many timeouts have occurred since the device started. Cobalt will take the max of these values over the aggregation period, and send it to our server to appear in a histogram report. Usually this will be the most recent value Cobalt received, but if the device restarted during the aggregation period, it may be the last value before the restart.\n\nI\u0027m not sure how this data will be useful in this form, without knowing how long the device has been up. For example, a device that has a timeout every hour, but also restarts every hour, will only ever report a timeout number of one. But a device that stays up for a week, but experienced 10 timeouts earlier in that week, will report a value of 10 continuously, thus appearing to be 10 times worse but in fact is 17 times better in terms of timeouts per hour.",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 18,
+        "endChar": 65
+      },
+      "revId": "99eb7aad068ed63c1cf918af18f69169fb8aaf3b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c9561c5_e1144c9b",
+        "filename": "fuchsia/radar/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-04T18:30:32Z",
+      "side": 1,
+      "message": "Comment needs updating.",
+      "range": {
+        "startLine": 62,
+        "startChar": 2,
+        "endLine": 62,
+        "endChar": 32
+      },
+      "revId": "99eb7aad068ed63c1cf918af18f69169fb8aaf3b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9b4d037f_f6d1a009",
+        "filename": "fuchsia/radar/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-04T18:30:32Z",
+      "side": 1,
+      "message": "Perhaps \"restarts\"?",
+      "range": {
+        "startLine": 143,
+        "startChar": 23,
+        "endLine": 143,
+        "endChar": 29
+      },
+      "revId": "99eb7aad068ed63c1cf918af18f69169fb8aaf3b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
