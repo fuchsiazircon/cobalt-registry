@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "084a1b70_ab931f0c",
+        "filename": "fuchsia/input/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-08-05T17:35:56Z",
+      "side": 1,
+      "message": "I assume this value is not persisted across boots?",
+      "range": {
+        "startLine": 23,
+        "startChar": 15,
+        "endLine": 23,
+        "endChar": 39
+      },
+      "revId": "eccdab73f2b894e8abf429e319de2c642aaf903a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
