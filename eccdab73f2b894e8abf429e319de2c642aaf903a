@@ -22,6 +22,30 @@
       },
       "revId": "eccdab73f2b894e8abf429e319de2c642aaf903a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2408cbf_65e0fe46",
+        "filename": "fuchsia/input/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 31868
+      },
+      "writtenOn": "2021-08-05T18:51:46Z",
+      "side": 1,
+      "message": "Correct, the driver isn\u0027t capable of persisting these values",
+      "parentUuid": "084a1b70_ab931f0c",
+      "range": {
+        "startLine": 23,
+        "startChar": 15,
+        "endLine": 23,
+        "endChar": 39
+      },
+      "revId": "eccdab73f2b894e8abf429e319de2c642aaf903a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
