@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2c9ab06_c4f27f3d",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-06T16:56:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b245b4a6_15d2c7aa",
+      "range": {
+        "startLine": 1,
+        "startChar": 12,
+        "endLine": 1,
+        "endChar": 16
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "08732449_6c584cba",
@@ -97,6 +121,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3d59d2eb_7593cd15",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-06T16:56:21Z",
+      "side": 1,
+      "message": "I agree with documenting  (int)ceil(busy time delta / 1 minute * 100 / number of CPUs).\n\nDescribing \"every minute...\" would be documenting a design choice implemented elsewhere which may change. \"every hour\" is baked into Cobalt.\n\nWith Cobalt 1.0 it was important to document how often things were logged and how they were summed, because each log went over the network individually. With 1.1 that\u0027s not the case, so I\u0027d recommend not documenting implementation details here anymore.",
+      "parentUuid": "0ed70557_0e83965b",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b89609f7_b27d2624",
         "filename": "fuchsia/component_metrics/metrics.yaml",
         "patchSetId": 2
@@ -132,6 +180,30 @@
       "side": 1,
       "message": "100k?",
       "parentUuid": "b89609f7_b27d2624",
+      "range": {
+        "startLine": 20,
+        "startChar": 26,
+        "endLine": 20,
+        "endChar": 27
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f4b3ad8_fb73a6f9",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-06T16:56:21Z",
+      "side": 1,
+      "message": "It should be (max number of components in a config file) times (max number of config files). If 10^4 wasn\u0027t enough then we should make it 10^6 to be safe and I should allocate 10^4 per config file (I had been thinking 10^3). It doesn\u0027t matter how big it is as long as we specify event_vector_buffer_max - that\u0027s what will determine our privacy budget.",
+      "parentUuid": "36edc2ec_67cc1a1c",
       "range": {
         "startLine": 20,
         "startChar": 26,
