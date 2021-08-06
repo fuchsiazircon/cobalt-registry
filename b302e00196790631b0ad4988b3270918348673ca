@@ -49,6 +49,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "56ca5e7c_b0f4f07a",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2021-08-06T16:10:09Z",
+      "side": 1,
+      "message": "+1\n\nanother thing to document, do we floor or ceil the values? i would think ceil since we want 0 to mean \"this component did not run at all in this interval,\" but that could result in summing all components returning a value greater than 100% (though \"summing all components for a device\" is not an operation that would be possible with the data in cobalt)",
+      "parentUuid": "08732449_6c584cba",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b89609f7_b27d2624",
         "filename": "fuchsia/component_metrics/metrics.yaml",
         "patchSetId": 2
@@ -60,6 +84,30 @@
       "writtenOn": "2021-08-06T01:15:22Z",
       "side": 1,
       "message": "# large enough to capture all components.",
+      "range": {
+        "startLine": 20,
+        "startChar": 26,
+        "endLine": 20,
+        "endChar": 27
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36edc2ec_67cc1a1c",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2021-08-06T16:10:09Z",
+      "side": 1,
+      "message": "100k?",
+      "parentUuid": "b89609f7_b27d2624",
       "range": {
         "startLine": 20,
         "startChar": 26,
