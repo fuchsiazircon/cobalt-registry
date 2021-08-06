@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "20a3c52e_b4b7cb0d",
+        "filename": "fuchsia/radar/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 31868
+      },
+      "writtenOn": "2021-08-06T19:49:30Z",
+      "side": 1,
+      "message": "I changed these metrics to use the number of errors per million radar bursts, rather than the total count of errors. I believe this will be more accurate in the case you mentioned, since the first device would report a value of 10 (100k bursts, 1 error) and the second device would report a value of 1 (18M bursts, 10 errors). Let me know if that makes sense.",
+      "parentUuid": "7e576a4f_d0532dbd",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 18,
+        "endChar": 65
+      },
+      "revId": "99eb7aad068ed63c1cf918af18f69169fb8aaf3b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4c9561c5_e1144c9b",
         "filename": "fuchsia/radar/metrics.yaml",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2021-08-04T18:30:32Z",
       "side": 1,
       "message": "Comment needs updating.",
+      "range": {
+        "startLine": 62,
+        "startChar": 2,
+        "endLine": 62,
+        "endChar": 32
+      },
+      "revId": "99eb7aad068ed63c1cf918af18f69169fb8aaf3b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "41b635fa_e8f55624",
+        "filename": "fuchsia/radar/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 62,
+      "author": {
+        "id": 31868
+      },
+      "writtenOn": "2021-08-06T19:49:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4c9561c5_e1144c9b",
       "range": {
         "startLine": 62,
         "startChar": 2,
@@ -60,6 +108,30 @@
       "writtenOn": "2021-08-04T18:30:32Z",
       "side": 1,
       "message": "Perhaps \"restarts\"?",
+      "range": {
+        "startLine": 143,
+        "startChar": 23,
+        "endLine": 143,
+        "endChar": 29
+      },
+      "revId": "99eb7aad068ed63c1cf918af18f69169fb8aaf3b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf59aa71_b1ffb0ac",
+        "filename": "fuchsia/radar/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 143,
+      "author": {
+        "id": 31868
+      },
+      "writtenOn": "2021-08-06T19:49:30Z",
+      "side": 1,
+      "message": "Removed this metric because the timeout error metric makes it redundant",
+      "parentUuid": "9b4d037f_f6d1a009",
       "range": {
         "startLine": 143,
         "startChar": 23,
