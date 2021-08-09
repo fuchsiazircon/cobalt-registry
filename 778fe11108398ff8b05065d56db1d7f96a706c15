@@ -59,6 +59,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ae25bd30_869df1a9",
+        "filename": "projects.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-09T21:43:38Z",
+      "side": 1,
+      "message": "Given that internal reservations can cause this comment to become obsolete, perhaps replace it with an indication to look in the internal list for next ID?",
+      "parentUuid": "d4cade1d_c45f698a",
+      "range": {
+        "startLine": 29,
+        "startChar": 22,
+        "endLine": 29,
+        "endChar": 24
+      },
+      "revId": "778fe11108398ff8b05065d56db1d7f96a706c15",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f12ab064_8aa3c69b",
