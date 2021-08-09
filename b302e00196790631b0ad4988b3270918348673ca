@@ -241,6 +241,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "758d64b6_016cd874",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-09T18:50:18Z",
+      "side": 1,
+      "message": "Sorry Cameron, I missed your comment when I made my previous one. \n\nI thought that in Cobalt 1.1 there was no way to burden the Cobalt system, because uploading to server was fixed at once per hour?",
+      "parentUuid": "9fc3cf77_41cf5930",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b89609f7_b27d2624",
         "filename": "fuchsia/component_metrics/metrics.yaml",
         "patchSetId": 2
@@ -371,6 +395,30 @@
       "writtenOn": "2021-08-09T18:12:59Z",
       "side": 1,
       "message": "This will need to happen before this change can be submitted.",
+      "range": {
+        "startLine": 13,
+        "startChar": 24,
+        "endLine": 13,
+        "endChar": 60
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "907cb91c_fa8c730a",
+        "filename": "projects.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-09T18:50:18Z",
+      "side": 1,
+      "message": "Thanks, I\u0027d missed that. CL is submitted now.",
+      "parentUuid": "ef294895_d04d2346",
       "range": {
         "startLine": 13,
         "startChar": 24,
