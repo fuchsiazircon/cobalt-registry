@@ -169,6 +169,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "60907e91_9bfbadf1",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-09T18:12:59Z",
+      "side": 1,
+      "message": "It\u0027s typical with Cobalt metrics to describe some details of the implementation of how a metric will be logged. This is to make sure that the privacy of the data is understood, and also that the amount of logging won\u0027t burden the Cobalt system. So we usually ask for comments describing how the metric will be logged, and how frequently. In this case, I think you should document how often it will be logged, and also how the per-component CPU usage is obtained (currently only per-core usage is mentioned). Also, if this is coming from Lapis, that should be mentioned.",
+      "parentUuid": "62f2d629_818e53f9",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b89609f7_b27d2624",
         "filename": "fuchsia/component_metrics/metrics.yaml",
         "patchSetId": 2
@@ -257,6 +281,29 @@
         "startChar": 26,
         "endLine": 20,
         "endChar": 27
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef294895_d04d2346",
+        "filename": "projects.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-09T18:12:59Z",
+      "side": 1,
+      "message": "This will need to happen before this change can be submitted.",
+      "range": {
+        "startLine": 13,
+        "startChar": 24,
+        "endLine": 13,
+        "endChar": 60
       },
       "revId": "b302e00196790631b0ad4988b3270918348673ca",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
