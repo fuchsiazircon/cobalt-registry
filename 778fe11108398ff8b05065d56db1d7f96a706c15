@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59cb8e40_5597afc5",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 28851
+      },
+      "writtenOn": "2021-08-09T20:10:09Z",
+      "side": 1,
+      "message": "per minute, not per second",
+      "revId": "778fe11108398ff8b05065d56db1d7f96a706c15",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
