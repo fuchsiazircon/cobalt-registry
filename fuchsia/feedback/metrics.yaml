@@ -27,6 +27,7 @@ metric_definitions:
         6: UploadThrottled
         7: OnDeviceQuotaReached
         8: Deleted
+        9: UploadTimedOut
       max_event_code: 32
   reports:
       #####################################################################
@@ -69,6 +70,7 @@ metric_definitions:
 # * we garbage collect a crash report that we attempted to upload at
 #   least once
 # * we attempt to upload a report and are throttled by the server
+# * we attempt to upload a report and the request times out
 #
 # Every time, we log the attempt number.
 #####################################################################
@@ -85,6 +87,7 @@ metric_definitions:
         3: Deleted
         4: GarbageCollected
         5: UploadThrottled
+        6: UploadTimedOut
       max_event_code: 16
   reports:
       #####################################################################
