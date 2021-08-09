@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9347f481_11c10ef2",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-09T18:15:02Z",
+      "side": 1,
+      "message": "Perhaps a new patch needs to be uploaded?",
+      "parentUuid": "b2c9ab06_c4f27f3d",
+      "range": {
+        "startLine": 1,
+        "startChar": 12,
+        "endLine": 1,
+        "endChar": 16
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "08732449_6c584cba",
