@@ -16,6 +16,24 @@
       "message": "per minute, not per second",
       "revId": "778fe11108398ff8b05065d56db1d7f96a706c15",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c53c7e02_0fbc8728",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-09T20:48:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "59cb8e40_5597afc5",
+      "revId": "778fe11108398ff8b05065d56db1d7f96a706c15",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

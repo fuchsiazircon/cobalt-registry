@@ -263,6 +263,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6fb36b0_bcb0eaf3",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-09T20:48:39Z",
+      "side": 1,
+      "message": "Comment expanded after offline discussion",
+      "parentUuid": "758d64b6_016cd874",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b89609f7_b27d2624",
