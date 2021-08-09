@@ -217,6 +217,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9fc3cf77_41cf5930",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 13,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-09T18:30:43Z",
+      "side": 1,
+      "message": "I think I\u0027ve documented end-to-end without adding implementation details.",
+      "parentUuid": "62f2d629_818e53f9",
+      "range": {
+        "startLine": 7,
+        "startChar": 0,
+        "endLine": 13,
+        "endChar": 0
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b89609f7_b27d2624",
         "filename": "fuchsia/component_metrics/metrics.yaml",
         "patchSetId": 2
@@ -300,6 +324,30 @@
       "side": 1,
       "message": "My comment was just about adding a comment to briefly describe what the number represents :-)",
       "parentUuid": "0f4b3ad8_fb73a6f9",
+      "range": {
+        "startLine": 20,
+        "startChar": 26,
+        "endLine": 20,
+        "endChar": 27
+      },
+      "revId": "b302e00196790631b0ad4988b3270918348673ca",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "084f7d27_edabdecb",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-08-09T18:30:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "657ff2a8_fc7facc3",
       "range": {
         "startLine": 20,
         "startChar": 26,
