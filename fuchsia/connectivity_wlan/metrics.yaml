@@ -3972,6 +3972,31 @@ metric_definitions:
   metric_dimensions:
     - *snr_bucket_dim
 
+################################################################################
+# Successful connect per OUI
+#
+# On connect success, log the OUI.
+################################################################################
+- id: 4024
+  metric_name: successful_connect_per_oui
+  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  string_buffer_max: 20
+  # Setup for string metrics that simply sum up how often each string happens.
+  # This metric is highly aggregratable, hence only one report that has all
+  # the system profiles is needed.
+  <<: &fleetwide_string_counts_metric_template
+    metric_type: STRING
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    reports:
+      - report_name: string_counts
+        id: 1
+        report_type: STRING_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/08/01"
+
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
 ##################################################
@@ -4072,3 +4097,35 @@ metric_definitions:
   metric_name: device_connected_to_ap_breakdown_by_channel_band
   metric_dimensions:
     - *channel_band_dim
+
+################################################################################
+# Device connected to AP with some OUI
+#
+# Once a day, log the OUIs of all the APs that the client has connected to
+# or is connected to that day.
+################################################################################
+- id: 5010
+  metric_name: device_connected_to_ap_oui
+  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  string_buffer_max: 20
+  # Setup that imitates UNIQUE_DEVICE_COUNTS local aggregation for string
+  # metric, by logging only once. As such, two reports are generated, one
+  # with system version and one without, because device count metrics are
+  # not aggregratable across system version.
+  <<: &log_once_per_string_daily_string_counts_metric_template
+    metric_type: STRING
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    reports:
+      - report_name: device_daily_string_counts
+        id: 1
+        report_type: STRING_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - report_name: device_daily_string_counts_system_ver
+        id: 2
+        report_type: STRING_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/08/01"
