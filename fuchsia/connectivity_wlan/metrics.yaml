@@ -3706,22 +3706,22 @@ metric_definitions:
   metric_name: device_connected_to_ap_that_supports_apsd
 
 ################################################################################
-# Device connected to an AP that supports 802.11k
+# Device connected to an AP that supports radio measurement (802.11k)
 ################################################################################
 - <<: *device_usage_counts_metric_template
   id: 5003
-  metric_name: device_connected_to_ap_that_supports_80211k
+  metric_name: device_connected_to_ap_that_supports_rm
 
 ################################################################################
-# Device connected to an AP that supports 802.11r
+# Device connected to an AP that supports fast transition (8022.11r)
 ################################################################################
 - <<: *device_usage_counts_metric_template
   id: 5004
-  metric_name: device_connected_to_ap_that_supports_80211r
+  metric_name: device_connected_to_ap_that_supports_ft
 
 ################################################################################
-# Device connected to an AP that supports 802.11v
+# Device connected to an AP that supports wireless network management 802.11v
 ################################################################################
 - <<: *device_usage_counts_metric_template
   id: 5005
-  metric_name: device_connected_to_ap_that_supports_80211v
+  metric_name: device_connected_to_ap_that_supports_wnm
