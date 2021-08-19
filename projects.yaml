@@ -114,3 +114,6 @@
     - project_name:    component_metrics
       project_id:      13
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    audio_drivers
+      project_id:      14
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
