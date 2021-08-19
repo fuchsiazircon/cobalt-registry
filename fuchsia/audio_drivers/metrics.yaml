@@ -1,0 +1,77 @@
+# Copyright 2021 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+################################################################################
+# Cobalt Project: audio-drivers
+################################################################################
+
+metric_definitions:
+
+################################################################################
+# Next Metric ID: 3
+################################################################################
+
+################################################################################
+# seconds_until_error
+#
+# Total number of codec not active errors, logged a codec driver via Lapis.
+################################################################################
+- id: 1
+  metric_name: seconds_until_error
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets: &not_active_time_buckets
+        exponential:
+          floor: 1
+          num_buckets: 5
+          initial_step: 60
+          step_multiplier: 60
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets: *not_active_time_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/06"
+
+################################################################################
+# seconds_until_interrupt
+#
+# Total number of codec not active errors, logged a codec driver via Lapis.
+################################################################################
+- id: 2
+  metric_name: seconds_until_error
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets: &not_active_time_buckets
+        exponential:
+          floor: 30
+          num_buckets: 5
+          initial_step: 60
+          step_multiplier: 60
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets: *not_active_time_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/05/06"
