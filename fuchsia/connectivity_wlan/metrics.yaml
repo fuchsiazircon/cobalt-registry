@@ -3386,6 +3386,16 @@ metric_definitions:
   id: 2004
   metric_name: time_ratio_with_no_rx
 
+################################################################################
+# Connection success ratio
+#
+# Every day, before the end of the day UTC time, log connection success
+# percentage of the device on that day
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 2005
+  metric_name: connection_success_ratio
+
 #############################################
 ### 3XXX - Monitoring metrics (device counts)
 #############################################
@@ -3624,7 +3634,8 @@ metric_definitions:
   id: 4006
   metric_name: disconnect_breakdown_by_primary_channel
   metric_dimensions:
-    - dimension: primary_channel
+    - &primary_channel_dim
+      dimension: primary_channel
       max_event_code: 196
 
 ################################################################################
@@ -3651,6 +3662,234 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/08/01"
+
+################################################################################
+# Connect attempt breakdown by status code
+#
+# When a client makes a connection attempt, log the status code.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4008
+  metric_name: connect_attempt_breakdown_by_status_code
+  metric_dimensions:
+    - &status_code_dim
+      dimension: status_code
+      max_event_code: 1000
+
+################################################################################
+# Connect attempt breakdown by status code
+#
+# Once each day, check if the device has low connection success rate. If it
+# does, log all the status code of all the connection attempts it has made
+# that day.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4009
+  metric_name: connect_attempt_on_bad_device_breakdown_by_status_code
+  metric_dimensions:
+    - *status_code_dim
+
+################################################################################
+# Successful connect breakdown by user wait time
+#
+# On connect success, log the duration the user has waited, including the
+# time of network selection and all the retries.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4010
+  metric_name: successful_connect_breakdown_by_user_wait_time
+  metric_dimensions:
+    - dimension: wait_time
+      event_codes:
+        1: LessThan1Second
+        2: LessThan3Seconds
+        3: LessThan5Seconds
+        4: LessThan8Seconds
+        5: LessThan15Seconds
+        6: AtLeast15Seconds
+
+################################################################################
+# Successful connect breakdown by is_multi_bss
+#
+# On connect success, log whether there are multiple BSS in the ESS.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4011
+  metric_name: successful_connect_breakdown_by_is_multi_bss
+  metric_dimensions:
+    - &is_multi_bss_dim
+      dimension: is_multi_bss
+      event_codes:
+        0: "Yes"
+        1: "No"
+
+################################################################################
+# Successful connect breakdown by BSS security type
+#
+# On connect success, log the security type of the BSS.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4012
+  metric_name: successful_connect_breakdown_by_security_type
+  metric_dimensions:
+    - &security_type_dim
+      dimension: security_type
+      event_codes: *protections
+
+################################################################################
+# Successful connect breakdown by WLAN primary channel
+#
+# On connect success, log the WLAN primary channel.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4013
+  metric_name: successful_connect_breakdown_by_primary_channel
+  metric_dimensions:
+    - *primary_channel_dim
+
+################################################################################
+# Successful connect breakdown by WLAN channel band
+#
+# On connect success, log the WLAN channel band.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4014
+  metric_name: successful_connect_breakdown_by_channel_band
+  metric_dimensions:
+    - &channel_band_dim
+      dimension: channel_band
+      event_codes:
+        1: Band2Dot4Ghz
+        2: Band5Ghz
+
+################################################################################
+# Successful connect breakdown by RSSI bucket
+#
+# On connect success, log the RSSI bucket.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4015
+  metric_name: successful_connect_breakdown_by_rssi_bucket
+  metric_dimensions:
+    - &rssi_bucket_dim
+      dimension: rssi_bucket
+      event_codes:
+        0: From127To90
+        1: From89To86
+        2: From85To83
+        3: From82To80
+        4: From79To77
+        5: From76To74
+        6: From73To71
+        7: From70To66
+        8: From65To61
+        9: From60To51
+        10: From50To1
+        11: "0"
+
+################################################################################
+# Successful connect breakdown by SNR bucket
+#
+# On connect success, log the SNR bucket.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4016
+  metric_name: successful_connect_breakdown_by_snr_bucket
+  metric_dimensions:
+    - &snr_bucket_dim
+      dimension: snr_bucket
+      event_codes:
+        0: "0"
+        1: From1To10
+        2: From11To15
+        3: From16To25
+        4: From26To40
+        5: MoreThan40
+
+################################################################################
+# Connect success ratio per day breakdown by is_multi_bss
+#
+# Every day, separately compute the device's daily connect success rate on
+# networks that have multiple BSS and networks that have single BSS. Log a
+# number for each dimension
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 4017
+  metric_name: daily_connect_success_ratio_breakdown_by_is_multi_bss
+  metric_dimensions:
+    - *is_multi_bss_dim
+
+################################################################################
+# Connect success ratio per day breakdown by security type
+#
+# Every day, separately compute the device's daily connect success rate for
+# each security type of encountered networks. Log a number for each dimension
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 4018
+  metric_name: daily_connect_success_ratio_breakdown_by_security_type
+  metric_dimensions:
+    - *security_type_dim
+
+################################################################################
+# Connect success ratio per day breakdown by security type
+#
+# Every day, separately compute the device's daily connect success rate for
+# each security type of encountered networks. Log a number for each dimension
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 4019
+  metric_name: daily_connect_success_ratio_breakdown_by_security_type
+  metric_dimensions:
+    - *security_type_dim
+
+################################################################################
+# Connect success ratio per day breakdown by primary channel
+#
+# Every day, separately compute the device's daily connect success rate for
+# each primary channel of encountered networks. Log a number for each dimension
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 4020
+  metric_name: daily_connect_success_ratio_breakdown_by_primary_channel
+  metric_dimensions:
+    - *primary_channel_dim
+
+################################################################################
+# Connect success ratio per day breakdown by channel band
+#
+# Every day, separately compute the device's daily connect success rate for
+# each channel band of encountered networks. Log a number for each dimension
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 4021
+  metric_name: daily_connect_success_ratio_breakdown_by_channel_band
+  metric_dimensions:
+    - *channel_band_dim
+
+################################################################################
+# Connect success ratio per day breakdown by rssi bucket
+#
+# Every day, separately compute the device's daily connect success rate for
+# each rssi bucket of encountered networks. Log a number for each dimension
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 4022
+  metric_name: daily_connect_success_ratio_breakdown_by_rssi_bucket
+  metric_dimensions:
+    - *rssi_bucket_dim
+
+################################################################################
+# Connect success ratio per day breakdown by snr bucket
+#
+# Every day, separately compute the device's daily connect success rate for
+# each snr bucket of encountered networks. Log a number for each dimension
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 4023
+  metric_name: daily_connect_success_ratio_breakdown_by_snr_bucket
+  metric_dimensions:
+    - *snr_bucket_dim
 
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
@@ -3695,8 +3934,7 @@ metric_definitions:
   id: 5001
   metric_name: connected_network_security_type
   metric_dimensions:
-    - dimension: security_type
-      event_codes: *protections
+    - *security_type_dim
 
 ################################################################################
 # Device connected to an AP that supports APSD
