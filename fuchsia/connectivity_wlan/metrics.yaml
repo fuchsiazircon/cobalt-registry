@@ -3390,13 +3390,104 @@ metric_definitions:
 ### 3XXX - Monitoring metrics (device counts)
 #############################################
 
-# These metrics will be added when we know what threshold to use for "low uptime",
-# "high disconnect rate", "high avg time to connect", and "frequent high packet drop".
-# 3000 - Count of devices with low uptime
-# 3001 - Count of devices with high disconnect rate
-# 3002 - Count of devices with high avg time to connect
-# 3003 - Count of devices with frequent high packet drop
-# 3004 - Count of devices that frequently has no RX
+################################################################################
+# Count of devices with low uptime
+#
+# Every day, log a count if a device has low uptime on that day.
+################################################################################
+- id: 3000
+  metric_name: device_with_low_uptime
+  # Setup for metrics that count the number of devices where an event has
+  # occurred or a feature has been used at least once, or the device itself
+  # belongs to some category.
+  #
+  # Daily and weekly reports are generated. Additionally, for each aggregation
+  # period, reports with and without system version are generated because
+  # device count metrics are not aggregratable on system version.
+  <<: &device_counts_metric_template
+    metric_type: OCCURRENCE
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    reports:
+      - id: 1
+        <<: &device_daily_counts_at_least_once_report
+          report_name: device_daily_counts_at_least_once
+          report_type: UNIQUE_DEVICE_COUNTS
+          local_aggregation_period: WINDOW_1_DAY
+          local_aggregation_procedure: AT_LEAST_ONCE
+          privacy_level: NO_ADDED_PRIVACY
+          system_profile_field: [BOARD_NAME, CHANNEL]
+      - id: 2
+        <<: &device_daily_counts_at_least_once_system_ver_report
+          report_name: device_daily_counts_at_least_once_system_ver
+          report_type: UNIQUE_DEVICE_COUNTS
+          local_aggregation_period: WINDOW_1_DAY
+          local_aggregation_procedure: AT_LEAST_ONCE
+          privacy_level: NO_ADDED_PRIVACY
+          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - id: 3
+        <<: &device_weekly_counts_at_least_once_report
+          report_name: device_weekly_counts_at_least_once
+          report_type: UNIQUE_DEVICE_COUNTS
+          local_aggregation_period: WINDOW_7_DAYS
+          local_aggregation_procedure: AT_LEAST_ONCE
+          privacy_level: NO_ADDED_PRIVACY
+          system_profile_field: [BOARD_NAME, CHANNEL]
+      - id: 4
+        <<: &device_weekly_counts_at_least_once_system_ver_report
+          report_name: device_weekly_counts_at_least_once_system_ver
+          report_type: UNIQUE_DEVICE_COUNTS
+          local_aggregation_period: WINDOW_7_DAYS
+          local_aggregation_procedure: AT_LEAST_ONCE
+          privacy_level: NO_ADDED_PRIVACY
+          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/08/01"
+
+################################################################################
+# Count of devices with high disconnect rate
+#
+# Every day, log a count if a device has high disconnect rate on that day.
+################################################################################
+- <<: *device_counts_metric_template
+  id: 3001
+  metric_name: device_with_high_disconnect_rate
+
+################################################################################
+# Count of devices with high avg time to connect
+#
+# Every day, log a count if a device has high avg time to connect.
+################################################################################
+- <<: *device_counts_metric_template
+  id: 3002
+  metric_name: device_with_high_avg_time_to_connect
+
+################################################################################
+# Count of devices with frequent high RX packet drop
+#
+# Every day, log a count if a device has frequent high RX packet drop.
+################################################################################
+- <<: *device_counts_metric_template
+  id: 3003
+  metric_name: device_with_frequent_high_rx_packet_drop
+
+################################################################################
+# Count of devices with frequent high TX packet drop
+#
+# Every day, log a count if a device has frequent high TX packet drop.
+################################################################################
+- <<: *device_counts_metric_template
+  id: 3004
+  metric_name: device_with_frequent_high_tx_packet_drop
+
+################################################################################
+# Count of devices with frequent no RX
+#
+# Every day, log a count if a device frequently has no RX.
+################################################################################
+- <<: *device_counts_metric_template
+  id: 3005
+  metric_name: device_with_frequent_no_rx
 
 #############################################
 ### 4XXX - Statistics metrics (WLAN area)
@@ -3514,22 +3605,10 @@ metric_definitions:
     reports:
       - <<: *fleetwide_occurrence_counts_report
         id: 1
-      - id: 10
-        <<: &device_daily_counts_at_least_once_report
-          report_name: device_daily_counts_at_least_once
-          report_type: UNIQUE_DEVICE_COUNTS
-          local_aggregation_period: WINDOW_1_DAY
-          local_aggregation_procedure: AT_LEAST_ONCE
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL]
-      - id: 11
-        <<: &device_daily_counts_at_least_once_system_ver_report
-          report_name: device_daily_counts_at_least_once_system_ver
-          report_type: UNIQUE_DEVICE_COUNTS
-          local_aggregation_period: WINDOW_1_DAY
-          local_aggregation_procedure: AT_LEAST_ONCE
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - <<: *device_daily_counts_at_least_once_report
+        id: 10
+      - <<: *device_daily_counts_at_least_once_system_ver_report
+        id: 11
       - id: 12
         <<: &device_daily_counts_most_common_report
           report_name: device_daily_counts_most_common
@@ -3546,22 +3625,10 @@ metric_definitions:
           local_aggregation_procedure: SELECT_MOST_COMMON
           privacy_level: NO_ADDED_PRIVACY
           system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-      - id: 20
-        <<: &device_weekly_counts_at_least_once_report
-          report_name: device_weekly_counts_at_least_once
-          report_type: UNIQUE_DEVICE_COUNTS
-          local_aggregation_period: WINDOW_7_DAYS
-          local_aggregation_procedure: AT_LEAST_ONCE
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL]
-      - id: 21
-        <<: &device_weekly_counts_at_least_once_system_ver_report
-          report_name: device_weekly_counts_at_least_once_system_ver
-          report_type: UNIQUE_DEVICE_COUNTS
-          local_aggregation_period: WINDOW_7_DAYS
-          local_aggregation_procedure: AT_LEAST_ONCE
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - <<: *device_weekly_counts_at_least_once_report
+        id: 20
+      - <<: *device_weekly_counts_at_least_once_system_ver_report
+        id: 21
       - id: 22
         <<: &device_weekly_counts_most_common_report
           report_name: device_weekly_counts_most_common
@@ -3662,36 +3729,16 @@ metric_definitions:
 # When a client connects to an AP, log the occurrence. The resulting report
 # is the number of connected device.
 ################################################################################
-- id: 5000
+- <<: *device_counts_metric_template
+  id: 5000
   metric_name: number_of_connected_devices
-  # Setup for metrics that count the number of devices where an event has
-  # occurred or a feature has been used at least once.
-  #
-  # Daily and weekly reports are generated. Additionally, for each aggregation
-  # period, reports with and without system version are generated because
-  # device count metrics are not aggregratable on system version.
-  <<: &device_usage_counts_metric_template
-    metric_type: OCCURRENCE
-    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-    reports:
-      - <<: *device_daily_counts_at_least_once_report
-        id: 1
-      - <<: *device_daily_counts_at_least_once_system_ver_report
-        id: 2
-      - <<: *device_weekly_counts_at_least_once_report
-        id: 3
-      - <<: *device_weekly_counts_at_least_once_system_ver_report
-        id: 4
-    meta_data:
-      max_release_stage: GA
-      expiration_date: "2022/08/01"
 
 ################################################################################
 # Connected network security type
 #
 # When a client connects to an AP, log the security type of that network.
 ################################################################################
-- <<: *device_usage_counts_metric_template
+- <<: *device_counts_metric_template
   id: 5001
   metric_name: connected_network_security_type
   metric_dimensions:
@@ -3701,7 +3748,7 @@ metric_definitions:
 ################################################################################
 # Device connected to an AP that supports APSD
 ################################################################################
-- <<: *device_usage_counts_metric_template
+- <<: *device_counts_metric_template
   id: 5002
   metric_name: device_connected_to_ap_that_supports_apsd
 
@@ -3709,7 +3756,7 @@ metric_definitions:
 # Device connected to an AP that supports Link Measurement subfeature from
 # 802.11k
 ################################################################################
-- <<: *device_usage_counts_metric_template
+- <<: *device_counts_metric_template
   id: 5003
   metric_name: device_connected_to_ap_that_supports_link_measurement
 
@@ -3717,14 +3764,14 @@ metric_definitions:
 # Device connected to an AP that supports Neighbor Report subfeature from
 # 802.11k
 ################################################################################
-- <<: *device_usage_counts_metric_template
+- <<: *device_counts_metric_template
   id: 5004
   metric_name: device_connected_to_ap_that_supports_neighbor_report
 
 ################################################################################
 # Device connected to an AP that supports Fast Transition (802.11r)
 ################################################################################
-- <<: *device_usage_counts_metric_template
+- <<: *device_counts_metric_template
   id: 5005
   metric_name: device_connected_to_ap_that_supports_ft
 
@@ -3732,6 +3779,6 @@ metric_definitions:
 # Device connected to an AP that supports BSS transition management subfeature
 # from 802.11v
 ################################################################################
-- <<: *device_usage_counts_metric_template
+- <<: *device_counts_metric_template
   id: 5006
   metric_name: device_connected_to_ap_that_supports_bss_transition_management
