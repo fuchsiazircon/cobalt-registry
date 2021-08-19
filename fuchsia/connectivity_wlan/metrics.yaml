@@ -246,7 +246,7 @@ metric_definitions:
       id: 1838796699 # legacy long report_id
       report_type: NUMERIC_AGGREGATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-      # Last updated: July 19, 2019 version of https://linuxnet.ca/ieee/oui/nmap-mac-prefixes
+      # Last updated: Aug 19, 2021 version of https://linuxnet.ca/ieee/oui/nmap-mac-prefixes
       # Command: `awk '{print $1}' nmap-mac-prefixes.txt > ouis.txt`
       candidate_file: fuchsia/connectivity_wlan/ouis.txt
     - report_name: connection_result_per_device_with_board_product
