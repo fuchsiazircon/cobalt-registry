@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0e6d6b7_509c2a7c",
+        "filename": "fuchsia/audio_drivers/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-19T23:31:35Z",
+      "side": 1,
+      "message": "These comments need updating. Try to describe what conditions trigger the logging, and how frequently you expect it to occur. In this case I\u0027m also unsure what the seconds are that you are measuring.",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 18,
+        "endChar": 75
+      },
+      "revId": "e3fb07ff6cdb496f39b56838f24e1bbceffad822",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b15a056_224cd581",
+        "filename": "fuchsia/audio_drivers/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-19T23:31:35Z",
+      "side": 1,
+      "message": "There\u0027s a unit for seconds, so you can use:\n\nmetric_units: SECONDS",
+      "range": {
+        "startLine": 22,
+        "startChar": 23,
+        "endLine": 22,
+        "endChar": 30
+      },
+      "revId": "e3fb07ff6cdb496f39b56838f24e1bbceffad822",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea813c74_bc3bffd1",
+        "filename": "projects.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-19T23:31:35Z",
+      "side": 1,
+      "message": "This needs to happen before this change can be submitted.",
+      "range": {
+        "startLine": 27,
+        "startChar": 4,
+        "endLine": 28,
+        "endChar": 57
+      },
+      "revId": "e3fb07ff6cdb496f39b56838f24e1bbceffad822",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70c4164c_ee058f58",
+        "filename": "projects.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-19T23:31:35Z",
+      "side": 1,
+      "message": "Needs to be incremented.",
+      "range": {
+        "startLine": 29,
+        "startChar": 22,
+        "endLine": 29,
+        "endChar": 24
+      },
+      "revId": "e3fb07ff6cdb496f39b56838f24e1bbceffad822",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "744ea62b_01d98d69",
+        "filename": "projects.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-19T23:31:35Z",
+      "side": 1,
+      "message": "This project already contains a lot of audio metrics. Are these also from the audio driver? Should the same project be used for these new metrics?",
+      "range": {
+        "startLine": 78,
+        "startChar": 23,
+        "endLine": 78,
+        "endChar": 28
+      },
+      "revId": "e3fb07ff6cdb496f39b56838f24e1bbceffad822",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
