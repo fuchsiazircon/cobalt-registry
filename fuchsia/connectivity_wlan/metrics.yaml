@@ -3997,6 +3997,24 @@ metric_definitions:
       max_release_stage: GA
       expiration_date: "2022/08/01"
 
+################################################################################
+# Reconnect breakdown by duration
+#
+# On reconnect, log an occurrence, with breakdown on how long the reconnect
+# takes.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4025
+  metric_name: reconnect_breakdown_by_duration
+  metric_dimensions:
+    - dimension: reconnect_duration
+      event_codes:
+        1: LessThan100Milliseconds
+        2: LessThan1Second
+        3: LessThan5Seconds
+        4: LessThan30Seconds
+        5: AtLeast30Seconds
+
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
 ##################################################
