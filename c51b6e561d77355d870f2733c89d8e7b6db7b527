@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02935c9d_ef2be5bc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3725,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2021-08-19T20:14:35Z",
+      "side": 1,
+      "message": "nit: 802.11",
+      "range": {
+        "startLine": 3725,
+        "startChar": 59,
+        "endLine": 3725,
+        "endChar": 66
+      },
+      "revId": "c51b6e561d77355d870f2733c89d8e7b6db7b527",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
