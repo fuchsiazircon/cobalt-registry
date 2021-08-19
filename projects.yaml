@@ -26,7 +26,11 @@
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
+<<<<<<< HEAD   (298faf [forensics] Add a metric for uploads timing out)
   # Next project ID:  11 (9 was skipped as it's not on this release branch)
+=======
+  # Next project ID:  14
+>>>>>>> CHANGE (4e823d [cobalt][component_metrics] Create project)
   projects:
 
 ################################################################################
@@ -104,4 +108,7 @@
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    display
       project_id:      10
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    component_metrics
+      project_id:      13
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
