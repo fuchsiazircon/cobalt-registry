@@ -3706,22 +3706,32 @@ metric_definitions:
   metric_name: device_connected_to_ap_that_supports_apsd
 
 ################################################################################
-# Device connected to an AP that supports 802.11k
+# Device connected to an AP that supports Link Measurement subfeature from
+# 802.11k
 ################################################################################
 - <<: *device_usage_counts_metric_template
   id: 5003
-  metric_name: device_connected_to_ap_that_supports_80211k
+  metric_name: device_connected_to_ap_that_supports_link_measurement
 
 ################################################################################
-# Device connected to an AP that supports 802.11r
+# Device connected to an AP that supports Neighbor Report subfeature from
+# 802.11k
 ################################################################################
 - <<: *device_usage_counts_metric_template
   id: 5004
-  metric_name: device_connected_to_ap_that_supports_80211r
+  metric_name: device_connected_to_ap_that_supports_neighbor_report
 
 ################################################################################
-# Device connected to an AP that supports 802.11v
+# Device connected to an AP that supports Fast Transition (802.11r)
 ################################################################################
 - <<: *device_usage_counts_metric_template
   id: 5005
-  metric_name: device_connected_to_ap_that_supports_80211v
+  metric_name: device_connected_to_ap_that_supports_ft
+
+################################################################################
+# Device connected to an AP that supports BSS transition management subfeature
+# from 802.11v
+################################################################################
+- <<: *device_usage_counts_metric_template
+  id: 5006
+  metric_name: device_connected_to_ap_that_supports_bss_transition_management
