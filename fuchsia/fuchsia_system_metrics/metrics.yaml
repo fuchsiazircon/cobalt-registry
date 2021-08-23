@@ -502,6 +502,112 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
+#####################################################################
+# This metric tracks CPU usage on a per-second basis.
+#
+# For every second, a syscall is made to fetch the CPU idle time for
+# each CPU core. With that,  we calculate the CPU% which is
+# (busy time / 1 sec * 100) for each core. Assuming all cores are
+# the same, we take the average CPU% over all cores.
+# Note that Cobalt only take integer input, so we further multiply the
+# average CPU% by 100 to get 2 decimal places.
+#
+# We log the resulting percentages to Cobalt without pre-aggregating. 
+#####################################################################
+- id: 114
+  metric_name: cpu_percentage_as_integer
+  metric_type: INTEGER
+  metric_semantics: [CPU]
+  metric_units_other: "cpu_percentage"
+  metric_dimensions: *cp_dimensions
+  reports:
+      #####################################################################
+      # From each device, for each hour, we upload the 99th-percentile
+      # CPU usage for that hour. The resulting report is a histogram over
+      # the fleet showing the number of device-hours for which the 99th
+      # percentile CPU usage fell into each of the specified buckets.
+      #####################################################################    
+    - report_name: cpu_percentage_hourly_p99_histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 99
+      int_buckets: *cp_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+      #####################################################################
+      # From each device, for each day, we upload the 99th-percentile
+      # CPU usage for that day. The resulting report is a histogram over
+      # the fleet showing the number of devices for which the daily 99th
+      # percentile CPU usage fell into each of the specified buckets.
+      #####################################################################    
+    - report_name: cpu_percentage_daily_p99_histogram
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_procedure: PERCENTILE_N
+      local_aggregation_procedure_percentile_n: 99
+      local_aggregation_period: WINDOW_1_DAY
+      int_buckets: *cp_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/08/23"
+
+#####################################################################
+# This metric tracks the duration of continuous periods of high CPU
+# usage.
+#
+# For every second, a syscall is made to fetch the CPU idle time for
+# each CPU core. With that,  we calculate the CPU% which is
+# (busy time / 1 sec * 100) for each core. Assuming all cores are
+# the same, we take the average CPU% over all cores.
+# Note that Cobalt only take integer input, so we further multiply the
+# average CPU% by 100 to get 2 decimal places.
+#
+# For each bucket of `cp_dimensions`, we track the number of
+# continuous seconds for which the CPU usage was >= X% and periodically
+# log this number to Cobalt.
+#####################################################################
+- id: 115
+  metric_name: continuous_high_cpu_duration
+  metric_type: INTEGER
+  metric_semantics: [CPU]
+  metric_units: SECONDS
+  metric_dimensions: *cp_dimensions
+  reports:
+      #####################################################################
+      # From each device, for each hour, we upload the maximum duration of
+      # continuous high CPU usage for that hour. The resulting report gives
+      # statistics over the fleet of these values; for example, it gives
+      # the number of seconds of continuous high CPU usage for the
+      # {1,5,10,25,50,75,90,95,99}-th percentile device-hour.
+      #####################################################################    
+    - report_name: high_cpu_duration_hourly_stats
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+      #####################################################################
+      # From each device, for each day, we upload the maximum duration of
+      # continuous high CPU usage for that day. The resulting report gives
+      # statistics over the fleet of these values; for example, it gives
+      # the number of seconds of continuous high CPU usage for the
+      # {1,5,10,25,50,75,90,95,99}-th percentile device on each day.
+      #####################################################################    
+    - report_name: high_cpu_duration_daily_stats
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      privacy_level: NO_ADDED_PRIVACY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/08/23"
+      
+
 ################################################################################
 # Active Minutes
 #
