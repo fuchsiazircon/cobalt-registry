@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7fb30ad3_68ba67d3",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 515,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2021-08-23T20:29:52Z",
+      "side": 1,
+      "message": "This might be an overwhelming frequency for logging to Cobalt -- if so, you could log only the per-minute max, for example.",
+      "range": {
+        "startLine": 515,
+        "startChar": 45,
+        "endLine": 515,
+        "endChar": 68
+      },
+      "revId": "f18e176bb7c3638f9064afa215442b97d96e328b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e4c5eea9_e88c3566",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 569,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2021-08-23T20:29:52Z",
+      "side": 1,
+      "message": "You\u0027d have to pick a lower bound of interest here.",
+      "range": {
+        "startLine": 569,
+        "startChar": 49,
+        "endLine": 569,
+        "endChar": 54
+      },
+      "revId": "f18e176bb7c3638f9064afa215442b97d96e328b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
