@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46b4f228_128c1f3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2021-08-23T16:27:10Z",
+      "side": 1,
+      "message": "LGTM except RSSI bucket",
+      "revId": "dd318bcc5a4b7d376e2d3e9cbe43df2418823abd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "446022b2_62c4192f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 3863,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2021-08-23T16:27:10Z",
+      "side": 1,
+      "message": "I think an interesting consideration could also be the other end of the spectrum, i.e. too _strong_ of RSSIs. When the rssi is like -30 (e.g. right next to the router), the overly strong signal could overload the radio and lead to worse performance",
+      "revId": "dd318bcc5a4b7d376e2d3e9cbe43df2418823abd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
