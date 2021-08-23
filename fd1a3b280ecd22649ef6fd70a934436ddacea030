@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "851e84fe_bf5903f5",
+        "filename": "fuchsia/audio_drivers/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 24,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-23T21:16:06Z",
+      "side": 1,
+      "message": "metric_units (no \"other\").",
+      "range": {
+        "startLine": 24,
+        "startChar": 2,
+        "endLine": 24,
+        "endChar": 20
+      },
+      "revId": "fd1a3b280ecd22649ef6fd70a934436ddacea030",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73ba6f3c_627aa486",
+        "filename": "fuchsia/audio_drivers/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-08-23T21:16:06Z",
+      "side": 1,
+      "message": "\"Halways\"?",
+      "range": {
+        "startLine": 56,
+        "startChar": 2,
+        "endLine": 56,
+        "endChar": 9
+      },
+      "revId": "fd1a3b280ecd22649ef6fd70a934436ddacea030",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
