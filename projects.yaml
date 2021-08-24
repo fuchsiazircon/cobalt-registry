@@ -26,11 +26,15 @@
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
+<<<<<<< HEAD   (9b40c8 [cobalt][component_metrics] Create project)
 <<<<<<< HEAD   (298faf [forensics] Add a metric for uploads timing out)
   # Next project ID:  11 (9 was skipped as it's not on this release branch)
 =======
   # Next project ID:  14
 >>>>>>> CHANGE (4e823d [cobalt][component_metrics] Create project)
+=======
+  # Next project ID:  14
+>>>>>>> CHANGE (3aeaa3 [cobalt][component_metrics] Create project)
   projects:
 
 ################################################################################
