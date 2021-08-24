@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c8a4dab_235088c0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-08-24T17:49:36Z",
+      "side": 1,
+      "message": "Blocked on fxb/82978",
+      "revId": "43a347a69ac5d510ad59c804941dbf444211cea1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
