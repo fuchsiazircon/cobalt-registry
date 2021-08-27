@@ -16,6 +16,46 @@
       "message": "Ping",
       "revId": "db7e39d9afce73e7346ebc74c6fd1e8ec6ea8ea2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00a6998b_aec54b50",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3450,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-08-27T21:21:14Z",
+      "side": 1,
+      "message": "shoud this be \"high disconnect rate\"?",
+      "range": {
+        "startLine": 3450,
+        "startChar": 41,
+        "endLine": 3450,
+        "endChar": 51
+      },
+      "revId": "db7e39d9afce73e7346ebc74c6fd1e8ec6ea8ea2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5afc16c7_b1bc64cf",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3490,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-08-27T21:21:14Z",
+      "side": 1,
+      "message": "For all the metrics above, do you already have knowledge of what the threshold for high/low frequencies/uptimes/etc are, that will trigger logging to these metrics?  If so, it would be nice to mention them here, so that anyone looking at the reports can easily reference what is being logged.",
+      "revId": "db7e39d9afce73e7346ebc74c6fd1e8ec6ea8ea2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
