@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "21de739e_95de5374",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3450,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-08-27T21:41:30Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "00a6998b_aec54b50",
+      "range": {
+        "startLine": 3450,
+        "startChar": 41,
+        "endLine": 3450,
+        "endChar": 51
+      },
+      "revId": "db7e39d9afce73e7346ebc74c6fd1e8ec6ea8ea2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5afc16c7_b1bc64cf",
@@ -54,6 +78,24 @@
       "writtenOn": "2021-08-27T21:21:14Z",
       "side": 1,
       "message": "For all the metrics above, do you already have knowledge of what the threshold for high/low frequencies/uptimes/etc are, that will trigger logging to these metrics?  If so, it would be nice to mention them here, so that anyone looking at the reports can easily reference what is being logged.",
+      "revId": "db7e39d9afce73e7346ebc74c6fd1e8ec6ea8ea2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbc0c203_3d429988",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3490,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-08-27T21:41:30Z",
+      "side": 1,
+      "message": "I do have the thresholds in mind, but I also expect them to change. I left them out on purpose so they don\u0027t get outdated.",
+      "parentUuid": "5afc16c7_b1bc64cf",
       "revId": "db7e39d9afce73e7346ebc74c6fd1e8ec6ea8ea2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
