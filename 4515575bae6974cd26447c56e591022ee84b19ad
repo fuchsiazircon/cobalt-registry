@@ -72,6 +72,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f9fc5e5_1a89eabf",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 3759,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-09-01T22:47:28Z",
+      "side": 1,
+      "message": "Ah, I understand. Our establish connection metrics do have this behavior of outliers contributing too many data points, which is why in this iteration, we are moving toward using \"avg or percentile of per-device connection success rate\" (metric id 2005).\n\nAs for this count per status code, it\u0027s why we split it into 3 sets: the \"total\" group, the \"normal device\" group, and the \"problematic device\" group. I think percentile may not work well for detailed metrics that have a lot of dimension values like this one. For example, say for status code N a normal device never runs into it but the bad devices connect unsuccessfully with that status code a large number of times, then whatever percentile value for that status code N would still be very high.\n\nThanks for raising this point up, btw. I appreciate the thoughts you have put behind reviewing these CLs.",
+      "parentUuid": "4aa8f7a8_a76f5f77",
+      "range": {
+        "startLine": 3758,
+        "startChar": 8,
+        "endLine": 3759,
+        "endChar": 10
+      },
+      "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "29c0e9db_e814d64b",
