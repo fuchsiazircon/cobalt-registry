@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6bb1fa54_a615a3d3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 3759,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-09-01T20:21:08Z",
+      "side": 1,
+      "message": "`detailed_occurrence_metric_template` does contain a FLEETWISE_OCCURRENCE_COUNTS report, so that would give me [3] and [4], too, right? (where [4] is [3] divided by [1] or total number of devices)",
+      "parentUuid": "7b7fa54e_97ed6dde",
+      "range": {
+        "startLine": 3758,
+        "startChar": 8,
+        "endLine": 3759,
+        "endChar": 10
+      },
+      "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "29c0e9db_e814d64b",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 11
@@ -37,6 +61,24 @@
       "writtenOn": "2021-09-01T00:03:13Z",
       "side": 1,
       "message": "Just a reminder that if an event is logged to this metric and the logging API is not passed an event code, it will assume event code 0. So might consider also numbering these event codes starting from 1, and/or making event code 0 be \"Unknown\", unless you guarantee that the API calls will always include the proper dimension.",
+      "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75ae43fc_00e49387",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 3811,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-09-01T20:21:08Z",
+      "side": 1,
+      "message": "I keep forgetting about this. Thanks for the reminder.",
+      "parentUuid": "29c0e9db_e814d64b",
       "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -54,6 +96,24 @@
       "writtenOn": "2021-09-01T00:03:13Z",
       "side": 1,
       "message": "Same comment here, with regards to using event code 0.",
+      "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a42ae6d3_03459734",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 3895,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-09-01T20:21:08Z",
+      "side": 1,
+      "message": "Done. Thanks.",
+      "parentUuid": "77a43344_120c42c3",
       "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
