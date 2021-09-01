@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b7fa54e_97ed6dde",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 3759,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-09-01T00:03:13Z",
+      "side": 1,
+      "message": "Just to make sure its what you want, the `detailed_occurrence_metric_template` used here seems to only include reports that use the `AT_LEAST_ONCE` and `SELECT_MOST_COMMON` aggregation types.  So I think you\u0027ll get reports that will show you (1) how many devices across the fleet experienced each status code, and (2) when a specific status code was most common on a device, how many total times did it occur across the fleet.\n\nHowever I don\u0027t think you\u0027ll be able to get information like (3) total number of times a status code was seen across the fleet, even when it wasn\u0027t the most prevalent status code on a given device, and (4) the average number of times a given status code was seen on a device.  You can sort of estimate [4] by dividing [2] by [1], however the accuracy of that estimate will depend on the distribution of event codes on a given device and how many different status codes will actually be observed.  If this is a data point that you\u0027re interested in, you might consider also adding one of the *_NUMERIC_STATS reports (or maybe the `device_log_local_ratio_once_daily_monitoring_metric_template` template).",
+      "range": {
+        "startLine": 3758,
+        "startChar": 8,
+        "endLine": 3759,
+        "endChar": 10
+      },
+      "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "29c0e9db_e814d64b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 3811,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-09-01T00:03:13Z",
+      "side": 1,
+      "message": "Just a reminder that if an event is logged to this metric and the logging API is not passed an event code, it will assume event code 0. So might consider also numbering these event codes starting from 1, and/or making event code 0 be \"Unknown\", unless you guarantee that the API calls will always include the proper dimension.",
+      "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77a43344_120c42c3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 3895,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-09-01T00:03:13Z",
+      "side": 1,
+      "message": "Same comment here, with regards to using event code 0.",
+      "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
