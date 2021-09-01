@@ -4031,7 +4031,7 @@ src/ui/bin/default_hardware_ime/src/main.rs
 src/ui/bin/hardware_display_controller_provider/real/main.cc
 src/ui/bin/headless_root_presenter/app.cc
 src/ui/bin/headless_root_presenter/main.cc
-src/ui/bin/ime/src/ime_service.rs
+src/ui/bin/ime/src/text_manager.rs
 src/ui/bin/ime/src/integration_tests.rs
 src/ui/bin/ime/src/keyboard/keyboard2.rs
 src/ui/bin/ime/src/keyboard/keyboard3.rs
