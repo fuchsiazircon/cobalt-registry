@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4aa8f7a8_a76f5f77",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 3759,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-09-01T21:38:59Z",
+      "side": 1,
+      "message": "Ah, yea, sorry I missed the FLEETWIDE_OCCURRENCE_COUNT anchor reference.  That will give you [3].\n\nHowever for [4], depending on the behavior of the logging code and the size of the fleet, there could still be some potential issues with the accuracy of the mean if there are outliers in the data.  More specifically, in the past when doing calculations like this we\u0027ve seen a small subset of misbehaving devices could greatly drive up the total number of occurrences (and thus the calculated average rate).  Since the *_NUMERIC_STATS reports provides percentiles, you can usually tell if this is the case.  In practice, I think I recall seeing this before when looking at the reboot counts on one of the test channels on a Cobalt 1.0 NUMERIC_AGGREGATION report (which includes the max in the output row).  Based on the max reboots per day, there were some devices that were basically rebooting every minute or two repeatedly for the entire day, which was driving up the reboot count, so the fleetwide average was pretty high.  But when looking at the percentiles, even the 95th percentile was below that average.\n\nYou\u0027ll have to decide whether or not outliers like this are possible, and if they are, whether or not you\u0027d then want to also add some *_NUMERIC_STATS reports. \n I think the two biggest factors in whether outliers would be possible, is [1] depending on how often the implemented code can trigger a log (is there some kind of exponential backdown timer on connection attempts?  Or a max retry count?  If you set the wifi credentials for an AP so that they\u0027re saved on a device, but then later on the AP changes them, will the device just sit in a loop trying to reconnect every few seconds and keep logging the same error over and over again?) and [2] is the size of the fleet large enough where any potential outliers in the count wouldn\u0027t actually make any significant statistical affect on the average.",
+      "parentUuid": "6bb1fa54_a615a3d3",
+      "range": {
+        "startLine": 3758,
+        "startChar": 8,
+        "endLine": 3759,
+        "endChar": 10
+      },
+      "revId": "4515575bae6974cd26447c56e591022ee84b19ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "29c0e9db_e814d64b",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 11
