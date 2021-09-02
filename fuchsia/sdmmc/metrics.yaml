@@ -9,7 +9,7 @@
 metric_definitions:
 
 ################################################################################
-# Next Metric ID: 5
+# Next Metric ID: 6
 ################################################################################
 
 ################################################################################
@@ -147,3 +147,22 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/07/27"
+
+################################################################################
+# sdmmc_io_error
+#
+# Total number of eMMC/SD IO errors, logged by the SDMMC block driver via Lapis.
+################################################################################
+- id: 5
+  metric_name: sdmmc_io_error
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: total_count
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/09/02"
