@@ -3306,6 +3306,26 @@ metric_definitions:
   id: 1005
   metric_name: total_time_with_no_rx
 
+################################################################################
+# Time with very high RX packet drop
+#
+# Periodically while a client is connected, log the amount of time when the
+# client has had very high RX packet drop.
+################################################################################
+- <<: *fleetwide_total_time_quality_metric_template
+  id: 1006
+  metric_name: total_time_with_very_high_rx_packet_drop
+
+################################################################################
+# Time with very high TX packet drop
+#
+# Periodically while a client is connected, log the amount of time when the
+# client has had very high TX packet drop.
+################################################################################
+- <<: *fleetwide_total_time_quality_metric_template
+  id: 1007
+  metric_name: total_time_with_very_high_tx_packet_drop
+
 #############################
 ### 2XXX - Monitoring metrics
 #############################
@@ -3394,6 +3414,28 @@ metric_definitions:
 - <<: *device_log_local_ratio_once_daily_monitoring_metric_template
   id: 2005
   metric_name: connection_success_rate
+
+################################################################################
+# Time ratio with very high RX packet drop
+#
+# Every day, before the end of the day UTC time, log the time ratio with very
+# high RX packet drop for that day
+# (time with very high packet drop / time connected)
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 2006
+  metric_name: time_ratio_with_very_high_rx_packet_drop
+
+################################################################################
+# Time ratio with very high TX packet drop
+#
+# Every day, before the end of the day UTC time, log the time ratio with very
+# high TX packet drop for that day
+# (time with very high packet drop / time connected)
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 2007
+  metric_name: time_ratio_with_very_high_tx_packet_drop
 
 #############################################
 ### 3XXX - Monitoring metrics (device counts)
@@ -3506,6 +3548,24 @@ metric_definitions:
 - <<: *device_counts_metric_template
   id: 3006
   metric_name: device_with_low_connection_success_rate
+
+################################################################################
+# Count of devices with frequent very high RX packet drop
+#
+# Every day, log a count if a device has frequent very high RX packet drop.
+################################################################################
+- <<: *device_counts_metric_template
+  id: 3007
+  metric_name: device_with_frequent_very_high_rx_packet_drop
+
+################################################################################
+# Count of devices with frequent very high TX packet drop
+#
+# Every day, log a count if a device has frequent very high TX packet drop.
+################################################################################
+- <<: *device_counts_metric_template
+  id: 3008
+  metric_name: device_with_frequent_very_high_tx_packet_drop
 
 #############################################
 ### 4XXX - Statistics metrics (WLAN area)
