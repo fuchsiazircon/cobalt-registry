@@ -16,6 +16,23 @@
       "message": "Privacy review blocked on fxb/82978.",
       "revId": "706060719fc987ca7db9ff31d3541acc5967d3f3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64e30efc_c92228b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-09-09T01:26:34Z",
+      "side": 1,
+      "message": "Unblocked. LGTM for privacy. ",
+      "revId": "706060719fc987ca7db9ff31d3541acc5967d3f3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
