@@ -65,6 +65,7 @@ metric_definitions:
         46: "Feedback"
         47: "CompositeDrivers"
         48: "OtherDrivers"
+        49: "Code49"
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
@@ -262,7 +263,7 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
-    
+
 - id: 103
   metric_name: memory_leak_migrated
   metric_type: INTEGER
