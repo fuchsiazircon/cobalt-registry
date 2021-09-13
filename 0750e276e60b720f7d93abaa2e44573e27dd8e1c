@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02f9e71f_8872bfe4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24558
+      },
+      "writtenOn": "2021-09-13T17:41:02Z",
+      "side": 1,
+      "message": "Names in cobalt buckets are already private names. Why can\u0027t we include this feature here?",
+      "revId": "0750e276e60b720f7d93abaa2e44573e27dd8e1c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
