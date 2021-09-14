@@ -16,6 +16,23 @@
       "message": "Blocked on fxb/82978",
       "revId": "43a347a69ac5d510ad59c804941dbf444211cea1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4306f7f9_5f692297",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-09-14T18:53:56Z",
+      "side": 1,
+      "message": "Unblocked. \n\nLGTM for privacy. ",
+      "revId": "43a347a69ac5d510ad59c804941dbf444211cea1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
