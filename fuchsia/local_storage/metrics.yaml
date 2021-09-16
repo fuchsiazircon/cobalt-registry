@@ -2123,6 +2123,7 @@ metric_definitions:
     - report_name: fvm_slice_allocations
       id: 3000
       report_type: NUMERIC_AGGREGATION
+      percentiles: [1, 5, 10, 25, 50, 75, 90, 95, 98, 99]
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
