@@ -26,6 +26,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "070af904_e82053d6",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2096,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2021-09-21T23:48:03Z",
+      "side": 1,
+      "message": "It looks like you\u0027re creating parallel Cobalt v1.0 and v1.1 metrics, and (in the other CL) writing the same Inspect values to both? Is there a plan to delete the 1.0 metrics?",
+      "range": {
+        "startLine": 2095,
+        "startChar": 6,
+        "endLine": 2096,
+        "endChar": 29
+      },
+      "revId": "9ceb842d53f6e0a1e77581b89446659c78d0a61c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7740865e_1ff46f40",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 2
