@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c5501604_a0f10d8f",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2153,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-09-21T23:11:57Z",
+      "side": 1,
+      "message": "Same comment as other CL: Add to these comments details about what triggers the logging to occur, and how frequently.",
+      "range": {
+        "startLine": 2153,
+        "startChar": 2,
+        "endLine": 2153,
+        "endChar": 66
+      },
+      "revId": "5a7b0114bca1081d9d8eb2c41278863e47013e05",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ea1e9a5_7ec55328",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2162,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-09-21T23:11:57Z",
+      "side": 1,
+      "message": "As noted here: https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/metric_definition.proto#287\n\n    // If an event code for a dimension is not passed to the Cobalt logger for\n    // an event that occurred, the value zero will be used. Therefore, it is\n    // not recommended to associate the zero event code with a meaningful\n    // label. Instead, omit the zero event code and your reports will contain\n    // event code labels of `\u003ccode 0\u003e` when the event code was not specified,\n    // or specify an explict zero value with a label of `Unknown` or `Unset`.",
+      "range": {
+        "startLine": 2162,
+        "startChar": 10,
+        "endLine": 2162,
+        "endChar": 21
+      },
+      "revId": "5a7b0114bca1081d9d8eb2c41278863e47013e05",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
