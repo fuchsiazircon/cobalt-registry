@@ -49,6 +49,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "15f447f7_12b3f8ef",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2096,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-09-22T00:54:54Z",
+      "side": 1,
+      "message": "Note: If you are using replacement_metric_id, you should *not* write to the Cobalt v1.1 metric directly, as the data will be copied there automatically. If you want to manually write to both the V1 and V1.1 metrics, please use \u0027no_replacement_id\u0027 instead.",
+      "parentUuid": "070af904_e82053d6",
+      "range": {
+        "startLine": 2095,
+        "startChar": 6,
+        "endLine": 2096,
+        "endChar": 29
+      },
+      "revId": "9ceb842d53f6e0a1e77581b89446659c78d0a61c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7740865e_1ff46f40",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 2
