@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9748005b_dcb3bcc3",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2220,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-09-22T17:37:54Z",
+      "side": 1,
+      "message": "Is there an extra space at the end of this line? In Gerrit I see something highlighted pink.",
+      "range": {
+        "startLine": 2220,
+        "startChar": 39,
+        "endLine": 2220,
+        "endChar": 40
+      },
+      "revId": "e6f648a357ad98612964c6e1b58aa3de6430970e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
