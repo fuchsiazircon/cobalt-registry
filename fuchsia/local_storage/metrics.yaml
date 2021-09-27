@@ -794,6 +794,7 @@ metric_definitions:
     - report_name: compression_per_device_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection_policy: SELECT_LAST
       ##########################################################################
       # Since we only log the count once per boot, we use MAX here in case a
       # device reboots several times during the day.
@@ -1782,6 +1783,7 @@ metric_definitions:
     - report_name: mutable_storage_bytes_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection_policy: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets:
@@ -1815,6 +1817,7 @@ metric_definitions:
     - report_name: mutable_storage_inodes_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection_policy: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets:
