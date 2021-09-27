@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9f0da68_851c66f9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-09-27T18:11:42Z",
+      "side": 1,
+      "message": "I assume this is getting merged to F5 mainly because it makes it easier to merge the things that more immediately necessary.",
+      "revId": "e4edcca95aacc1c38c9f5fcc5b2276d2aa00fdfe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
