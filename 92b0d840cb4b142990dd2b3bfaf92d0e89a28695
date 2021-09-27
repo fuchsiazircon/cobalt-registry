@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c9a3317_e8bd864e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-09-27T18:06:50Z",
+      "side": 1,
+      "message": "Cameron, PTAL\n\nPrivacy-Approval+1 because there is no privacy delta with this change.",
+      "revId": "92b0d840cb4b142990dd2b3bfaf92d0e89a28695",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
