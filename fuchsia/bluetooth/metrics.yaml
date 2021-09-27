@@ -382,6 +382,7 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
     - report_name: bt_host_adapter_weekly_occurrence
@@ -389,11 +390,13 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_7_DAYS
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
     - report_name: bt_host_adapter_event_histogram
       id: 4
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets:
         # Powers of 2 from 2^0 -> 2^21
         exponential:
@@ -438,6 +441,7 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
     - report_name: bt_host_peer_bonding_7_day_unique_actives
@@ -445,6 +449,7 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_7_DAYS
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
@@ -481,6 +486,7 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
     - report_name: bt_host_peer_connections_7_day_unique_actives
@@ -488,6 +494,7 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_7_DAYS
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
@@ -540,6 +547,7 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
     - report_name: avrcp_7_day_actives
@@ -547,6 +555,7 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_7_DAYS
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:

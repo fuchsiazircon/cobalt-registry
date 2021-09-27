@@ -493,6 +493,7 @@ metric_definitions:
     - report_name: update_check_failure_reason_device_count
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -627,6 +628,7 @@ metric_definitions:
     - report_name: requests_per_check_per_device_min_histogram
       id: 3
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *rpcpdmh_dimensions
       local_aggregation_procedure: MIN_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -641,6 +643,7 @@ metric_definitions:
     - report_name: requests_per_check_per_device_max_histogram
       id: 4
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *rpcpdmh_dimensions
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -900,6 +903,7 @@ metric_definitions:
     - report_name: per_device_exponential_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *pdeh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -913,6 +917,7 @@ metric_definitions:
     - report_name: per_device_linear_histogram
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *pdlh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -992,6 +997,7 @@ metric_definitions:
     - report_name: per_device_linear_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *ucp_pdlh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1068,6 +1074,7 @@ metric_definitions:
     - report_name: per_device_linear_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *oel_pdlh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1130,6 +1137,7 @@ metric_definitions:
     - report_name: device_count_attempts_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *dcah_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1192,6 +1200,7 @@ metric_definitions:
     - report_name: device_count_attempts_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *atrs_dcah_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY

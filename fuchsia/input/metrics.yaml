@@ -28,6 +28,7 @@ metric_definitions:
     - report_name: histogram
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: &touch_driver_latency_buckets
@@ -40,6 +41,7 @@ metric_definitions:
     - report_name: histogram_daily
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
@@ -65,6 +67,7 @@ metric_definitions:
     - report_name: histogram
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       local_aggregation_procedure: MEDIAN
       int_buckets: *touch_driver_latency_buckets
@@ -72,6 +75,7 @@ metric_definitions:
     - report_name: histogram_daily
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MEDIAN
       privacy_level: NO_ADDED_PRIVACY

@@ -263,6 +263,7 @@ metric_definitions:
     - report_name: file_system_cache_miss_histograms
       id: 2
       report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         exponential:
@@ -274,6 +275,7 @@ metric_definitions:
     - report_name: file_system_cache_miss_histograms_privacy
       id: 5
       report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       privacy_level: LOW_PRIVACY
       int_buckets:
         exponential:
@@ -404,6 +406,7 @@ metric_definitions:
     - report_name: features_active_unique_devices
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
@@ -411,6 +414,7 @@ metric_definitions:
     - report_name: features_active_unique_devices_privacy
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       privacy_level: LOW_PRIVACY
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
@@ -563,6 +567,7 @@ metric_definitions:
     - report_name: update_duration_device_histograms
       id: 5
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       local_aggregation_procedure: MEAN
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -576,6 +581,7 @@ metric_definitions:
     - report_name: update_duration_device_histograms_privacy
       id: 6
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       local_aggregation_procedure: MEAN
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: LOW_PRIVACY

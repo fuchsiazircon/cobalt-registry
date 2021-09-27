@@ -118,6 +118,7 @@ metric_definitions:
     - report_name: histogram
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       int_buckets: *cua_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]

@@ -146,6 +146,7 @@ metric_definitions:
     - report_name: fuchsia_unique_device_up_counts
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
@@ -177,6 +178,7 @@ metric_definitions:
     - report_name: fuchsia_7_day_actives
       id: 3
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_7_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
@@ -195,6 +197,7 @@ metric_definitions:
     - report_name: fuchsia_28_day_actives
       id: 4
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_28_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
@@ -213,6 +216,7 @@ metric_definitions:
     - report_name: fuchsia_30_day_actives
       id: 5
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_30_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
@@ -301,6 +305,7 @@ metric_definitions:
     - report_name: fuchsia_unique_device_lifetime_event_counts
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
@@ -402,6 +407,7 @@ metric_definitions:
     - report_name: fuchsia_uptime_hourly_bucket_counts
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *fuhbc_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
       privacy_level: NO_ADDED_PRIVACY
@@ -418,6 +424,7 @@ metric_definitions:
     - report_name: fuchsia_uptime_daily_bucket_counts
       id: 2
       report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *fudbc_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
       privacy_level: NO_ADDED_PRIVACY

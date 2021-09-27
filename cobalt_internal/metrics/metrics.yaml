@@ -49,6 +49,7 @@ metric_definitions:
     - report_name: "bytes_uploaded_per_device_histogram"
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         linear:
@@ -344,6 +345,7 @@ metric_definitions:
     - report_name: histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         linear:
@@ -355,6 +357,7 @@ metric_definitions:
     - report_name: unique_device_count
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -443,6 +446,7 @@ metric_definitions:
     - report_name: histogram
       id: 3
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
       int_buckets:
         linear:
@@ -525,6 +529,7 @@ metric_definitions:
     - id: 2
       report_name: per_device_histogram
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets:
         # Powers of 2 from 2^0 -> 2^21
         exponential:
@@ -564,6 +569,7 @@ metric_definitions:
     - id: 2
       report_name: per_device_histogram
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets:
         linear:
           floor: 0

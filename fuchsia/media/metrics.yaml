@@ -635,6 +635,7 @@ metric_definitions:
     - report_name: stream_processor_events_device_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *spedh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -648,6 +649,7 @@ metric_definitions:
     - report_name: stream_processor_events_fleet_histogram
       id: 3
       report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *spefh_buckets
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]

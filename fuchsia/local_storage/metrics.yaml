@@ -794,6 +794,7 @@ metric_definitions:
     - report_name: compression_per_device_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       ##########################################################################
       # Since we only log the count once per boot, we use MAX here in case a
       # device reboots several times during the day.

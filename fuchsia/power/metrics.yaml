@@ -55,6 +55,7 @@ metric_definitions:
     - report_name: thermal_limiting_elapsed_time_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *tleth_buckets

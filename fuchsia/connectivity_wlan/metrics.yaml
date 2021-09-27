@@ -2241,6 +2241,7 @@ metric_definitions:
     - report_name: unique_n_day_actives_1_day
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2248,6 +2249,7 @@ metric_definitions:
     - report_name: unique_n_day_actives_7_days
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2376,6 +2378,7 @@ metric_definitions:
     - report_name: device_most_common_disconnect_reason_daily
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_MOST_COMMON
       privacy_level: NO_ADDED_PRIVACY
@@ -2383,6 +2386,7 @@ metric_definitions:
     - report_name: device_most_common_disconnect_reason_weekly
       id: 3
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: SELECT_MOST_COMMON
       privacy_level: NO_ADDED_PRIVACY
@@ -2390,6 +2394,7 @@ metric_definitions:
     - report_name: device_most_common_disconnect_reason_daily_system_ver
       id: 4
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_MOST_COMMON
       privacy_level: NO_ADDED_PRIVACY
@@ -2397,6 +2402,7 @@ metric_definitions:
     - report_name: device_most_common_disconnect_reason_weekly_system_ver
       id: 5
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: SELECT_MOST_COMMON
       privacy_level: NO_ADDED_PRIVACY
@@ -2431,6 +2437,7 @@ metric_definitions:
     - report_name: device_disconnect_reason_average_population_daily
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_MOST_COMMON
       privacy_level: NO_ADDED_PRIVACY
@@ -2438,6 +2445,7 @@ metric_definitions:
     - report_name: device_disconnect_reason_average_population_daily_system_ver
       id: 3
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_MOST_COMMON
       privacy_level: NO_ADDED_PRIVACY
@@ -2498,6 +2506,7 @@ metric_definitions:
     - report_name: saved_networks_in_scan_results_unique_devices_1_day
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2505,6 +2514,7 @@ metric_definitions:
     - report_name: saved_networks_in_scan_results_unique_devices_7_days
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2565,6 +2575,7 @@ metric_definitions:
     - report_name: bss_per_saved_network_in_scan_result_unique_devices_1_day
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2572,6 +2583,7 @@ metric_definitions:
     - report_name: bss_per_saved_network_in_scan_result_unique_devices_7_days
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2629,6 +2641,7 @@ metric_definitions:
     - report_name: saved_networks_on_device_unique_devices_1_day
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2636,6 +2649,7 @@ metric_definitions:
     - report_name: saved_networks_on_device_unique_devices_7_days
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2695,6 +2709,7 @@ metric_definitions:
     - report_name: saved_configurations_per_saved_network_unique_devices_1_day
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2702,6 +2717,7 @@ metric_definitions:
     - report_name: saved_configurations_per_saved_network_unique_devices_7_days
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2811,6 +2827,7 @@ metric_definitions:
     - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_1_day
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2818,6 +2835,7 @@ metric_definitions:
     - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2895,6 +2913,7 @@ metric_definitions:
     - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_1_day
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2902,6 +2921,7 @@ metric_definitions:
     - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2976,6 +2996,7 @@ metric_definitions:
     - report_name: policy_connection_reasons_unique_devices_1_day
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -2983,6 +3004,7 @@ metric_definitions:
     - report_name: policy_connection_reasons_unique_devices_7_days
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -3059,6 +3081,7 @@ metric_definitions:
     - report_name: policy_disconnection_reasons_unique_devices_1_day
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -3066,6 +3089,7 @@ metric_definitions:
     - report_name: policy_disconnection_reasons_unique_devices_7_days
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
@@ -3463,6 +3487,7 @@ metric_definitions:
         <<: &device_daily_counts_at_least_once_report
           report_name: device_daily_counts_at_least_once
           report_type: UNIQUE_DEVICE_COUNTS
+          system_profile_selection: SELECT_LAST
           local_aggregation_period: WINDOW_1_DAY
           local_aggregation_procedure: AT_LEAST_ONCE
           privacy_level: NO_ADDED_PRIVACY
@@ -3471,6 +3496,7 @@ metric_definitions:
         <<: &device_daily_counts_at_least_once_system_ver_report
           report_name: device_daily_counts_at_least_once_system_ver
           report_type: UNIQUE_DEVICE_COUNTS
+          system_profile_selection: SELECT_LAST
           local_aggregation_period: WINDOW_1_DAY
           local_aggregation_procedure: AT_LEAST_ONCE
           privacy_level: NO_ADDED_PRIVACY
@@ -3479,6 +3505,7 @@ metric_definitions:
         <<: &device_weekly_counts_at_least_once_report
           report_name: device_weekly_counts_at_least_once
           report_type: UNIQUE_DEVICE_COUNTS
+          system_profile_selection: SELECT_LAST
           local_aggregation_period: WINDOW_7_DAYS
           local_aggregation_procedure: AT_LEAST_ONCE
           privacy_level: NO_ADDED_PRIVACY
@@ -3487,6 +3514,7 @@ metric_definitions:
         <<: &device_weekly_counts_at_least_once_system_ver_report
           report_name: device_weekly_counts_at_least_once_system_ver
           report_type: UNIQUE_DEVICE_COUNTS
+          system_profile_selection: SELECT_LAST
           local_aggregation_period: WINDOW_7_DAYS
           local_aggregation_procedure: AT_LEAST_ONCE
           privacy_level: NO_ADDED_PRIVACY
@@ -3691,6 +3719,7 @@ metric_definitions:
         <<: &device_daily_counts_most_common_report
           report_name: device_daily_counts_most_common
           report_type: UNIQUE_DEVICE_COUNTS
+          system_profile_selection: SELECT_LAST
           local_aggregation_period: WINDOW_1_DAY
           local_aggregation_procedure: SELECT_MOST_COMMON
           privacy_level: NO_ADDED_PRIVACY
@@ -3699,6 +3728,7 @@ metric_definitions:
         <<: &device_daily_counts_most_common_system_ver_report
           report_name: device_daily_counts_most_common_system_ver
           report_type: UNIQUE_DEVICE_COUNTS
+          system_profile_selection: SELECT_LAST
           local_aggregation_period: WINDOW_1_DAY
           local_aggregation_procedure: SELECT_MOST_COMMON
           privacy_level: NO_ADDED_PRIVACY
@@ -3711,6 +3741,7 @@ metric_definitions:
         <<: &device_weekly_counts_most_common_report
           report_name: device_weekly_counts_most_common
           report_type: UNIQUE_DEVICE_COUNTS
+          system_profile_selection: SELECT_LAST
           local_aggregation_period: WINDOW_7_DAYS
           local_aggregation_procedure: SELECT_MOST_COMMON
           privacy_level: NO_ADDED_PRIVACY
@@ -3719,6 +3750,7 @@ metric_definitions:
         <<: &device_weekly_counts_most_common_system_ver_report
           report_name: device_weekly_counts_most_common_system_ver
           report_type: UNIQUE_DEVICE_COUNTS
+          system_profile_selection: SELECT_LAST
           local_aggregation_period: WINDOW_7_DAYS
           local_aggregation_procedure: SELECT_MOST_COMMON
           privacy_level: NO_ADDED_PRIVACY

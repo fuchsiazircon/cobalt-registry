@@ -296,6 +296,7 @@ metric_definitions:
     - report_name: histogram_per_device_max
       id: 4
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       int_buckets:
@@ -401,6 +402,7 @@ metric_definitions:
     - report_name: free_min_histogram_per_device
       id: 3
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       aggregation_type: MIN
       # Seven days is a bit arbitrary, but for now we can assume the device
       # will hit its maximum memory usage within that amount of time.

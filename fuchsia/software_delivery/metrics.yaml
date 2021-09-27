@@ -120,6 +120,7 @@ metric_definitions:
     - report_name: ota_start_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *osh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -199,6 +200,7 @@ metric_definitions:
     - report_name: ota_result_attempts_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *orah_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -290,6 +292,7 @@ metric_definitions:
     - report_name: ota_result_duration_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *ordh_buckets
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
@@ -298,6 +301,7 @@ metric_definitions:
     - report_name: ota_result_duration_hist2
       id: 3
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *ordh2_buckets
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
@@ -445,6 +449,7 @@ metric_definitions:
     - report_name: fetch_blob_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *fbh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -508,6 +513,7 @@ metric_definitions:
     - report_name: is_font_package_check_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *ifpch_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -571,6 +577,7 @@ metric_definitions:
     - report_name: font_manager_load_static_registry_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *fmlsrh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -631,6 +638,7 @@ metric_definitions:
     - report_name: pkg_resolver_startup_duration_hist
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *prsdh_buckets
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -639,6 +647,7 @@ metric_definitions:
     - report_name: pkg_resolver_startup_duration_hist2
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *prsdh2_buckets
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -703,6 +712,7 @@ metric_definitions:
     - report_name: repository_manager_load_static_configs_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *rmlsch_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -764,6 +774,7 @@ metric_definitions:
     - report_name: repository_manager_load_repository_for_channel_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *rmlrfch_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -858,6 +869,7 @@ metric_definitions:
     - report_name: create_tuf_client_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *ctch_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -916,6 +928,7 @@ metric_definitions:
     - report_name: update_tuf_client_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *utch_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1027,6 +1040,7 @@ metric_definitions:
     - report_name: resolve_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *rh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1097,6 +1111,7 @@ metric_definitions:
     - report_name: hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *rsh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1181,6 +1196,7 @@ metric_definitions:
     - report_name: resolve_duration_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *rdh_buckets
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -1189,6 +1205,7 @@ metric_definitions:
     - report_name: resolve_duration_hist2
       id: 3
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *rdh2_buckets
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -1251,6 +1268,7 @@ metric_definitions:
     - report_name: pkg_cache_open_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *pcoh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1320,6 +1338,7 @@ metric_definitions:
     - report_name: merkle_for_url_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *mfuh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1380,6 +1399,7 @@ metric_definitions:
     - report_name: update_channel_control_set_target_histogram
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *uccsth_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1439,6 +1459,7 @@ metric_definitions:
     - report_name: update_manager_connection_histogram
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *umch_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1502,6 +1523,7 @@ metric_definitions:
     - report_name: update_manager_check_now_histogram
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *umcnh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1595,6 +1617,7 @@ metric_definitions:
     - report_name: ota_verification_duration_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *ovdh_buckets
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -1608,6 +1631,7 @@ metric_definitions:
     - report_name: ota_verification_duration_histogram2
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *ovdh2_buckets
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -1681,6 +1705,7 @@ metric_definitions:
     - report_name: per_device_linear_histogram
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *ovf_pdlh_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1740,6 +1765,7 @@ metric_definitions:
     - report_name: hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
       int_buckets: *upn_buckets
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
