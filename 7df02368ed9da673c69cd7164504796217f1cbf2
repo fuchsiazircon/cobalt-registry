@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f17dbb06_754b0804",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-09-27T23:10:04Z",
+      "side": 1,
+      "message": "I\u0027ve never had to approve a change to a release branch before. Usually they are submitted without approval, or with the approval of the release team:\n\nhttps://fuchsia-review.googlesource.com/q/repo:cobalt-registry+branch:releases/f5+status:merged\n\nIs there a reason why these changes are different?",
+      "revId": "7df02368ed9da673c69cd7164504796217f1cbf2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
