@@ -42,7 +42,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 - id: 102
   metric_name: crash_migrated
@@ -57,7 +57,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 #####################################################################
 # crash_upload_attempts
@@ -107,7 +107,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 - id: 103
   metric_name: crash_upload_attempts_migrated
@@ -124,7 +124,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 #####################################################################
 # feedback_data_collection_timeout
 #
@@ -162,7 +162,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 - id: 105
   metric_name: feedback_data_collection_timeout_migrated
@@ -177,7 +177,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 #####################################################################
 # snapshot_generation_duration_usecs
@@ -220,7 +220,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 - id: 106
   metric_name: snapshot_generation_duration_usecs_migrated
@@ -237,7 +237,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 #######################################################################
 # reboot_reason_persist_duration_usecs
@@ -276,7 +276,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 - id: 107
   metric_name: reboot_reason_persist_duration_usecs_migrated
@@ -293,7 +293,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 #####################################################################
 # last_reboot_uptime
@@ -349,7 +349,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 - id: 108
   metric_name: last_reboot_uptime_migrated
@@ -366,7 +366,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 #####################################################################
 # previous_boot_log_compression_ratio
@@ -403,7 +403,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 - id: 109
   metric_name: previous_boot_log_compression_ratio_migrated
@@ -442,7 +442,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 
 #####################################################################
@@ -479,7 +479,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 - id: 110
   metric_name: snapshot_size_migrated
@@ -518,7 +518,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 #####################################################################
 # max_input_inspect_budget
@@ -548,7 +548,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
 
 - id: 111
   metric_name: max_input_inspect_budget_migrated
@@ -564,4 +564,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/09/02"
+    expiration_date: "2022/10/01"
