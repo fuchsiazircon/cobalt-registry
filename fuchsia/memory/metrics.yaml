@@ -66,6 +66,15 @@ metric_definitions:
         47: "CompositeDrivers"
         48: "OtherDrivers"
         49: "Code49"
+        50: "A11y"
+        51: "Bluetooth"
+        52: "HCI"
+        53: "I18N"
+        54: "SetUI"
+        55: "SoftwareDelivery"
+        56: "Thread"
+        57: "Weave"
+        58: "WLAN"
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
