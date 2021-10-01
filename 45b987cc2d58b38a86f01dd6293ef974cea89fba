@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3c9c2d6_1769aacf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-10-01T22:02:07Z",
+      "side": 1,
+      "message": "LGTM.\n\nPrivacy-Approval+1 because this is a devel project and does not collect any user data.",
+      "revId": "45b987cc2d58b38a86f01dd6293ef974cea89fba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
