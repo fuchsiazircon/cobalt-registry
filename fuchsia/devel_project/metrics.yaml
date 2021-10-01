@@ -28,7 +28,7 @@ metric_definitions:
       system_profile_field: [PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2021/08/01"
+    expiration_date: "2022/08/01"
 
 - id: 2
   metric_name: error_occurred2
@@ -56,4 +56,4 @@ metric_definitions:
     max_value: 20
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2022/02/27"
+    expiration_date: "2022/08/01"
