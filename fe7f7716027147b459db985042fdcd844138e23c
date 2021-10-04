@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4caa7552_e8e36578",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 35,
+      "author": {
+        "id": 32323
+      },
+      "writtenOn": "2021-10-04T22:51:05Z",
+      "side": 1,
+      "message": "IIUC, this is a calculated number. If so, the expression that is used to calculate this may need an update too.",
+      "range": {
+        "startLine": 35,
+        "startChar": 0,
+        "endLine": 35,
+        "endChar": 18
+      },
+      "revId": "fe7f7716027147b459db985042fdcd844138e23c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
