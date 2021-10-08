@@ -75,6 +75,9 @@ metric_definitions:
         56: "Thread"
         57: "Weave"
         58: "WLAN"
+        59: "NetworkPolicy"
+        60: "Code60"
+        61: "Code61"
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
