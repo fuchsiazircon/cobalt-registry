@@ -78,6 +78,10 @@ metric_definitions:
         59: "NetworkPolicy"
         60: "Code60"
         61: "Code61"
+        62: "Code62"
+        63: "DriverFramework"
+        64: "EngTools"
+        65: "Power"
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
