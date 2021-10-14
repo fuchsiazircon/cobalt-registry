@@ -16,6 +16,23 @@
       "message": "replacing myself with someone who works with sysmem",
       "revId": "e35f91f2818179b20c1ed4ed47b258e3cc7bf295",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "45c3cc90_53609a89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 18051
+      },
+      "writtenOn": "2021-10-14T17:12:49Z",
+      "side": 1,
+      "message": "Makes sense to me, but I don\u0027t know that much about how to optimally design cobalt metrics.",
+      "revId": "e35f91f2818179b20c1ed4ed47b258e3cc7bf295",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
