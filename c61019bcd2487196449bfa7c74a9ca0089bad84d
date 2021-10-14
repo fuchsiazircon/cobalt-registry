@@ -87,6 +87,30 @@
       },
       "revId": "c61019bcd2487196449bfa7c74a9ca0089bad84d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9a469d74_ce517f97",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2293,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2021-10-14T21:43:26Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8f813ce9_712ea14a",
+      "range": {
+        "startLine": 2293,
+        "startChar": 6,
+        "endLine": 2293,
+        "endChar": 10
+      },
+      "revId": "c61019bcd2487196449bfa7c74a9ca0089bad84d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
