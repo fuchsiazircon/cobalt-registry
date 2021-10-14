@@ -26,7 +26,7 @@
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
-  # Next project ID:  15
+  # Next project ID:  16
   projects:
 
 ################################################################################
@@ -119,4 +119,7 @@
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    audio_drivers
       project_id:      14
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    sysmem
+      project_id:      15
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
