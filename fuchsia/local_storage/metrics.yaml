@@ -2288,10 +2288,10 @@ metric_definitions:
 # occurs during boot.  Since the overall procedure is intended to be a one-time
 # event, this should only trigger once per device.
 ################################################################################
-- id: 9000
-  replacement_metric_id: 9001
+- id: 9002
+  replacement_metric_id: 9003
   metric_name: data_partition_upgrade
-  metric_type: EVENT_OCCURRED
+  metric_type: EVENT_COUNT
   metric_dimensions: &dpu_buckets
    - dimension: stage
      event_codes:
@@ -2303,22 +2303,22 @@ metric_definitions:
        5: Done
      max_event_code: 15
   reports:
-    - report_name: data_partition_upgrade
-      id: 9000
-      report_type: SIMPLE_OCCURRENCE_COUNT
+    - report_name: counts
+      id: 1
+      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       local_privacy_noise_level: NONE
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/09/20"
 
-- id: 9001
+- id: 9003
   metric_name: data_partition_upgrade_migrated
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions: *dpu_buckets
   reports:
-    - report_name: data_partition_upgrade
+    - report_name: counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
@@ -2327,4 +2327,4 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/09/20"
 
-# Next ID: 9002
+# Next ID: 9004
