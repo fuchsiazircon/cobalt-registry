@@ -33,6 +33,75 @@
       "message": "Makes sense to me, but I don\u0027t know that much about how to optimally design cobalt metrics.",
       "revId": "e35f91f2818179b20c1ed4ed47b258e3cc7bf295",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b9134d31_f6197ac3",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-10-14T21:09:51Z",
+      "side": 1,
+      "message": "Can you add details on how this is logged, and how frequently?",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 20,
+        "endChar": 21
+      },
+      "revId": "e35f91f2818179b20c1ed4ed47b258e3cc7bf295",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7d81b11_ed0a8153",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-10-14T21:09:51Z",
+      "side": 1,
+      "message": "Recommend not using zero for an event code. There is this comment on the proto field:\n\n    // If an event code for a dimension is not passed to the Cobalt logger for\n    // an event that occurred, the value zero will be used. Therefore, it is\n    // not recommended to associate the zero event code with a meaningful\n    // label. Instead, omit the zero event code and your reports will contain\n    // event code labels of `\u003ccode 0\u003e` when the event code was not specified,\n    // or specify an explict zero value with a label of `Unknown` or `Unset`.",
+      "range": {
+        "startLine": 29,
+        "startChar": 8,
+        "endLine": 29,
+        "endChar": 9
+      },
+      "revId": "e35f91f2818179b20c1ed4ed47b258e3cc7bf295",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea2353f7_1dfcbfcb",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-10-14T21:09:51Z",
+      "side": 1,
+      "message": "Remove this.",
+      "range": {
+        "startLine": 71,
+        "startChar": 6,
+        "endLine": 71,
+        "endChar": 22
+      },
+      "revId": "e35f91f2818179b20c1ed4ed47b258e3cc7bf295",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
