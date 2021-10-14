@@ -39,6 +39,30 @@
       },
       "revId": "c61019bcd2487196449bfa7c74a9ca0089bad84d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8f813ce9_712ea14a",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2293,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-10-14T21:23:14Z",
+      "side": 1,
+      "message": "It would be safer to use a new ID, but from a server persepctive, I _think_ that this change might work as-is.  While the metric ID was unchanged, the report ID is changed, and the server takes into account the tuple of (customer, project, metric, report) IDs, so changing just the report ID should allow the server to treat it as a new report and not have any inconsistencies with the old data.\n\nI\u0027m not sure how the replacement metric code works, however, so not sure if the migration report ID needs to be bumped to account for the replacement metric type changing.  Adding Zach to the CL",
+      "parentUuid": "558cff53_85d19738",
+      "range": {
+        "startLine": 2293,
+        "startChar": 6,
+        "endLine": 2293,
+        "endChar": 10
+      },
+      "revId": "c61019bcd2487196449bfa7c74a9ca0089bad84d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
