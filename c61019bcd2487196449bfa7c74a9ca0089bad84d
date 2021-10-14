@@ -63,6 +63,30 @@
       },
       "revId": "c61019bcd2487196449bfa7c74a9ca0089bad84d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68a8f8be_2b4d764d",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2293,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2021-10-14T21:32:38Z",
+      "side": 1,
+      "message": "I think since the Cobalt 1.1 metric type isn\u0027t changing, there shouldn\u0027t be any issue with the replacement metric logging code.",
+      "parentUuid": "8f813ce9_712ea14a",
+      "range": {
+        "startLine": 2293,
+        "startChar": 6,
+        "endLine": 2293,
+        "endChar": 10
+      },
+      "revId": "c61019bcd2487196449bfa7c74a9ca0089bad84d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
