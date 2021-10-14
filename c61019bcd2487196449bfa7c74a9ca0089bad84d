@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0070506d_e9bcf8a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-10-14T21:14:21Z",
+      "side": 1,
+      "message": "Adding Steve instead, as he is more familiar with how registry changes can break our table generation code.",
+      "revId": "c61019bcd2487196449bfa7c74a9ca0089bad84d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "558cff53_85d19738",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2293,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-10-14T21:14:21Z",
+      "side": 1,
+      "message": "I think you need to use new IDs if you are changing the types: go/tq-cobalt-registry-changes#re-using-an-id. Possibly just the report IDs need to change.",
+      "range": {
+        "startLine": 2293,
+        "startChar": 6,
+        "endLine": 2293,
+        "endChar": 10
+      },
+      "revId": "c61019bcd2487196449bfa7c74a9ca0089bad84d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
