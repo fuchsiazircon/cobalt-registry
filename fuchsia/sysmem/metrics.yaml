@@ -1,0 +1,71 @@
+# Copyright 2021 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+################################################################################
+# Cobalt Project: sysmem
+################################################################################
+
+metric_definitions:
+
+#####################################################################
+# Next Metric ID: 2
+#####################################################################
+
+################################################################################
+# unused_page_check
+#
+# When a sysmem page becomes unused, sysmem puts a pattern into the page.  When
+# the pattern is later checked, this metric tracks successful page checks and
+# failed page checks.
+################################################################################
+- id: 1
+  metric_name: unused_page_check
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: event
+      event_codes:
+        0: PatternCheckOk
+        1: PatternCheckFailed
+  reports:
+    - report_name: unused_page_check_device_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 32
+          initial_step: 1
+          step_multiplier: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: unused_page_check_device_stats
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: unused_page_check_fleet_histogram
+      id: 3
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 48
+          initial_step: 1
+          step_multiplier: 2
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: unused_page_check_fleet_stats
+      id: 4
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/10/14"
+    # also_log_locally: true
