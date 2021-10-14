@@ -624,7 +624,7 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/08/18"
-    # also_log_locally: true
+    also_log_locally: true
 
 - id: 109
   metric_name: stream_processor_events_2_migrated
