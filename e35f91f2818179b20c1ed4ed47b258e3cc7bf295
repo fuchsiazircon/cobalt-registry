@@ -58,6 +58,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "203967b8_8ad15f35",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2021-10-16T11:58:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b9134d31_f6197ac3",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 20,
+        "endChar": 21
+      },
+      "revId": "e35f91f2818179b20c1ed4ed47b258e3cc7bf295",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c7d81b11_ed0a8153",
@@ -81,6 +105,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4f8f483_f33fa986",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2021-10-16T11:58:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7d81b11_ed0a8153",
+      "range": {
+        "startLine": 29,
+        "startChar": 8,
+        "endLine": 29,
+        "endChar": 9
+      },
+      "revId": "e35f91f2818179b20c1ed4ed47b258e3cc7bf295",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ea2353f7_1dfcbfcb",
@@ -94,6 +142,30 @@
       "writtenOn": "2021-10-14T21:09:51Z",
       "side": 1,
       "message": "Remove this.",
+      "range": {
+        "startLine": 71,
+        "startChar": 6,
+        "endLine": 71,
+        "endChar": 22
+      },
+      "revId": "e35f91f2818179b20c1ed4ed47b258e3cc7bf295",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1da35721_05938f88",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 71,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2021-10-16T11:58:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea2353f7_1dfcbfcb",
       "range": {
         "startLine": 71,
         "startChar": 6,
