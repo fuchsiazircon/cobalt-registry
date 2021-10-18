@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bbc358c0_0e590fac",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2021-10-18T21:28:45Z",
+      "side": 1,
+      "message": "yes re. potentially earlier branches\n\nChanged wording to avoid FUD.\n\nGood to know that from f4 onwards Cobalt 1.1 is considered safe to fully switch to.\n\nI didn\u0027t (immediately) see any production clients of Cobalt that had switched to logging directly using 1.1, but it\u0027s possible I was searching for the wrong things, as some of the client libraries have changed names etc.  Given the nature of this change, I didn\u0027t want this change to be among the first to switch to 1.1 (in any destination branch it might end up in).\n\nIn any case, it won\u0027t be difficult to switch to 1.1 once we\u0027re past the initial push to get this into as early a branch as the release team is ok with (there\u0027s an overall P0 with this as a dependency which is driving the discussions re. potentially merging to a fairly early branch).\n\nAck",
+      "parentUuid": "9aa1d143_09446a29",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 0
+      },
+      "revId": "6359c030a9d87b84ef569f36a18cc178fc856396",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "10d2d401_82121a1e",
@@ -37,6 +61,30 @@
       "writtenOn": "2021-10-18T18:22:11Z",
       "side": 1,
       "message": "we don\u0027t recommend repeating the metric name in the report name as the report is scoped within the metric so the final tables to query will be of the form ${metric_name}.${report_name}.",
+      "range": {
+        "startLine": 53,
+        "startChar": 19,
+        "endLine": 53,
+        "endChar": 37
+      },
+      "revId": "6359c030a9d87b84ef569f36a18cc178fc856396",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46b480e8_5fc3215f",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2021-10-18T21:28:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "10d2d401_82121a1e",
       "range": {
         "startLine": 53,
         "startChar": 19,
