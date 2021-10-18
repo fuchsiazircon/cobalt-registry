@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9aa1d143_09446a29",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2021-10-18T18:22:11Z",
+      "side": 1,
+      "message": "is the \"safety\" around potentially CPing this change to earlier F branches? From F4 onwards, Cobalt 1.1 is fully supported.",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 0
+      },
+      "revId": "6359c030a9d87b84ef569f36a18cc178fc856396",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "10d2d401_82121a1e",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2021-10-18T18:22:11Z",
+      "side": 1,
+      "message": "we don\u0027t recommend repeating the metric name in the report name as the report is scoped within the metric so the final tables to query will be of the form ${metric_name}.${report_name}.",
+      "range": {
+        "startLine": 53,
+        "startChar": 19,
+        "endLine": 53,
+        "endChar": 37
+      },
+      "revId": "6359c030a9d87b84ef569f36a18cc178fc856396",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
