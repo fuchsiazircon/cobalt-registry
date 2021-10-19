@@ -16,6 +16,23 @@
       "message": "There\u0027s a CQ test pass here that includes this CL:\nhttps://turquoise-internal-review.googlesource.com/c/integration/+/428192\n",
       "revId": "506c5c1629fcff734beaf894570e7fa5ed1ad8bb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "59eb6d6a_2ad6db97",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2021-10-19T23:40:09Z",
+      "side": 1,
+      "message": "Sorry to spam, but we need a +2 on this today if possible since this is effectively P0 due to priority inheritance from a P0 for which this is a prerequisite.\n",
+      "revId": "506c5c1629fcff734beaf894570e7fa5ed1ad8bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
