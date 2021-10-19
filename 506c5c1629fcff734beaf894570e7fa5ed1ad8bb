@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bfca907_41e6b68f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2021-10-19T04:09:05Z",
+      "side": 1,
+      "message": "There\u0027s a CQ test pass here that includes this CL:\nhttps://turquoise-internal-review.googlesource.com/c/integration/+/428192\n",
+      "revId": "506c5c1629fcff734beaf894570e7fa5ed1ad8bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
