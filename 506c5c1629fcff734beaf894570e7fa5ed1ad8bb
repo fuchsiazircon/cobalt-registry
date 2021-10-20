@@ -50,6 +50,24 @@
       "message": "Is there currently any OOB process for metrics CLs that I need to start in parallel, or will this CL trigger any needed privacy review hopefully leading to Privacy-Approval?\n\nNot trying to skip any process, just hoping to get things going ASAP.\n\nThanks.\n",
       "revId": "506c5c1629fcff734beaf894570e7fa5ed1ad8bb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3db91dea_58159168",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-10-20T00:50:52Z",
+      "side": 1,
+      "message": "For metrics that are considered safe by the Cobalt team, a separate privacy review is not required, and Cobalt team members can grant Privacy-Approval. Only if the Cobalt team member identifies an area of concern is the privacy team asked to review. In this case, I think the metric is safe.",
+      "parentUuid": "243eed31_01ac3b56",
+      "revId": "506c5c1629fcff734beaf894570e7fa5ed1ad8bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

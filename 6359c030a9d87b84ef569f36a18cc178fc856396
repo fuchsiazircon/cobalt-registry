@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdb69fc6_498e9bad",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-10-20T00:50:52Z",
+      "side": 1,
+      "message": "I think if you have a high priority P0 metric, it would still be prudent to use Cobalt 1.0 to ensure no delays in getting data. As you\u0027re cherrypicking this into a branch, I would also say 1.0 is a good choice, as we are unlikely to be able to fix any issues in Cobalt 1.1 in the branch, should they arise.",
+      "parentUuid": "bbc358c0_0e590fac",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 20,
+        "endChar": 0
+      },
+      "revId": "6359c030a9d87b84ef569f36a18cc178fc856396",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "10d2d401_82121a1e",
