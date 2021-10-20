@@ -33,6 +33,23 @@
       "message": "Sorry to spam, but we need a +2 on this today if possible since this is effectively P0 due to priority inheritance from a P0 for which this is a prerequisite.\n",
       "revId": "506c5c1629fcff734beaf894570e7fa5ed1ad8bb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "243eed31_01ac3b56",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2021-10-20T00:03:03Z",
+      "side": 1,
+      "message": "Is there currently any OOB process for metrics CLs that I need to start in parallel, or will this CL trigger any needed privacy review hopefully leading to Privacy-Approval?\n\nNot trying to skip any process, just hoping to get things going ASAP.\n\nThanks.\n",
+      "revId": "506c5c1629fcff734beaf894570e7fa5ed1ad8bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
