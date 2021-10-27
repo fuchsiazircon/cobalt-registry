@@ -95,6 +95,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d377c697_907cddfa",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2175,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-10-27T18:46:59Z",
+      "side": 1,
+      "message": "Good point! Yes, it is consistent for a device. The run-time ones are lost during flash, but the initial ones are preserved as it is an industry standard way to handle these marks. All the devices should really be clustered around in the single digits for the initial bad blocks, but it\u0027s possible that we could have some outliers. The bucketing should make this mostly ok, but I suppose it\u0027s possible that we only get one device with in the 8-15, or 16-31 bucket, which would make it identifiable for being present or not in the report.\n\nI was looking at the reporting_threshold field, but I don\u0027t think it is what I want. Is there a way to only include the values from a bucket if it is at least some min value? Like if we required at least a batch of 20 or something?",
+      "parentUuid": "05045aec_cbc133af",
+      "range": {
+        "startLine": 2175,
+        "startChar": 55,
+        "endLine": 2175,
+        "endChar": 75
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dffb8af8_5cb27277",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 1
