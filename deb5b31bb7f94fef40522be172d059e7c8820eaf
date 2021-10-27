@@ -1,0 +1,142 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63a498aa_48ff2018",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2118,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-10-27T17:51:48Z",
+      "side": 1,
+      "message": "nit: optional but suggested for all the report names in this CL. for the report name, everywhere we use this field it\u0027s appended on to the metric name (i.e. the table and dashboards we create will include \"\u003ccustomer_name\u003e.\u003cproject_name\u003e.\u003cmetric_name\u003e.\u003creport_name\u003e\" in it), so repeating the metric name within the report name is unnecessary and usually not suggested for the readability of charts.",
+      "range": {
+        "startLine": 2118,
+        "startChar": 19,
+        "endLine": 2118,
+        "endChar": 55
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38e0e885_ec946d45",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2154,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-10-27T17:51:48Z",
+      "side": 1,
+      "message": "nit: same comment about repeating the metric name in the report name",
+      "range": {
+        "startLine": 2154,
+        "startChar": 19,
+        "endLine": 2154,
+        "endChar": 57
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b6708504_a1442f91",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2175,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-10-27T17:51:48Z",
+      "side": 1,
+      "message": "nit: how _many_ blocks?",
+      "range": {
+        "startLine": 2175,
+        "startChar": 13,
+        "endLine": 2175,
+        "endChar": 23
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05045aec_cbc133af",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2175,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-10-27T17:51:48Z",
+      "side": 1,
+      "message": "Does this mean that a process run in the factory once on a device will cause this metric to always report a specific number on that device with event code 1?  Is that number always persistent across factory resets?  If so, I\u0027m slightly worried that that could allow unique identification of whether a specific device was in use (although maybe thats not a valid concern since there are only 8 buckets in the histogram; the metric type does send an integer observation to the server however, not the bucket index).  \n\n+Griffin for privacy review",
+      "range": {
+        "startLine": 2175,
+        "startChar": 55,
+        "endLine": 2175,
+        "endChar": 75
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dffb8af8_5cb27277",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2198,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-10-27T17:51:48Z",
+      "side": 1,
+      "message": "nit: same comment about repeating the metric name in the report name",
+      "range": {
+        "startLine": 2198,
+        "startChar": 19,
+        "endLine": 2198,
+        "endChar": 43
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cf5e9d3e_9467142e",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2216,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-10-27T17:51:48Z",
+      "side": 1,
+      "message": "Update this to 2011",
+      "range": {
+        "startLine": 2216,
+        "startChar": 11,
+        "endLine": 2216,
+        "endChar": 15
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
