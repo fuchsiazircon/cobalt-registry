@@ -191,6 +191,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6eb54be3_39619aca",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2175,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-10-27T20:20:15Z",
+      "side": 1,
+      "message": "No, I do not think we have any such mechanism.  If you think a data-aware filter would be generally useful, feel free to file a Cobalt feature request using the monorail template at http://go/cobalt-fr.  I agree the `reporting_threshold` is likely not what we\u0027d want in this situation, as it is not data-value-aware.  It filters based on number of devices reporting _any_ values for a given report, and is meant more to protect against a developer adding a new metric that they then only log from [N] specific devices, in an attempt to track specifically only those N users.\n\nIf this is a concern, one way to mitigate it would be to switch the report to add privacy noise instead of using the `NO_ADDED_PRIVACY` privacy level.  If you\u0027re interested in adding privacy noise, but concerned about the potential error estimates (or just want to know more about accuracy with the privacy added reports), you can check the error bounds here: go/tq-cobalt-error#error-calculator-cli\n\nAlso, just to clarify my last comment a bit, the output Cobalt report will only have histogram bucket values (10 buckets; 8 defined + underflow + overflow), so likely would not be a realistic privacy concern.  The bucketing however is done on the server, so individual devices are sending up a specific number in the observation, not a bucket index.  These observations however are encrypted and only the server report generator job has access to the key.  This combined with the likely low range of potential values and the fact that different Cobalt is designed to break linkability between metrics (i.e. knowing a particular device reported this specific metric doesn\u0027t allow you to tell that the same device reported some other metric nor what values it reported for other metrics), I didn\u0027t think it would likely be a privacy issue, but wasn\u0027t entirely sure, so wanted to raise this review to the privacy team to take a look.",
+      "parentUuid": "d377c697_907cddfa",
+      "range": {
+        "startLine": 2175,
+        "startChar": 55,
+        "endLine": 2175,
+        "endChar": 75
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dffb8af8_5cb27277",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 1
