@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9f4f22f8_b8b67014",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2021-10-29T07:59:25Z",
+      "side": 1,
+      "message": "GI test pass here:\nhttps://turquoise-internal-review.googlesource.com/c/integration/+/431371\n\nbaseline test pass here:\nhttps://fuchsia-review.googlesource.com/c/fuchsia/+/599667\n",
+      "revId": "73c330fefa0678d87413f206f815fecf2d5e00af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
