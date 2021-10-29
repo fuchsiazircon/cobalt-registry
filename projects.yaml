@@ -26,7 +26,11 @@
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
+<<<<<<< HEAD   (469caa [local_storage] new data_partition_upgrade metric)
   # Next project ID:  11 (9 was skipped as it's not used on this branch)
+=======
+  # Next project ID:  16
+>>>>>>> CHANGE (13a6d6 [sysmem] Add sysmem unused_page_check)
   projects:
 
 ################################################################################
@@ -105,3 +109,15 @@
     - project_name:    display
       project_id:      10
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
+<<<<<<< HEAD   (469caa [local_storage] new data_partition_upgrade metric)
+=======
+    - project_name:    component_metrics
+      project_id:      13
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    audio_drivers
+      project_id:      14
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    sysmem
+      project_id:      15
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+>>>>>>> CHANGE (13a6d6 [sysmem] Add sysmem unused_page_check)
