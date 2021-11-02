@@ -4239,3 +4239,138 @@ metric_definitions:
     meta_data:
       max_release_stage: GA
       expiration_date: "2022/08/01"
+
+################################################################################
+# Roaming scans per day
+#
+# Log when a scan is performed to look for networks to roam to. Report how many
+# of these scans devices do each day.
+################################################################################
+- id: 6000
+  metric_name: roaming_scan_counts
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  reports:
+    - report_name: roaming_scan_hist
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 150
+          step_size: 1
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/11/01"
+
+################################################################################
+# Roaming proactive network switches per day
+#
+# Log when a device decides to leave the current AP and attempt to connect to 
+# another one.
+################################################################################
+- id: 6001
+  metric_name: roaming_network_switch_counts
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  reports:
+    - report_name: roaming_network_switch_hist
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 24
+          step_size: 1
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/11/01"
+
+
+
+
+################################################################################
+# Connection uptime before roam
+#
+# When a decision to roam happens, log how long the current connection has been
+# up. The unit for the metric is in minutes. The range of recorded time is 0 to
+# 12 hours with a bucket size of 2 minutes.
+################################################################################
+- id: 6002
+  metric_name: connection_uptime_before_roam
+  metric_type: INTEGER
+  metric_units: MINUTES
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: connection_uptime_before_roam_hist
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 360
+          step_size: 2
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/11/01"
+
+################################################################################
+# Average RSSI per day
+#
+# Average RSSI for a device's connection over each day.
+################################################################################
+- id: 6003
+  metric_name: connection_rssi
+  metric_type: INTEGER
+  metric_units_other: "dBm"
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: connection_rssi_average
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/11/01"
+
+################################################################################
+# RSSI velocity
+#
+# RSSI velocity is estimated for the current connection based on regular RSSI
+# readings. The unit of RSSI velocity is dbm/s and will be converted to dbm/s
+# even if the interval used to calculate RSSI velocity isn't 1 second.
+################################################################################
+- id: 6004
+  metric_name: rssi_velocity
+  metric_type: INTEGER
+  metric_units_other: "dBm/s"
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: rssi_velocity_hist
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        linear:
+          floor: -10
+          num_buckets: 21
+          step_size: 1
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/11/01"
