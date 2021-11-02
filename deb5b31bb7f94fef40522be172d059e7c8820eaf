@@ -215,6 +215,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8e429130_41d8b267",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2175,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-11-02T15:35:36Z",
+      "side": 1,
+      "message": "Waiting to hear back from privacy reviewer on how to handle this.",
+      "parentUuid": "6eb54be3_39619aca",
+      "range": {
+        "startLine": 2175,
+        "startChar": 55,
+        "endLine": 2175,
+        "endChar": 75
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "dffb8af8_5cb27277",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 1
