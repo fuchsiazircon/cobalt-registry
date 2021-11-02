@@ -3770,7 +3770,7 @@ metric_definitions:
   metric_name: disconnect_breakdown_by_connected_duration
   metric_dimensions:
     - dimension: connected_duration
-      event_codes:
+      event_codes: &cdbuckets
         1: LessThan30Seconds
         2: LessThan5Minutes
         3: LessThan1Hour
@@ -4106,6 +4106,179 @@ metric_definitions:
         3: LessThan5Seconds
         4: LessThan30Seconds
         5: AtLeast30Seconds
+
+################################################################################
+# Roaming scans per day
+#
+# Log when policy decides to perform a scan to look for networks to roam to.
+# Report how many of these scans devices do each day.
+################################################################################
+- id: 4026
+  metric_name: policy_proactive_roaming_scan_counts
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  reports:
+    - report_name: policy_proactive_roaming_scan_hist
+      id: 1
+      <<: &device_daily_histograms_report
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 150
+          step_size: 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/11/01"
+
+################################################################################
+# Roaming proactive network switches per day
+#
+# Log when a device decides to leave the current AP and attempt to connect to
+# another one. Report how many times each device does this each day.
+################################################################################
+- id: 4027
+  metric_name: roaming_network_switch_counts
+  <<: &disconnect_counts_metric
+    metric_type: OCCURRENCE
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    reports:
+      - report_name: roaming_network_switch_hist
+        id: 1
+        <<: *device_daily_histograms_report
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 24
+            step_size: 1
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/11/01"
+
+################################################################################
+# Non-roaming disconnects per day
+#
+# Log when a device disconnects, but not because of roaming. This does not
+# include disconnects from a user forgetting a network or manually connecting
+# to a new one.
+################################################################################
+- id: 4028
+  metric_name: non_roaming_network_disconnect_counts
+  <<: *disconnect_counts_metric
+
+################################################################################
+# All disconnects per day
+#
+# Log when a device disconnects for any reason. The histogram buckets match
+# roaming disconnect counts so that the numbers can be compared.
+################################################################################
+- id: 4029
+  metric_name: network_disconnect_counts
+  <<: *disconnect_counts_metric
+
+################################################################################
+# Connection uptime before roam
+#
+# When a decision to roam happens, log how long the current connection has been
+# up. The unit for the metric is in minutes. The range of recorded time is
+# 0 - 6 hours.
+################################################################################
+- id: 4030
+  metric_name: connected_duration_before_roam
+  <<: &connected_duration_before_disconnect_metric
+    metric_type: INTEGER
+    metric_units: MINUTES
+    metric_semantics: [NETWORK_COMMUNICATION]
+    reports:
+      - report_name: connection_uptime_before_roam_hist
+        id: 1
+        <<: &fleetwide_daily_histograms_report
+          report_type: FLEETWIDE_HISTOGRAMS
+          system_profile_selection: SELECT_LAST
+          privacy_level: NO_ADDED_PRIVACY
+          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 360
+            step_size: 1
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/11/01"
+
+################################################################################
+# Connection uptime before non-roam disconnect
+#
+# When a disconnect happens, log how long the current connection has been up.
+# The unit for the metric is in minutes. The recorded duration buckets match
+# the ones used for roam connected durations in order to compare the two.
+################################################################################
+- id: 4031
+  metric_name: connected_duration_between_non_roam_disconnct
+  <<: *connected_duration_before_disconnect_metric
+
+################################################################################
+# Connection uptime before disconnect
+#
+# When any disconnect happens, log how long the current connection has been up.
+################################################################################
+- id: 4032
+  metric_name: connected_duration_between_disconnct
+  <<: *connected_duration_before_disconnect_metric
+
+################################################################################
+# Average RSSI per day
+#
+# Average RSSI for a device's connection over each day. This is the average of
+# the dBm values rather than the mW value of RSSI, which would heavily skew
+# towards representing high RSSI values.
+################################################################################
+- id: 4033
+  metric_name: connection_rssi
+  metric_type: INTEGER
+  metric_units_other: "dBm"
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: connection_rssi_average
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/11/01"
+
+################################################################################
+# RSSI velocity
+#
+# RSSI velocity, or change in RSSI per second, is estimated for the current 
+# connection based on regular RSSI readings. The unit of RSSI velocity is dbm/s
+# and will be converted to dbm/s even if the interval used to calculate RSSI
+# velocity isn't 1 second.
+################################################################################
+- id: 4034
+  metric_name: rssi_velocity
+  metric_type: INTEGER
+  metric_units_other: "dBm/s"
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: rssi_velocity_hist
+      id: 1
+      <<: *fleetwide_daily_histograms_report
+      int_buckets:
+        linear:
+          floor: -10
+          num_buckets: 21
+          step_size: 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/11/01"
 
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
