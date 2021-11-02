@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1ac80a9_5d35122f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-11-02T21:38:14Z",
+      "side": 1,
+      "message": "LGTM for privacy. The ceiling is 64, which with our current fleet size wouldn\u0027t be identifying. ",
+      "revId": "839f951d6d110682b948a2740e10c078bee1271e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
