@@ -237,6 +237,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "93e2c83c_0303c029",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2175,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2021-11-03T13:33:14Z",
+      "side": 1,
+      "message": "Griffin responded in another thread to approve.",
+      "parentUuid": "8e429130_41d8b267",
+      "range": {
+        "startLine": 2175,
+        "startChar": 55,
+        "endLine": 2175,
+        "endChar": 75
+      },
+      "revId": "deb5b31bb7f94fef40522be172d059e7c8820eaf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "dffb8af8_5cb27277",
