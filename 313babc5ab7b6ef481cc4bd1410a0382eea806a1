@@ -20,6 +20,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fc786002_f8957d0f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-04T21:38:52Z",
+      "side": 1,
+      "message": "In addition to the metrics you have, we should define these:\n\n* In the 1XXX group - a `total_roaming_disconnect_count` metric (roaming parallel of metric 1002 `total_disconnect_count`)\n* In the 2XXX group - a `roaming_disconnect_per_day_connected` metric (roaming parallel of metric 2001 `disconnects_per_day_connected`)\n* In the 3XXX group - a `device_with_high_roaming_disconnect_rate` metric (roaming parallel of metric 3001 `device_with_high_disconnect_rate`)",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "99d99429_c14c98cd",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
@@ -31,6 +48,97 @@
       "writtenOn": "2021-11-04T20:20:45Z",
       "side": 1,
       "message": "All the other metrics in this file, when jumping to a new 1xxx ID set, adds a label for what kind of metrics are in that group, like:\n\n```\n##################################################\n### 5XXX - Statistics metrics (Usage distribution)\n##################################################\n```\n\nIts not required on the Cobalt side, but likely should be done here as well to keep the same organization and style to make maintenance of the metrics easier.  Or, if these new metrics fit into one of the previous groups (they sound like they might fit under the 5xxx statistics metrics), move them up there within the respective ID range.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e4bc2a1_d00b05bf",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4247,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-04T21:38:52Z",
+      "side": 1,
+      "message": "I\u0027m curious how you\u0027d determine which scans are for roaming and which scans are not. When the network quality is bad enough, Policy\u0027d decide to do proactive roaming, and the scan that it does after that would count toward this metric?\n\nIf that\u0027s the case, maybe the metric name `proactive_roaming_scan_counts` or `policy_proactive_roaming_scan_counts` would be more descriptive.",
+      "range": {
+        "startLine": 4246,
+        "startChar": 0,
+        "endLine": 4247,
+        "endChar": 37
+      },
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bea82b8_44270c92",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4249,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-04T21:38:52Z",
+      "side": 1,
+      "message": "I think the metrics you add in this CL would fit under the 4XXX area, which is intended for detailed metrics about different WLAN areas.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6bda0578_3360796f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4265,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-04T21:38:52Z",
+      "side": 1,
+      "message": "What information do you hope to acquire from the REALM system profile? I\u0027m not too familiar with what values it has, but from a quick look, it seems to overlap with CHANNEL.\n\nWith the metrics from 1XXX onward, I\u0027m hoping we can use just [BOARD_NAME, CHANNEL] or [BOARD_NAME, CHANNEL, SYSTEM_VERSION]. Having as few of these variations as possible mean we have less to think about when it comes to rolling up multiple metrics into one or combining different graphs into the same dashboard.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0747892_8d8b738a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4277,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-04T21:38:52Z",
+      "side": 1,
+      "message": "This is essentially a disconnect, but for roaming. I think that we should have the same metrics for general disconnect and roaming disconnect, so that we can compare the two.\n\nThis has parallel to metrics 4001 and 4002, but there are two differences we should resolve:\n\n(1) They use different measures (4001 and 4002 use ratio of disconnects / day connected), whereas this counts the number of disconnects\n(2) They use different metrics definitions (one is dimension, and this one is histogram)\n\nLet me give this some thoughts and get back to you with more concrete suggestions. I\u0027m fine with just counting the number of disconnects and using histograms. But ideally, I\u0027d like to be able to define a reusable anchor like the `device_one_daily_occurrence_metric_template`--at first glance it seems to be harder since the `int_buckets` is embedded per report instead of being at the top level like `dimensions` field.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "88973420_90e29829",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4305,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-04T21:38:52Z",
+      "side": 1,
+      "message": "This has parallel to metric 4004 (i.e. disconnect_breakdown_by_connected_duration). Point #2 of the comment above applies here as well.",
       "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
