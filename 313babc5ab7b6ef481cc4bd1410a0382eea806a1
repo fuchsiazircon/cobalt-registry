@@ -94,6 +94,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e688b1d4_d5234926",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4257,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-04T22:46:46Z",
+      "side": 1,
+      "message": "@stevefung: Question about SELECT_LAST. Say for the first bucket, a device log 4 counts on system version A and then 5 counts on system version B on the same day. It\u0027s my understanding that:\n\n* With SELECT_LAST, 9 counts on the first bucket would be attributed to version B.\n* Without SELECT_LAST, 4 counts would be attributed to version A, and 5 counts would be attributed to version B.\n\nAre these correct? I\u0027m not too sure on the behavior without SELECT_LAST.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6bda0578_3360796f",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
