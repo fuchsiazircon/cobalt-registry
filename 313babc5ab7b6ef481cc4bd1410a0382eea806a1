@@ -35,6 +35,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "184b7575_30bf7bd5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-04T23:23:13Z",
+      "side": 1,
+      "message": "Thanks for all the comments! I will move the IDs into the 4000",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "99d99429_c14c98cd",
@@ -65,6 +82,30 @@
       "writtenOn": "2021-11-04T21:38:52Z",
       "side": 1,
       "message": "I\u0027m curious how you\u0027d determine which scans are for roaming and which scans are not. When the network quality is bad enough, Policy\u0027d decide to do proactive roaming, and the scan that it does after that would count toward this metric?\n\nIf that\u0027s the case, maybe the metric name `proactive_roaming_scan_counts` or `policy_proactive_roaming_scan_counts` would be more descriptive.",
+      "range": {
+        "startLine": 4246,
+        "startChar": 0,
+        "endLine": 4247,
+        "endChar": 37
+      },
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9a6092b6_35f3c118",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4247,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-04T23:23:13Z",
+      "side": 1,
+      "message": "Maybe a more accurate description would be \"log when WLAN policy decides to perform a scan to find a network to roam to\". The pseudo code that would trigger the log would look like (in policy):\n  if connection is bad:\n    kick off scan (and listen asynchronously for results)\n    log metric\n\n(technical note: the \"connection is bad\" decision will also include some more stuff, like when was the last time we scanned to roam and how the connection has changed since then)\n\nSo far any scan batching wouldn\u0027t be factored into this, so if there wasn\u0027t technically a new scan for roaming because a discovery scan is in progress from an API request, this would count toward the metric.\n\nI can rename it to policy_proactive_roaming_scan_counts to better reflect what it represents",
+      "parentUuid": "2e4bc2a1_d00b05bf",
       "range": {
         "startLine": 4246,
         "startChar": 0,
@@ -164,6 +205,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8baf460b_268b660b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4265,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-04T23:23:13Z",
+      "side": 1,
+      "message": "Thanks for mentioning that, I don\u0027t think I need the REALM system profile, I left that there based on other examples I looked at without much thought about whether I need them all so I will change it.",
+      "parentUuid": "6bda0578_3360796f",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e0747892_8d8b738a",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
@@ -192,6 +251,24 @@
       "writtenOn": "2021-11-04T21:38:52Z",
       "side": 1,
       "message": "This has parallel to metric 4004 (i.e. disconnect_breakdown_by_connected_duration). Point #2 of the comment above applies here as well.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09acfb53_64d23455",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4305,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-04T23:23:13Z",
+      "side": 1,
+      "message": "Something to think about for this metric/metric 4004 - one thing I was hoping to use this metric for is to analyze possible network thrashing out in the field. As in we might find ourselves always thinking other APs are better than the one we are currently connected to and maybe switching every couple of minutes. So  would be helpful to see whether there are a lot of devices switching within 1-2 minutes of connecting, or a lot of networks switching after 5 minutes. Which is why I would like to have the detail of the histogram/different buckets from metric 4004\n\nIt would be possible to have other metrics for thrashing related issues though, such as \"how many times do unique devices switch within 5 minutes per day\"",
+      "parentUuid": "88973420_90e29829",
       "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
