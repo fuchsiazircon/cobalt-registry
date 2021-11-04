@@ -111,6 +111,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7f6df801_bc2e2a5c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4257,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-04T23:19:43Z",
+      "side": 1,
+      "message": "Sorry, replace the 4, 5, and 9 above with 1 count. I forgot that UNIQUE_DEVICE_HISTOGRAMS is the count of how many devices fall into each bucket, not how many times a device logs into each bucket.",
+      "parentUuid": "e688b1d4_d5234926",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6bda0578_3360796f",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
