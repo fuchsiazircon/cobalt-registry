@@ -16,6 +16,23 @@
       "message": "Hi, this is my first time adding metrics so let me know if I did something wrong, thanks!",
       "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99d99429_c14c98cd",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4242,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-11-04T20:20:45Z",
+      "side": 1,
+      "message": "All the other metrics in this file, when jumping to a new 1xxx ID set, adds a label for what kind of metrics are in that group, like:\n\n```\n##################################################\n### 5XXX - Statistics metrics (Usage distribution)\n##################################################\n```\n\nIts not required on the Cobalt side, but likely should be done here as well to keep the same organization and style to make maintenance of the metrics easier.  Or, if these new metrics fit into one of the previous groups (they sound like they might fit under the 5xxx statistics metrics), move them up there within the respective ID range.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
