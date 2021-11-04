@@ -111,6 +111,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e7b41880_7f8d1fd8",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4265,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-11-04T22:08:17Z",
+      "side": 1,
+      "message": "IIUC, on Fuchsia, the `REALM` can be derived from the `CHANNEL` if you have the proper ACL to join with the realm table.  So, including the `REALM` can be useful in looking up builds from some of the internal tooling.  Its also mostly more useful when multiple `REALM`s contain the same named `CHANNEL`, which I think in practice, we do not do (or do not do often).  More info on the `REALM` field: http://go/m-glossary#realm",
+      "parentUuid": "6bda0578_3360796f",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e0747892_8d8b738a",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
