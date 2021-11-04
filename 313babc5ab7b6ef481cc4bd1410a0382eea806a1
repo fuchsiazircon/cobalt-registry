@@ -170,6 +170,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3604bdfe_98845be1",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4257,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-11-04T23:46:45Z",
+      "side": 1,
+      "message": "Correct, with SELECT_LAST, if a device goes through an update, all metrics logged on that day get attributed to the system version on the device at the end of the day, no matter which system version the device was on when the actual metric was logged.  This has always been the Cobalt behavior.  We\u0027re in the process of introducing the SELECT_ALL option (http://fxbug.dev/72678), which will report separately each system version, and all existing metrics were explicitly set to SELECT_LAST to maintain the same behavior as they\u0027ve always had.  When SELECT_ALL is ready for use, we\u0027ll send out a PSA including more details about the behavior change (in particular, if your metric is tracking something like total active devices, you likely won\u0027t be able to use SELECT_ALL if you also include the SYSTEM_VERSION in the system profile fields, as its impossible to tell the overlap between devices reporting active on a given day for two different versions). But at the moment, the SELECT_ALL feature introduced a bug and had to be reverted, so should not be used yet: http://fxbug.dev/87271.\n\nTLDR: for now, SELECT_LAST should be the only option used in configs as its the legacy behavior, and the client side code handling the other options is still WIP.",
+      "parentUuid": "7f6df801_bc2e2a5c",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "6bda0578_3360796f",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
