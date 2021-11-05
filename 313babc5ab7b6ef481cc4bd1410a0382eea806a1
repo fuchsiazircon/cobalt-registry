@@ -378,6 +378,24 @@
       "parentUuid": "689897af_f9501236",
       "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b1767f3_ee3ea295",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4333,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-11-05T20:05:20Z",
+      "side": 1,
+      "message": "As an FYI, this field currently isn\u0027t strictly being used, but we did envision it mostly for labelling in automatically generated dashboards we just haven\u0027t gotten around to using it yet.  It also was meant as a way for developers to reference to understand what the metric is doing, whether that developer is just looking at the metrics\u0027 data, or if they\u0027re actually the one implementing the client side code.  So changing this value to \u0027mW\u0027 won\u0027t actually change anything in how Cobalt treats the data, but should be used as an indicator when implementing the client code in what unit the values sent to Cobalt should be in.",
+      "parentUuid": "97fc0542_4f77fdc6",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
