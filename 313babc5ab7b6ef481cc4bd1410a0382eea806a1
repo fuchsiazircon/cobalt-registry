@@ -186,6 +186,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a250f919_60a19c68",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4257,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-05T00:31:22Z",
+      "side": 1,
+      "message": "Ahhh, so I did not have to split the reports with/without system version all along. It would have worked fine even if I were to include SYSTEM_VERSION to all of them. I thought the default was REPORT_ALL.\n\nIn any case, thanks for the comment. Good to know.",
+      "parentUuid": "3604bdfe_98845be1",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6bda0578_3360796f",
@@ -287,6 +305,41 @@
       "side": 1,
       "message": "Something to think about for this metric/metric 4004 - one thing I was hoping to use this metric for is to analyze possible network thrashing out in the field. As in we might find ourselves always thinking other APs are better than the one we are currently connected to and maybe switching every couple of minutes. So  would be helpful to see whether there are a lot of devices switching within 1-2 minutes of connecting, or a lot of networks switching after 5 minutes. Which is why I would like to have the detail of the histogram/different buckets from metric 4004\n\nIt would be possible to have other metrics for thrashing related issues though, such as \"how many times do unique devices switch within 5 minutes per day\"",
       "parentUuid": "88973420_90e29829",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "193768a5_256e1372",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4305,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-05T00:31:22Z",
+      "side": 1,
+      "message": "Metric 4004 has LessThan30Seconds and LessThan5Minutes. It seems that the LessThan5Minutes may be too coarse and you also want LessThan1Minute and LessThan2Minutes in-between as well, right?\n\nI\u0027m fine with adjusting the existing disconnect count metrics, btw. I just want the bucketing for the different disconnect metrics to match. If you have the same histogram bucketing for non-roaming disconnect and roaming disconnect, you can display those two graphs size by size and have a sense of (1) whether thrashing is worse with roaming disconnect and (2) if yes, then how much worse is thrashing on roaming disconnect compared to non-roaming disconnect.",
+      "parentUuid": "09acfb53_64d23455",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "689897af_f9501236",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4333,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-05T00:31:22Z",
+      "side": 1,
+      "message": "Be careful with this. Since your unit is a logarithmic unit, taking an average may not give you the value you want. We may want to log mW instead.",
       "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
