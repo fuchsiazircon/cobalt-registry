@@ -329,6 +329,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "338c2b51_dd19cebd",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4305,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-05T16:50:30Z",
+      "side": 1,
+      "message": "Actually, I think LessThan30Seconds and LessThan5Minutes would be good enough. I think I accidentally looked at the buckets for disconnect_breakdown_by_device_uptime or something else with larger buckets thinking that it was the metric for this. I can change it to match these buckets and I can always add something in the future if more is needed to understand thrashing.",
+      "parentUuid": "193768a5_256e1372",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "689897af_f9501236",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
@@ -340,6 +358,24 @@
       "writtenOn": "2021-11-05T00:31:22Z",
       "side": 1,
       "message": "Be careful with this. Since your unit is a logarithmic unit, taking an average may not give you the value you want. We may want to log mW instead.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "97fc0542_4f77fdc6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4333,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-05T16:50:30Z",
+      "side": 1,
+      "message": "thanks, I thought that the metrics_unit_other would just be used for labelling or something. For now I\u0027ve changed it to mW",
+      "parentUuid": "689897af_f9501236",
       "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
