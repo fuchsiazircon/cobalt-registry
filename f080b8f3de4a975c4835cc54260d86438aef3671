@@ -49,6 +49,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "51c262e2_9bc2a351",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 4121,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-11T23:22:38Z",
+      "side": 1,
+      "message": "Now that I think about it again, there\u0027s a chance that we may define another histogram to the same metric but with different bucketing, in which case having the same report name would be problematic.\n\nSo another approach is to define an anchor just for the report name and use it in multiple places. The anchor can be called `default_device_daily_occurrence_histograms_report_name`.",
+      "parentUuid": "4a2d0ed6_68a1e3be",
+      "range": {
+        "startLine": 4121,
+        "startChar": 0,
+        "endLine": 4121,
+        "endChar": 53
+      },
+      "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "604ec295_b7bfa805",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 5
@@ -209,6 +233,29 @@
       "writtenOn": "2021-11-11T23:04:59Z",
       "side": 1,
       "message": "I think SELECT_LAST may not make sense for FLEETWIDE_HISTOGRAMS. Probably best to leave it blank.",
+      "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "979fd967_1abddcbe",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 4208,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-11T23:22:38Z",
+      "side": 1,
+      "message": "I forgot to mention this, but when I defined the other disconnect metric before, Marc suggested making the first dimension as 30 seconds. I suspect the one minute bucket size here is sufficient, but it\u0027d still be good to loop him in on whether we should do the 30-seconds bucket instead (with the consequence of doubling the number of buckets).",
+      "range": {
+        "startLine": 4206,
+        "startChar": 0,
+        "endLine": 4208,
+        "endChar": 24
+      },
       "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
