@@ -9,7 +9,52 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 1
+# Next Metric ID: 2
 #####################################################################
 
-# TODO(fxbug.dev/88539): add first metric around write failures.
+#####################################################################
+# write_failures
+#
+# Records the number of times a particular setting fails to be
+# written to disk on a given device in a particular day.
+#####################################################################
+- id: 1
+  metric_name: _failures
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: setting
+      event_codes:
+        0: Accessibility
+        1: Audio
+        2: Display
+        3: DoNotDisturb
+        4: FactoryReset
+        5: Input
+        6: Intl
+        7: Light
+        8: NightMode
+        9: Privacy
+        10: Setup
+  reports:
+      #####################################################################
+      # per_device_counts
+      #
+      # Gives how many devices have at least one failure and how many
+      # failures per device (up to 10 and then one more 10+ bucket).
+      #####################################################################
+    - report_name: per_device_counts
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      local_aggregation_period: WINDOW_1_DAY
+      int_buckets:
+        linear:
+          floor: 1
+          num_buckets: 10 # past 10 failures a day, it will just be the overflow bucket.
+          step_size: 1
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/10/01"
