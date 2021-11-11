@@ -69,6 +69,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "82ab5bc4_88278b80",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4242,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-11T22:20:20Z",
+      "side": 1,
+      "message": "thanks for pointing out the comments style! (this is now under 4XXX metrics)",
+      "parentUuid": "99d99429_c14c98cd",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2e4bc2a1_d00b05bf",
@@ -129,6 +147,24 @@
       "writtenOn": "2021-11-04T21:38:52Z",
       "side": 1,
       "message": "I think the metrics you add in this CL would fit under the 4XXX area, which is intended for detailed metrics about different WLAN areas.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7a686c87_20c1c1a4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4249,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-11T22:20:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8bea82b8_44270c92",
       "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -257,6 +293,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0329373e_7daf1d46",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4265,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-11T22:20:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8baf460b_268b660b",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e0747892_8d8b738a",
@@ -270,6 +324,24 @@
       "writtenOn": "2021-11-04T21:38:52Z",
       "side": 1,
       "message": "This is essentially a disconnect, but for roaming. I think that we should have the same metrics for general disconnect and roaming disconnect, so that we can compare the two.\n\nThis has parallel to metrics 4001 and 4002, but there are two differences we should resolve:\n\n(1) They use different measures (4001 and 4002 use ratio of disconnects / day connected), whereas this counts the number of disconnects\n(2) They use different metrics definitions (one is dimension, and this one is histogram)\n\nLet me give this some thoughts and get back to you with more concrete suggestions. I\u0027m fine with just counting the number of disconnects and using histograms. But ideally, I\u0027d like to be able to define a reusable anchor like the `device_one_daily_occurrence_metric_template`--at first glance it seems to be harder since the `int_buckets` is embedded per report instead of being at the top level like `dimensions` field.",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20797016_6130ffdb",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4277,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-11T22:20:20Z",
+      "side": 1,
+      "message": "After discussing offline, I added parallel metrics for the disconnect counts/connected durations  for non-roaming and total disconnects.",
+      "parentUuid": "e0747892_8d8b738a",
       "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -345,6 +417,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "97addb63_66925441",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4305,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-11T22:20:20Z",
+      "side": 1,
+      "message": "After discussing offline, this will use a histogram with 1 minute buckets so that we can potentially analyze issues like thrashing better, and have more flexibility with how the data is graphed. Another non-roaming graph is also added with the same buckets in order to compare.",
+      "parentUuid": "338c2b51_dd19cebd",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "689897af_f9501236",
@@ -394,6 +484,24 @@
       "side": 1,
       "message": "As an FYI, this field currently isn\u0027t strictly being used, but we did envision it mostly for labelling in automatically generated dashboards we just haven\u0027t gotten around to using it yet.  It also was meant as a way for developers to reference to understand what the metric is doing, whether that developer is just looking at the metrics\u0027 data, or if they\u0027re actually the one implementing the client side code.  So changing this value to \u0027mW\u0027 won\u0027t actually change anything in how Cobalt treats the data, but should be used as an indicator when implementing the client code in what unit the values sent to Cobalt should be in.",
       "parentUuid": "97fc0542_4f77fdc6",
+      "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c267e083_bc06b70a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4333,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-11T22:20:20Z",
+      "side": 1,
+      "message": "As discussed offline, we will use dbm for this and I left a note about the average being taken from the dBm unit rather than the mW unit.\n\nThank you for the context about the metrics unit field",
+      "parentUuid": "8b1767f3_ee3ea295",
       "revId": "313babc5ab7b6ef481cc4bd1410a0382eea806a1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
