@@ -9,7 +9,45 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 1
+# Next Metric ID: 2
 #####################################################################
 
-# TODO(fxbug.dev/88539): add first metric around write failures.
+#####################################################################
+# write_failure
+#
+# Records the number of times a particular setting fails to be
+# written to disk.
+#####################################################################
+- id: 1
+  metric_name: write_failure
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: setting
+      event_codes:
+        0: Accessibility
+        1: Audio
+        2: Brightness
+        3: DoNotDisturb
+        4: FactoryReset
+        5: Input
+        6: Intl
+        7: Light
+        8: LightSensor
+        9: NightMode
+        10: Privacy
+        11: Setup
+  reports:
+    - report_name: counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: unique_devices
+      id: 2
+      report_type:
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/10/01"
