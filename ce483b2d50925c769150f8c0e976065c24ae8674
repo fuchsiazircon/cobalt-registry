@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cac460cb_d026ddac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2021-11-12T00:52:08Z",
+      "side": 1,
+      "message": "Hi Griffin, could you please take a look at this report for privacy +1 since it\u0027s related to user settings changes? Thanks!",
+      "revId": "ce483b2d50925c769150f8c0e976065c24ae8674",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
