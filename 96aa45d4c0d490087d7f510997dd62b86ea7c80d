@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff2d026c_3933538d",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 19,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2021-11-12T00:44:19Z",
+      "side": 1,
+      "message": "Could you add something like \"logs once per write failure\" (if that\u0027s true)? It\u0027s helpful to have a way to find out whether a customer is logging on each event, vs doing some of their own pre-aggregation.",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 19,
+        "endChar": 56
+      },
+      "revId": "96aa45d4c0d490087d7f510997dd62b86ea7c80d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95e8772f_8c5b5891",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2021-11-12T00:44:19Z",
+      "side": 1,
+      "message": "nit: slightly more precise (since you\u0027ll have to do one more aggregation in SQL to get # devices with \u003e\u003d 1 failure) would be just \"a histogram of the number of failures per device, up to...\"",
+      "range": {
+        "startLine": 43,
+        "startChar": 7,
+        "endLine": 44,
+        "endChar": 68
+      },
+      "revId": "96aa45d4c0d490087d7f510997dd62b86ea7c80d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
