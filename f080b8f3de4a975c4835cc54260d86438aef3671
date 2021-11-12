@@ -297,6 +297,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6914c065_c6fc8ca1",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 4168,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-12T23:16:16Z",
+      "side": 1,
+      "message": "What you suggest makes sense to me. Let\u0027s put the comment back. Also, I\u0027d prefer rearranging these metric naming schemes a bit:\n\n- network_roaming_disconnect_counts\n- network_non_roaming_disconnect_counts\n- network_disconnect_counts\n\n\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\n\nBelow is just thinking out loud. Not concrete suggestions for this CL, but discussion point(s) that could impact later works.\n\nI see that there are these classes of disconnect:\n\n- roaming\n- disassociating\n- link failed\n- manual\n- uncategorized (i.e., programmatic, but not roaming, not disassociate, and not link failed)\n\nI suspect that for counts, we\u0027d be interested in a few of those specific classes of disconnect rather than the whole category of \"non-roaming\" (and we would probably not use this metric for comparing--rather just to see how many disconnects total there are, and how many of those come from roaming). For connected duration, we\u0027d be fine with comparing against just \"roaming\" vs \"non-roaming\". The same for reconnect duration, except we may want to isolate the \"disassociating\" case because it is not full deauthentication and is very fast, thus skewing the reconnect duration metric for the \"non-roaming\" one.",
+      "parentUuid": "f83366aa_af046076",
+      "range": {
+        "startLine": 4165,
+        "startChar": 61,
+        "endLine": 4168,
+        "endChar": 1
+      },
+      "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f243f514_b92bc5af",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 5
@@ -506,6 +530,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "36b520b2_95e32825",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 4208,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-12T23:16:16Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "5ce61aed_88f3b760",
+      "range": {
+        "startLine": 4206,
+        "startChar": 0,
+        "endLine": 4208,
+        "endChar": 24
+      },
+      "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "07d73a20_5a72a5ec",
@@ -625,6 +673,30 @@
       "side": 1,
       "message": "let me know whether the new description works",
       "parentUuid": "e271ad37_7dcf29ca",
+      "range": {
+        "startLine": 4236,
+        "startChar": 56,
+        "endLine": 4238,
+        "endChar": 40
+      },
+      "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5af0d547_5b3d341d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 4238,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-12T23:16:16Z",
+      "side": 1,
+      "message": "Hmm, looking at it again, I think my suggestion was not correct (the part about the avg of dBm describing the offset better). It looks like the main thing that was missing is an example. So I\u0027d revert back to the original description but keep the example.",
+      "parentUuid": "13b8539f_bf7a1aa2",
       "range": {
         "startLine": 4236,
         "startChar": 56,
