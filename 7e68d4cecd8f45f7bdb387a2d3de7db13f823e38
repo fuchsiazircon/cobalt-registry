@@ -22,6 +22,30 @@
       },
       "revId": "7e68d4cecd8f45f7bdb387a2d3de7db13f823e38",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86acb0b1_6789afb9",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2021-11-12T02:17:27Z",
+      "side": 1,
+      "message": "It will trigger, but it won\u0027t file a new Cobalt event if there are no changes. And if there is a change, it will only log the delta.\n\nThe logs in the CL description of fxrev.dev/605783 show this (I switched to minutely just so that I wouldn\u0027t have to wait 1 minute).",
+      "parentUuid": "3c8831f4_9c902fe8",
+      "range": {
+        "startLine": 20,
+        "startChar": 49,
+        "endLine": 21,
+        "endChar": 23
+      },
+      "revId": "7e68d4cecd8f45f7bdb387a2d3de7db13f823e38",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
