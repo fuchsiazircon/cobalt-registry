@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c8831f4_9c902fe8",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2021-11-12T02:15:04Z",
+      "side": 1,
+      "message": "Just curious, is that actually how sampler works? It won\u0027t trigger unless the count changes between checks?",
+      "range": {
+        "startLine": 20,
+        "startChar": 49,
+        "endLine": 21,
+        "endChar": 23
+      },
+      "revId": "7e68d4cecd8f45f7bdb387a2d3de7db13f823e38",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
