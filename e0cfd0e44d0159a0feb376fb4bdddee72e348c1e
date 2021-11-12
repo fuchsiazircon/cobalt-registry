@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2134ac8_e46da730",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-11-12T01:13:38Z",
+      "side": 1,
+      "message": "You might want to consider starting your event code numbering at 1, as if the FIDL API is called without attaching the dimension, it gets implicitly set to the 0 event code: go/tq-cobalt-registry-changes#zero-value-dimension-event-codes",
+      "revId": "e0cfd0e44d0159a0feb376fb4bdddee72e348c1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
