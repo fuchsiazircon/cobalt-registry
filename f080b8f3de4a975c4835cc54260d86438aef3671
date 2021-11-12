@@ -262,6 +262,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5ce61aed_88f3b760",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 4208,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2021-11-12T18:35:54Z",
+      "side": 1,
+      "message": "I forget my exact reasoning for 30s 😄 but I agree 1m bucket size is sufficient",
+      "parentUuid": "979fd967_1abddcbe",
+      "range": {
+        "startLine": 4206,
+        "startChar": 0,
+        "endLine": 4208,
+        "endChar": 24
+      },
+      "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "07d73a20_5a72a5ec",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 5
