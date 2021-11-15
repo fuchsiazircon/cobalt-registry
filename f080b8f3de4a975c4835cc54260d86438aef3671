@@ -321,6 +321,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c891dc69_9b22192f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 4168,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-15T17:40:43Z",
+      "side": 1,
+      "message": "Thanks for point that out, it does seem like we would want to only compare the deauthentication cases for reconnect times. I am also assuming that if we failed to roam to a network (or before implementation) we would deauth rather than just disassociate right?",
+      "parentUuid": "6914c065_c6fc8ca1",
+      "range": {
+        "startLine": 4165,
+        "startChar": 61,
+        "endLine": 4168,
+        "endChar": 1
+      },
+      "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f243f514_b92bc5af",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 5
@@ -697,6 +721,30 @@
       "side": 1,
       "message": "Hmm, looking at it again, I think my suggestion was not correct (the part about the avg of dBm describing the offset better). It looks like the main thing that was missing is an example. So I\u0027d revert back to the original description but keep the example.",
       "parentUuid": "13b8539f_bf7a1aa2",
+      "range": {
+        "startLine": 4236,
+        "startChar": 56,
+        "endLine": 4238,
+        "endChar": 40
+      },
+      "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c6851bb_b25544f6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 4238,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-11-15T17:40:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5af0d547_5b3d341d",
       "range": {
         "startLine": 4236,
         "startChar": 56,
