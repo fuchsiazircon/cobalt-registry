@@ -343,6 +343,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b1122f4_b6d48ffd",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 4168,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-11-15T18:49:16Z",
+      "side": 1,
+      "message": "I think so. Rather, whether the roam succeeds or not, we\u0027d have already deauth\u0027d. It\u0027s the reconnect part that can be successful or not.",
+      "parentUuid": "c891dc69_9b22192f",
+      "range": {
+        "startLine": 4165,
+        "startChar": 61,
+        "endLine": 4168,
+        "endChar": 1
+      },
+      "revId": "f080b8f3de4a975c4835cc54260d86438aef3671",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f243f514_b92bc5af",
