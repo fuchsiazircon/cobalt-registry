@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3929693a_c9b5a042",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46678
+      },
+      "writtenOn": "2021-11-17T22:15:39Z",
+      "side": 1,
+      "message": "LGTM for privacy. ",
+      "revId": "7e68d4cecd8f45f7bdb387a2d3de7db13f823e38",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3c8831f4_9c902fe8",
