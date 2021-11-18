@@ -26,7 +26,7 @@
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
-  # Next project ID:  16 (some skipped in f4)
+  # Next project ID:  17 (some skipped in f4)
   projects:
 
 ################################################################################
@@ -107,4 +107,7 @@
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    sysmem
       project_id:      15
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    setui
+      project_id:      16
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
