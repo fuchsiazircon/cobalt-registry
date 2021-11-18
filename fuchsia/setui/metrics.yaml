@@ -52,7 +52,6 @@ metric_definitions:
     - report_name: per_device_counts
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
       local_aggregation_period: WINDOW_1_DAY
       int_buckets:
         linear:
