@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c71e77d8_06cff664",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-11-18T18:39:55Z",
+      "side": 0,
+      "message": "I think instead of removing, this should be changed to SELECT_LAST as all the other metrics are.",
+      "range": {
+        "startLine": 55,
+        "startChar": 32,
+        "endLine": 55,
+        "endChar": 42
+      },
+      "revId": "a277b8934b57c997c56cbea2bb3df6490b3bb9f7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
