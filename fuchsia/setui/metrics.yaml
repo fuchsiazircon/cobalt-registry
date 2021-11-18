@@ -1,0 +1,15 @@
+# Copyright 2021 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+################################################################################
+# Cobalt Project: setui
+################################################################################
+
+metric_definitions:
+
+#####################################################################
+# Next Metric ID: 1
+#####################################################################
+
+# TODO(fxbug.dev/88539): add first metric around write failures.
