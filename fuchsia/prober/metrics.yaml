@@ -1241,6 +1241,32 @@ metric_definitions:
         - 1
         - 7
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # connection_attempts_per_device_histogram
+    #
+    # This is a fictional report used for the development of Cobalt.
+    # We use on-device aggregation to collect the per-device total
+    # numbers of connection attempts over 1-day and 7-day rolling
+    # windows. We then report histograms of those per-device counts
+    # over the fleet, broken down by host name and status code.
+    #####################################################################
+    - report_name: connection_attempts_per_device_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      # A list of the host names which a device may report.
+      candidate_list:
+        - "HostA"
+        - "HostB"
+        - "HostC"
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 50
+          step_size: 2
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2022/04/08"
@@ -1330,6 +1356,32 @@ metric_definitions:
         - "ModuleA"
         - "ModuleB"
         - "ModuleC"
+      window_size:
+        - 1
+        - 7
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    #####################################################################
+    # streaming_time_per_device_histogram
+    #
+    # This is a fictional report used for the development of Cobalt.
+    # We use on-device aggregation to collect the per-device total
+    # streaming time over 1-day and 7-day rolling windows. We then
+    # report histograms of those per-device totals over the fleet,
+    # broken down by module name and stream type.
+    #####################################################################
+    - report_name: streaming_time_per_device_histogram
+      id: 1
+      report_type: PER_DEVICE_HISTOGRAM
+      # A list of the module names which a device may report.
+      candidate_list:
+        - "ModuleA"
+        - "ModuleB"
+        - "ModuleC"
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 50
+          step_size: 2
       window_size:
         - 1
         - 7
