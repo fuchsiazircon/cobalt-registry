@@ -22,6 +22,30 @@
       },
       "revId": "0ec722cebbdc241ddd58cec325d93f85cf2ebbcb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99c2c54a_b5345458",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2299,
+      "author": {
+        "id": 59949
+      },
+      "writtenOn": "2021-12-02T23:54:49Z",
+      "side": 1,
+      "message": "It should go into the overflow bucket at that point.  I figured if a device reports it\u0027s out of space \u003e 88% of the time, we might as well just consider it out of space all of the time.  Can certainly update the bucketing if you think that\u0027s not a good approach though.",
+      "parentUuid": "33f1c08a_e00b9629",
+      "range": {
+        "startLine": 2299,
+        "startChar": 38,
+        "endLine": 2299,
+        "endChar": 41
+      },
+      "revId": "0ec722cebbdc241ddd58cec325d93f85cf2ebbcb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
