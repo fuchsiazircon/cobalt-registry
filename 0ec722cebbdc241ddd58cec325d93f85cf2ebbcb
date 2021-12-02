@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33f1c08a_e00b9629",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2299,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-12-02T23:34:04Z",
+      "side": 1,
+      "message": "if the daily max is 288, does that go into the 256 bucket? or do we need another one?",
+      "range": {
+        "startLine": 2299,
+        "startChar": 38,
+        "endLine": 2299,
+        "endChar": 41
+      },
+      "revId": "0ec722cebbdc241ddd58cec325d93f85cf2ebbcb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
