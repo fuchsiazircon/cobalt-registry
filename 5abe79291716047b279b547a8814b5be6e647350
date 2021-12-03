@@ -16,6 +16,29 @@
       "message": "Let\u0027s switch to Laura as Cameron is out.",
       "revId": "5abe79291716047b279b547a8814b5be6e647350",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5176d6b0_64396dc9",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 2556,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-12-03T22:57:18Z",
+      "side": 1,
+      "message": "optional: if you plan on reporting this for the other dimensions (fvm, blobfs), you might consider removing this note so that you don\u0027t need to update the metric definition when you do actually start reporting it in the client.",
+      "range": {
+        "startLine": 2556,
+        "startChar": 2,
+        "endLine": 2556,
+        "endChar": 35
+      },
+      "revId": "5abe79291716047b279b547a8814b5be6e647350",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
