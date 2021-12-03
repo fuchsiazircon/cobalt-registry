@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "430ebf31_8053ac58",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33046
+      },
+      "writtenOn": "2021-12-03T19:12:31Z",
+      "side": 1,
+      "message": "lgtm from a local storage perspective",
+      "revId": "0ec722cebbdc241ddd58cec325d93f85cf2ebbcb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "33f1c08a_e00b9629",
