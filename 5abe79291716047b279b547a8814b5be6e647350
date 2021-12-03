@@ -39,6 +39,30 @@
       },
       "revId": "5abe79291716047b279b547a8814b5be6e647350",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6d2a839_0c887c75",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 2556,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-12-03T22:59:40Z",
+      "side": 1,
+      "message": "Or add a TODO on the bug for implementing the other types",
+      "parentUuid": "5176d6b0_64396dc9",
+      "range": {
+        "startLine": 2556,
+        "startChar": 2,
+        "endLine": 2556,
+        "endChar": 35
+      },
+      "revId": "5abe79291716047b279b547a8814b5be6e647350",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
