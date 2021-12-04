@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5781734_d0dd2065",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-12-04T00:46:17Z",
+      "side": 1,
+      "message": "Sorry for all the late churn on this CL. After some discussion in the implementation (fxr/608478) we decided that INTEGER_HISTOGRAM would be better for the RSSI values as well, since RSSI values are collected every second and with INTEGER_HISTOGRAM we can pre aggregate the data to send to cobalt, and it will be more useful for looking at the effect on fleetwide signal strength when features are added/changed.",
+      "revId": "9f47588238aa9601709d284f0171eaa0beb16002",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
