@@ -2553,9 +2553,6 @@ metric_definitions:
 # Used to track how many times a filesystem was successfully able to recover
 # from a volume extension failure (e.g. by force-flushing the journal).
 #
-# Currently only reported for Minfs and used to determine effectiveness of the
-# bugfix shipped as part of fxbug.dev/88364.
-#
 # Can only increase at most 1 every 5 minutes, so the daily max is 288.
 ################################################################################
 - id: 9004
