@@ -16,6 +16,29 @@
       "message": "Sorry for all the late churn on this CL. After some discussion in the implementation (fxr/608478) we decided that INTEGER_HISTOGRAM would be better for the RSSI values as well, since RSSI values are collected every second and with INTEGER_HISTOGRAM we can pre aggregate the data to send to cobalt, and it will be more useful for looking at the effect on fleetwide signal strength when features are added/changed.",
       "revId": "9f47588238aa9601709d284f0171eaa0beb16002",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1bf963ad_aeeecaaa",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 4239,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2021-12-09T21:34:09Z",
+      "side": 1,
+      "message": "typo?",
+      "range": {
+        "startLine": 4239,
+        "startChar": 18,
+        "endLine": 4239,
+        "endChar": 31
+      },
+      "revId": "9f47588238aa9601709d284f0171eaa0beb16002",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
