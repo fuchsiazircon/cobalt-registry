@@ -3461,6 +3461,32 @@ metric_definitions:
   id: 2007
   metric_name: time_ratio_with_very_high_tx_packet_drop
 
+
+################################################################################
+# Roaming disconnect per day connected
+#
+# Every day, before the end of the day UTC time, log the roaming disconnect per
+# day connected ratio for that day (# of roaming disconnects / time connected
+# in day). Roaming disconnects happen when the device decides to proactively
+# leave to join another network.
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 2008
+  metric_name: roaming_disconnect_per_day_connected
+
+################################################################################
+# Non roaming disconnect per day connected
+#
+# Every day, before the end of the day UTC time, log the non-roaming disconnect
+# per day connected ratio for that day (# of roaming disconnects / time
+# connected in day). Non roaming disconnects do not include disconnects from
+# manual user actions, since they are not useful for comparing to the number of
+# roaming disconnects. 
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 2009
+  metric_name: non_roaming_disconnect_per_day_connected
+
 #############################################
 ### 3XXX - Monitoring metrics (device counts)
 #############################################
@@ -4283,6 +4309,58 @@ metric_definitions:
       <<: *default_fleetwide_histograms_report_name
       <<: *fleetwide_histograms_report
 
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/08/01"
+
+################################################################################
+# Roaming reconnect time
+#
+# Log how long it takes to reconnect to the new network after disconnecting
+# from the previous network when roaming. The time is logged in milliseconds,
+# up to 60 seconds with .1 second histogram buckets.
+################################################################################
+- id: 4035
+  metric_name: roaming_reconnect_duration
+  metric_type: INTEGER
+  metric_units: MILLISECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - id: 1
+      <<: *default_fleetwide_histograms_report_name
+      <<: *fleetwide_histograms_report
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 600
+          step_size: 100
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/08/01"
+
+################################################################################
+# Non roaming reconnect time
+#
+# Log how long it takes to connect after a disconnect that didn't happen for
+# roaming. This metric matches roaming reconnect time so that the two can
+# be compared. Non roaming disconnects include loss of signal or the AP ending
+# the connection. The time is logged in milliseconds, up to 60 seconds with .1
+# second histogram buckets.
+################################################################################
+- id: 4036
+  metric_name: non_roaming_reconnect_duration
+  metric_type: INTEGER
+  metric_units: MILLISECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - id: 1
+      <<: *default_fleetwide_histograms_report_name
+      <<: *fleetwide_histograms_report
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 600
+          step_size: 100
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/08/01"
