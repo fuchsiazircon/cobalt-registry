@@ -80,6 +80,12 @@ metric_definitions:
       min_value: 0
       max_value: 3600
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: error_counts_experiment
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM, EXPERIMENT_IDS]
+      experiment_id: [48954961, 48954962]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2022/04/08"
