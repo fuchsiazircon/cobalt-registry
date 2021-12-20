@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae1b7d6e_3773bd37",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2021-12-20T22:08:10Z",
+      "side": 1,
+      "message": "This is the result of `cb write_prober_config`. Does this belong?",
+      "range": {
+        "startLine": 420,
+        "startChar": 6,
+        "endLine": 420,
+        "endChar": 25
+      },
+      "revId": "c90a36334d85d7d9d25703391be5cd2c8f3222c3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
