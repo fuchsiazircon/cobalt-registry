@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "64893d68_0bed4ec1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-12-21T17:37:58Z",
+      "side": 1,
+      "message": "Could you add the 1XXX and 3XXX metrics as well?",
+      "revId": "c5826435f4b164dfefbc58aca891e17b8720d074",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eba56714_1b24213a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3481,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-12-21T17:37:58Z",
+      "side": 1,
+      "message": "# of non-roaming disconnects",
+      "range": {
+        "startLine": 3481,
+        "startChar": 40,
+        "endLine": 3481,
+        "endChar": 64
+      },
+      "revId": "c5826435f4b164dfefbc58aca891e17b8720d074",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9398d0cf_fd3bfa77",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3484,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-12-21T17:37:58Z",
+      "side": 1,
+      "message": "Nit: trailing space",
+      "range": {
+        "startLine": 3484,
+        "startChar": 22,
+        "endLine": 3484,
+        "endChar": 23
+      },
+      "revId": "c5826435f4b164dfefbc58aca891e17b8720d074",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
