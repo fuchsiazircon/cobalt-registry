@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ecce4eb_594f292e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3290,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-12-21T20:46:53Z",
+      "side": 1,
+      "message": "Name this `total_occurrence_counts_template` instead.",
+      "range": {
+        "startLine": 3290,
+        "startChar": 7,
+        "endLine": 3290,
+        "endChar": 38
+      },
+      "revId": "72206f38a819ca07272a4f571a07c78c3c4482ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44d61732_be618835",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3370,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-12-21T20:46:53Z",
+      "side": 1,
+      "message": "Change ID",
+      "revId": "72206f38a819ca07272a4f571a07c78c3c4482ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c9b958e_aee3c7e6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3371,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-12-21T20:46:53Z",
+      "side": 1,
+      "message": "total_non_roaming_disconnect_count",
+      "range": {
+        "startLine": 3371,
+        "startChar": 15,
+        "endLine": 3371,
+        "endChar": 45
+      },
+      "revId": "72206f38a819ca07272a4f571a07c78c3c4482ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd288c72_624cb085",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3662,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-12-21T20:46:53Z",
+      "side": 1,
+      "message": "Change ID",
+      "revId": "72206f38a819ca07272a4f571a07c78c3c4482ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
