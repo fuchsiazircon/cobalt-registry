@@ -87,6 +87,30 @@
       },
       "revId": "c90a36334d85d7d9d25703391be5cd2c8f3222c3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ac9833c_ef5142f9",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2021-12-22T19:02:48Z",
+      "side": 1,
+      "message": "This was an issue at HEAD. I\u0027ve moved the irrelevant write_prober_config changes to a separate CL: fxr/623641",
+      "parentUuid": "0d58330e_a6a9dc4c",
+      "range": {
+        "startLine": 420,
+        "startChar": 6,
+        "endLine": 420,
+        "endChar": 25
+      },
+      "revId": "c90a36334d85d7d9d25703391be5cd2c8f3222c3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
