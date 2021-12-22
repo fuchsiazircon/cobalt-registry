@@ -63,6 +63,30 @@
       },
       "revId": "c90a36334d85d7d9d25703391be5cd2c8f3222c3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d58330e_a6a9dc4c",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 46375
+      },
+      "writtenOn": "2021-12-22T18:49:20Z",
+      "side": 1,
+      "message": "Sorry `cobaltb.py write_prober_config`  (cb is my local alias)\n\nIf the reporting_threshold line is removed manually then `cobaltb.py check_config` fails with the following—\n```\nTestapp config and prober config should be identical except for names of custom metrics output log types.\nRun this command and try again: ./cobaltb.py write_prober_config\n```\n\nI\u0027m working on understanding why this line is added. The corresponding test_app2 feature doesn\u0027t contain a reporting_threshold",
+      "parentUuid": "e84ac30c_d5807beb",
+      "range": {
+        "startLine": 420,
+        "startChar": 6,
+        "endLine": 420,
+        "endChar": 25
+      },
+      "revId": "c90a36334d85d7d9d25703391be5cd2c8f3222c3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
