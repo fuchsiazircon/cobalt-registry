@@ -417,6 +417,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      reporting_threshold: 1
     - report_name: features_active_unique_devices_privacy
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
@@ -598,6 +599,7 @@ metric_definitions:
           initial_step: 1
           step_multiplier: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2022/04/08"
