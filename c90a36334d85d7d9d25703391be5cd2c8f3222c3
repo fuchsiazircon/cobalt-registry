@@ -39,6 +39,30 @@
       },
       "revId": "c90a36334d85d7d9d25703391be5cd2c8f3222c3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e84ac30c_d5807beb",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-12-22T17:57:33Z",
+      "side": 1,
+      "message": "I don\u0027t think this should be here. I\u0027m also unfamiliar with `cb write_prober_config`, what is it?",
+      "parentUuid": "ae1b7d6e_3773bd37",
+      "range": {
+        "startLine": 420,
+        "startChar": 6,
+        "endLine": 420,
+        "endChar": 25
+      },
+      "revId": "c90a36334d85d7d9d25703391be5cd2c8f3222c3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
