@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc487e49_7de97b06",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 420,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2021-12-22T19:10:31Z",
+      "side": 1,
+      "message": "I see you added this to the test_app2 report in fxr/543609 for testing purposes. Perhaps the test is complete and the field should instead be removed from the test_app2 report?",
+      "range": {
+        "startLine": 420,
+        "startChar": 6,
+        "endLine": 420,
+        "endChar": 25
+      },
+      "revId": "1069e318199d19a73eca85fbe8228ed2725a6140",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
