@@ -4287,6 +4287,87 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/08/01"
 
+################################################################################
+# Device disconnects per day connected breakdown
+#
+# Every day, before the end of the day UTC time, compute the disconnect per day
+# connected ratio for that day (# of disconnects / time connected in day), then
+# log that number.
+#
+# This metric is analogous to metric 4001, but the resulting report is
+# a histogram instead of occurrence with breakdown
+################################################################################
+- id: 4037
+  metric_name: device_disconnect_per_day_connected
+  <<: &device_dpdc_metric
+    metric_type: INTEGER
+    metric_units_other: "TenThousandth"
+    metric_semantics: [NETWORK_COMMUNICATION]
+    reports:
+      - id: 1
+        report_name: device_daily_max_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: MAX_PROCEDURE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 150
+            step_size: 1000  # Each bucket is 0.1
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2022/08/01"
+
+################################################################################
+# Device disconnects per day connected breakdown weekly
+#
+# Every day, before the end of the day UTC time, compute the disconnect per day
+# connected ratio for up to the last 7 days, then log that number.
+#
+# This metric is analogous to metric 4002, but the resulting report is
+# a histogram instead of occurrence with breakdown
+################################################################################
+- id: 4038
+  metric_name: device_disconnect_per_day_connected_7d
+  <<: *device_dpdc_metric
+
+################################################################################
+# Disconnect breakdown by channel band
+#
+# Whenever client sees a disconnect, log the channel band.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4039
+  metric_name: disconnect_breakdown_by_channel_band
+  metric_dimensions:
+    - *channel_band_dim
+
+################################################################################
+# Disconnect breakdown by is_multi_bss
+#
+# Whenever client sees a disconnect, log whether the network had multiple BSS.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4040
+  metric_name: disconnect_breakdown_by_is_multi_bss
+  metric_dimensions:
+    - *is_multi_bss_dim
+
+################################################################################
+# Disconnect breakdown by security type
+#
+# Whenever client sees a disconnect, log the security type.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4041
+  metric_name: disconnect_breakdown_by_security_type
+  metric_dimensions:
+    - *security_type_dim
+
+
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
 ##################################################
