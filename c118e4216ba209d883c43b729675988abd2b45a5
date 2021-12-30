@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1850419_21a15b81",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4298,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-12-30T23:39:32Z",
+      "side": 1,
+      "message": "How is this one different from metric 2001? Could this just be a new report added to metric 2001 instead of a new metric?",
+      "range": {
+        "startLine": 4297,
+        "startChar": 2,
+        "endLine": 4298,
+        "endChar": 50
+      },
+      "revId": "c118e4216ba209d883c43b729675988abd2b45a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
