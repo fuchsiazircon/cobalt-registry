@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb66d74e_9f445e77",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4377,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-12-30T18:08:46Z",
+      "side": 1,
+      "message": "Remember to change the step size here, too",
+      "revId": "5c3b1915129308fdecb30cdc259573f7da31d553",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
