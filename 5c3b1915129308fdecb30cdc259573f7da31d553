@@ -16,6 +16,24 @@
       "message": "Remember to change the step size here, too",
       "revId": "5c3b1915129308fdecb30cdc259573f7da31d553",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5d1534e_0102f611",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4377,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2021-12-30T18:21:44Z",
+      "side": 1,
+      "message": "oops thanks",
+      "parentUuid": "cb66d74e_9f445e77",
+      "revId": "5c3b1915129308fdecb30cdc259573f7da31d553",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
