@@ -22,6 +22,30 @@
       },
       "revId": "c118e4216ba209d883c43b729675988abd2b45a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "925e44fa_acb1eafe",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4298,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2021-12-31T04:33:34Z",
+      "side": 1,
+      "message": "Hmm, good point.\n\nFeeling a bit conflicted. Part of me thinks adding an extra report there makes more sense. Part of me wants to separate metric 2001 from this more detailed one--plus it\u0027s a bit messy to add that report since we can\u0027t reuse the metric template anymore.",
+      "parentUuid": "d1850419_21a15b81",
+      "range": {
+        "startLine": 4297,
+        "startChar": 2,
+        "endLine": 4298,
+        "endChar": 50
+      },
+      "revId": "c118e4216ba209d883c43b729675988abd2b45a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
