@@ -46,6 +46,30 @@
       },
       "revId": "c118e4216ba209d883c43b729675988abd2b45a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87445829_bb0e9218",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 4298,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-01-04T22:13:42Z",
+      "side": 1,
+      "message": "I\u0027ve added an extra report to metric 2001 and remove this one.\n\nAlso moved metric 4037 to the 2XXX category.",
+      "parentUuid": "925e44fa_acb1eafe",
+      "range": {
+        "startLine": 4297,
+        "startChar": 2,
+        "endLine": 4298,
+        "endChar": 50
+      },
+      "revId": "c118e4216ba209d883c43b729675988abd2b45a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
