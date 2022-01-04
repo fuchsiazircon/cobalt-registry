@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3be9dc2d_dc3b3670",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 59949
+      },
+      "writtenOn": "2022-01-04T17:24:27Z",
+      "side": 1,
+      "message": "Tested locally, ready for merge on approval.",
+      "revId": "ec20cecfcf19b87bc8f3e656f60ad197fc5a56ce",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
