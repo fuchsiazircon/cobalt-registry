@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "506cde60_e56e4f45",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3392,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-01-06T00:19:21Z",
+      "side": 1,
+      "message": "not necessarily a blocker, but personally I\u0027m finding the anchor/alias usage to be getting a little too complex, with multiple levels of nested aliases and merging.  When doing the review, I find myself having to continually search back anchor references to understand the metrics (sometimes referencing back multiple times with nested anchors and merges overriding fields).  If an anchor isn\u0027t expected to be used in more than one or two aliases (device_dpdc_histograms_report is only used once), consider just repeating the definition to make it easier to read and understand.  Using fewer aliases I think also would greatly help readers understand privacy implications of every metric and change.",
+      "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fe15344f_c6b30117",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3398,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-01-06T00:19:21Z",
+      "side": 1,
+      "message": "I discussed briefly with some other team members, and think we\u0027d prefer if the expiration date meta data isn\u0027t added to an anchor and used in aliases, and is instead explicitly set on every metric.  Part of our intended purpose of the expiration date is to prompt users to explicitly inspect their metrics at least once a year, to ensure that their defined metrics are still useful (and to delete them if they\u0027re not being used or collected anymore).  If it\u0027s added to an anchor, then we\u0027re concerned that any alias usages will not get reviewed when its time to update the expiration date, leading to unnecessarily defined/collected metrics.",
+      "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
