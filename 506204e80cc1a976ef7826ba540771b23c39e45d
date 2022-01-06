@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "582ea904_4d8956a8",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3392,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-01-06T20:05:31Z",
+      "side": 1,
+      "message": "All I wanted to do here is have a pattern where we \"define the same monitoring metric as the rest, but attach an extra histogram report\". The limitation of YAML anchor makes it a bit more involved, but I thought it wasn\u0027t too bad. It\u0027s only two levels of nesting.\n\nI\u0027m fine with not anchoring `device_dpdc_histograms_report`, but I do want to keep the other anchors, as I think the use case for \"attaching an extra report for the same metric pattern\" will come up.\n\nOtherwise, would Cobalt be willing to consider giving us some way to define reusable template? One friction when coming back to Cobalt metrics is trying to remember the details about the metric types and how each report type relate to those metric types, so adding new metrics tend to be more time consuming than it should be if a person hasn\u0027t worked on them for a while. It\u0027s much simpler if we can say: here are the 3-4 most common patterns, use one of them if it fits or define a unique one if none of those patterns fit. And when you read the metric definitions, it\u0027s immediately obvious which ones follow existing pattern and which ones do not. It also makes logging metric and creating scripts for dashboards a lot easier, too.",
+      "parentUuid": "506cde60_e56e4f45",
+      "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fe15344f_c6b30117",
@@ -31,6 +49,24 @@
       "writtenOn": "2022-01-06T00:19:21Z",
       "side": 1,
       "message": "I discussed briefly with some other team members, and think we\u0027d prefer if the expiration date meta data isn\u0027t added to an anchor and used in aliases, and is instead explicitly set on every metric.  Part of our intended purpose of the expiration date is to prompt users to explicitly inspect their metrics at least once a year, to ensure that their defined metrics are still useful (and to delete them if they\u0027re not being used or collected anymore).  If it\u0027s added to an anchor, then we\u0027re concerned that any alias usages will not get reviewed when its time to update the expiration date, leading to unnecessarily defined/collected metrics.",
+      "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25e634e3_18543963",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3398,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-01-06T20:05:31Z",
+      "side": 1,
+      "message": "Hmm, I was actually going to do the opposite, which is to define a single anchor for all the metadata...\n\nWould you guys be willing to reconsider this stance? I think having the expiration date be a forcing function to check once a year already fulfill its purpose. Having the same `expiration_date` be duplicated across all the metrics would only add friction toward editing. I don\u0027t think it can fulfill the role of \"checking whether an individual metric is still used or useful\". Those\u0027d need process or tooling.\n\nFor example, is there a way to check whether a PLX table has been queried recently? There could be tool that lists all the metrics where none of the reports have been queried in the last month.",
+      "parentUuid": "fe15344f_c6b30117",
       "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
