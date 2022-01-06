@@ -69,6 +69,24 @@
       "parentUuid": "fe15344f_c6b30117",
       "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ab63f9d_1eddfc09",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3398,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-01-06T21:34:09Z",
+      "side": 1,
+      "message": "I\u0027ll check with the team in chat.  If we don\u0027t have a concensus in chat, we might need to discuss during our team meeting next week.\n\nRegarding checking whether a table has been queried recently in Plx, we do already have a dashboard to track that.  However its not necessarily a useful metric, as [1] some reports are queried through systems other than Plx, and [2] some tables are queried from charts on larger dashboards, and while those dashboards are used (and thus the tables are queried by users), those charts may not actually be used by anyone.\n\nAlso to clarify, we\u0027re hoping that when users are renewing their metrics every year, that they\u0027re not just rubber stamping all of the metrics/automatically bumping the date for every metric.  We want users to be inspecting each individual metric.  One of the goals of this is end-user privacy; we shouldn\u0027t be collecting data without a purpose/if it isn\u0027t going to be used.  We\u0027re slightly less concerned about any storage, network, and processing savings of removing reports.",
+      "parentUuid": "25e634e3_18543963",
+      "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
