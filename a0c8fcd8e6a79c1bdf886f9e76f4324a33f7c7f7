@@ -94,6 +94,30 @@
       },
       "revId": "a0c8fcd8e6a79c1bdf886f9e76f4324a33f7c7f7",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a57e664a_b29af5e7",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-01-12T22:05:07Z",
+      "side": 1,
+      "message": "Sounds good, USAGE_COUNTING is what people generally use for \"something went wrong\" counts, though I agree it doesn\u0027t seem like the best fit. I\u0027ll file a FR and cc you.",
+      "parentUuid": "e1c3a592_3b52b140",
+      "range": {
+        "startLine": 61,
+        "startChar": 21,
+        "endLine": 61,
+        "endChar": 26
+      },
+      "revId": "a0c8fcd8e6a79c1bdf886f9e76f4324a33f7c7f7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

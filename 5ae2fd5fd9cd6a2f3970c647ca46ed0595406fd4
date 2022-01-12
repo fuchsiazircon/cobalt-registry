@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6920ea30_847cb2c1",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-01-12T22:05:07Z",
+      "side": 1,
+      "message": "Since the number of valid event codes is so large, would it be possible to use the `event_vector_buffer_max` field to set a smaller cap on the number of component IDs that Cobalt needs to track over any given hour? Would `event_vector_buffer_max: 500` work, as in the report above?",
+      "range": {
+        "startLine": 65,
+        "startChar": 2,
+        "endLine": 65,
+        "endChar": 10
+      },
+      "revId": "5ae2fd5fd9cd6a2f3970c647ca46ed0595406fd4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
