@@ -4,7 +4,7 @@
 
 metric_definitions:
 #####################################################################
-# Per-task CPU % each minute
+# Per-component CPU % each minute
 #
 # Once per minute, a syscall is made in appmgr (for v1 components) and
 # component_manager (for v2 components) to fetch each component's CPU usage.
@@ -43,4 +43,32 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/08/01"
+    expiration_date: "2022/12/01"
+
+#####################################################################
+# Per-component crashes
+#
+# When a component crashes, the "exceptions" program records that the
+# crash has happened. Each occurrence of a crash is reported.
+#
+# Every 5 minutes, Sampler sends a delta of the crash counts
+# to Cobalt for components with non-zero crashes. This data will be
+# reported only for components that opt into component_metrics collection.
+#####################################################################
+- id: 2
+  metric_name: per_component_crashes
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: component
+      max_event_code: 100000 # Supports 100 config files, each with up to 1000 components
+  reports:
+    - id: 1
+      report_name: fleetwide_crashes
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      event_vector_buffer_max: 500
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2022/12/01"
