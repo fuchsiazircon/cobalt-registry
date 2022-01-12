@@ -22,6 +22,30 @@
       },
       "revId": "5ae2fd5fd9cd6a2f3970c647ca46ed0595406fd4",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "edcf2fd5_9fe204bf",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 65,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2022-01-12T22:07:52Z",
+      "side": 1,
+      "message": "TIL what \"event_vector_buffer_max\" is for. :-) Will do.",
+      "parentUuid": "6920ea30_847cb2c1",
+      "range": {
+        "startLine": 65,
+        "startChar": 2,
+        "endLine": 65,
+        "endChar": 10
+      },
+      "revId": "5ae2fd5fd9cd6a2f3970c647ca46ed0595406fd4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
