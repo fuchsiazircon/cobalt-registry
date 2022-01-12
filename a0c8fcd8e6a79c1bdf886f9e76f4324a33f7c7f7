@@ -46,6 +46,30 @@
       },
       "revId": "a0c8fcd8e6a79c1bdf886f9e76f4324a33f7c7f7",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5225d4c_9902178f",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 61,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-01-12T21:46:49Z",
+      "side": 1,
+      "message": "The source enum is here: https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/metric_definition.proto#467",
+      "parentUuid": "35607df3_a1e779e3",
+      "range": {
+        "startLine": 61,
+        "startChar": 21,
+        "endLine": 61,
+        "endChar": 26
+      },
+      "revId": "a0c8fcd8e6a79c1bdf886f9e76f4324a33f7c7f7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
