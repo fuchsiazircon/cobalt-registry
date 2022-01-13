@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0e01306e_6136a36f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3392,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-01-13T01:10:02Z",
+      "side": 1,
+      "message": "I think neither is truly ideal.  An anchor within an anchor does make it more difficult to read and review.  However creating a separate metric would require a duplicated log call on each client for the new metric.  IMO in this case if it isn\u0027t likely that the new report would ever have a different value logged to it than the other reports, it would be better to use the anchors than duplicate logging calls on every device.",
+      "parentUuid": "78428968_f2376f22",
+      "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fe15344f_c6b30117",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 4
