@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "78428968_f2376f22",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3392,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-01-13T00:05:26Z",
+      "side": 1,
+      "message": "The \"anchor in anchor\" point came up during the meeting today. As mentioned, I added it so I could attach a third report (histogram) to a couple metrics (see metrics 2001 and 2010). An alternative is to define a separate metric for just that report.\n\nJust want to check which option the Cobalt team prefers.",
+      "parentUuid": "582ea904_4d8956a8",
+      "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "fe15344f_c6b30117",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 4
@@ -103,6 +121,24 @@
       "side": 1,
       "message": "Yea, the tooling above is more for checking \"usage\" rather than \"usefulness\". But if expiration_date cannot even solve the \"checking for usage\" question, how can it solve the \"checking for usefulness\" question? The latter would additionally require some self-imposed criteria. However, the question is how to define these criteria, and that\u0027s something that simply attaching an expiration date to each individual metric does not help solve. Repeating the expiration date field does not solve the rubber stamping issue, either.\n\nSo I\u0027d rather approach this from the perspective of how to decide whether a metric can be removed, or whether any tooling would help with that.\n\nWe have worked toward this a little bit by categorizing use cases and mapping metrics to use cases. This let us have a clearer idea about deciding when a metric is not useful. For example, our 1XXX, 2XXX, and 3XXX metrics are determined by what we view as \"WLAN performance\", so a metric from those categories can be removed once we decide a measurement is not useful indication of WLAN performance. The 4XXX metrics are more for exploration--that\u0027s an area where we anticipate more frequent changes and removal, but it\u0027s hard to pinpoint specific removal criteria for it. The 5XXX tell us about device feature distribution, and inform feature development, so those should continue to be useful. Out of these, the 4XXX one needs more concrete removal criteria the most.\n\nUltimately, I think what will help with the intended privacy goal is this: make getting ephemeral metric a lot faster and easier. I see the situations where metrics start to explode in number and outlive their usefulness are (1) when people need to explain top-level performance metrics and (2) when people need additional data to see how impactful a bug is, and (3) when people need to more data to design a feature. All these are use cases with a concrete \"end of usefulness\" date: when question has been answered and the investigation is no longer needed.\n\nCobalt tries to preserve privacy by making the developers decide how to slice the data beforehand. However, because of this and the long turnaround before prod data can be obtained (weeks/months--due to deployment schedule), it adds pressure toward defining more metrics beforehand. I\u0027d argue that if there\u0027s a way to get new prod metrics within hours or at most a day (and make them auto expire in perhaps a month), it\u0027d go far into protecting the privacy of the user. If people know that they can get metrics quickly, then they are more inclined to collect them only when they need them.\n\nIn conclusion, if we examine the current ecosystem and divide use cases into \"predetermined use cases\" (1XXX, 2XXX, 3XXX, partly 5XXX metrics) and \"reactive use cases\" (4XXX metrics), we see that the latter has unfulfilled needs. The one year expiration_date is a sufficient privacy mechanism for the former use case. However, for the latter use case, it only has good intention to rely on, and privacy there is better addressed by giving the ability to add fast-deploying metrics with short expiration date.",
       "parentUuid": "5ab63f9d_1eddfc09",
+      "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7758df3_9d43ae37",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3398,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-01-13T00:05:26Z",
+      "side": 1,
+      "message": "Conclusion from the meeting: Expiration date can be anchored if a review doc is provided when updating the expiration. Leave a comment on the anchor about doing such review when the time comes.\n\nI\u0027ll do this in a later CL when I create a single expiration date anchor.",
+      "parentUuid": "4ba6fdf9_a5990a18",
       "revId": "506204e80cc1a976ef7826ba540771b23c39e45d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
