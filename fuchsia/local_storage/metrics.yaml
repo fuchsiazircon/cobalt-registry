@@ -2213,7 +2213,48 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/10/20"
-# Next ID: 2011
+
+################################################################################
+# Intermittent failures reading the last page in a map block
+#
+# Counts of occurrences where the FTL has encountered a failure reading a page
+# in a map block that has subsequently succeeded.  A dimension indicates the
+# reason for the initial failure.
+################################################################################
+- id: 2011
+  metric_name: ftl_map_block_end_page_failures
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+   - dimension: reason
+     event_codes:
+       # Whilst using event code 0 is not recommended, the reporting code always
+       # reports a code and reason 0 is used.  This metric is also intended to
+       # be temporary.
+       0: Reason 0 (invalid page)
+       1: Reason 1 (erased page)
+       2: Reason 2 (uncorrectable ecc error)
+       3: Reason 3 (bad block-count)
+       4: Reason 4 (bad map page number)
+       5: Reason 5 (reserved for future use)
+       6: Reason 6 (reserved for future use)
+       7: Reason 7 (reserved for future use)
+       8: Reason 8 (reserved for future use)
+       9: Reason 9 (reserved for future use)
+  reports:
+    ############################################################################
+    # A daily histogram of bad block information per device.
+    ############################################################################
+    - report_name: counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/02/01"
+
+# Next ID: 2012
 
 ################################################################################
 
