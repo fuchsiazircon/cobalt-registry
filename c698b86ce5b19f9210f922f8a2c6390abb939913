@@ -50,6 +50,23 @@
       "message": "friendly ping. adding some other owners",
       "revId": "c698b86ce5b19f9210f922f8a2c6390abb939913",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd7eef1a_1b38f9e0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2022-02-01T23:34:36Z",
+      "side": 1,
+      "message": "Hey Zac, can you confirm that you have reviewed these metrics and your team is still using them?",
+      "revId": "c698b86ce5b19f9210f922f8a2c6390abb939913",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
