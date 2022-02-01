@@ -33,6 +33,23 @@
       "message": "Expiration_date changes do not affect privacy. PA+1",
       "revId": "c698b86ce5b19f9210f922f8a2c6390abb939913",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "403257c3_975fc381",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5095
+      },
+      "writtenOn": "2022-02-01T19:14:38Z",
+      "side": 1,
+      "message": "friendly ping. adding some other owners",
+      "revId": "c698b86ce5b19f9210f922f8a2c6390abb939913",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
