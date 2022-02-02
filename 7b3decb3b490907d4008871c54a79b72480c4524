@@ -67,6 +67,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2e76ed0d_31e52b9b",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2231,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-02-02T23:53:22Z",
+      "side": 1,
+      "message": "That\u0027s fine. I think you want to use 0 because your code is using 0 for the reason. Perhaps add a comment about that with a link to the code.",
+      "parentUuid": "180d0228_de84c2b8",
+      "range": {
+        "startLine": 2231,
+        "startChar": 7,
+        "endLine": 2231,
+        "endChar": 8
+      },
+      "revId": "7b3decb3b490907d4008871c54a79b72480c4524",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "b5f292ee_165f818d",
         "filename": "fuchsia/local_storage/metrics.yaml",
         "patchSetId": 2
@@ -102,6 +126,30 @@
       "side": 1,
       "message": "There\u0027s no easy way of describing them. The correspond to reason codes here: https://osscs.corp.google.com/fuchsia/fuchsia/+/main:zircon/system/ulib/ftl/ftln/ftln_init.c;l\u003d345 and it\u0027s going to be easier for us to search based on the number rather than some human readable version. Put another way, this report is really only going to be consumed by a couple of folks in the storage team who are going to know what it means.",
       "parentUuid": "b5f292ee_165f818d",
+      "range": {
+        "startLine": 2240,
+        "startChar": 10,
+        "endLine": 2240,
+        "endChar": 16
+      },
+      "revId": "7b3decb3b490907d4008871c54a79b72480c4524",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "85fef0e0_23109a80",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2240,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-02-02T23:53:22Z",
+      "side": 1,
+      "message": "I still think the reasons should be spelled out here.  It looks like from the linked file that there are reasonable values that could be put in here for most of these. If you want to also include the number in the string label, you can add it to the end (e.g. \"NDM_PAGE_ERASED_CODE_1\"). Identifying the actual reasons is important for privacy review, so that we can verify that there\u0027s no concerns with the type of differentiations being used with the data.",
+      "parentUuid": "000752cb_58b2b812",
       "range": {
         "startLine": 2240,
         "startChar": 10,
