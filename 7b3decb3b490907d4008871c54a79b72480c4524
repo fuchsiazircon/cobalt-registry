@@ -16,6 +16,52 @@
       "message": "Hi folks, if someone could give me OWNERS approval for this, that would be appreciated.\n\nThanks.\n\n— Chris",
       "revId": "7b3decb3b490907d4008871c54a79b72480c4524",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6baeadc_4b1be5a8",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2231,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-02-02T23:29:27Z",
+      "side": 1,
+      "message": "From the proto description of this field:\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/metric_definition.proto#287\n\n    // If an event code for a dimension is not passed to the Cobalt logger for\n    // an event that occurred, the value zero will be used. Therefore, it is\n    // not recommended to associate the zero event code with a meaningful\n    // label. Instead, omit the zero event code and your reports will contain\n    // event code labels of `\u003ccode 0\u003e` when the event code was not specified,\n    // or specify an explicit zero value with a label of `Unknown` or `Unset`.",
+      "range": {
+        "startLine": 2231,
+        "startChar": 7,
+        "endLine": 2231,
+        "endChar": 8
+      },
+      "revId": "7b3decb3b490907d4008871c54a79b72480c4524",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5f292ee_165f818d",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2240,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-02-02T23:29:27Z",
+      "side": 1,
+      "message": "What are these reasons? They seem pretty opaque. We prefer to identify the meaning of the dimension\u0027s values in the registry.",
+      "range": {
+        "startLine": 2240,
+        "startChar": 10,
+        "endLine": 2240,
+        "endChar": 16
+      },
+      "revId": "7b3decb3b490907d4008871c54a79b72480c4524",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
