@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "180d0228_de84c2b8",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2231,
+      "author": {
+        "id": 47319
+      },
+      "writtenOn": "2022-02-02T23:36:52Z",
+      "side": 1,
+      "message": "I saw that. This is just something we\u0027re using to debug an issue we\u0027re having, so it\u0027s temporary. I\u0027m not concerned about this happening and my reading of that comment was that it\u0027s recommended but not mandatory.",
+      "parentUuid": "e6baeadc_4b1be5a8",
+      "range": {
+        "startLine": 2231,
+        "startChar": 7,
+        "endLine": 2231,
+        "endChar": 8
+      },
+      "revId": "7b3decb3b490907d4008871c54a79b72480c4524",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5f292ee_165f818d",
@@ -54,6 +78,30 @@
       "writtenOn": "2022-02-02T23:29:27Z",
       "side": 1,
       "message": "What are these reasons? They seem pretty opaque. We prefer to identify the meaning of the dimension\u0027s values in the registry.",
+      "range": {
+        "startLine": 2240,
+        "startChar": 10,
+        "endLine": 2240,
+        "endChar": 16
+      },
+      "revId": "7b3decb3b490907d4008871c54a79b72480c4524",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "000752cb_58b2b812",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2240,
+      "author": {
+        "id": 47319
+      },
+      "writtenOn": "2022-02-02T23:36:52Z",
+      "side": 1,
+      "message": "There\u0027s no easy way of describing them. The correspond to reason codes here: https://osscs.corp.google.com/fuchsia/fuchsia/+/main:zircon/system/ulib/ftl/ftln/ftln_init.c;l\u003d345 and it\u0027s going to be easier for us to search based on the number rather than some human readable version. Put another way, this report is really only going to be consumed by a couple of folks in the storage team who are going to know what it means.",
+      "parentUuid": "b5f292ee_165f818d",
       "range": {
         "startLine": 2240,
         "startChar": 10,
