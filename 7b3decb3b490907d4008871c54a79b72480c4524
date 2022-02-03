@@ -89,6 +89,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab64732f_5c9e34fb",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2231,
+      "author": {
+        "id": 47319
+      },
+      "writtenOn": "2022-02-03T00:02:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2e76ed0d_31e52b9b",
+      "range": {
+        "startLine": 2231,
+        "startChar": 7,
+        "endLine": 2231,
+        "endChar": 8
+      },
+      "revId": "7b3decb3b490907d4008871c54a79b72480c4524",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5f292ee_165f818d",
@@ -150,6 +174,30 @@
       "side": 1,
       "message": "I still think the reasons should be spelled out here.  It looks like from the linked file that there are reasonable values that could be put in here for most of these. If you want to also include the number in the string label, you can add it to the end (e.g. \"NDM_PAGE_ERASED_CODE_1\"). Identifying the actual reasons is important for privacy review, so that we can verify that there\u0027s no concerns with the type of differentiations being used with the data.",
       "parentUuid": "000752cb_58b2b812",
+      "range": {
+        "startLine": 2240,
+        "startChar": 10,
+        "endLine": 2240,
+        "endChar": 16
+      },
+      "revId": "7b3decb3b490907d4008871c54a79b72480c4524",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "94b84363_2f0d67c2",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 2240,
+      "author": {
+        "id": 47319
+      },
+      "writtenOn": "2022-02-03T00:02:32Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "85fef0e0_23109a80",
       "range": {
         "startLine": 2240,
         "startChar": 10,
