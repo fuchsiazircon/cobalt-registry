@@ -232,7 +232,7 @@ metric_definitions:
 # connect to (if connection attempt has found a candidate network)
 ################################################################################
 - id: 110
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: manually migrated to connection_result_migrated
   metric_name: connection_result
   metric_type: EVENT_COUNT
   metric_dimensions: &cr_dimensions
@@ -318,7 +318,7 @@ metric_definitions:
 # attempts to connect to.
 ################################################################################
 - id: 111
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: manually migrated to connection_result_migrated
   metric_name: connection_result_post_network_selection
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -347,7 +347,7 @@ metric_definitions:
 # dimension instead of AP profile.
 ################################################################################
 - id: 112
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: manually migrated to connection_result_migrated
   metric_name: connection_result_per_rssi
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -385,7 +385,7 @@ metric_definitions:
 # to (if connection attempt has found a candidate network).
 ################################################################################
 - id: 113
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: manually migrated to connection_failure_migrated
   metric_name: connection_failure
   metric_type: EVENT_COUNT
   metric_dimensions: &cf_dimensions
@@ -435,7 +435,7 @@ metric_definitions:
 # dimension instead of AP profile.
 ################################################################################
 - id: 114
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: manually migrated to connection_result_migrated with SNR dimension
   metric_name: connection_result_per_snr
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -462,7 +462,7 @@ metric_definitions:
 # candidate network).
 ################################################################################
 - id: 120
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: successive_connection_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -498,7 +498,7 @@ metric_definitions:
 # of failure.
 ################################################################################
 - id: 121
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: successive_connection_failure_breakdown
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -643,7 +643,7 @@ metric_definitions:
 # Also log OUI if a candidate network is found.
 ################################################################################
 - id: 140
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: network_selection_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -670,7 +670,7 @@ metric_definitions:
 # found, log count=1 and the first group cipher used by the candidate network.
 ################################################################################
 - id: 141
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: no_compatible_network_failure_group_cipher
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -707,7 +707,7 @@ metric_definitions:
 # found, log count=1 and the AKM used by the candidate network.
 ################################################################################
 - id: 142
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: no_compatible_network_failure_akm
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -745,7 +745,7 @@ metric_definitions:
 # network.
 ################################################################################
 - id: 143
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: no_compatible_network_failure_pairwise_cipher
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -770,7 +770,7 @@ metric_definitions:
 # only a subset of ciphers and AKMs is specified in this metric.
 ################################################################################
 - id: 144
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: no_compatible_network_failure_suites
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -812,7 +812,7 @@ metric_definitions:
 # error code, AP profiles, and OUI of AP.
 ################################################################################
 - id: 150
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: authentication_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -847,7 +847,7 @@ metric_definitions:
 # Like "authentication_failure" metric, but focus on RSSI breakdown instead.
 ################################################################################
 - id: 151
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: authentication_failure_per_rssi
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -876,7 +876,7 @@ metric_definitions:
 # error code, AP profiles, and OUI of AP.
 ################################################################################
 - id: 160
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: association_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -910,7 +910,7 @@ metric_definitions:
 # Like "association_failure" metric, but focus on RSSI breakdown instead.
 ################################################################################
 - id: 161
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: association_failure_per_rssi
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -939,7 +939,7 @@ metric_definitions:
 # OUI of AP.
 ################################################################################
 - id: 170
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: establish_rsna_failure
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -965,7 +965,7 @@ metric_definitions:
 # Like establish_rsna_failure, but with high-level error reason.
 ################################################################################
 - id: 171
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: establish_rsna_failure_high_level_error
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -993,7 +993,7 @@ metric_definitions:
 # Like establish_rsna_failure, but with low-level error reason.
 ################################################################################
 - id: 172
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: establish_rsna_failure_low_level_error
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -1078,7 +1078,7 @@ metric_definitions:
 # establish_rsna_failure_low_level_error.
 ################################################################################
 - id: 173
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: establish_rsna_failure_msg_specific_error
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -1121,7 +1121,7 @@ metric_definitions:
 # succeeded.
 ################################################################################
 - id: 174
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Connection failure breakdown metrics for individual steps are not migrated
   metric_name: establish_rsna_failure_progress
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -2173,7 +2173,7 @@ metric_definitions:
 # on how long that connection has lasted.
 ################################################################################
 - id: 301
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: Disconnect metrics will be replacing the connection loss metrics, so only the former metrics are migrated.
   metric_name: lost_connection_count
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -2308,7 +2308,7 @@ metric_definitions:
 # on how long that connection has lasted, disconnect source, and SNR.
 ################################################################################
 - id: 304
-  no_replacement_metric: OUI based metrics must be manually migrated (https://fxbug.dev/69719)
+  no_replacement_metric: manually migrated to disconnect_count_breakdown_migrated
   metric_name: disconnect_count_breakdown
   metric_type: EVENT_COUNT
   metric_dimensions: &dcb_dimensions
