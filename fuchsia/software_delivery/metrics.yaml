@@ -313,40 +313,6 @@ metric_definitions:
 
 
 ################################################################################
-# OTA Result Free-Space Delta
-#
-# Used to log the delta between the free space after the OTA and the free space
-# before the OTA, at the point that update was applied and is ready to be
-# booted, or an error was encountered during the update attempt
-################################################################################
-- id: 5
-  no_replacement_metric: Cannot log an integer and a component string in the same metric in Cobalt 1.1
-  metric_name: ota_result_free_space_delta
-  metric_type: EVENT_COUNT
-  metric_dimensions:
-      # What initiated the update check?
-    - dimension: initiator
-      event_codes:
-        0: AutomaticUpdateCheck
-        1: UserInitiatedCheck
-      # At which phase did the update terminate?
-    - dimension: phase
-      event_codes: *ota_result_termination_phases
-    - dimension: status_code
-      event_codes: *ota_result_status_codes
-  reports:
-    - report_name: ota_result_free_space_delta_stats
-      id: 4160859516 # legacy long report_id
-      report_type: NUMERIC_AGGREGATION
-      # The |component| string is used to capture the target build version
-      candidate_file: fuchsia/software_delivery/build_versions.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/03/30"
-
-
-################################################################################
 # Fetch Blob Result
 #
 # Used to log a 1 every time fetch_blob is called. fetch_blob is called when
