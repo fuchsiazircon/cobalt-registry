@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2ea9f7d_65401d0d",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1243,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2022-02-17T22:57:11Z",
+      "side": 1,
+      "message": "extra /?",
+      "range": {
+        "startLine": 1243,
+        "startChar": 73,
+        "endLine": 1243,
+        "endChar": 74
+      },
+      "revId": "08b7b7bcb2915deb4b689fc77a9239261028e063",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
