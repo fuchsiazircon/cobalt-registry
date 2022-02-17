@@ -1208,3 +1208,83 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/03/30"
+
+#####################################################################
+# update_check_opt_out_preference
+#
+# The user's update opt-out preference used during an update check.
+# Logged during an update check. Product's control the frequency of
+# these checks, but it is typically once per day, in addition to any
+# user-initiated update checks.
+#####################################################################
+- id: 15
+  replacement_metric_id: 115
+  metric_name: update_check_opt_out_preference
+  metric_type: EVENT_OCCURRED
+  metric_dimensions: &ucoop_dimensions
+    - dimension: Preference
+      event_codes:
+        0: Unknown
+        1: AllowAllUpdates
+        2: AllowOnlySecurityUpdates
+      max_event_code: 3
+  reports:
+    #####################################################################
+    # update_check_opt_out_preference_count
+    #
+    # Occurrence count for each opt-out preference.
+    #####################################################################
+    - report_name: update_check_opt_out_preference_count
+      id: 1
+      report_type: SIMPLE_OCCURRENCE_COUNT
+      local_privacy_noise_level: NONE
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # update_check_opt_out_preference_device_count
+    #
+    # Count of number of devices that specify a given preference each day
+    #####################################################################
+    - report_name: update_check_opt_out_preference_device_count
+      id: 2
+      report_type: UNIQUE_N_DAY_ACTIVES
+      local_privacy_noise_level: NONE
+      window_size:
+       - 1 # day
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/02/16"
+
+- id: 115
+  metric_name: update_check_opt_out_preference_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *ucoop_dimensions
+  reports:
+    #####################################################################
+    # update_check_opt_out_preference_count
+    #
+    # Occurrence count for each opt-out preference.
+    #####################################################################
+    - report_name: update_check_opt_out_preference_count
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    #####################################################################
+    # update_check_opt_out_preference_device_count
+    #
+    # Count of number of devices that specify a given preference each day
+    #####################################################################
+    - report_name: update_check_opt_out_preference_device_count
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/02/16"
+
