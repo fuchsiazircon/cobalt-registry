@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3eed2e0_e000ea2b",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1215,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-02-22T23:20:22Z",
+      "side": 1,
+      "message": "The metric name suggests that the logging of this event is triggered by a user action (updating their opt out preference). But I suspect that instead it is just passing the user\u0027s opt-out preference during a regularly scheduled automatic update. Perhaps a different name or more verbose explanation would be good?",
+      "range": {
+        "startLine": 1215,
+        "startChar": 2,
+        "endLine": 1215,
+        "endChar": 39
+      },
+      "revId": "fdc2a02dbb6a949f17fa8d69e0061cc0b2d413ae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d06dcd39_c39b9451",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1216,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-02-22T23:20:22Z",
+      "side": 1,
+      "message": "How often do update checks occur?",
+      "range": {
+        "startLine": 1216,
+        "startChar": 9,
+        "endLine": 1216,
+        "endChar": 31
+      },
+      "revId": "fdc2a02dbb6a949f17fa8d69e0061cc0b2d413ae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a7a38aca_cf3bbf96",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1236,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-02-22T23:20:22Z",
+      "side": 1,
+      "message": "Don\u0027t create new legacy long report IDs. Start from 1.",
+      "range": {
+        "startLine": 1236,
+        "startChar": 10,
+        "endLine": 1236,
+        "endChar": 18
+      },
+      "revId": "fdc2a02dbb6a949f17fa8d69e0061cc0b2d413ae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34cab8d9_9ef4f9a5",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1259,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-02-22T23:20:22Z",
+      "side": 1,
+      "message": "I don\u0027t think the TODO is needed in this case. USAGE_COUNTING sounds like an appropriate description of what\u0027s being logged here. How else would you describe it?",
+      "range": {
+        "startLine": 1259,
+        "startChar": 37,
+        "endLine": 1259,
+        "endChar": 114
+      },
+      "revId": "fdc2a02dbb6a949f17fa8d69e0061cc0b2d413ae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
