@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "875ca518_55834619",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1215,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2022-02-23T19:47:35Z",
+      "side": 1,
+      "message": "ah, good point.  \"update_\" is ambiguous here.  Switched to \"update_check_\" to match some of the other metrics here that fire on each update check.",
+      "parentUuid": "a3eed2e0_e000ea2b",
+      "range": {
+        "startLine": 1215,
+        "startChar": 2,
+        "endLine": 1215,
+        "endChar": 39
+      },
+      "revId": "fdc2a02dbb6a949f17fa8d69e0061cc0b2d413ae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d06dcd39_c39b9451",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-02-22T23:20:22Z",
       "side": 1,
       "message": "How often do update checks occur?",
+      "range": {
+        "startLine": 1216,
+        "startChar": 9,
+        "endLine": 1216,
+        "endChar": 31
+      },
+      "revId": "fdc2a02dbb6a949f17fa8d69e0061cc0b2d413ae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e314aedf_86f3f90b",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1216,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2022-02-23T19:47:35Z",
+      "side": 1,
+      "message": "once a day or so.  There is a daily check, and users can trigger checks manually.  Updated the description.",
+      "parentUuid": "d06dcd39_c39b9451",
       "range": {
         "startLine": 1216,
         "startChar": 9,
@@ -70,6 +118,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "95ecdfb5_6504ced9",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1236,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2022-02-23T19:47:35Z",
+      "side": 1,
+      "message": "oops, copy/pasted that.  Fixed.",
+      "parentUuid": "a7a38aca_cf3bbf96",
+      "range": {
+        "startLine": 1236,
+        "startChar": 10,
+        "endLine": 1236,
+        "endChar": 18
+      },
+      "revId": "fdc2a02dbb6a949f17fa8d69e0061cc0b2d413ae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "34cab8d9_9ef4f9a5",
@@ -83,6 +155,30 @@
       "writtenOn": "2022-02-22T23:20:22Z",
       "side": 1,
       "message": "I don\u0027t think the TODO is needed in this case. USAGE_COUNTING sounds like an appropriate description of what\u0027s being logged here. How else would you describe it?",
+      "range": {
+        "startLine": 1259,
+        "startChar": 37,
+        "endLine": 1259,
+        "endChar": 114
+      },
+      "revId": "fdc2a02dbb6a949f17fa8d69e0061cc0b2d413ae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aa95be22_ad3b4d16",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1259,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2022-02-23T19:47:35Z",
+      "side": 1,
+      "message": "TBH, I didn\u0027t know what the other options were.  This seems appropriate.  Ideally, we\u0027d want to know how many devices have which preference set, filterable by product and channel.",
+      "parentUuid": "34cab8d9_9ef4f9a5",
       "range": {
         "startLine": 1259,
         "startChar": 37,
