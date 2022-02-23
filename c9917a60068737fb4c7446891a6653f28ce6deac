@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4dd1fc3d_cc4ff753",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1237,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-02-23T23:58:13Z",
+      "side": 1,
+      "message": "The report names are always scoped to a metric, so including the metric name in the report name just makes them longer. We usually recommend instead naming the report based on what it contains, so for this metric, perhaps \"total_counts\" and \"daily_device_counts\" would be more appropriate? (Same for the metric below.) It\u0027s up to you though, feel free to ignore if you like the current names.",
+      "range": {
+        "startLine": 1237,
+        "startChar": 19,
+        "endLine": 1237,
+        "endChar": 56
+      },
+      "revId": "c9917a60068737fb4c7446891a6653f28ce6deac",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
