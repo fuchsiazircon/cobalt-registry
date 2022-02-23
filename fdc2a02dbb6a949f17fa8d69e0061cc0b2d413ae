@@ -95,6 +95,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5993a0a_e2147576",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1216,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2022-02-23T23:14:46Z",
+      "side": 1,
+      "message": "This is configurable per product per realm, right now update check happens about once every 5 hours for production devices.",
+      "parentUuid": "e314aedf_86f3f90b",
+      "range": {
+        "startLine": 1216,
+        "startChar": 9,
+        "endLine": 1216,
+        "endChar": 31
+      },
+      "revId": "fdc2a02dbb6a949f17fa8d69e0061cc0b2d413ae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a7a38aca_cf3bbf96",
