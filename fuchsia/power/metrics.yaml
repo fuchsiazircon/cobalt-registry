@@ -147,7 +147,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/13"
+    expiration_date: "2023/04/01"
 
 - id: 106
   metric_name: raw_temperature_migrated
@@ -164,7 +164,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/13"
+    expiration_date: "2023/04/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [2,3,4]
