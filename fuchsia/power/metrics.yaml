@@ -9,43 +9,6 @@
 metric_definitions:
 
 #####################################################################
-# thermal_limiting_elapsed_time_migrated
-#
-# Records the duration in seconds of a period of thermal limiting
-# (where the thermal load is greater than 0). The duration is
-# reported after the device exits thermal limiting, either due to
-# mitigation or system shutdown.
-#####################################################################
-- id: 101
-  metric_name: thermal_limiting_elapsed_time_migrated
-  metric_type: INTEGER
-  metric_units_other: "seconds"
-  metric_semantics: [LATENCY]
-  reports:
-    - report_name: thermal_limiting_elapsed_time_fleetwide_hist
-      id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: &tleth_buckets
-        linear:
-          floor: 0
-          step_size: 10   # 10 seconds
-          num_buckets: 360   # 1 hour
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-    - report_name: thermal_limiting_elapsed_time_hist
-      id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
-      int_buckets: *tleth_buckets
-      privacy_level: NO_ADDED_PRIVACY
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/02/13"
-
-
-#####################################################################
 # thermal_limit_result_migrated
 #
 # Log the result of thermal mitigation. When the device is being
@@ -90,7 +53,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/13"
+    expiration_date: "2023/10/05"
 
 
 #####################################################################
@@ -126,7 +89,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/13"
+    expiration_date: "2023/10/05"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6]
+deleted_metric_ids: [1,2,3,4,5,6,101]
