@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8737a2cb_48655375",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-03-01T23:35:04Z",
+      "side": 1,
+      "message": "This change looks fine with a couple caveats.\n\n1. Make sure that the data is being logged to Cobalt 1.1 directly (and is not still using the replacement metric system). Based on the sampler config you provided, it looks like you\u0027re probably fine there.\n\n2. This change does re-use a metric name that was previously associated with a Cobalt 1.0 metric. Our backend should be able to handle that just fine, as the old metric will be \"forgotten\" and the new metric will take the name. However, you will need to make sure that you update all of your manually-created dashboards to use the new table names, and any dashboards that reference the Cobalt 1.0 tables will break.\n\nAssuming those both sound fine with you. This LGTM.",
+      "revId": "7da6b24841908f0b344d1947db11637985261742",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
