@@ -74,8 +74,7 @@ metric_definitions:
 #####################################################################
 - id: 4
   no_replacement_metric: >
-    TODO(fxbug.dev/64989): This metric will be manually migrated
-    to use metric_dimensions instead of component strings.
+    TODO(fxbug.dev/64989) Update logging sites to log to metric 15
   metric_name: "per_project_bytes_stored"
   metric_type: MEMORY_USAGE
   metric_dimensions:
@@ -100,6 +99,67 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/05/06"
 
+- id: 15
+  metric_name: "per_project_bytes_stored_migrated"
+  metric_type: INTEGER
+  metric_semantics: [ MEMORY_USAGE ]
+  metric_units: BYTES
+  metric_dimensions:
+    - dimension: projects
+      event_codes: &project_list
+        0: "other"
+        1: "cobalt_internal/metrics"
+        2: "fuchsia/prober"
+        3: "fuchsia/test_app2"
+        4: "fuchsia/devel_project"
+        5: "fuchsia/bluetooth"
+        6: "fuchsia/connectivity_location"
+        7: "fuchsia/component_diagnostics"
+        8: "fuchsia/connectivity_wlan"
+        9: "fuchsia/feedback"
+        10: "fuchsia/flash_ts"
+        11: "fuchsia/frame_metrics"
+        12: "fuchsia/fuchsia_system_metrics"
+        13: "fuchsia/local_storage"
+        14: "fuchsia/managed_os"
+        15: "fuchsia/media"
+        16: "fuchsia/memory"
+        17: "fuchsia/modular"
+        18: "fuchsia/networking"
+        19: "fuchsia/power"
+        20: "fuchsia/session_framework"
+        21: "fuchsia/software_delivery"
+        22: "fuchsia/time"
+        23: "fuchsia/camera"
+        24: "fuchsia/sdmmc"
+        25: "fuchsia/display"
+        26: "fuchsia/input"
+        27: "fuchsia/radar"
+        28: "fuchsia/component_metrics"
+        29: "fuchsia/audio_drivers"
+        30: "fuchsia/sysmem"
+        31: "fuchsia/setui"
+    - dimension: status
+      event_codes:
+        1: Attempted
+        2: Succeeded
+  reports:
+    - report_name: "unique_device_histograms"
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 100000  # 100KB
+          num_buckets: 1000  # max: 100MB
+      local_aggregation_procedure: SUM_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/03/02"
+
 #####################################################################
 # per_project_logger_calls_made
 #
@@ -112,8 +172,7 @@ metric_definitions:
   metric_name: "per_project_logger_calls_made"
   metric_type: EVENT_COUNT
   no_replacement_metric: >
-    TODO(fxbug.dev/64989): This metric will be manually migrated
-    to use metric_dimensions instead of component strings.
+    TODO(fxbug.dev/64989) Update logging sites to log to metric 16
   metric_dimensions:
     - dimension: logger_method
       event_codes: &cobalt_logger_method_list
@@ -151,6 +210,32 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/05/06"
+
+- id: 16
+  metric_name: "per_project_logger_calls_made_migrated"
+  metric_type: OCCURRENCE
+  metric_semantics: [ USAGE_COUNTING ]
+  metric_dimensions:
+    - dimension: projects
+      event_codes: *project_list
+    - dimension: logger_method
+      event_codes: *cobalt_logger_method_list
+      max_event_code: 200
+  reports:
+    - report_name: "unique_device_histograms"
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 1000
+          step_size: 50
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/03/02"
 
 #####################################################################
 # inaccurate_clock_events_cached
@@ -268,8 +353,7 @@ metric_definitions:
 #####################################################################
 - id: 8
   no_replacement_metric: >
-    TODO(fxbug.dev/64989): This metric will be manually migrated to
-    use metric_dimensions instead of component strings.
+    TODO(fxbug.dev/64989) Update logging sites to log to metric 17
   metric_name: "per_project_bytes_uploaded"
   metric_type: EVENT_COUNT
   metric_dimensions:
@@ -305,6 +389,47 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/05/06"
+
+- id: 17
+  metric_name: "per_project_bytes_uploaded_migrated"
+  metric_type: INTEGER
+  metric_semantics: [ MEMORY_USAGE ]
+  metric_units: BYTES
+  metric_dimensions:
+    - dimension: projects
+      event_codes: *project_list
+    - dimension: status
+      event_codes:
+        1: Attempted
+        2: Succeeded
+  reports:
+    - report_name: "unique_device_histogram_5MB_buckets"
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 5000000 # 5MB
+          num_buckets: 20  # max: 100MB
+      local_aggregation_procedure: SUM_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
+    - report_name: "unique_device_histogram_500KB_buckets"
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 500000 # 500KB
+          num_buckets: 20  # max: 10MB
+      local_aggregation_procedure: SUM_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/03/02"
 
 #####################################################################
 # logger_calls_made
