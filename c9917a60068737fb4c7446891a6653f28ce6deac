@@ -22,6 +22,30 @@
       },
       "revId": "c9917a60068737fb4c7446891a6653f28ce6deac",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98dfee6a_b18b8fc6",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1237,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2022-03-02T22:55:37Z",
+      "side": 1,
+      "message": "good to know, thanks.  I\u0027ll keep things consistent with the others for now, but that sounds like something nice to go clean up.",
+      "parentUuid": "4dd1fc3d_cc4ff753",
+      "range": {
+        "startLine": 1237,
+        "startChar": 19,
+        "endLine": 1237,
+        "endChar": 56
+      },
+      "revId": "c9917a60068737fb4c7446891a6653f28ce6deac",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
