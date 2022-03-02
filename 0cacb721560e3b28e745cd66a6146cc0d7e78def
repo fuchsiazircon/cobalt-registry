@@ -16,6 +16,23 @@
       "message": "Hey, can you confirm that you have reviewed those metrics and that they are still being used by your team?",
       "revId": "0cacb721560e3b28e745cd66a6146cc0d7e78def",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e335dee1_8e5ee20d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-02T18:56:52Z",
+      "side": 1,
+      "message": "Please remove ninai@ as reviewer, she hasn\u0027t worked on the Cobalt team for over a year.",
+      "revId": "0cacb721560e3b28e745cd66a6146cc0d7e78def",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
