@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9435439b_3865978c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-03-03T18:47:44Z",
+      "side": 1,
+      "message": "This looks reasonable to me with Cameron\u0027s comments addressed.",
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "25a6ac86_5c471e6b",
