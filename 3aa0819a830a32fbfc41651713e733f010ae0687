@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e87e1d3_79f03fda",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-03T23:35:12Z",
+      "side": 1,
+      "message": "I also added the selection policy as REPORT_ALL (after doing.a git update, the config validator started requiring a `system_profile_selection`), as I think that would be the most useful (also, since these are histograms, rows are additive if we wanted a view with only one system profile per day).  Just to confirm, though, is REPORT_ALL ready for use?  I saw CLs get relanded for it, and saw the bug for it was marked as fixed.",
+      "revId": "3aa0819a830a32fbfc41651713e733f010ae0687",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

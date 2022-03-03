@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8243a912_39c12a62",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-03T23:35:12Z",
+      "side": 1,
+      "message": "Done.  Also fixed up in the existing commments where I copied this from.",
+      "parentUuid": "25a6ac86_5c471e6b",
+      "range": {
+        "startLine": 77,
+        "startChar": 25,
+        "endLine": 77,
+        "endChar": 26
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c8df2d37_6f2556f2",
@@ -54,6 +78,30 @@
       "writtenOn": "2022-03-03T17:53:33Z",
       "side": 1,
       "message": "I think the strings should be of the form: [customer_id]/[project_id]. That\u0027s what the current cobalt internal logs.\n\nhttps://fuchsia.googlesource.com/cobalt/+/main/src/logger/internal_metrics.cc#80\n\nI think using the integers is preferable for a couple of reasons:\n\n1. We are not affected by renames of customers or projects.\n2. We can list integers for projects that may not be public.",
+      "range": {
+        "startLine": 111,
+        "startChar": 12,
+        "endLine": 111,
+        "endChar": 27
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "63c0d314_d82181f1",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-03T23:35:12Z",
+      "side": 1,
+      "message": "FYI the `per_project_logger_calls_made` metric logs by name, which is why I initially listed these by name (plus they\u0027re easier to read).  I\u0027ve changed them to by ID now, and we can perhaps create a helper macro in our internal scripts for converting the IDs back to names.",
+      "parentUuid": "c8df2d37_6f2556f2",
       "range": {
         "startLine": 111,
         "startChar": 12,
@@ -87,6 +135,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "87ab5bbd_61ea5c73",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-03T23:35:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "63ccf157_04bda3dd",
+      "range": {
+        "startLine": 175,
+        "startChar": 25,
+        "endLine": 175,
+        "endChar": 26
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "245e6247_a2b71a40",
@@ -110,6 +182,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a9b14a4_145fdeb4",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-03T23:35:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "245e6247_a2b71a40",
+      "range": {
+        "startLine": 356,
+        "startChar": 25,
+        "endLine": 356,
+        "endChar": 26
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d1a5b5f9_f1eae7b6",
@@ -123,6 +219,30 @@
       "writtenOn": "2022-03-03T17:53:33Z",
       "side": 1,
       "message": "Memory doesn\u0027t seem accurate here. I think NETWORK_COMMUNICATION.",
+      "range": {
+        "startLine": 396,
+        "startChar": 22,
+        "endLine": 396,
+        "endChar": 34
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6bd9ce6_71e6250e",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-03T23:35:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d1a5b5f9_f1eae7b6",
       "range": {
         "startLine": 396,
         "startChar": 22,
