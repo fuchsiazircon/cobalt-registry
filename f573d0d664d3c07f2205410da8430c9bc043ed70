@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25a6ac86_5c471e6b",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-03T17:53:33Z",
+      "side": 1,
+      "message": "Missing \":\" after the \")\", also should end with a period.",
+      "range": {
+        "startLine": 77,
+        "startChar": 25,
+        "endLine": 77,
+        "endChar": 26
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8df2d37_6f2556f2",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-03T17:53:33Z",
+      "side": 1,
+      "message": "I think the strings should be of the form: [customer_id]/[project_id]. That\u0027s what the current cobalt internal logs.\n\nhttps://fuchsia.googlesource.com/cobalt/+/main/src/logger/internal_metrics.cc#80\n\nI think using the integers is preferable for a couple of reasons:\n\n1. We are not affected by renames of customers or projects.\n2. We can list integers for projects that may not be public.",
+      "range": {
+        "startLine": 111,
+        "startChar": 12,
+        "endLine": 111,
+        "endChar": 27
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63ccf157_04bda3dd",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 175,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-03T17:53:33Z",
+      "side": 1,
+      "message": "missing \":\"",
+      "range": {
+        "startLine": 175,
+        "startChar": 25,
+        "endLine": 175,
+        "endChar": 26
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "245e6247_a2b71a40",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-03T17:53:33Z",
+      "side": 1,
+      "message": "missing \":\"",
+      "range": {
+        "startLine": 356,
+        "startChar": 25,
+        "endLine": 356,
+        "endChar": 26
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d1a5b5f9_f1eae7b6",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 396,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-03T17:53:33Z",
+      "side": 1,
+      "message": "Memory doesn\u0027t seem accurate here. I think NETWORK_COMMUNICATION.",
+      "range": {
+        "startLine": 396,
+        "startChar": 22,
+        "endLine": 396,
+        "endChar": 34
+      },
+      "revId": "f573d0d664d3c07f2205410da8430c9bc043ed70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
