@@ -51,6 +51,24 @@
       "parentUuid": "5e87e1d3_79f03fda",
       "revId": "3aa0819a830a32fbfc41651713e733f010ae0687",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "879f2c1a_b68c6b13",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-04T01:41:27Z",
+      "side": 1,
+      "message": "If we choose REPORT_ALL, doesn\u0027t that make it into basically device counts per version, where if a device is on two versions on a given day due to an upgrade, the total counts will be doubled, but the data values won\u0027t?\n\nFor these specific metrics, I thought it would be more important to get accurate value per version, rather than having accurate counts per version, thus why I thought REPORT_ALL would be a better choice.",
+      "parentUuid": "c3e4b8aa_808488b8",
+      "revId": "3aa0819a830a32fbfc41651713e733f010ae0687",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
