@@ -42,7 +42,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 35
   metric_name: link_latency_migrated
@@ -62,7 +62,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -92,7 +92,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 36
   metric_name: close_latency_migrated
@@ -112,7 +112,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Read Latency
@@ -141,7 +141,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 37
   metric_name: read_latency_migrated
@@ -161,7 +161,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -191,7 +191,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 38
   metric_name: write_latency_migrated
@@ -211,7 +211,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -241,7 +241,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 39
   metric_name: append_latency_migrated
@@ -261,7 +261,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -291,7 +291,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 40
   metric_name: truncate_latency_migrated
@@ -311,7 +311,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -341,7 +341,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 41
   metric_name: set_attr_latency_migrated
@@ -361,7 +361,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -391,7 +391,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 42
   metric_name: get_attr_latency_migrated
@@ -411,7 +411,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -441,7 +441,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 43
   metric_name: sync_latency_migrated
@@ -461,7 +461,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -491,7 +491,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 44
   metric_name: read_dir_latency_migrated
@@ -511,7 +511,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -541,7 +541,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 45
   metric_name: lookup_latency_migrated
@@ -561,7 +561,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Create Latency
@@ -590,7 +590,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 46
   metric_name: create_latency_migrated
@@ -610,7 +610,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -640,7 +640,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 47
   metric_name: unlink_latency_migrated
@@ -660,7 +660,8 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
+
 ################################################################################
 # Corruption Event
 #
@@ -701,7 +702,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 48
   metric_name: corruption_events_migrated
@@ -727,7 +728,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 # id: 15 deprecated.
 
@@ -779,7 +780,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 49
   metric_name: compression_format_migrated
@@ -806,7 +807,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 ################################################################################
 # Page fault latency
 #
@@ -866,7 +867,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 - id: 50
   metric_name: page_fault_latency_migrated
   metric_type: INTEGER_HISTOGRAM
@@ -885,7 +886,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal write data latency
@@ -920,7 +921,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 51
   metric_name: journal_write_data_latency_migrated
@@ -940,7 +941,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal write metadata latency
@@ -974,7 +975,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 52
   metric_name: journal_write_metadata_latency_migrated
@@ -994,7 +995,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal trim data latency
@@ -1030,7 +1031,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 53
   metric_name: journal_trim_data_latency_migrated
@@ -1050,7 +1051,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal sync latency
@@ -1084,7 +1085,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 54
   metric_name: journal_sync_latency_migrated
@@ -1104,7 +1105,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal schedule task latency
@@ -1135,7 +1136,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 55
   metric_name: journal_schedule_task_latency_migrated
@@ -1155,7 +1156,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal writer write data latency
@@ -1189,7 +1190,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 56
   metric_name: journal_writer_write_data_latency_migrated
@@ -1209,7 +1210,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal writer write metadata latency
@@ -1242,7 +1243,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 57
   metric_name: journal_writer_write_metadata_latency_migrated
@@ -1262,7 +1263,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal trim data latency
@@ -1295,7 +1296,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 58
   metric_name: journal_writer_trim_data_latency_migrated
@@ -1315,7 +1316,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal writer sync latency
@@ -1348,7 +1349,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 59
   metric_name: journal_writer_sync_latency_migrated
@@ -1368,7 +1369,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Journal writer write info block latency
@@ -1401,7 +1402,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 60
   metric_name: journal_writer_write_info_block_latency_migrated
@@ -1421,7 +1422,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Oldest on-disk version
@@ -1445,7 +1446,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 61
   metric_name: version_migrated
@@ -1462,7 +1463,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 #####################################################################
 # Total inodes
@@ -1489,7 +1490,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 62
   metric_name: total_inodes_migrated
@@ -1508,7 +1509,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 #####################################################################
 # Files in use
@@ -1533,7 +1534,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 63
   metric_name: file_in_use_migrated
@@ -1552,7 +1553,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 
 #####################################################################
@@ -1578,7 +1579,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 64
   metric_name: extent_containers_in_use_migrated
@@ -1597,7 +1598,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Extents per file fragmentation
@@ -1629,7 +1630,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 65
   metric_name: extents_per_file_migrated
@@ -1649,7 +1650,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # In use block fragmentation
@@ -1682,7 +1683,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 66
   metric_name: in_use_fragments_migrated
@@ -1702,7 +1703,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Free fragments.
@@ -1733,7 +1734,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 67
   metric_name: free_fragments_migrated
@@ -1753,7 +1754,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 # Next ID: 70
 
@@ -1809,7 +1810,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 2003
   metric_name: ftl_wear_count_migrated
@@ -1835,7 +1836,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # FTL: Block Operation Count
@@ -1893,7 +1894,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 2004
   metric_name: ftl_block_operation_count_migrated
@@ -1927,7 +1928,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # FTL: NAND Operation Count
@@ -1994,7 +1995,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 2005
   metric_name: ftl_nand_operation_count_migrated
@@ -2028,7 +2029,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Nand bit flips corrected by ECC per call.
@@ -2060,7 +2061,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/10/20"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Repeated read attempts to nand before a successful read, or giving up.
@@ -2095,7 +2096,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/10/20"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Number of failed read attempts to the nand.
@@ -2131,7 +2132,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/10/20"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Number of failed reads where we exhausted all attempts
@@ -2167,7 +2168,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/10/20"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Number of bad blocks found on a device
@@ -2212,7 +2213,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/10/20"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Intermittent failures reading the last page in a map block
@@ -2252,7 +2253,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/02/01"
+    expiration_date: "2023/03/01"
 
 # Next ID: 2012
 
@@ -2288,7 +2289,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 - id: 3001
   metric_name: fvm_slice_allocations_migrated
@@ -2303,7 +2304,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/02/16"
+    expiration_date: "2023/03/01"
 
 # Next ID: 3002
 
@@ -2339,7 +2340,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/21"
+    expiration_date: "2023/03/01"
 
 - id: 4001
   metric_name: data_bytes_used_migrated
@@ -2357,7 +2358,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/21"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Data Bytes Allocated
@@ -2386,7 +2387,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/21"
+    expiration_date: "2023/03/01"
 
 - id: 4003
   metric_name: data_bytes_allocated_migrated
@@ -2404,7 +2405,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/21"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Inodes Used
@@ -2433,7 +2434,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/21"
+    expiration_date: "2023/03/01"
 
 - id: 4005
   metric_name: inodes_used_migrated
@@ -2451,7 +2452,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/21"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Inodes Allocated
@@ -2479,7 +2480,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/21"
+    expiration_date: "2023/03/01"
 
 - id: 4007
   metric_name: inodes_allocated_migrated
@@ -2497,7 +2498,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/21"
+    expiration_date: "2023/03/01"
 
 
 ################################################################################
@@ -2531,7 +2532,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/01"
+    expiration_date: "2023/03/01"
 
 # Next ID: 4009
 
@@ -2570,7 +2571,7 @@ metric_definitions:
       local_privacy_noise_level: NONE
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/20"
+    expiration_date: "2023/03/01"
 
 - id: 9003
   metric_name: data_partition_upgrade_migrated
@@ -2585,7 +2586,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/20"
+    expiration_date: "2023/03/01"
 
 ################################################################################
 # Recovered Out-Of-Space Events
@@ -2619,6 +2620,6 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/01"
+    expiration_date: "2023/03/01"
 
 # Next ID: 9005
