@@ -69,6 +69,24 @@
       "parentUuid": "c3e4b8aa_808488b8",
       "revId": "3aa0819a830a32fbfc41651713e733f010ae0687",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "390b5614_b249e4c0",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-03-05T00:19:55Z",
+      "side": 1,
+      "message": "Yeah, if we want accurate counts per version-device then I think REPORT_ALL is the best choice here.",
+      "parentUuid": "879f2c1a_b68c6b13",
+      "revId": "3aa0819a830a32fbfc41651713e733f010ae0687",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
