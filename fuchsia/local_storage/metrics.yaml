@@ -2623,3 +2623,6 @@ metric_definitions:
     expiration_date: "2023/03/01"
 
 # Next ID: 9005
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [15,68,69,9000,9001]

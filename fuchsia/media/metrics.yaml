@@ -10,8 +10,6 @@ metric_definitions:
 
 #####################################################################
 # Next Metric ID: 13
-#
-# Reserved: Metric ID 2 (deleted in fxrev.dev/437254)
 #####################################################################
 
 ################################################################################
@@ -217,12 +215,14 @@ metric_definitions:
         1: Overflow
 
   reports:
-    # Reserved: id 1 (deleted in fxrev.dev/437254)
     - report_name: audio_time_since_last_overflow_or_session_start_histograms
       id: 2
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_one_day
+
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [1]
 
   meta_data:
     max_release_stage: GA
@@ -235,13 +235,15 @@ metric_definitions:
   metric_units_other: "nanoseconds"
   metric_dimensions: *atslorss_dimensions
   reports:
-    # Reserved: id 1 (deleted in fxrev.dev/437254)
     - report_name: audio_time_since_last_overflow_or_session_start_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_one_day
+
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [1]
 
   meta_data:
     max_release_stage: GA
@@ -269,12 +271,14 @@ metric_definitions:
         1: Underflow
 
   reports:
-    # Reserved: id 1 (deleted in fxrev.dev/437254)
     - report_name: audio_time_since_last_overflow_or_session_start_histograms
       id: 2
       report_type: INT_RANGE_HISTOGRAM
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_one_day
+
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [1]
 
   meta_data:
     max_release_stage: GA
@@ -287,13 +291,15 @@ metric_definitions:
   metric_units_other: "nanoseconds"
   metric_dimensions: *atsluoss_dimensions
   reports:
-    # Reserved: id 1 (deleted in fxrev.dev/437254)
     - report_name: audio_time_since_last_overflow_or_session_start_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_one_day
+
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [1]
 
   meta_data:
     max_release_stage: GA
@@ -761,3 +767,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2021/12/08"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [2]

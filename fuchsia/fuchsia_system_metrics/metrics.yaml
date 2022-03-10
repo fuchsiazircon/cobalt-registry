@@ -4,8 +4,6 @@
 
 metric_definitions:
 
-# Reserved: Metric ID 7 (deleted in http://fxrev.dev/423757)
-
 #####################################################################
 # fuchsia_up_ping
 #
@@ -759,3 +757,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [7]
