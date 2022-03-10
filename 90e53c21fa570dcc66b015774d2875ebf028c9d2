@@ -16,6 +16,24 @@
       "message": "This change looks fine, but I think it may be better to put the deleted_* lines at the top of the relevant block, rather than the bottom. (especially since that\u0027s what\u0027s usually done in protobuf)\n\n",
       "revId": "90e53c21fa570dcc66b015774d2875ebf028c9d2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9802288_84389baa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-10T21:52:27Z",
+      "side": 1,
+      "message": "I think putting them at the bottom is more common in protobuf: go/itprotos#removing-fields\n\nI prefer having them at the bottom when they aren\u0027t just comments. It keeps them out of the way, which is good because reusing IDs is not a common issue. And since they are enforced, if they are mistakenly reused, it will be noticed immediately in the testing.",
+      "parentUuid": "9062bd0c_1ff814fa",
+      "revId": "90e53c21fa570dcc66b015774d2875ebf028c9d2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
