@@ -34,6 +34,24 @@
       "parentUuid": "9062bd0c_1ff814fa",
       "revId": "90e53c21fa570dcc66b015774d2875ebf028c9d2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "387c8cdf_0552f459",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-03-11T20:06:32Z",
+      "side": 1,
+      "message": "I didn\u0027t know that was the common style. Anyway, this still LGTM either way.",
+      "parentUuid": "c9802288_84389baa",
+      "revId": "90e53c21fa570dcc66b015774d2875ebf028c9d2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
