@@ -1746,5 +1746,21 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/03/30"
 
+- id: 5
+  metric_name: fake_test_metric
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/01/30"
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [5]

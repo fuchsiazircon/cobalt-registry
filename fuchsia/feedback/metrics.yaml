@@ -5,41 +5,6 @@
 metric_definitions:
 
 #####################################################################
-# crash
-#
-# Count of times the crash reporter handles crash reports in various
-# states.
-# We send the event when performing actions on a crash report.
-#####################################################################
-- id: 102
-  metric_name: crash_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: state
-      event_codes:
-        0: Unknown
-        1: Filed
-        2: Uploaded
-        3: Archived
-        4: GarbageCollected
-        5: Dropped
-        6: UploadThrottled
-        7: OnDeviceQuotaReached
-        8: Deleted
-        9: UploadTimedOut
-      max_event_code: 32
-  reports:
-    - report_name: crash_state_event_counts
-      id: 1
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/10/01"
-
-#####################################################################
 # crash_upload_attempts
 #
 # We log the current upload attempt number when:
