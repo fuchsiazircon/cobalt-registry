@@ -69,6 +69,24 @@
       "parentUuid": "8cbe325a_5a82fcb9",
       "revId": "0cacb721560e3b28e745cd66a6146cc0d7e78def",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1418623c_3a141ba8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2022-03-14T22:46:40Z",
+      "side": 1,
+      "message": "Migrated metrics have to do with the Cobalt 1.1 migration. I\u0027ll contact you about that later.\n\n\u003e The thermal_limit_result (id:5) and thermal_limiting_elapsed_time (id:1) are not currently consumed in any automation, but are still instrumented in code. We may like to add dashboards for these metrics in the near future.\n\nWe\u0027re trying to discourage collecting metrics that are not in use. Can you clarify whether a decision has been made to create and use such a dashboard? If not, could you extend the expiration date by a few months so we remember to remove those metrics if you decide not to create such a dashboard?",
+      "parentUuid": "babbb876_6c2d60ec",
+      "revId": "0cacb721560e3b28e745cd66a6146cc0d7e78def",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
