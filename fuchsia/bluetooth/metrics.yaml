@@ -475,6 +475,13 @@ metric_definitions:
       event_codes:
         0: Success
         1: Failure
+        2: InterrogationComplete
+        3: PageTimeout
+    - dimension: "direction"
+      event_codes:
+        0: Unspecified
+        1: Incoming
+        2: Outgoing
   reports:
     - report_name: bt_host_peer_connection_fleetwide_events
       id: 1
@@ -637,6 +644,124 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/12/29"
+
+#####################################################################
+# paired_devices_total
+# Total number of paired devices
+#
+# Logged roughly every 10 minutes the total number of devices paired
+#####################################################################
+- id: 17
+  metric_name: paired_devices_total
+  metric_type: INTEGER
+  metric_units_other: "peers"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  reports:
+    - report_name: paired_devices_total_per_device_max
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 32
+          step_size: 1
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/03/01"
+
+###################################################################
+# bt_host_le_peer_disconnection_event
+#
+# We log host peer LE disconnections to compare to connection events.
+# Logged whenever the user disconnects from a device.
+###################################################################
+- id: 18
+  metric_name: bt_host_le_peer_disconnection_event
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: "reason"
+      event_codes:
+        0: Unknown
+        1: ExplictDisconnect
+        2: LinkError
+        3: ZeroRef
+        4: RemoteDisconnection
+  reports:
+    - report_name: le_disconnection_fleetwide_events
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: le_disconnections_1_day_unique_actives
+      id: 2
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: le_disconnections_7_day_unique_actives
+      id: 3
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_7_DAYS
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/03/01"
+
+########################################################################
+# bt_host_bredr_peer_disconnection_event
+#
+# We log host peer BREDR disconnections to compare to connection events.
+# Logged whenever the user disconnects from a device.
+########################################################################
+- id: 19
+  metric_name: bt_host_bredr_peer_disconnection_event
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: "reason"
+      event_codes:
+        0: Unknown
+        1: ApiRequest
+        2: InterrogationFailed
+        3: PairingFailed
+        4: AclLinkError
+        5: PeerDisconnection
+  reports:
+    - report_name: bredr_disconnection_fleetwide_events
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: bredr_disconnections_1_day_unique_actives
+      id: 2
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_1_DAY
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: bredr_disconnections_7_day_unique_actives
+      id: 3
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_7_DAYS
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/03/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2]
