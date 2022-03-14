@@ -235,6 +235,12 @@ metric_definitions:
   metric_units_other: "nanoseconds"
   metric_dimensions: *atslorss_dimensions
   reports:
+    - report_name: fake_test_histograms
+      id: 3
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets: *nanosecond_duration_buckets_one_day
     - report_name: audio_time_since_last_overflow_or_session_start_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
