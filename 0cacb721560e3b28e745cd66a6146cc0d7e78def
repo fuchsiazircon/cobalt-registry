@@ -33,6 +33,42 @@
       "message": "Please remove ninai@ as reviewer, she hasn\u0027t worked on the Cobalt team for over a year.",
       "revId": "0cacb721560e3b28e745cd66a6146cc0d7e78def",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b899894_ca5bb9f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2022-03-14T17:14:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e335dee1_8e5ee20d",
+      "revId": "0cacb721560e3b28e745cd66a6146cc0d7e78def",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "babbb876_6c2d60ec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2022-03-14T17:14:46Z",
+      "side": 1,
+      "message": "The temperature metric (id:6) is used to populate these dashboards: go/tq-temperature-metrics. The thermal_limit_result (id:5) and thermal_limiting_elapsed_time (id:1) are not currently consumed in any automation, but are still instrumented in code. We may like to add dashboards for these metrics in the near future.\n\nI\u0027m unsure what the \"_migrated\" metrics are -- these were added by zmbush@ in fxrev.dev/482324 about a year ago...",
+      "parentUuid": "8cbe325a_5a82fcb9",
+      "revId": "0cacb721560e3b28e745cd66a6146cc0d7e78def",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
