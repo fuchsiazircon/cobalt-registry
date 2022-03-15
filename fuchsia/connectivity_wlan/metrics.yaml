@@ -3235,6 +3235,396 @@ metric_definitions:
       max_release_stage: GA
       expiration_date: "2022/08/01"
 
+##############################
+### 9XX - Template definitions
+##############################
+
+# Setup for metrics that simply sum up the duration of all sessions, such as
+# total device uptime or total WLAN-connected time. We mainly use this metric
+# for the sum and count columns (to compute avg), which are highly aggregatable,
+# hence we only generated one default report that has all the system profiles
+# we need.
+- id: 900
+  metric_name: fleetwide_total_time_quality_metric_template
+  <<: &fleetwide_total_time_quality_metric_template
+    <<: &fleetwide_total_time_quality_metric_template__metric_portion
+      metric_type: INTEGER
+      metric_units: MICROSECONDS
+      metric_semantics: [NETWORK_COMMUNICATION]
+      <<: *ga_release_metadata
+    reports:
+      - &fleetwide_total_time_quality_metric_template__default_report_1
+        report_name: fleetwide_hourly_local_sum
+        id: 1
+        report_type: HOURLY_VALUE_NUMERIC_STATS
+        local_aggregation_procedure: SUM_PROCEDURE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+
+# Example of how to use above metric's smaller anchors together.
+# This is also a placeholder where additional compatible reports can be defined
+# and reused.
+- id: 901
+  metric_name: fleetwide_total_time_quality_metric_template__custom
+  <<: *fleetwide_total_time_quality_metric_template__metric_portion
+  reports:
+    - *fleetwide_total_time_quality_metric_template__default_report_1
+
+# Setup for metrics that simply log and sum up fleetwide occurrence. This
+# metric is highly aggregatable, hence only one default report that has all
+# the system profiles is needed.
+- id: 902
+  metric_name: total_occurrence_counts_template
+  <<: &total_occurrence_counts_template
+    <<: &total_occurrence_counts_template__metric_portion
+      metric_type: OCCURRENCE
+      metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+      <<: *ga_release_metadata
+    reports:
+      - &total_occurrence_counts_template__default_report_1
+        id: 1
+        report_name: fleetwide_occurrence_counts
+        report_type: FLEETWIDE_OCCURRENCE_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+
+# Example of how to use above metric's smaller anchors together.
+# This is also a placeholder where additional compatible reports can be defined
+# and reused.
+- id: 903
+  metric_name: total_occurrence_counts_template__custom
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - *total_occurrence_counts_template__default_report_1
+
+# Setup for metrics where a device computes a ratio per day and log that
+# ratio before the end of the day. Only daily reports can be generated
+# (no weekly or monthly reports) because those ratios are only computed
+# for the days. Because the measure is not aggregatable, two reports
+# are generated, one with system version and one without.
+- id: 904
+  metric_name: device_local_ratio_monitoring_metric_template
+  <<: &device_log_local_ratio_once_daily_monitoring_metric_template
+    <<: &device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+      metric_type: INTEGER
+      metric_units_other: "TenThousandth"
+      metric_semantics: [NETWORK_COMMUNICATION]
+      <<: *ga_release_metadata
+    reports:
+      - &device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
+        report_name: device_daily_local_avg_stats
+        id: 1
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: MEAN
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - &device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
+        report_name: device_daily_local_avg_stats_system_ver
+        id: 2
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: MEAN
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+
+# Example of how to use above metric's smaller anchors together.
+# This is also a placeholder where additional compatible reports can be defined
+# and reused.
+- id: 905
+  metric_name: device_local_ratio_monitoring_metric_template__custom
+  <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  reports:
+    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
+    - id: 100
+      report_name: device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 150
+          step_size: 1000
+      <<: &device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: MAX_PROCEDURE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+
+# Setup for metrics that count the number of devices where an event has
+# occurred or a feature has been used at least once, or the device itself
+# belongs to some category.
+#
+# Daily and weekly reports are generated. Additionally, for each aggregation
+# period, reports with and without system version are generated. We did this
+# because we previously thought that we would get duplicate count if we
+# aggregate on system version and thus would need a separate report if we
+# want device count without system version. This turns out to be untrue
+# since Cobalt only generates one count per day, for the last system version.
+- id: 906
+  metric_name: device_counts_metric_template
+  <<: &device_counts_metric_template
+    <<: &device_counts_metric_template__metric_portion
+      metric_type: OCCURRENCE
+      metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+      <<: *ga_release_metadata
+    reports:
+      - &device_counts_metric_template__default_report_1
+        id: 1
+        <<: &device_daily_counts_at_least_once_report
+          report_name: device_daily_counts_at_least_once
+          report_type: UNIQUE_DEVICE_COUNTS
+          system_profile_selection: SELECT_LAST
+          local_aggregation_period: WINDOW_1_DAY
+          local_aggregation_procedure: AT_LEAST_ONCE
+          privacy_level: NO_ADDED_PRIVACY
+          system_profile_field: [BOARD_NAME, CHANNEL]
+      - &device_counts_metric_template__default_report_2
+        id: 2
+        report_name: device_daily_counts_at_least_once_system_ver
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - &device_counts_metric_template__default_report_3
+        id: 3
+        report_name: device_weekly_counts_at_least_once
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_7_DAYS
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - &device_counts_metric_template__default_report_4
+        id: 4
+        report_name: device_weekly_counts_at_least_once_system_ver
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_7_DAYS
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+
+# Example of how to use above metric's smaller anchors together.
+# This is also a placeholder where additional compatible reports can be defined
+# and reused.
+- id: 907
+  metric_name: device_counts_metric_template__custom
+  <<: *device_counts_metric_template__metric_portion
+  reports:
+    - *device_counts_metric_template__default_report_1
+
+# Setup for metrics where a device computes a ratio per day and log an
+# occurrence with that ratio as the dimension. Only daily reports can
+# be generated (no weekly or monthly reports) because those ratios are
+# only computed for the day. Because the measure is not aggregatable,
+# two reports are generated, one with system version and one without.
+#
+# This template may be used with metric dimensions.
+- id: 908
+  metric_name: device_one_daily_occurrence_metric_template
+  <<: &device_one_daily_occurrence_metric_template
+    <<: &device_one_daily_occurrence_metric_template__metric_portion
+      metric_type: OCCURRENCE
+      metric_semantics: [NETWORK_COMMUNICATION]
+      <<: *ga_release_metadata
+    reports:
+      - &device_one_daily_occurrence_metric_template__default_report_1
+        report_name: device_daily_occurrence
+        id: 1
+        report_type: FLEETWIDE_OCCURRENCE_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - &device_one_daily_occurrence_metric_template__default_report_2
+        report_name: device_daily_occurrence_system_ver
+        id: 2
+        report_type: FLEETWIDE_OCCURRENCE_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+
+# Example of how to use above metric's smaller anchors together.
+# This is also a placeholder where additional compatible reports can be defined
+# and reused.
+- id: 909
+  metric_name: device_one_daily_occurrence_metric_template__custom
+  <<: *device_one_daily_occurrence_metric_template__metric_portion
+  reports:
+    - *device_one_daily_occurrence_metric_template__default_report_1
+
+# Setup for occurrence metrics with one or more dimensions, that produce not
+# just FLEETWISE_OCCURRENCE_COUNTS report but also various device counts
+# reports. Device counts reports are generated with the permutation of:
+# - aggregration period: daily and weekly
+# - local aggregration procedure: AT_LEAST_ONCE and SELECT_MOST_COMMON
+# - system profile: with and without system version
+#
+# This template may be used with metric dimensions.
+- id: 910
+  metric_name: detailed_occurrence_metric_template
+  <<: &detailed_occurrence_metric_template
+    <<: &detailed_occurrence_metric_template__metric_portion
+      metric_type: OCCURRENCE
+      metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+      <<: *ga_release_metadata
+    reports:
+      - &detailed_occurrence_metric_template__default_report_1
+        id: 1
+        report_name: fleetwide_occurrence_counts
+        report_type: FLEETWIDE_OCCURRENCE_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - &detailed_occurrence_metric_template__default_report_10
+        id: 10
+        report_name: device_daily_counts_at_least_once
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - &detailed_occurrence_metric_template__default_report_11
+        id: 11
+        report_name: device_daily_counts_at_least_once_system_ver
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - &detailed_occurrence_metric_template__default_report_12
+        id: 12
+        report_name: device_daily_counts_most_common
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: SELECT_MOST_COMMON
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - &detailed_occurrence_metric_template__default_report_13
+        id: 13
+        report_name: device_daily_counts_most_common_system_ver
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: SELECT_MOST_COMMON
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - &detailed_occurrence_metric_template__default_report_20
+        id: 20
+        report_name: device_weekly_counts_at_least_once
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_7_DAYS
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - &detailed_occurrence_metric_template__default_report_21
+        id: 21
+        report_name: device_weekly_counts_at_least_once_system_ver
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_7_DAYS
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - &detailed_occurrence_metric_template__default_report_22
+        id: 22
+        report_name: device_weekly_counts_most_common
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_7_DAYS
+        local_aggregation_procedure: SELECT_MOST_COMMON
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - &detailed_occurrence_metric_template__default_report_23
+        id: 23
+        report_name: device_weekly_counts_most_common_system_ver
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_7_DAYS
+        local_aggregation_procedure: SELECT_MOST_COMMON
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+
+# Example of how to use above metric's smaller anchors together.
+# This is also a placeholder where additional compatible reports can be defined
+# and reused.
+- id: 911
+  metric_name: detailed_occurrence_metric_template__custom
+  <<: *detailed_occurrence_metric_template__metric_portion
+  reports:
+    - *detailed_occurrence_metric_template__default_report_1
+
+# Setup for string metrics that simply sum up how often each string happens.
+# This metric is highly aggregatable, hence only one report that has all
+# the system profiles is needed.
+- id: 912
+  metric_name: fleetwide_string_counts_metric_template
+  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  string_buffer_max: 20
+  <<: &fleetwide_string_counts_metric_template
+    <<: &fleetwide_string_counts_metric_template__metric_portion
+      metric_type: STRING
+      metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+      <<: *ga_release_metadata
+    reports:
+      - &fleetwide_string_counts_metric_template__default_report_1
+        report_name: string_counts
+        id: 1
+        report_type: STRING_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+
+# Example of how to use above metric's smaller anchors together.
+# This is also a placeholder where additional compatible reports can be defined
+# and reused.
+- id: 913
+  metric_name: fleetwide_string_counts_metric_template__custom
+  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  string_buffer_max: 20
+  <<: *fleetwide_string_counts_metric_template__metric_portion
+  reports:
+    - *fleetwide_string_counts_metric_template__default_report_1
+
+# Setup that imitates UNIQUE_DEVICE_COUNTS local aggregation for string
+# metric, by logging only once. As such, two reports are generated, one
+# with system version and one without, because device count metrics are
+# not aggregatable across system version.
+- id: 914
+  metric_name: log_string_once_metric_template
+  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  string_buffer_max: 20
+  <<: &log_once_per_string_daily_string_counts_metric_template
+    <<: &log_once_per_string_daily_string_counts_metric_template__metric_portion
+      metric_type: STRING
+      metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+      <<: *ga_release_metadata
+    reports:
+      - &log_once_per_string_daily_string_counts_metric_template__default_report_1
+        report_name: device_daily_string_counts
+        id: 1
+        report_type: STRING_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - &log_once_per_string_daily_string_counts_metric_template__default_report_2
+        report_name: device_daily_string_counts_system_ver
+        id: 2
+        report_type: STRING_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+
+# Example of how to use above metric's smaller anchors together.
+# This is also a placeholder where additional compatible reports can be defined
+# and reused.
+- id: 915
+  metric_name: log_string_once_metric_template__custom
+  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
+  string_buffer_max: 20
+  <<: *log_once_per_string_daily_string_counts_metric_template__metric_portion
+  reports:
+    - *log_once_per_string_daily_string_counts_metric_template__default_report_1
 
 ##########################
 ### 1XXX - Quality metrics
@@ -3252,22 +3642,7 @@ metric_definitions:
 ################################################################################
 - id: 1000
   metric_name: total_wlan_uptime_near_saved_network
-  # Setup for metrics that simply sum up the duration of all sessions, such as
-  # total device uptime or total WLAN-connected time. This metric is highly
-  # aggregratable, hence only one report that has all the system profiles
-  # is needed.
-  <<: &fleetwide_total_time_quality_metric_template
-    metric_type: INTEGER
-    metric_units: MICROSECONDS
-    metric_semantics: [NETWORK_COMMUNICATION]
-    reports:
-      - report_name: fleetwide_hourly_local_sum
-        id: 1
-        report_type: HOURLY_VALUE_NUMERIC_STATS
-        local_aggregation_procedure: SUM_PROCEDURE
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-    <<: *ga_release_metadata
+  <<: *fleetwide_total_time_quality_metric_template
 
 ################################################################################
 # Total amount of time that the client is connected
@@ -3290,17 +3665,7 @@ metric_definitions:
 ################################################################################
 - id: 1002
   metric_name: total_disconnect_count
-  <<: &total_occurrence_counts_template
-    metric_type: OCCURRENCE
-    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-    reports:
-      - id: 1
-        <<: &fleetwide_occurrence_counts_report
-          report_name: fleetwide_occurrence_counts
-          report_type: FLEETWIDE_OCCURRENCE_COUNTS
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-    <<: *ga_release_metadata
+  <<: *total_occurrence_counts_template
 
 ################################################################################
 # Time with high RX packet drop
@@ -3382,36 +3747,9 @@ metric_definitions:
 # Every day, before the end of the day UTC time, log the connected uptime ratio
 # for that day (time connected / WLAN uptime near saved network).
 ################################################################################
-- id: 2000
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 2000
   metric_name: connected_uptime_ratio
-  # Setup for metrics where a device computes a ratio per day and log that
-  # ratio before the end of the day. Only daily reports can be generated
-  # (no weekly or monthly reports) because those ratios are only computed
-  # for the days. Because the measure is not aggregratable, two reports
-  # are generated, one with system version and one without.
-  <<: &device_log_local_ratio_once_daily_monitoring_metric_template
-    <<: &device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-      metric_type: INTEGER
-      metric_units_other: "TenThousandth"
-      metric_semantics: [NETWORK_COMMUNICATION]
-      <<: *ga_release_metadata
-    reports:
-      - &device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
-        report_name: device_daily_local_avg_stats
-        id: 1
-        report_type: UNIQUE_DEVICE_NUMERIC_STATS
-        local_aggregation_period: WINDOW_1_DAY
-        local_aggregation_procedure: MEAN
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: [BOARD_NAME, CHANNEL]
-      - &device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-        report_name: device_daily_local_avg_stats_system_ver
-        id: 2
-        report_type: UNIQUE_DEVICE_NUMERIC_STATS
-        local_aggregation_period: WINDOW_1_DAY
-        local_aggregation_procedure: MEAN
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
 
 ################################################################################
 # Disconnect per day connected
@@ -3425,14 +3763,9 @@ metric_definitions:
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - id: 100
+    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      id: 100
       report_name: device_daily_max_histograms
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         linear:
           floor: 0
@@ -3537,14 +3870,9 @@ metric_definitions:
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - id: 100
+    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      id: 100
       report_name: device_daily_max_histograms
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         linear:
           floor: 0
@@ -3562,54 +3890,7 @@ metric_definitions:
 ################################################################################
 - id: 3000
   metric_name: device_with_low_uptime
-  # Setup for metrics that count the number of devices where an event has
-  # occurred or a feature has been used at least once, or the device itself
-  # belongs to some category.
-  #
-  # Daily and weekly reports are generated. Additionally, for each aggregation
-  # period, reports with and without system version are generated because
-  # device count metrics are not aggregratable on system version.
-  <<: &device_counts_metric_template
-    metric_type: OCCURRENCE
-    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-    reports:
-      - id: 1
-        <<: &device_daily_counts_at_least_once_report
-          report_name: device_daily_counts_at_least_once
-          report_type: UNIQUE_DEVICE_COUNTS
-          system_profile_selection: SELECT_LAST
-          local_aggregation_period: WINDOW_1_DAY
-          local_aggregation_procedure: AT_LEAST_ONCE
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL]
-      - id: 2
-        <<: &device_daily_counts_at_least_once_system_ver_report
-          report_name: device_daily_counts_at_least_once_system_ver
-          report_type: UNIQUE_DEVICE_COUNTS
-          system_profile_selection: SELECT_LAST
-          local_aggregation_period: WINDOW_1_DAY
-          local_aggregation_procedure: AT_LEAST_ONCE
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-      - id: 3
-        <<: &device_weekly_counts_at_least_once_report
-          report_name: device_weekly_counts_at_least_once
-          report_type: UNIQUE_DEVICE_COUNTS
-          system_profile_selection: SELECT_LAST
-          local_aggregation_period: WINDOW_7_DAYS
-          local_aggregation_procedure: AT_LEAST_ONCE
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL]
-      - id: 4
-        <<: &device_weekly_counts_at_least_once_system_ver_report
-          report_name: device_weekly_counts_at_least_once_system_ver
-          report_type: UNIQUE_DEVICE_COUNTS
-          system_profile_selection: SELECT_LAST
-          local_aggregation_period: WINDOW_7_DAYS
-          local_aggregation_procedure: AT_LEAST_ONCE
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-    <<: *ga_release_metadata
+  <<: *device_counts_metric_template
 
 ################################################################################
 # Count of devices with high disconnect rate
@@ -3726,26 +4007,7 @@ metric_definitions:
         5: 98ToLessThan99Percent
         6: 99ToLessThan99.5Percent
         7: 99.5To100Percent
-  # Setup for metrics where a device computes a ratio per day and log an
-  # occurrence with that ratio as the dimension. Only daily reports can
-  # be generated (no weekly or monthly reports) because those ratios are
-  # only computed for the day. Because the measure is not aggregratable,
-  # two reports are generated, one with system version and one without.
-  <<: &device_one_daily_occurrence_metric_template
-    metric_type: OCCURRENCE
-    metric_semantics: [NETWORK_COMMUNICATION]
-    reports:
-      - report_name: device_daily_occurrence
-        id: 1
-        report_type: FLEETWIDE_OCCURRENCE_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: [BOARD_NAME, CHANNEL]
-      - report_name: device_daily_occurrence_system_ver
-        id: 2
-        report_type: FLEETWIDE_OCCURRENCE_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-    <<: *ga_release_metadata
+  <<: *device_one_daily_occurrence_metric_template
 
 ################################################################################
 # Device disconnects per day connected breakdown
@@ -3805,63 +4067,7 @@ metric_definitions:
         4: LessThan1Day
         5: LessThan2Days
         6: AtLeast2Days
-  # Setup for occurrence metrics with one or more dimensions, that produce not
-  # just FLEETWISE_OCCURRENCE_COUNTS report but also various device counts
-  # reports. Device counts reports are generated with the permutation of:
-  # - aggregration period: daily and weekly
-  # - local aggregration procedure: AT_LEAST_ONCE and SELECT_MOST_COMMON
-  # - system profile: with and without system version
-  <<: &detailed_occurrence_metric_template
-    metric_type: OCCURRENCE
-    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-    reports:
-      - <<: *fleetwide_occurrence_counts_report
-        id: 1
-      - <<: *device_daily_counts_at_least_once_report
-        id: 10
-      - <<: *device_daily_counts_at_least_once_system_ver_report
-        id: 11
-      - id: 12
-        <<: &device_daily_counts_most_common_report
-          report_name: device_daily_counts_most_common
-          report_type: UNIQUE_DEVICE_COUNTS
-          system_profile_selection: SELECT_LAST
-          local_aggregation_period: WINDOW_1_DAY
-          local_aggregation_procedure: SELECT_MOST_COMMON
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL]
-      - id: 13
-        <<: &device_daily_counts_most_common_system_ver_report
-          report_name: device_daily_counts_most_common_system_ver
-          report_type: UNIQUE_DEVICE_COUNTS
-          system_profile_selection: SELECT_LAST
-          local_aggregation_period: WINDOW_1_DAY
-          local_aggregation_procedure: SELECT_MOST_COMMON
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-      - <<: *device_weekly_counts_at_least_once_report
-        id: 20
-      - <<: *device_weekly_counts_at_least_once_system_ver_report
-        id: 21
-      - id: 22
-        <<: &device_weekly_counts_most_common_report
-          report_name: device_weekly_counts_most_common
-          report_type: UNIQUE_DEVICE_COUNTS
-          system_profile_selection: SELECT_LAST
-          local_aggregation_period: WINDOW_7_DAYS
-          local_aggregation_procedure: SELECT_MOST_COMMON
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL]
-      - id: 23
-        <<: &device_weekly_counts_most_common_system_ver_report
-          report_name: device_weekly_counts_most_common_system_ver
-          report_type: UNIQUE_DEVICE_COUNTS
-          system_profile_selection: SELECT_LAST
-          local_aggregation_period: WINDOW_7_DAYS
-          local_aggregation_procedure: SELECT_MOST_COMMON
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-    <<: *ga_release_metadata
+  <<: *detailed_occurrence_metric_template
 
 ################################################################################
 # Disconnect breakdown by connected duration
@@ -4175,19 +4381,7 @@ metric_definitions:
   metric_name: successful_connect_per_oui
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
   string_buffer_max: 20
-  # Setup for string metrics that simply sum up how often each string happens.
-  # This metric is highly aggregratable, hence only one report that has all
-  # the system profiles is needed.
-  <<: &fleetwide_string_counts_metric_template
-    metric_type: STRING
-    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-    reports:
-      - report_name: string_counts
-        id: 1
-        report_type: STRING_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-    <<: *ga_release_metadata
+  <<: *fleetwide_string_counts_metric_template
 
 ################################################################################
 # Reconnect breakdown by duration
@@ -4569,22 +4763,4 @@ metric_definitions:
   metric_name: device_connected_to_ap_oui
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
   string_buffer_max: 20
-  # Setup that imitates UNIQUE_DEVICE_COUNTS local aggregation for string
-  # metric, by logging only once. As such, two reports are generated, one
-  # with system version and one without, because device count metrics are
-  # not aggregratable across system version.
-  <<: &log_once_per_string_daily_string_counts_metric_template
-    metric_type: STRING
-    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-    reports:
-      - report_name: device_daily_string_counts
-        id: 1
-        report_type: STRING_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: [BOARD_NAME, CHANNEL]
-      - report_name: device_daily_string_counts_system_ver
-        id: 2
-        report_type: STRING_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
-    <<: *ga_release_metadata
+  <<: *log_once_per_string_daily_string_counts_metric_template
