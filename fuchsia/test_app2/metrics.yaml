@@ -600,6 +600,9 @@ metric_definitions:
           step_multiplier: 2
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
 
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [1,2]
+
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2022/04/08"

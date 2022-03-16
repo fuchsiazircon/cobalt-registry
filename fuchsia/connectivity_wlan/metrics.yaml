@@ -4588,3 +4588,6 @@ metric_definitions:
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
     <<: *ga_release_metadata
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [2,3,4,5,8,9,10,11,12,13]

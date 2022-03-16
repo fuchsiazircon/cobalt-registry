@@ -128,4 +128,4 @@
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
 
   # Deleted project IDs that must not be reused.
-  deleted_project_ids: [1672220376]
+  deleted_project_ids: [100,101,102,103,104,105,106,107,108,109,1672220376]

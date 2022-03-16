@@ -637,3 +637,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/12/29"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [1,2]
