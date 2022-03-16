@@ -763,5 +763,77 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/03/01"
 
+########################################################################
+# a2dp_remote_peer_capabilities
+# Capabilities seen on remote devices.
+# Logged each time a device is connected to the local device.
+#####################################################################
+- id: 20
+  metric_name: a2dp_remote_peer_capabilities
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: "capability"
+      event_codes:
+        0: unknown
+        1: basic
+        2: delay_report
+        3: reporting
+        4: recovery
+        5: content_protection
+        6: header_compression
+        7: multiplexing
+  reports:
+    - report_name: fleetwide_occurences
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/04/08"
+
+#####################################################################
+# avdtp_delay_report_in_nanoseconds
+# We log the delay as reported by a avdtp peer.
+# Peer sends delay in 1/10 milliseconds, which we convert to
+# nanoseconds internally.
+#####################################################################
+- id: 21
+  metric_name: avdtp_delay_report_in_nanoseconds
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: NANOSECONDS
+  reports:
+    - report_name: avdtp_delay_report_in_ns_means
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: avdtp_average_delay_report_in_ns_histogram
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MEAN
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_selection: SELECT_LAST
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 20
+          # Step size = 100 ms = 1e8 ns
+          step_size: 100000000
+    - report_name: avdtp_average_delay_report_in_ns_numeric_stats
+      id: 3
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MEAN
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/04/08"
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2]
