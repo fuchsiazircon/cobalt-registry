@@ -637,3 +637,57 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/12/29"
+
+#####################################################################
+# a2dp_remote_peer_capabilities
+# Capabilities seen on remote devices.
+# Logged each time a device is connected to the local device.
+#####################################################################
+- id: 17
+  metric_name: a2dp_remote_peer_capabilities
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: "supported"
+      event_codes:
+        0: delay_report
+    - dimension: "not_supported"
+      event_codes:
+        0: delay_report
+  reports:
+    - report_name: fleetwide_occurences
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/03/15"
+
+#####################################################################
+# avdtp_delay_report_in_nanoseconds
+# We log the delay as reported by a avdtp peer.
+# Peer sends delay in 1/10 milliseconds, which we convert to
+# nanoseconds internally.
+#####################################################################
+- id: 18
+  metric_name: avdtp_delay_report_in_nanoseconds
+  metric_type: INTEGER
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_units: NANOSECONDS
+  reports:
+    - report_name: avdtp_average_delay_report_in_nanoseconds_across_fleet
+      id: 1
+      report_type: FLEETWIDE_MEANS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: avdtp_average_delay_report_in_nanoseconds_per_device
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MEAN
+      local_aggregation_period: WINDOW_1_DAY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/03/15"
