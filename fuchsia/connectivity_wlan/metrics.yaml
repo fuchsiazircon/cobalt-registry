@@ -5135,3 +5135,6 @@ metric_definitions:
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
   string_buffer_max: 20
   <<: *log_once_per_string_daily_string_counts_metric_template
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [2,3,4,5,8,9,10,11,12,13]

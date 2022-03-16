@@ -35,6 +35,8 @@ metric_definitions:
       window_size: [1]
       aggregation_type: SUM
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [909311638]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/05/06"
@@ -95,6 +97,8 @@ metric_definitions:
       aggregation_type: SUM
       candidate_file: cobalt_internal/metrics/project_list.txt
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [457329306]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/05/06"
@@ -208,6 +212,8 @@ metric_definitions:
       aggregation_type: SUM
       candidate_file: cobalt_internal/metrics/project_list.txt
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [722094259]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/05/06"
@@ -713,3 +719,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/03/09"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [1,2]

@@ -36,6 +36,10 @@ metric_definitions:
           floor: 0
           step_size: 10   # 10 seconds
           num_buckets: 360   # 1 hour
+
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [1,2]
+
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/02/13"
@@ -161,3 +165,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/02/13"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [2,3,4]

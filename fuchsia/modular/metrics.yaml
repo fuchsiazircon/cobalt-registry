@@ -140,4 +140,4 @@ metric_definitions:
     expiration_date: "2022/02/01"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [4]
+deleted_metric_ids: [2,4]
