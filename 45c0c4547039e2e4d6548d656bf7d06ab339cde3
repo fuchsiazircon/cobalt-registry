@@ -1,0 +1,251 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6cc0b077_a62258e3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3244,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "spelling nit: aggregatable\n\nAlso, I\u0027m not sure this is necessarily true.  Separate HOURLY_VALUE_NUMERIC_STATS report rows are not aggregatable, as they contain statistical data like percentiles that cannot be combined (it has the same report row type as metric ID 904 below).  Its mainly just counts and histograms that can be aggregated.  Also FYI those are not all the system profile fields available in cobalt.  For the aggregatable report row types, if you did want to include all system profile fields, they\u0027re listed in https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/report_definition.proto#991.",
+      "range": {
+        "startLine": 3243,
+        "startChar": 67,
+        "endLine": 3244,
+        "endChar": 15
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63fe9ef2_477f8c14",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3268,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "I\u0027m a little confused as to the purpose of this template, as there are no anchors in it, and it looks like the full definition of ID 901 might be exactly the same as id 900 (except for the name) after anchor expansion.",
+      "range": {
+        "startLine": 3263,
+        "startChar": 0,
+        "endLine": 3268,
+        "endChar": 69
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8803373_6f15c1fe",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3293,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "Same here, there are no anchors in this template and it looks the same as 902",
+      "range": {
+        "startLine": 3288,
+        "startChar": 0,
+        "endLine": 3293,
+        "endChar": 57
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12d65092_2b47bd62",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3301,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "As an FYI, the combined customer/project/metric/report name has a length limit (~130 characters) due to internal build system name lengths, which you\u0027re very close to hitting here.  No changes are necessary here, but I just wanted to give you a heads up that very long metric names will potentially cause problems in the future if you try to add another report with a longer name than what you\u0027ve already defined.  See b/148794949 for background.",
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb860a7c_bd37096b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3326,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "Optional: At least from an outside perspective, its not really clear what \"custom reports\" means here.  Is the purpose of this just to provide the `UNIQUE_DEVICE_HISTOGRAMS` report type as an anchor (theres no other anchors defined in the template)?",
+      "range": {
+        "startLine": 3326,
+        "startChar": 64,
+        "endLine": 3326,
+        "endChar": 78
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d70ac9d2_0530d8d3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3354,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "As another FYI, depending on how they\u0027re defined and used, UNIQUE_DEVICE_COUNTS reports are aggregatable, since they only provide a simple count.",
+      "range": {
+        "startLine": 3354,
+        "startChar": 27,
+        "endLine": 3354,
+        "endChar": 44
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "192e2dbc_1d9e4f6f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3409,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "same here, this template doesn\u0027t define any anchors",
+      "range": {
+        "startLine": 3401,
+        "startChar": 0,
+        "endLine": 3409,
+        "endChar": 54
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "080d6a73_158fc192",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3445,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "same here, there are no anchors defined",
+      "range": {
+        "startLine": 3439,
+        "startChar": 0,
+        "endLine": 3445,
+        "endChar": 68
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "65c2c5d1_18d8dca9",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3555,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "same here, there are no anchors defined",
+      "range": {
+        "startLine": 3543,
+        "startChar": 0,
+        "endLine": 3555,
+        "endChar": 61
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e977cce2_98d6db20",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3584,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "same here, no anchors are defined",
+      "range": {
+        "startLine": 3577,
+        "startChar": 0,
+        "endLine": 3584,
+        "endChar": 64
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03277661_bcea8896",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3621,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-17T04:19:59Z",
+      "side": 1,
+      "message": "same here, no anchors are defined",
+      "range": {
+        "startLine": 3613,
+        "startChar": 0,
+        "endLine": 3621,
+        "endChar": 80
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
