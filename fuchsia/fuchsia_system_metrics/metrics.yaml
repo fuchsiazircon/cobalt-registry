@@ -147,14 +147,15 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
+      expedited_sending: true
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       privacy_level: NO_ADDED_PRIVACY
       #####################################################################
-      # fuchsia_unique_device_counts_expedited
+      # DEPRECATED: fuchsia_unique_device_counts_expedited
       #
-      # Same as fuchsia_unique_device_counts, but sent as early as possible
-      # from the device. SELECT_FIRST is used, as the count will be sent
-      # at the start of the aggregation window anyway.
+      # Since fuchsia_unique_device_counts was made expedited, this report
+      # is identical to it. It can be removed once there is no need for the
+      # data in it any more.
       #####################################################################
     - report_name: fuchsia_unique_device_up_counts_expedited
       id: 6
