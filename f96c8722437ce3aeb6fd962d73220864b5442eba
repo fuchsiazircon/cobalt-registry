@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ed0723cf_6d4cc9c7",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 688,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-03-17T21:28:40Z",
+      "side": 1,
+      "message": "Since we have fleetwide means, I thought it might provide more insight if we have unique device numeric stats; \n\n// For each system_profile SP and each event_vector EV, produces several\n// numeric statistics (e.g. 95%-ile) over a set of integers associated\n// with EV, collected from all devices with system_profile SP. Each unique\n// device contributes a single value and so the distribution of the values\n// may be thought of as a distribution of unique devices.",
+      "range": {
+        "startLine": 686,
+        "startChar": 6,
+        "endLine": 688,
+        "endChar": 39
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
