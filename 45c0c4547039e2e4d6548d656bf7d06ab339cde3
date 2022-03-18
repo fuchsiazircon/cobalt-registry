@@ -143,6 +143,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc4a5a27_11ec94c1",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3268,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-18T00:41:43Z",
+      "side": 1,
+      "message": "I have changed these custom templates to only keep one default report.",
+      "parentUuid": "1d2f562b_9f98e720",
+      "range": {
+        "startLine": 3263,
+        "startChar": 0,
+        "endLine": 3268,
+        "endChar": 69
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e8803373_6f15c1fe",
@@ -239,6 +263,24 @@
       "side": 1,
       "message": "We do not currently have a client side compile time check.  Once a registry CL is submitted, however, our server stack picks up the change usually within 24 hours and will fail if our server side checks fail.  Theres no client side checks yet, because the client side limit isn\u0027t hard set at the moment. The actual limit is determined based on the length of the customer/project/metric/report names combined with the names of some of our generated server assets.  As I\u0027ve been refactoring a lot of our internal assets over the past year that might affect the name length limit, and no metrics\u0027 names have come that close to the limit until recently, we haven\u0027t needed to think about adding a client side check yet. I\u0027ll likely get around to adding it soon once things settle on our server side and we have a more accurate limit figured out.",
       "parentUuid": "8cc24094_84636d44",
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7fe600f7_1b7112dc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3301,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-18T00:41:43Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f66f9714_ec2581e6",
       "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
