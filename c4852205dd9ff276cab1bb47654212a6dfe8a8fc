@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6ee38bd_9e3f679a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-18T01:01:29Z",
+      "side": 1,
+      "message": "Privacy approval +1, since this only adds new reports to existing metrics, it does not add or modify any metric definitions.",
+      "revId": "c4852205dd9ff276cab1bb47654212a6dfe8a8fc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
