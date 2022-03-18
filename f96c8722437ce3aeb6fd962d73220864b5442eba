@@ -3,6 +3,75 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c0f4499e_89443786",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-18T22:00:45Z",
+      "side": 1,
+      "message": "I\u0027m not sure what is idiomatic here - whether we should have a dimension: \"delay_report\" with event_codes: supported / not supported, or whether we should have supported / not supported with event codes in it.\n\n(i.e. above we have in avrcp_remote_peer_capabilities the supports_browsing and supports_coverart.  those don\u0027t use cobalt directly though, so the preferred way might be different)",
+      "range": {
+        "startLine": 651,
+        "startChar": 7,
+        "endLine": 651,
+        "endChar": 28
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0e6956ff_b94191d3",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 653,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-18T22:00:45Z",
+      "side": 1,
+      "message": "while we are here, let\u0027s add Reporting, Recovery, Content Protection, Header Compression, and Multiplexing capabilities to decide / prioritize whether we should implement those optional features.\n\nYou don\u0027t need to break down the capabilities (type, etc), just whether they are supported at all by the peer.",
+      "range": {
+        "startLine": 653,
+        "startChar": 8,
+        "endLine": 653,
+        "endChar": 23
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ebb9de1_d6ee266b",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 683,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-18T22:00:45Z",
+      "side": 1,
+      "message": "I\u0027m not sure means here is as important as a histogram instead.  I would bucket in:\n\n\u003c10ms, 10-100ms in 10ms chunks, 100ms - 1000ms in 100ms chunks, then \u003e1000ms\n\nif we can, or some approximation.  The discernment in the lower range is a bigger deal - we are most interested in whether the distribution is bimodal, gaussian, etc.\n\nAverage is likely good to keep as well.",
+      "range": {
+        "startLine": 679,
+        "startChar": 6,
+        "endLine": 683,
+        "endChar": 54
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ed0723cf_6d4cc9c7",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 3
@@ -14,6 +83,30 @@
       "writtenOn": "2022-03-17T21:28:40Z",
       "side": 1,
       "message": "Since we have fleetwide means, I thought it might provide more insight if we have unique device numeric stats; \n\n// For each system_profile SP and each event_vector EV, produces several\n// numeric statistics (e.g. 95%-ile) over a set of integers associated\n// with EV, collected from all devices with system_profile SP. Each unique\n// device contributes a single value and so the distribution of the values\n// may be thought of as a distribution of unique devices.",
+      "range": {
+        "startLine": 686,
+        "startChar": 6,
+        "endLine": 688,
+        "endChar": 39
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8cddf379_4788564e",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 688,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-18T22:00:45Z",
+      "side": 1,
+      "message": "Not sure we will get enough data for this to work correctly? \n\nDoes this mean we get i.e. min / max / median / etc from the peers that connect to each device?  I suspect most devices will contribute 1 metric / day, if they are reporting at all.",
+      "parentUuid": "ed0723cf_6d4cc9c7",
       "range": {
         "startLine": 686,
         "startChar": 6,
