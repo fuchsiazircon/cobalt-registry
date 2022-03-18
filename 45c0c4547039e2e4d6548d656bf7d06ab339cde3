@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "abfac041_3cbc7025",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3244,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-18T00:02:22Z",
+      "side": 1,
+      "message": "Ok.  As long as anyone else using these reports is aware of that and doesn\u0027t try to aggregate on the percentiles columns.  FYI though there is another report type, FLEETWIDE_MEANS, which only captures the sum and count in its output rows, that is compatible with INTEGER metrics and might be better suited to this use case as it would prevent any downstream dashboard designers from making such a mistake.",
+      "parentUuid": "ace1fb1c_934168ab",
+      "range": {
+        "startLine": 3243,
+        "startChar": 67,
+        "endLine": 3244,
+        "endChar": 15
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "63fe9ef2_477f8c14",
@@ -85,6 +109,30 @@
       "side": 1,
       "message": "I think this would make more sense with fxr/659346. This is not really a separate template. It\u0027s a placeholder so that additional non-default reports can be defined. I have updated the comment.\n\nMy main intention is that this is a place where all compatible reports (and their corresponding anchors) for a metric template can be defined. Reviewers can then just check once that the anchor for the metric portion and the anchors for the reports go together. Then if a metric definition is defined with anchors from the same metric template, it\u0027d be a quick review for them.",
       "parentUuid": "63fe9ef2_477f8c14",
+      "range": {
+        "startLine": 3263,
+        "startChar": 0,
+        "endLine": 3268,
+        "endChar": 69
+      },
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1d2f562b_9f98e720",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3268,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-18T00:02:22Z",
+      "side": 1,
+      "message": "The updated comments cleared that up, thanks.  For some of the custom templates though (#905, 907, 909, 911, and 915), it seems unnecessary to repeat all the base template\u0027s reports, since those are not part of any other anchor and thus will never be used, and will only wind up generating slightly extra server load for us to track.",
+      "parentUuid": "ef714a09_e72ac911",
       "range": {
         "startLine": 3263,
         "startChar": 0,
@@ -173,6 +221,24 @@
       "side": 1,
       "message": "Thanks for bringing this up. I have shortened the name just in case.\n\nIs there a compile-time check if the combination goes over the limit?",
       "parentUuid": "12d65092_2b47bd62",
+      "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f66f9714_ec2581e6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3301,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-18T00:02:22Z",
+      "side": 1,
+      "message": "We do not currently have a client side compile time check.  Once a registry CL is submitted, however, our server stack picks up the change usually within 24 hours and will fail if our server side checks fail.  Theres no client side checks yet, because the client side limit isn\u0027t hard set at the moment. The actual limit is determined based on the length of the customer/project/metric/report names combined with the names of some of our generated server assets.  As I\u0027ve been refactoring a lot of our internal assets over the past year that might affect the name length limit, and no metrics\u0027 names have come that close to the limit until recently, we haven\u0027t needed to think about adding a client side check yet. I\u0027ll likely get around to adding it soon once things settle on our server side and we have a more accurate limit figured out.",
+      "parentUuid": "8cc24094_84636d44",
       "revId": "45c0c4547039e2e4d6548d656bf7d06ab339cde3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
