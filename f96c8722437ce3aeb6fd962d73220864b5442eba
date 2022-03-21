@@ -98,6 +98,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "da25cbd1_be273ffc",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-03-21T22:26:17Z",
+      "side": 1,
+      "message": "I think maybe we could have a single `capability` dimension with each capability listed as an event code. Then we could call the cobalt log event method multiple times, one for each capability. I believe this would give us an idea of rough percentage of peers that support each feature. I believe we use a similar approach when we log codec capability of a device (i.e. a single dimension with codec types as event codes, and if a device supports multiple codecs we call log method multiple times).\nWDYT?",
+      "parentUuid": "e18790ca_d95ca171",
+      "range": {
+        "startLine": 651,
+        "startChar": 7,
+        "endLine": 651,
+        "endChar": 28
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0e6956ff_b94191d3",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 3
@@ -121,6 +145,53 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f901cc7a_c44e3696",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 653,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-03-21T22:26:17Z",
+      "side": 1,
+      "message": "Done. Also, I omitted the `not_supported` dimension and only kept one dimension called `capability`. Since we are going to have an event code `0: basic`, I believe we no longer need `not_supported` to denote devices that don\u0027t support any of the capabilities we want to keep track of. WDYT?",
+      "parentUuid": "0e6956ff_b94191d3",
+      "range": {
+        "startLine": 653,
+        "startChar": 8,
+        "endLine": 653,
+        "endChar": 23
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d69271be_5346077f",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-03-21T22:26:17Z",
+      "side": 1,
+      "message": "I\u0027m wondering if we want a more general statistics on how many peers support the features, should we create a report type `FLEETWIDE_OCCURRENCE_COUNTS` with a more general system profile field (i.e. just with [`BOARD_NAME`, `PRODUCT_NAME`]) to get a better overview of what capabilities are supported across broader devices? Or for report with more specific system profile fields, is there an option to check/uncheck some of the fields to make the report display a more generic overview?",
+      "range": {
+        "startLine": 662,
+        "startChar": 6,
+        "endLine": 662,
+        "endChar": 89
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9ebb9de1_d6ee266b",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 3
@@ -132,6 +203,30 @@
       "writtenOn": "2022-03-18T22:00:45Z",
       "side": 1,
       "message": "I\u0027m not sure means here is as important as a histogram instead.  I would bucket in:\n\n\u003c10ms, 10-100ms in 10ms chunks, 100ms - 1000ms in 100ms chunks, then \u003e1000ms\n\nif we can, or some approximation.  The discernment in the lower range is a bigger deal - we are most interested in whether the distribution is bimodal, gaussian, etc.\n\nAverage is likely good to keep as well.",
+      "range": {
+        "startLine": 679,
+        "startChar": 6,
+        "endLine": 683,
+        "endChar": 54
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49e4061c_5e9a5161",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 683,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-03-21T22:26:17Z",
+      "side": 1,
+      "message": "Ah that\u0027s a really good pointer. I will add in a histogram along with the average. I agree that it would give a better insight.",
+      "parentUuid": "9ebb9de1_d6ee266b",
       "range": {
         "startLine": 679,
         "startChar": 6,
@@ -227,6 +322,30 @@
       "side": 1,
       "message": "This seems good, I was wondering about minimum requirements for each of these buckets based on cobalt privacy, and whether we would be aggregating these based on every peer, or over each device (multiple peers per device are possible).\n\nWe might need to make sure we only report unique peers / day as well so that we don\u0027t overfill the data with a lot of connects by a single peer.",
       "parentUuid": "cd2ca23e_b0f3179a",
+      "range": {
+        "startLine": 686,
+        "startChar": 6,
+        "endLine": 688,
+        "endChar": 39
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "124bb0f3_39316405",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 688,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-03-21T22:26:17Z",
+      "side": 1,
+      "message": "Sounds good. I will keep in mind about not overfilling the data. It does seem like when a peer is connected to our device, it would send an initial delay report after the connection is established and only sends new delay report values when delay is outside the accuracy range of a previously reported delay.",
+      "parentUuid": "feeebf60_5e48cd10",
       "range": {
         "startLine": 686,
         "startChar": 6,
