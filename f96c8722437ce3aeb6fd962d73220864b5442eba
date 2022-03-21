@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "68e4fe59_3f2da3d9",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-21T17:03:58Z",
+      "side": 1,
+      "message": "It depends on how you\u0027re going to log this. Each dimension has to be specified with each call to the Cobalt logger for the metric. So if you want one device to report both delay_report as supported and delay_report as not_supported, then the current setup works. If instead a device should report only one of supported or not_supported for delay_report, then there should maybe be a dimension of delay_report with supported/not_supported in it. Also, if there are more capabilities to consider other than delay_report, perhaps you would instead want a dimension of \"capabilities\" with event codes of delay_report_supported, delay_report_not_supported, reporting_supported, reporting_not_supported, etc.",
+      "parentUuid": "c0f4499e_89443786",
+      "range": {
+        "startLine": 651,
+        "startChar": 7,
+        "endLine": 651,
+        "endChar": 28
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0e6956ff_b94191d3",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 3
@@ -107,6 +131,30 @@
       "side": 1,
       "message": "Not sure we will get enough data for this to work correctly? \n\nDoes this mean we get i.e. min / max / median / etc from the peers that connect to each device?  I suspect most devices will contribute 1 metric / day, if they are reporting at all.",
       "parentUuid": "ed0723cf_6d4cc9c7",
+      "range": {
+        "startLine": 686,
+        "startChar": 6,
+        "endLine": 688,
+        "endChar": 39
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd2ca23e_b0f3179a",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 688,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-21T17:03:58Z",
+      "side": 1,
+      "message": "The fields you get from this type of report are in this message:\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/pb/report_row.proto#156",
+      "parentUuid": "8cddf379_4788564e",
       "range": {
         "startLine": 686,
         "startChar": 6,
