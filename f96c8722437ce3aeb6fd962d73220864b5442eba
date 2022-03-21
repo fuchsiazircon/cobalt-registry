@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e18790ca_d95ca171",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-21T19:03:55Z",
+      "side": 1,
+      "message": "You can only send one event_code for a dimension in one log event. \n\nhttps://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/sdk/fidl/fuchsia.metrics/metric_event_logger.fidl#99\n\nIf you want to report all the capabilities that a device supports, you could add multiple dimensions with the same list of event codes in each one (or a supported/unsupported). But then you would have to include a value to be sent for later dimensions that aren\u0027t needed.\n\nWhat are you trying to achieve with this metric? If you just want to know how many connections reported a delay_report or recovery capability, then you could have a single dimension for the capability, and call the Cobalt Log method multiple times, once for each capability that the connection had.",
+      "parentUuid": "1d176e2e_8ba43f72",
+      "range": {
+        "startLine": 651,
+        "startChar": 7,
+        "endLine": 651,
+        "endChar": 28
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0e6956ff_b94191d3",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 3
