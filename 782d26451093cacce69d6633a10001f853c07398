@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72656c3b_69a7e7a3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-21T22:56:35Z",
+      "side": 1,
+      "message": "optional nit: consider putting spaces between the items in the arrays, as most of our other array definitions (like `system_profile_field`) use that style",
+      "revId": "782d26451093cacce69d6633a10001f853c07398",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
