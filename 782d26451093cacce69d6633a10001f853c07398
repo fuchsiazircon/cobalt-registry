@@ -16,6 +16,24 @@
       "message": "optional nit: consider putting spaces between the items in the arrays, as most of our other array definitions (like `system_profile_field`) use that style",
       "revId": "782d26451093cacce69d6633a10001f853c07398",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aaf549ff_1b19d4af",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-03-21T22:59:22Z",
+      "side": 1,
+      "message": "There\u0027s lots of other places where I already added these without spaces, so I\u0027m going to be consistent with them instead. Also, I think for lists that can get quite long (as these could), leaving out the spaces could be beneficial.",
+      "parentUuid": "72656c3b_69a7e7a3",
+      "revId": "782d26451093cacce69d6633a10001f853c07398",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
