@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1d176e2e_8ba43f72",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-21T18:45:46Z",
+      "side": 1,
+      "message": "We would want to be able to report a kind of vector of supported features here, but I also don\u0027t want to miss the set of peers that don\u0027t support anything.   If we can send more than one value at once we would want i.e.\n\n   - dimension: \"capabilites_supported\"\n     event_codes:\n        0: basic \n        1: delay_report\n        2: reporting\n        3: recovery\n        ... \n       \n\nwould be okay if we can report more than one (basic only would be reported by every peer that connects, but you could report 0,1 and 2 in a single event report, giving us the desired result metric for this, which is a rough percentage of peers which support each feature)",
+      "parentUuid": "68e4fe59_3f2da3d9",
+      "range": {
+        "startLine": 651,
+        "startChar": 7,
+        "endLine": 651,
+        "endChar": 28
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0e6956ff_b94191d3",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 3
@@ -155,6 +179,30 @@
       "side": 1,
       "message": "The fields you get from this type of report are in this message:\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/pb/report_row.proto#156",
       "parentUuid": "8cddf379_4788564e",
+      "range": {
+        "startLine": 686,
+        "startChar": 6,
+        "endLine": 688,
+        "endChar": 39
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "feeebf60_5e48cd10",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 688,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-21T18:45:46Z",
+      "side": 1,
+      "message": "This seems good, I was wondering about minimum requirements for each of these buckets based on cobalt privacy, and whether we would be aggregating these based on every peer, or over each device (multiple peers per device are possible).\n\nWe might need to make sure we only report unique peers / day as well so that we don\u0027t overfill the data with a lot of connects by a single peer.",
+      "parentUuid": "cd2ca23e_b0f3179a",
       "range": {
         "startLine": 686,
         "startChar": 6,
