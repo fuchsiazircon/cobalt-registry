@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bfa0c972_01892508",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-22T23:51:07Z",
+      "side": 1,
+      "message": "Unless \"basic\" is a default capability, we usually suggest that event code numbering starts at 1, as calling Cobalt APIs with the incorrect parameters can potentially lead to logging the 0 event code, which could pollute/invalidate aggregate data: go/tq-cobalt-registry-changes#adding-dimensions-to-an-existing-metric",
+      "revId": "0092718fbec0d7ccd37c4e5171a04eee9659d5d7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
