@@ -34,6 +34,24 @@
       "parentUuid": "bfa0c972_01892508",
       "revId": "0092718fbec0d7ccd37c4e5171a04eee9659d5d7",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22afc054_90c945d7",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-03-23T16:55:54Z",
+      "side": 1,
+      "message": "Done. To prevent the risk of polluting data, I will replace 0 with Unknown",
+      "parentUuid": "37873cf4_733aa356",
+      "revId": "0092718fbec0d7ccd37c4e5171a04eee9659d5d7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

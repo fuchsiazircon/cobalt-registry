@@ -262,6 +262,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "631581ef_35169fb9",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-03-23T16:55:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a18fca38_11d86134",
+      "range": {
+        "startLine": 662,
+        "startChar": 6,
+        "endLine": 662,
+        "endChar": 89
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9ebb9de1_d6ee266b",
