@@ -16,6 +16,24 @@
       "message": "Unless \"basic\" is a default capability, we usually suggest that event code numbering starts at 1, as calling Cobalt APIs with the incorrect parameters can potentially lead to logging the 0 event code, which could pollute/invalidate aggregate data: go/tq-cobalt-registry-changes#adding-dimensions-to-an-existing-metric",
       "revId": "0092718fbec0d7ccd37c4e5171a04eee9659d5d7",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "37873cf4_733aa356",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 656,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-23T16:13:57Z",
+      "side": 1,
+      "message": "Basic is a default capability, i.e. every peer that we connect to will support the basic dimension, and I expect it to be reported for every peer (similar to SBC above, which is a required codec for every peer)   We can switch this to starting at 1 and replace 0 with Unknown as above.",
+      "parentUuid": "bfa0c972_01892508",
+      "revId": "0092718fbec0d7ccd37c4e5171a04eee9659d5d7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

@@ -120,6 +120,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "17e52f03_0295bbfd",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 651,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-23T16:13:57Z",
+      "side": 1,
+      "message": "@camrdale We are trying to do metrics of how many peers support various capabilities to judge how urgent the more advanced features are to implement / how much benefit our population will gain from them.  Given we can aggregate them to judge feature support against the basic (read: required) features to get a %age of peers that support, submitting multiple times for each peer is good. \n\nThis seems good - we do follow this approach with a2dp codec availability and this metric should follow a similar path.",
+      "parentUuid": "da25cbd1_be273ffc",
+      "range": {
+        "startLine": 651,
+        "startChar": 7,
+        "endLine": 651,
+        "endChar": 28
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0e6956ff_b94191d3",
@@ -167,6 +191,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "35f7970e_2c2d6859",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 653,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-23T16:13:57Z",
+      "side": 1,
+      "message": "SGTM!",
+      "parentUuid": "f901cc7a_c44e3696",
+      "range": {
+        "startLine": 653,
+        "startChar": 8,
+        "endLine": 653,
+        "endChar": 23
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d69271be_5346077f",
@@ -180,6 +228,30 @@
       "writtenOn": "2022-03-21T22:26:17Z",
       "side": 1,
       "message": "I\u0027m wondering if we want a more general statistics on how many peers support the features, should we create a report type `FLEETWIDE_OCCURRENCE_COUNTS` with a more general system profile field (i.e. just with [`BOARD_NAME`, `PRODUCT_NAME`]) to get a better overview of what capabilities are supported across broader devices? Or for report with more specific system profile fields, is there an option to check/uncheck some of the fields to make the report display a more generic overview?",
+      "range": {
+        "startLine": 662,
+        "startChar": 6,
+        "endLine": 662,
+        "endChar": 89
+      },
+      "revId": "f96c8722437ce3aeb6fd962d73220864b5442eba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a18fca38_11d86134",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 662,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-03-23T16:13:57Z",
+      "side": 1,
+      "message": "Seems like a good idea - since this is a peer-based metric we don\u0027t expect it to change based on anything outside BOARD_NAME and PRODUCT_NAME (which represent possibly different use-cases)",
+      "parentUuid": "d69271be_5346077f",
       "range": {
         "startLine": 662,
         "startChar": 6,
