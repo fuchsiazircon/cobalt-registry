@@ -5022,6 +5022,113 @@ metric_definitions:
   metric_dimensions:
     - *security_type_dim
 
+################################################################################
+# WLAN toggles
+#
+# Whenever a user quickly stops and starts client connections, log an 
+# occurrence. Users often toggle WLAN when something is not working well, so
+# this indicates something may be wrong.
+################################################################################
+- id: 4040
+  metric_name: client_connections_stop_and_start
+  <<: &unique_device_counts_daily_up_to_ten
+    metric_type: OCCURRENCE
+    metric_semantics: [USAGE_COUNTING]
+    reports:
+      - id: 1
+        <<: *default_device_daily_occurrence_histograms_report_name
+        <<: *device_daily_histograms_report
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 10
+            step_size: 1
+  <<: *ga_release_metadata
+
+################################################################################
+# WLAN manual network switch counts
+#
+# Whenever already has a client connection and a user manually connects to a
+# different network, log an occurrence. Switching to another netowrk manually
+# may indicate that the user thought something was wrong with the previous
+# network or new network is better and WLAN should have proactively switched to
+# that network.
+################################################################################
+- id: 4041
+  metric_name: manual_network_change
+  <<: *unique_device_counts_daily_up_to_ten
+  <<: *ga_release_metadata
+
+
+################################################################################
+# Percent good roams
+# 
+# Once a day, if the device has roamed at all log what percent of roams that
+# happen on the device result in a good network connection. A good connection
+# is considered one that we wouldn't roam away from soon after connecting.
+################################################################################
+- id: 4042
+  metric_name: percent_good_roams
+  <<: &daily_percent_template
+    metric_type: INTEGER
+    metric_units_other: "percent"
+    metric_semantics: [NETWORK_COMMUNICATION]
+    reports:
+      - id: 1
+        <<: *default_fleetwide_histograms_report_name
+        <<: *fleetwide_histograms_report
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 101
+            step_size: 1
+  <<: *ga_release_metadata
+
+################################################################################
+# Percent good roams out of 5+
+# 
+# Once a day, if the device has roamed at least 5 times, log what percent of
+# roams that happen on the device result in a good network connection.
+################################################################################
+- id: 4043
+  metric_name: percent_good_roams_at_least_five_roams
+  <<: *daily_percent_template
+  <<: *ga_release_metadata
+
+################################################################################
+# Roam to insufficient network
+#
+# When a roam happens to a network that has an issue soon after connecting, log
+# an occurrence. The issues correspond to reasons that WLAN would roam away
+# from a network, such as bad or worsening signal or insufficient network speed,
+# plus whether there was a non-user, non-roaming disconnect soon after
+# connecting.
+################################################################################
+- id: 404
+  metric_name: roam_to_insufficent_network_issue_counts
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_dimensions:
+    - dimension: has_insufficient_signal
+      event_codes: *yes_no
+    - dimension: has_insufficient_data_rate
+      event_codes: *yes_no
+    - dimension: disconnect
+      event_codes: *yes_no
+    - dimension: imminent_disconnect
+      event_codes: *yes_no
+  reports:
+    - id: 1
+      <<: *default_device_daily_occurrence_histograms_report_name
+      <<: *device_daily_histograms_report
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+  <<: *ga_release_metadata
+      
+
 
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
