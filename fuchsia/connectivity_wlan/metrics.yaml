@@ -3311,6 +3311,20 @@ metric_definitions:
         report_type: FLEETWIDE_OCCURRENCE_COUNTS
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION, EXPERIMENT_IDS]
+    - id: 102
+      report_name: device_daily_occurrence_histograms
+      <<: &total_occurrence_counts_template__report_device_daily_occurrence_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+
 
 # Setup for metrics where a device computes a ratio per day and log that
 # ratio before the end of the day. Only daily reports can be generated
@@ -5022,6 +5036,127 @@ metric_definitions:
   metric_dimensions:
     - *security_type_dim
 
+################################################################################
+# WLAN user restart counts
+#
+# Whenever a user quickly stops and starts client connections, log an
+# occurrence. Users often toggle WLAN when something is not working well, so
+# this indicates something may be wrong.
+################################################################################
+- id: 4040
+  metric_name: client_connections_stop_and_start
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+
+################################################################################
+# WLAN manual network change counts
+#
+# Whenever already has a client connection and a user manually connects to a
+# different network, log an occurrence. Switching to another network manually
+# may indicate that the user thought something was wrong with the previous
+# network or new network is better and WLAN should have proactively switched to
+# that network.
+################################################################################
+- id: 4041
+  metric_name: manual_network_change
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+
+################################################################################
+# Percent good roams
+#
+# Once a day, if the device has roamed at all log what percent of roams that
+# happen on the device result in a good network connection. A good connection
+# is considered one that we wouldn't roam away from soon after connecting.
+################################################################################
+- id: 4042
+  metric_name: percent_good_roams
+  <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  reports:
+    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
+    - id: 101
+      report_name: device_daily_max_histograms
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 101
+          ## The unit is TenThousandths, so each bucket is .01 to represent 1%.
+          step_size: 100
+
+################################################################################
+# Percent good roams out of 5+
+#
+# Once a day, if the device has roamed at least 5 times, log what percent of
+# roams that happen on the device result in a good network connection.
+################################################################################
+- id: 4043
+  metric_name: percent_good_roams_at_least_five_roams
+  <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  reports:
+    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
+    - id: 101
+      report_name: device_daily_max_histograms
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 101
+          ## The unit is TenThousandths, so each bucket is .01 to represent 1%.
+          step_size: 100
+
+
+################################################################################
+# Roam to insufficient network
+#
+# When a roam happens to a network that has an issue soon after connecting, log
+# an occurrence. The issues correspond to reasons that WLAN would roam away
+# from a network, such as bad or worsening signal or insufficient network speed,
+# plus whether there was a non-user, non-roaming disconnect soon after
+# connecting.
+################################################################################
+- id: 4044
+  metric_name: roam_to_insufficent_network_issue_counts
+  <<: *total_occurrence_counts_template__metric_portion
+  metric_dimensions:
+    - dimension: has_insufficient_signal
+      event_codes: *yes_no
+    - dimension: has_insufficient_data_rate
+      event_codes: *yes_no
+    - dimension: disconnect
+      event_codes: *yes_no
+    - dimension: imminent_disconnect
+      event_codes: *yes_no
+  reports:
+    - *total_occurrence_counts_template__default_report_1
+    # Counts per device can be used for a more detailed view when there is a
+    # change in the total count report for a combination of dimensions (ie for
+    # report 1). For example there could be a few devices heavily affected, or
+    # many devices slightly affected.
+    - id: 101
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
 
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
