@@ -1,0 +1,130 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c6c9790_be728c94",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5040,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-28T20:37:28Z",
+      "side": 1,
+      "message": "I know this is the reverse of what I suggested last time, but we received feedbacks from Cobalt folks that these anchors make it harder for them to perform privacy review, so I would recommend flattening these out.\n\nSorry about the churn.",
+      "range": {
+        "startLine": 5039,
+        "startChar": 0,
+        "endLine": 5040,
+        "endChar": 43
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb371efb_e0d8bb51",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5059,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-28T20:37:28Z",
+      "side": 1,
+      "message": "I would recommend either:\n\n(1) Flatten this out\n(2) Add a reusable histogram report to `total_occurrence_counts_template__custom` and use the corresponding anchors",
+      "range": {
+        "startLine": 5059,
+        "startChar": 7,
+        "endLine": 5059,
+        "endChar": 43
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5353f75b_32f48871",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5071,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-28T20:37:28Z",
+      "side": 1,
+      "message": "Consider using `device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion` with `device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms` instead of defining a new template.\n\nThe unit there is \"TenThousandth\" instead of \"percent\", so you would have to adjust your buckets a little bit (step size changed to `100` instead).",
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a4a2edbb_ede70b8b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5106,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-28T20:37:28Z",
+      "side": 1,
+      "message": "4044",
+      "range": {
+        "startLine": 5106,
+        "startChar": 6,
+        "endLine": 5106,
+        "endChar": 9
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a910348_042850e9",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5117,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-28T20:37:28Z",
+      "side": 1,
+      "message": "Is this just a subset of `disconnect`?",
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6c1425c_35394018",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5127,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-28T20:37:28Z",
+      "side": 1,
+      "message": "Just want to do a quick check that you want to produce histogram instead of just total count (i.e. you want sum per device per dimension instead of just sum per dimension)",
+      "range": {
+        "startLine": 5120,
+        "startChar": 0,
+        "endLine": 5127,
+        "endChar": 22
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
