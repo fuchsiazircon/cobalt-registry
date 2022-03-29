@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ff2e1cfc_8bb5a397",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5040,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2022-03-29T19:05:46Z",
+      "side": 1,
+      "message": "It\u0027s fine! By flatten out do you mean not use specific anchors? Should I only use an anchor in total_occurrence_counts_template__custom for a histogramt report?",
+      "parentUuid": "1c6c9790_be728c94",
+      "range": {
+        "startLine": 5039,
+        "startChar": 0,
+        "endLine": 5040,
+        "endChar": 43
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cb371efb_e0d8bb51",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
@@ -64,6 +88,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "59635503_b87853a9",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5071,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2022-03-29T19:05:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5353f75b_32f48871",
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a4a2edbb_ede70b8b",
@@ -77,6 +119,30 @@
       "writtenOn": "2022-03-28T20:37:28Z",
       "side": 1,
       "message": "4044",
+      "range": {
+        "startLine": 5106,
+        "startChar": 6,
+        "endLine": 5106,
+        "endChar": 9
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c029deb_a5f91a86",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5106,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2022-03-29T19:05:46Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a4a2edbb_ede70b8b",
       "range": {
         "startLine": 5106,
         "startChar": 6,
@@ -106,6 +172,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f967e1f7_2df53b59",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5117,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2022-03-29T19:05:46Z",
+      "side": 1,
+      "message": "imminent disconnect would be the device saw \u0027signal is poor and decreasing\u0027 within x time after roaming and disconnect would be an actual disconnect happened within x time after roaming. (I think x time would probably be 30 seconds)",
+      "parentUuid": "4a910348_042850e9",
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d6c1425c_35394018",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
@@ -117,6 +201,30 @@
       "writtenOn": "2022-03-28T20:37:28Z",
       "side": 1,
       "message": "Just want to do a quick check that you want to produce histogram instead of just total count (i.e. you want sum per device per dimension instead of just sum per dimension)",
+      "range": {
+        "startLine": 5120,
+        "startChar": 0,
+        "endLine": 5127,
+        "endChar": 22
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eb31f7cf_05ed1fc8",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5127,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2022-03-29T19:05:46Z",
+      "side": 1,
+      "message": "Originally I was thinking of doing it per device per dimensions and adding up that information to derive the sum for dimensions, thinking that the sum of dimensions would be useful as a starting point, and individual counts per device per dimensions would be useful for seeing if an increase in numbers come from a few devices that are in a bad place or from an increase in affected devices. Does that seem reasonable?\n\nI also just realized that going from per device to total would be more painful than I originally imagined, since I would have to multiply/add each index and count for a dimension. I am thinking it would be better to add another report type instead.",
+      "parentUuid": "d6c1425c_35394018",
       "range": {
         "startLine": 5120,
         "startChar": 0,
