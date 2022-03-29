@@ -187,6 +187,29 @@
       },
       "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3ecfff4_e683c4fd",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5130,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T23:07:51Z",
+      "side": 1,
+      "message": "The wordings here are a bit unclear. What do you mean by \"change for a combination of dimensions\". What graphs are you planning to create?",
+      "range": {
+        "startLine": 5128,
+        "startChar": 61,
+        "endLine": 5130,
+        "endChar": 76
+      },
+      "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
