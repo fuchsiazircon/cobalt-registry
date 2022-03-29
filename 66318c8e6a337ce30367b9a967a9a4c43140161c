@@ -96,6 +96,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e34eadb0_c8a854a5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5040,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T23:04:36Z",
+      "side": 1,
+      "message": "Yup!",
+      "parentUuid": "36943945_891dd008",
+      "range": {
+        "startLine": 5039,
+        "startChar": 0,
+        "endLine": 5040,
+        "endChar": 43
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cb371efb_e0d8bb51",
@@ -109,6 +133,30 @@
       "writtenOn": "2022-03-28T20:37:28Z",
       "side": 1,
       "message": "I would recommend either:\n\n(1) Flatten this out\n(2) Add a reusable histogram report to `total_occurrence_counts_template__custom` and use the corresponding anchors",
+      "range": {
+        "startLine": 5059,
+        "startChar": 7,
+        "endLine": 5059,
+        "endChar": 43
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e40a3ca_aaa93043",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5059,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T23:04:36Z",
+      "side": 1,
+      "message": "Done in latest patchset",
+      "parentUuid": "cb371efb_e0d8bb51",
       "range": {
         "startLine": 5059,
         "startChar": 7,
@@ -315,6 +363,30 @@
       "side": 1,
       "message": "It sounds to me like you want two different things, so yea, having two different report types here would be better.\n\nUse `total_occurrence_counts_template` with the default report and a custom histogram report (you\u0027ll need to define the anchor for a histogram report in `total_occurrence_counts_template__custom`)",
       "parentUuid": "eb31f7cf_05ed1fc8",
+      "range": {
+        "startLine": 5120,
+        "startChar": 0,
+        "endLine": 5127,
+        "endChar": 22
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e55a6953_fdcd241a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5127,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T23:04:36Z",
+      "side": 1,
+      "message": "Done in latest patchset.",
+      "parentUuid": "ff9a4c20_66f1a819",
       "range": {
         "startLine": 5120,
         "startChar": 0,
