@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36152ea7_0afcf5c1",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5079,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T19:21:26Z",
+      "side": 1,
+      "message": "Number of buckets should still be 101, right?",
+      "range": {
+        "startLine": 5079,
+        "startChar": 25,
+        "endLine": 5079,
+        "endChar": 29
+      },
+      "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57497375_046dfcee",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5082,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T19:21:26Z",
+      "side": 1,
+      "message": "Unindent this section by one.\n\nAlso nit: include `default_report_1`, too, but up to you.",
+      "range": {
+        "startLine": 5072,
+        "startChar": 0,
+        "endLine": 5082,
+        "endChar": 0
+      },
+      "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75dc0f7a_16dae2e7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5099,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T19:21:26Z",
+      "side": 1,
+      "message": "Ditto on number of buckets",
+      "range": {
+        "startLine": 5099,
+        "startChar": 25,
+        "endLine": 5099,
+        "endChar": 29
+      },
+      "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "732b3136_30420a00",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5102,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T19:21:26Z",
+      "side": 1,
+      "message": "Unindent this section by one.\n\nAlso nit: include `default_report_1`, too, but up to you.",
+      "range": {
+        "startLine": 5092,
+        "startChar": 0,
+        "endLine": 5102,
+        "endChar": 0
+      },
+      "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

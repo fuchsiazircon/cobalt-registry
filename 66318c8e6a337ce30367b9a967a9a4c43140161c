@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "64ac3513_976e45fd",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5040,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T19:21:26Z",
+      "side": 1,
+      "message": "Yea, you can either list the whole metric out without anchor (except for *ga_release_metadata), or add a histogram report to `total_occurrence_counts_template__custom` and use the anchors in similar way to how you defined `percent_good_roams`",
+      "parentUuid": "ff2e1cfc_8bb5a397",
+      "range": {
+        "startLine": 5039,
+        "startChar": 0,
+        "endLine": 5040,
+        "endChar": 43
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cb371efb_e0d8bb51",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 2
@@ -188,6 +212,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a0d512e_517964a6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5117,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T19:21:26Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "f967e1f7_2df53b59",
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d6c1425c_35394018",
@@ -225,6 +267,30 @@
       "side": 1,
       "message": "Originally I was thinking of doing it per device per dimensions and adding up that information to derive the sum for dimensions, thinking that the sum of dimensions would be useful as a starting point, and individual counts per device per dimensions would be useful for seeing if an increase in numbers come from a few devices that are in a bad place or from an increase in affected devices. Does that seem reasonable?\n\nI also just realized that going from per device to total would be more painful than I originally imagined, since I would have to multiply/add each index and count for a dimension. I am thinking it would be better to add another report type instead.",
       "parentUuid": "d6c1425c_35394018",
+      "range": {
+        "startLine": 5120,
+        "startChar": 0,
+        "endLine": 5127,
+        "endChar": 22
+      },
+      "revId": "66318c8e6a337ce30367b9a967a9a4c43140161c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff9a4c20_66f1a819",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 5127,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-29T19:21:26Z",
+      "side": 1,
+      "message": "It sounds to me like you want two different things, so yea, having two different report types here would be better.\n\nUse `total_occurrence_counts_template` with the default report and a custom histogram report (you\u0027ll need to define the anchor for a histogram report in `total_occurrence_counts_template__custom`)",
+      "parentUuid": "eb31f7cf_05ed1fc8",
       "range": {
         "startLine": 5120,
         "startChar": 0,
