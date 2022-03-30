@@ -234,6 +234,30 @@
       },
       "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "645dd7a6_5e886b6f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5130,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-03-30T17:56:46Z",
+      "side": 1,
+      "message": "Ah, in that case, you just need to elaborate that \"change\" here refers to \"change in the total count report\".",
+      "parentUuid": "54a4ca46_24d4a6ae",
+      "range": {
+        "startLine": 5128,
+        "startChar": 61,
+        "endLine": 5130,
+        "endChar": 76
+      },
+      "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
