@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b3bf226_dfe1cc3a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3316,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2022-03-30T17:31:37Z",
+      "side": 1,
+      "message": "ah got it",
+      "parentUuid": "f1d2c0fe_f1c6d250",
+      "range": {
+        "startLine": 3316,
+        "startChar": 11,
+        "endLine": 3316,
+        "endChar": 56
+      },
+      "revId": "8ce3a5588ac4614c025a89c6daedb520c3a5987d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "03b53a12_c196544a",
@@ -47,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "074453ca_e45fea49",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 5149,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2022-03-30T17:31:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "03b53a12_c196544a",
+      "range": {
+        "startLine": 5149,
+        "startChar": 34,
+        "endLine": 5149,
+        "endChar": 44
+      },
+      "revId": "8ce3a5588ac4614c025a89c6daedb520c3a5987d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0225d6a5_3b48ce29",
@@ -60,6 +108,24 @@
       "writtenOn": "2022-03-29T23:04:36Z",
       "side": 1,
       "message": "Nit: I would recommend using a larger ID (in case we add another default report to `total_occurrence_counts_template` and want to add it to this one)",
+      "revId": "8ce3a5588ac4614c025a89c6daedb520c3a5987d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f0c8282e_6c172e56",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 5151,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2022-03-30T17:31:37Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0225d6a5_3b48ce29",
       "revId": "8ce3a5588ac4614c025a89c6daedb520c3a5987d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }

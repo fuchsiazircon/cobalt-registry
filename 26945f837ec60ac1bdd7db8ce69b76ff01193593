@@ -210,6 +210,30 @@
       },
       "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54a4ca46_24d4a6ae",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 5130,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2022-03-30T17:31:37Z",
+      "side": 1,
+      "message": "I was assuming that the way the metrics would work is we would get the number of total counts or counts per device for [yes \u0027insufficient signal\u0027 not \u0027insufficient data rate\u0027, \u0027not disconnect\u0027, yes \u0027imminent disconnect\u0027], rather than the data being counts of occurrences of each dimension. So with the total counts I could make a graph with all of those combinations over time, or I could combine the data so that there is 1 line for each dimension (although there would be some overlap - some roams would be counted for multiple lines).\n\nThe second report data would be used to graph just one combination of dimensions such as [yes \u0027insufficient signal\u0027 not \u0027insufficient data rate\u0027, \u0027not disconnect\u0027, yes \u0027imminent disconnect\u0027] with the count per device over time. I imagine this would be used to look at specific dimensions if there is a change to a dimension in the total count graph",
+      "parentUuid": "d3ecfff4_e683c4fd",
+      "range": {
+        "startLine": 5128,
+        "startChar": 61,
+        "endLine": 5130,
+        "endChar": 76
+      },
+      "revId": "26945f837ec60ac1bdd7db8ce69b76ff01193593",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
