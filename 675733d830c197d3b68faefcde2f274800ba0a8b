@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ccee0c3c_5cb26398",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 5151,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-03-31T02:08:24Z",
+      "side": 1,
+      "message": "nit: I think the word \"large\" here is unneeded",
+      "range": {
+        "startLine": 5150,
+        "startChar": 46,
+        "endLine": 5151,
+        "endChar": 14
+      },
+      "revId": "675733d830c197d3b68faefcde2f274800ba0a8b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
