@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4bb23478_da324f88",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 478,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-04-01T22:27:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c609ea25_6ac8406e",
+      "range": {
+        "startLine": 478,
+        "startChar": 7,
+        "endLine": 478,
+        "endChar": 32
+      },
+      "revId": "f37e8ce9134c34939d2c044629285f4fd820f005",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e37306c4_2d2d12a6",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-03-24T21:53:34Z",
       "side": 1,
       "message": "do we need a zero unknown event for this? (also below)",
+      "range": {
+        "startLine": 689,
+        "startChar": 7,
+        "endLine": 689,
+        "endChar": 16
+      },
+      "revId": "f37e8ce9134c34939d2c044629285f4fd820f005",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3782b87d_aa255051",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 689,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-04-01T22:27:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e37306c4_2d2d12a6",
       "range": {
         "startLine": 689,
         "startChar": 7,
