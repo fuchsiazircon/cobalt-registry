@@ -16,6 +16,29 @@
       "message": "Taking this over from Zac while he is on vacation. \nPTAL.  Adding some metrics for parity and tracking the extent of a new issue from new firmware.  ",
       "revId": "6f4731ea493108f418a0525ed8f9ac812841d364",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc3bdef0_24f04768",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 650,
+      "author": {
+        "id": 7020
+      },
+      "writtenOn": "2022-04-04T22:34:53Z",
+      "side": 1,
+      "message": "nit: training blank.",
+      "range": {
+        "startLine": 650,
+        "startChar": 32,
+        "endLine": 650,
+        "endChar": 33
+      },
+      "revId": "6f4731ea493108f418a0525ed8f9ac812841d364",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
