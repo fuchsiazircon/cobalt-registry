@@ -62,7 +62,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 101
   metric_name: update_check_response_time_migrated
@@ -89,7 +89,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # update_check_interval
@@ -162,7 +162,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 102
   metric_name: update_check_interval_migrated
@@ -219,7 +219,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # update_duration
@@ -288,7 +288,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 103
   metric_name: update_duration_migrated
@@ -346,7 +346,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # update_duration_from_first_seen
@@ -394,7 +394,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 104
   metric_name: update_duration_from_first_seen_migrated
@@ -421,7 +421,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # update_check_failure
@@ -467,7 +467,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 105
   metric_name: update_check_failure_migrated
@@ -500,7 +500,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # requests_per_check
@@ -587,7 +587,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 106
   metric_name: requests_per_check_migrated
@@ -651,7 +651,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # attempts_to_successful_check
@@ -685,7 +685,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 107
   metric_name: attempts_to_successful_check_migrated
@@ -707,7 +707,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # waited_for_reboot_duration
@@ -743,7 +743,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 108
   metric_name: waited_for_reboot_duration_migrated
@@ -770,7 +770,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # failed_boot_attempts
@@ -805,7 +805,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 109
   metric_name: failed_boot_attempts_migrated
@@ -827,7 +827,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # update_check_failure_count
@@ -886,7 +886,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 110
   metric_name: update_check_failure_count_migrated
@@ -924,7 +924,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # update_check_performed
@@ -980,7 +980,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 111
   metric_name: update_check_performed_migrated
@@ -1004,7 +1004,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # omaha_event_lost
@@ -1057,7 +1057,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 112
   metric_name: omaha_event_lost_migrated
@@ -1081,7 +1081,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # attempts_per_device_day
@@ -1120,7 +1120,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 113
   metric_name: attempts_per_device_day_migrated
@@ -1144,7 +1144,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # attempts_to_reach_success
@@ -1183,7 +1183,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 - id: 114
   metric_name: attempts_to_reach_success_migrated
@@ -1207,7 +1207,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/03/30"
+    expiration_date: "2023/03/30"
 
 #####################################################################
 # update_check_opt_out_preference
