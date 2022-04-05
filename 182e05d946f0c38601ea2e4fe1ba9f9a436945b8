@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e283278_c4b3ec83",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 642,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-04-05T23:52:05Z",
+      "side": 1,
+      "message": "nit: Move the new metric definitions above these lines.  keeping the `deleted_metric_ids` field at the bottom makes it easier to find and maintain.",
+      "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40f92b48_045b4133",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 686,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-04-05T23:52:05Z",
+      "side": 1,
+      "message": "Optional: Just an fyi, whenever we use these names (for instance when generating tables and dashboards), the report name is always appended on to the metric name (i.e. \"avdtp_delay_report_in_nanoseconds.avdtp_delay_report_in_ns_means\").  So re-including the metric name within the report name is redundant and makes the table names longer.  Some teams like shorter names, while some like the redundancy, but I just thought it worth mentioning so that you can decide before the tables and dashboards start being used.",
+      "range": {
+        "startLine": 686,
+        "startChar": 19,
+        "endLine": 686,
+        "endChar": 43
+      },
+      "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac8b410c_77c1962d",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-04-05T23:52:05Z",
+      "side": 1,
+      "message": "Just to confirm, you only wanted 3 buckets, with the step multiplier of 10?  that means your bucket config will wind up being:  (-inf, 0); [0, 10ns); [10ns, 100ns); [100ns, 1000ns); [1000ns, inf).   \n\nThis means your maximum non-overflow bucket will only show up to 0.001ms, which is smaller than the 0.1ms that the doc string says the peer reports the delay in.",
+      "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
