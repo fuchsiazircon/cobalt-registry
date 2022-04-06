@@ -74,6 +74,24 @@
       "parentUuid": "ac8b410c_77c1962d",
       "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b55fb4ba_89ac5c09",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-04-06T17:41:39Z",
+      "side": 1,
+      "message": "As an FYI, practically users have found it very difficult to _change_ the histogram bucket config on a report after its already been released to devices in the field: go/tq-cobalt-registry-changes#modifying-histogram-buckets\n\nHowever it is fairly trivial to later add a second new report with a different bucket config, and then update any dashboards to point to this new report\u0027s table.  I\u0027m not sure what your timeline requirements are, but also be aware that additions/modifications to reports does require the change to be pushed out to devices, so if you need data from stable channel devices, leaving it out now and waiting to see what the mean/min/max received from the field could have a much longer lead time until you get a report with usable data.  Several of our other users have found it better to instead from the start add a couple different reports with different bucketing configs that they expect their data might be distributed in, then once they start receiving data, if one of them doesn\u0027t prove to be useful, deleting it.",
+      "parentUuid": "e190c7a0_3cb34f53",
+      "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
