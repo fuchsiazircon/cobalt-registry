@@ -56,6 +56,24 @@
       "message": "Just to confirm, you only wanted 3 buckets, with the step multiplier of 10?  that means your bucket config will wind up being:  (-inf, 0); [0, 10ns); [10ns, 100ns); [100ns, 1000ns); [1000ns, inf).   \n\nThis means your maximum non-overflow bucket will only show up to 0.001ms, which is smaller than the 0.1ms that the doc string says the peer reports the delay in.",
       "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e190c7a0_3cb34f53",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-04-06T14:35:25Z",
+      "side": 1,
+      "message": "Thanks for this catch. \n\nWe likely want this to be a linear set of buckets at evenly spaced intervals, up to a high value of.. ~2 seconds? I expect 100ms (100_000_000ns) buckets which would have us end up with 20 buckets and a reasonable distribution of the peer reports.\n\nBecause this is a snapshot going forward, we may be able to adjust these (and ignore older data since it will be confusing) after we have an idea of the stats.\n\nAlternately we can leave this out and add a new report after we have a good idea of the mean / max / min we are receiving from the field.",
+      "parentUuid": "ac8b410c_77c1962d",
+      "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
