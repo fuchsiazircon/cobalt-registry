@@ -92,6 +92,24 @@
       "parentUuid": "e190c7a0_3cb34f53",
       "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28cc1d0c_85bf4a8e",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-04-06T18:00:34Z",
+      "side": 1,
+      "message": "Thanks for that info Steve!  I think we should start with the linear 20-buckets at 100ms intervals plan then, and we can add a set of finer grain buckets if we need to later.",
+      "parentUuid": "b55fb4ba_89ac5c09",
+      "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
