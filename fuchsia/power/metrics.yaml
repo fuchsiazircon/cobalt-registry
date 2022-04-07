@@ -111,6 +111,22 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
       privacy_level: NO_ADDED_PRIVACY
+    - report_name: thermal_limit_result_unique_devices_1_day
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: thermal_limit_result_unique_devices_7_day
+      id: 3
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/02/13"
