@@ -105,6 +105,24 @@
       "parentUuid": "1418623c_3a141ba8",
       "revId": "0cacb721560e3b28e745cd66a6146cc0d7e78def",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5af71a1_ad10d3d7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2022-04-07T22:25:11Z",
+      "side": 1,
+      "message": "Thought some more about this, and I\u0027m planning to add a dashboard for the \"thermal_limit_result\" metric. I added a CL before this to add some new report types for the metric. So this CL will extend the expiration for that metric now as well.\n\nPlease acknowledge the change is still approved. Thanks!",
+      "parentUuid": "32c3b0ef_0d4cef48",
+      "revId": "0cacb721560e3b28e745cd66a6146cc0d7e78def",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
