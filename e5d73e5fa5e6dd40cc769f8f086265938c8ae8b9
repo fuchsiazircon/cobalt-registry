@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2179689_db3b1928",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 734,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-08T18:57:27Z",
+      "side": 1,
+      "message": "nit: typo whether",
+      "range": {
+        "startLine": 734,
+        "startChar": 73,
+        "endLine": 734,
+        "endChar": 79
+      },
+      "revId": "e5d73e5fa5e6dd40cc769f8f086265938c8ae8b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
