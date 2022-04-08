@@ -20,6 +20,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "5779f939_bc2d77ff",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 642,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-04-08T20:45:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5e283278_c4b3ec83",
+      "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "40f92b48_045b4133",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 7
@@ -108,6 +126,24 @@
       "side": 1,
       "message": "Thanks for that info Steve!  I think we should start with the linear 20-buckets at 100ms intervals plan then, and we can add a set of finer grain buckets if we need to later.",
       "parentUuid": "b55fb4ba_89ac5c09",
+      "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "80dbac8b_00d4e738",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 702,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-04-08T20:45:22Z",
+      "side": 1,
+      "message": "Thank you for catching this Steve. I missed that our units was in ns and not in ms \n -- my original plan was to have \u003c0ms, 0-10ms, 10ms-100ms 100ms-1000ms, 1000ms \u003c, but since our unit is in ns what I had would not have worked; thank you for catching this Steve! As Marie suggested, I have changed the bucketing to have linear 20 buckets at 100ms intervals instead.",
+      "parentUuid": "28cc1d0c_85bf4a8e",
       "revId": "182e05d946f0c38601ea2e4fe1ba9f9a436945b8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
