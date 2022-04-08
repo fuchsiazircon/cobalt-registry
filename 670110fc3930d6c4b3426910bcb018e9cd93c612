@@ -16,6 +16,24 @@
       "message": "nit: Is this format of having each field listed out on a separate line (as opposed to all within one [array]) something we\u0027re planning on transitioning to?  If not, usually would prefer to keep the same style as the rest of the file.",
       "revId": "670110fc3930d6c4b3426910bcb018e9cd93c612",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d562560_d2a38bb3",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 762,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-04-08T21:35:47Z",
+      "side": 1,
+      "message": "I think the other format looks ugly, but I agree consistency is more important.",
+      "parentUuid": "9333bbd2_d7eb57fe",
+      "revId": "670110fc3930d6c4b3426910bcb018e9cd93c612",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
