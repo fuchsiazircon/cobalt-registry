@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9333bbd2_d7eb57fe",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 762,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-04-08T21:26:22Z",
+      "side": 1,
+      "message": "nit: Is this format of having each field listed out on a separate line (as opposed to all within one [array]) something we\u0027re planning on transitioning to?  If not, usually would prefer to keep the same style as the rest of the file.",
+      "revId": "670110fc3930d6c4b3426910bcb018e9cd93c612",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
