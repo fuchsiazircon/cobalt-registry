@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc0ded8c_40d38526",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5095
+      },
+      "writtenOn": "2022-04-13T00:07:14Z",
+      "side": 1,
+      "message": "Back port these stats to F6.1. These stats are used by LAPIS.",
+      "revId": "298eeb3ac709a1c49f6081dc457cb89a4a13b4fe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
