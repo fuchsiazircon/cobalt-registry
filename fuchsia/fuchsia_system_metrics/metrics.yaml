@@ -755,6 +755,7 @@ metric_definitions:
       report_type: STRING_COUNTS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       privacy_level: NO_ADDED_PRIVACY
+      string_buffer_max: 500 # 400/hour + 100 buffer
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"

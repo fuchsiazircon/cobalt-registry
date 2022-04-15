@@ -304,6 +304,7 @@ metric_definitions:
       id: 1
       report_type: STRING_COUNTS
       privacy_level: NO_ADDED_PRIVACY
+      string_buffer_max: 20
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -423,6 +424,7 @@ metric_definitions:
       id: 1
       report_type: STRING_COUNTS
       privacy_level: NO_ADDED_PRIVACY
+      string_buffer_max: 20
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -2348,6 +2350,7 @@ metric_definitions:
       id: 1
       report_type: STRING_COUNTS
       privacy_level: NO_ADDED_PRIVACY
+      string_buffer_max: 20
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -3642,6 +3645,7 @@ metric_definitions:
         id: 1
         report_type: STRING_COUNTS
         privacy_level: NO_ADDED_PRIVACY
+        string_buffer_max: 20
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
 
 # Example of how to use above metric's smaller anchors together.
@@ -3674,12 +3678,14 @@ metric_definitions:
         id: 1
         report_type: STRING_COUNTS
         privacy_level: NO_ADDED_PRIVACY
+        string_buffer_max: 20
         system_profile_field: [BOARD_NAME, CHANNEL]
       - &log_once_per_string_daily_string_counts_metric_template__default_report_2
         report_name: device_daily_string_counts_system_ver
         id: 2
         report_type: STRING_COUNTS
         privacy_level: NO_ADDED_PRIVACY
+        string_buffer_max: 20
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
 
 # Example of how to use above metric's smaller anchors together.

@@ -123,11 +123,13 @@ metric_definitions:
       id: 1
       report_type: STRING_COUNTS
       privacy_level: NO_ADDED_PRIVACY
+      string_buffer_max: 30
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: error_counts_privacy
       id: 2
       report_type: STRING_COUNTS
       privacy_level: LOW_PRIVACY
+      string_buffer_max: 30
       max_count: 10
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: unique_error
@@ -135,6 +137,7 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_STRING_COUNTS
       system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
+      string_buffer_max: 30
       local_aggregation_period: WINDOW_7_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: unique_error_with_privacy
@@ -142,6 +145,7 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_STRING_COUNTS
       system_profile_selection: SELECT_LAST
       privacy_level: LOW_PRIVACY
+      string_buffer_max: 30
       local_aggregation_period: WINDOW_7_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
