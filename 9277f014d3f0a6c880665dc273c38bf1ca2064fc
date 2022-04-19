@@ -16,6 +16,24 @@
       "message": "Blocked on fxr/670422.",
       "revId": "9277f014d3f0a6c880665dc273c38bf1ca2064fc",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4c724e2_aaf2f201",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-19T22:54:48Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c333b67_c63302ba",
+      "revId": "9277f014d3f0a6c880665dc273c38bf1ca2064fc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
