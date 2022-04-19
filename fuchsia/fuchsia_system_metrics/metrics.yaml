@@ -746,15 +746,14 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions: *gelc_dimensions
   string_candidate_file: fuchsia/fuchsia_system_metrics/error_log_file_paths.txt
-  # STRING metrics are uploaded hourly
-  # This metric is estimated to receive 100 errors/15 minutes (~400/hour)
-  string_buffer_max: 500 # 400/hour + 100 buffer
   reports:
     - report_name: granular_error_log_stats
       id: 1
       report_type: STRING_COUNTS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       privacy_level: NO_ADDED_PRIVACY
+    # STRING_COUNT reports are uploaded hourly
+    # This report is estimated to receive 100 errors/15 minutes (~400/hour)
       string_buffer_max: 500 # 400/hour + 100 buffer
   meta_data:
     max_release_stage: GA

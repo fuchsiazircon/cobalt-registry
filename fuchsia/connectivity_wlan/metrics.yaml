@@ -298,7 +298,6 @@ metric_definitions:
         4: From26To40
         5: MoreThan40
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  string_buffer_max: 20
   reports:
     - report_name: connection_result
       id: 1
@@ -418,7 +417,6 @@ metric_definitions:
   metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
   metric_dimensions: *cf_dimensions
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  string_buffer_max: 20
   reports:
     - report_name: connection_failure
       id: 1
@@ -2344,7 +2342,6 @@ metric_definitions:
   metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
   metric_dimensions: *dcb_dimensions
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  string_buffer_max: 20
   reports:
     - report_name: disconnect_count_breakdown
       id: 1
@@ -3633,7 +3630,6 @@ metric_definitions:
 - id: 912
   metric_name: fleetwide_string_counts_metric_template
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  string_buffer_max: 20
   <<: &fleetwide_string_counts_metric_template
     <<: &fleetwide_string_counts_metric_template__metric_portion
       metric_type: STRING
@@ -3654,7 +3650,6 @@ metric_definitions:
 - id: 913
   metric_name: fleetwide_string_counts_metric_template__custom
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  string_buffer_max: 20
   <<: *fleetwide_string_counts_metric_template__metric_portion
   reports:
     - *fleetwide_string_counts_metric_template__default_report_1
@@ -3666,7 +3661,6 @@ metric_definitions:
 - id: 914
   metric_name: log_string_once_metric_template
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  string_buffer_max: 20
   <<: &log_once_per_string_daily_string_counts_metric_template
     <<: &log_once_per_string_daily_string_counts_metric_template__metric_portion
       metric_type: STRING
@@ -3694,7 +3688,6 @@ metric_definitions:
 - id: 915
   metric_name: log_string_once_metric_template__custom
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  string_buffer_max: 20
   <<: *log_once_per_string_daily_string_counts_metric_template__metric_portion
   reports:
     - *log_once_per_string_daily_string_counts_metric_template__default_report_1
@@ -4771,7 +4764,6 @@ metric_definitions:
 - id: 4024
   metric_name: successful_connect_per_oui
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  string_buffer_max: 20
   <<: *fleetwide_string_counts_metric_template
 
 ################################################################################
@@ -5274,7 +5266,6 @@ metric_definitions:
 - id: 5010
   metric_name: device_connected_to_ap_oui
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  string_buffer_max: 20
   <<: *log_once_per_string_daily_string_counts_metric_template
 
 # Deleted metric IDs that must not be reused.

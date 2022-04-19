@@ -1452,7 +1452,6 @@ metric_definitions:
   metric_name: version_migrated
   metric_type: STRING
   string_candidate_file: fuchsia/local_storage/versions.txt
-  string_buffer_max: 10
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions: *v_dimensions
   reports:

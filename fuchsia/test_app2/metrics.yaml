@@ -110,7 +110,6 @@ metric_definitions:
         9: Unknown
       max_event_code: 9
   string_candidate_file: fuchsia/test_app2/application_names.txt
-  string_buffer_max: 30
   reports:
     #####################################################################
     # error_counts
