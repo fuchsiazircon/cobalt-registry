@@ -3636,12 +3636,21 @@ metric_definitions:
       metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
       <<: *ga_release_metadata
     reports:
-      - &fleetwide_string_counts_metric_template__default_report_1
+      - &fleetwide_string_counts_metric_template__default_string_counts_report_1
         report_name: string_counts
         id: 1
         report_type: STRING_COUNTS
         privacy_level: NO_ADDED_PRIVACY
         string_buffer_max: 20
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - &fleetwide_string_counts_metric_template_default_unique_device_string_counts_report_1
+        report_name: unique_device_string_counts
+        id: 2
+        report_type: UNIQUE_DEVICE_STRING_COUNTS
+        system_profile_selection: SELECT_LAST
+        privacy_level: NO_ADDED_PRIVACY
+        string_buffer_max: 20
+        local_aggregation_period: WINDOW_1_DAY
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
 
 # Example of how to use above metric's smaller anchors together.
@@ -3652,7 +3661,8 @@ metric_definitions:
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
   <<: *fleetwide_string_counts_metric_template__metric_portion
   reports:
-    - *fleetwide_string_counts_metric_template__default_report_1
+    - *fleetwide_string_counts_metric_template__default_string_counts_report_1
+    - *fleetwide_string_counts_metric_template_default_unique_device_string_counts_report_1
 
 # Setup that imitates UNIQUE_DEVICE_COUNTS local aggregation for string
 # metric, by logging only once. As such, two reports are generated, one
@@ -3667,6 +3677,9 @@ metric_definitions:
       metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
       <<: *ga_release_metadata
     reports:
+      # TODO (Bug: fxb/98997): remove reports with report type
+      # STRING_COUNTS, once the UNIQUE_DEVICE_STRING_COUNTS reports are
+      # verified.
       - &log_once_per_string_daily_string_counts_metric_template__default_report_1
         report_name: device_daily_string_counts
         id: 1
@@ -3680,6 +3693,24 @@ metric_definitions:
         report_type: STRING_COUNTS
         privacy_level: NO_ADDED_PRIVACY
         string_buffer_max: 20
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
+      - &log_once_per_string_daily_unique_device_string_counts_metric_template__default_report_1
+        report_name: device_daily_string_counts
+        id: 1
+        report_type: UNIQUE_DEVICE_STRING_COUNTS
+        system_profile_selection: SELECT_LAST
+        privacy_level: NO_ADDED_PRIVACY
+        string_buffer_max: 20
+        local_aggregation_period: WINDOW_1_DAY
+        system_profile_field: [BOARD_NAME, CHANNEL]
+      - &log_once_per_string_daily_unique_device_string_counts_metric_template__default_report_2
+        report_name: device_daily_string_counts_system_ver
+        id: 2
+        report_type: UNIQUE_DEVICE_STRING_COUNTS
+        system_profile_selection: SELECT_LAST
+        privacy_level: NO_ADDED_PRIVACY
+        string_buffer_max: 20
+        local_aggregation_period: WINDOW_1_DAY
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
 
 # Example of how to use above metric's smaller anchors together.
