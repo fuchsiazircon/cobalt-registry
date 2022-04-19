@@ -3676,16 +3676,20 @@ metric_definitions:
       - &log_once_per_string_daily_string_counts_metric_template__default_report_1
         report_name: device_daily_string_counts
         id: 1
-        report_type: STRING_COUNTS
+        report_type: UNIQUE_DEVICE_STRING_COUNTS
+        system_profile_selection: SELECT_LAST
         privacy_level: NO_ADDED_PRIVACY
         string_buffer_max: 20
+        local_aggregation_period: WINDOW_1_DAY
         system_profile_field: [BOARD_NAME, CHANNEL]
       - &log_once_per_string_daily_string_counts_metric_template__default_report_2
         report_name: device_daily_string_counts_system_ver
         id: 2
-        report_type: STRING_COUNTS
+        report_type: UNIQUE_DEVICE_STRING_COUNTS
+        system_profile_selection: SELECT_LAST
         privacy_level: NO_ADDED_PRIVACY
         string_buffer_max: 20
+        local_aggregation_period: WINDOW_1_DAY
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
 
 # Example of how to use above metric's smaller anchors together.
