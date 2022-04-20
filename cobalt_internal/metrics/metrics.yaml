@@ -299,6 +299,11 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: fleetwide_means
+      id: 3
+      report_type: FLEETWIDE_MEANS
+      privacy_level:NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/05/06"
