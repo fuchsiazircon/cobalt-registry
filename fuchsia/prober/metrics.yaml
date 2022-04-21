@@ -86,6 +86,18 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM, EXPERIMENT_IDS]
       experiment_id: [48954961, 48954962]
+    - report_name: error_counts_privacy_poisson
+      id: 4
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: LOW_PRIVACY
+      use_poisson_mechanism_for_privacy: true
+      # Max is 1 error per second.
+      min_value: 0
+      max_value: 3600
+      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
+      poisson_mean: 0.00160138
+      num_index_points: 10
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2022/04/08"
