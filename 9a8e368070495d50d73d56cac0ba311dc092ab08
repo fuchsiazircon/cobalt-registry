@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e462e49f_35852e6d",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 30026
+      },
+      "writtenOn": "2022-04-21T18:17:02Z",
+      "side": 1,
+      "message": "ack; updated the title",
+      "parentUuid": "9cf151e5_d577a93c",
+      "range": {
+        "startLine": 202,
+        "startChar": 15,
+        "endLine": 202,
+        "endChar": 30
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9dfaff76_37d4887c",
         "filename": "fuchsia/camera/metrics.yaml",
         "patchSetId": 3
@@ -54,6 +78,30 @@
       "writtenOn": "2022-04-21T16:43:42Z",
       "side": 1,
       "message": "If there\u0027s no failure, what are you going to pass for the FailureType?",
+      "range": {
+        "startLine": 207,
+        "startChar": 0,
+        "endLine": 207,
+        "endChar": 4
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0114b43_a9973526",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 30026
+      },
+      "writtenOn": "2022-04-21T18:17:02Z",
+      "side": 1,
+      "message": "Updated the dimension name to be clearer. The type is still relevant, since it indicates the conditions were encountered for a potential failure, but it did not occur. For example, the pipeline is set up to stream frames and it *does* start streaming successfully, that would be FramesStuck/Success.",
+      "parentUuid": "9dfaff76_37d4887c",
       "range": {
         "startLine": 207,
         "startChar": 0,
@@ -89,6 +137,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3930869c_9807462f",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 30026
+      },
+      "writtenOn": "2022-04-21T18:17:02Z",
+      "side": 1,
+      "message": "updated the name. but I do want the events to be non-disjoint. I added some clarification to the conditions and success/failure criteria to the test type dimension.",
+      "parentUuid": "9c7366b5_e88e02f1",
+      "range": {
+        "startLine": 215,
+        "startChar": 11,
+        "endLine": 216,
+        "endChar": 29
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3feae9a9_bad058e8",
         "filename": "fuchsia/camera/metrics.yaml",
         "patchSetId": 3
@@ -100,6 +172,30 @@
       "writtenOn": "2022-04-21T16:44:37Z",
       "side": 1,
       "message": "BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL\n\nI am surprised we would need all the other ones - this seems very Fuchsia specific with no Fuchsia-agnostic consumer of the data",
+      "range": {
+        "startLine": 235,
+        "startChar": 29,
+        "endLine": 235,
+        "endChar": 107
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "08696684_b594891e",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 30026
+      },
+      "writtenOn": "2022-04-21T18:17:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3feae9a9_bad058e8",
       "range": {
         "startLine": 235,
         "startChar": 29,
@@ -123,6 +219,30 @@
       "writtenOn": "2022-04-21T16:44:37Z",
       "side": 1,
       "message": "I would have gone with REPORT_ALL given that it\u0027s what per_device_statistics would end up using, but if you intend to aggregate per_device_counts across system profiles then SELECT_LAST is indeed better.",
+      "range": {
+        "startLine": 240,
+        "startChar": 32,
+        "endLine": 240,
+        "endChar": 43
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "74cbeaea_fa8b3d48",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 30026
+      },
+      "writtenOn": "2022-04-21T18:17:02Z",
+      "side": 1,
+      "message": "per offline discussion, SELECT_LAST is indeed what I want - if a canary device runs 20 different builds in a day, I only want it to count as a single device. NUMERIC_STATS does not support this option, otherwise I\u0027d use it there, too.",
+      "parentUuid": "6dab1757_6791d3a7",
       "range": {
         "startLine": 240,
         "startChar": 32,
