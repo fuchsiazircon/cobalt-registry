@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "38e30c68_b6acc840",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-21T23:21:33Z",
+      "side": 1,
+      "message": "Hi Alex, ptal. I checked that Fuchsia builds and cobalt_testapp_no_network passes with this change.\n\nBtw, I know that the parameters here were computed for a sparsity of 9 rather than this metric\u0027s sparsity of 10. I think it\u0027s fine for now since this is fake data and we just want to make sure the output is reasonable.",
+      "revId": "cdf2acd9c3f0e358d3b22a06b56c9f483716d80e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
