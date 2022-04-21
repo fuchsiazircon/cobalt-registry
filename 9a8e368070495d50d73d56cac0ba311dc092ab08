@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6eb76bb_b03c71cd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-21T16:44:37Z",
+      "side": 1,
+      "message": "+Cameron for Privacy-Approval",
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9cf151e5_d577a93c",
@@ -42,6 +59,75 @@
         "startChar": 0,
         "endLine": 207,
         "endChar": 4
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9c7366b5_e88e02f1",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-21T16:44:37Z",
+      "side": 1,
+      "message": "wouldn\u0027t Failure/Success or Failure/Attempt be clearer?\n\nthe choice between always logging (attempt) and disjoint logging (success) really depends on the client - it\u0027s sometimes easier to track the attempt over the success, e.g., the success is when no \"async\" failures happened",
+      "range": {
+        "startLine": 215,
+        "startChar": 11,
+        "endLine": 216,
+        "endChar": 29
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3feae9a9_bad058e8",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-21T16:44:37Z",
+      "side": 1,
+      "message": "BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL\n\nI am surprised we would need all the other ones - this seems very Fuchsia specific with no Fuchsia-agnostic consumer of the data",
+      "range": {
+        "startLine": 235,
+        "startChar": 29,
+        "endLine": 235,
+        "endChar": 107
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6dab1757_6791d3a7",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-21T16:44:37Z",
+      "side": 1,
+      "message": "I would have gone with REPORT_ALL given that it\u0027s what per_device_statistics would end up using, but if you intend to aggregate per_device_counts across system profiles then SELECT_LAST is indeed better.",
+      "range": {
+        "startLine": 240,
+        "startChar": 32,
+        "endLine": 240,
+        "endChar": 43
       },
       "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
