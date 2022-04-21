@@ -159,6 +159,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "132d9fcf_3d6fa43a",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-21T18:28:41Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "3930869c_9807462f",
+      "range": {
+        "startLine": 215,
+        "startChar": 11,
+        "endLine": 216,
+        "endChar": 29
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3feae9a9_bad058e8",
@@ -243,6 +267,30 @@
       "side": 1,
       "message": "per offline discussion, SELECT_LAST is indeed what I want - if a canary device runs 20 different builds in a day, I only want it to count as a single device. NUMERIC_STATS does not support this option, otherwise I\u0027d use it there, too.",
       "parentUuid": "6dab1757_6791d3a7",
+      "range": {
+        "startLine": 240,
+        "startChar": 32,
+        "endLine": 240,
+        "endChar": 43
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "170af8be_bb9dcf46",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 240,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-21T18:28:41Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "74cbeaea_fa8b3d48",
       "range": {
         "startLine": 240,
         "startChar": 32,
