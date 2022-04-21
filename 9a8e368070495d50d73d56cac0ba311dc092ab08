@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cf151e5_d577a93c",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-04-21T16:43:42Z",
+      "side": 1,
+      "message": "Seems strange to log something called a \"camera failure\" if there is no failure. Perhaps the metric name should reflect that a risky situation occurred.",
+      "range": {
+        "startLine": 202,
+        "startChar": 15,
+        "endLine": 202,
+        "endChar": 30
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9dfaff76_37d4887c",
+        "filename": "fuchsia/camera/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-04-21T16:43:42Z",
+      "side": 1,
+      "message": "If there\u0027s no failure, what are you going to pass for the FailureType?",
+      "range": {
+        "startLine": 207,
+        "startChar": 0,
+        "endLine": 207,
+        "endChar": 4
+      },
+      "revId": "9a8e368070495d50d73d56cac0ba311dc092ab08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
