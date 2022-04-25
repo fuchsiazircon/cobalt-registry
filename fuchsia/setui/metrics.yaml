@@ -9,7 +9,7 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 2
+# Next Metric ID: 3
 #####################################################################
 
 #####################################################################
@@ -26,7 +26,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions:
     - dimension: setting
-      event_codes:
+      event_codes: &settings
         0: Unknown
         1: Accessibility
         2: Audio
@@ -40,6 +40,8 @@ metric_definitions:
         10: NightMode
         11: Privacy
         12: Setup
+        13: Keyboard
+        14: LightSensor
   reports:
       #####################################################################
       # per_device_counts
@@ -65,3 +67,65 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/10/31"
+
+#####################################################################
+# request_responses
+#
+# Records the number of times a particular response type is given
+# as a reply to a request to the setui service on a given device in
+# a particular day. A new event will be logged every hour via a
+# Sampler config if there are any new responses in that hour.
+#####################################################################
+- id: 2
+  metric_name: request_responses
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: setting
+      event_codes: *settings
+    - dimension: response_type
+      event_codes:
+        0: Unknown
+        1: OkSome
+        2: OkNone
+        3: UnimplementedRequest
+        4: StorageFailure
+        5: InitFailure
+        6: RestoreFailure
+        7: InvalidArgument
+        8: IncompatibleArguments
+        9: ExternalFailure
+        10: UnhandledType
+        11: DeliveryError
+        12: UnexpectedError
+        13: UndeliverableError
+        14: UnsupportedError
+        15: CommunicationError
+        16: IrrecoverableError
+        17: TimeoutError
+  reports:
+      #####################################################################
+      # per_device_counts
+      #
+      # Gives a histogram of the number of failures per device. The buckets
+      # increase exponentially in size by powers of 2, up to 10 buckets.
+      # This helps determine the frequency of types of responses.
+      #####################################################################
+    - report_name: per_device_counts
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      local_aggregation_period: WINDOW_1_DAY
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          # past 1 + 2 ^ 10  = 1025 responses, it will be in the overflow bucket.
+          num_buckets: 10
+          # The power to which the step increases by.
+          step_multiplier: 2
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/04/21"
