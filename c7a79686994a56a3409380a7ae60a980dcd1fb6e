@@ -52,6 +52,41 @@
       "parentUuid": "3c9830b1_f01fda0c",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "182b516c_f036d286",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-26T21:46:07Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "b98eeb08_cbc8feec",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07a7ab86_8bfd13c9",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-26T21:46:07Z",
+      "side": 1,
+      "message": "Could you add these reports to the template at ID 913 as well? Then add a replacement metric for \"device connected to AP OUI\" that uses template 913.",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
