@@ -141,6 +141,24 @@
       "parentUuid": "dfff935b_9f2157bb",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bf5064d0_686a1817",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-26T22:50:01Z",
+      "side": 1,
+      "message": "I\u0027ve also created a bug (fxb/98997) for the removal of the string_counts report, for tracking.",
+      "parentUuid": "6143f4e6_0b83019e",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
