@@ -195,6 +195,24 @@
       "parentUuid": "bf5064d0_686a1817",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "997bd336_9b8fade4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-26T23:46:40Z",
+      "side": 1,
+      "message": "I can revert it, but are you sure you don\u0027t want to have both reports for a smoother transition?",
+      "parentUuid": "fcb94be5_196091e7",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
