@@ -72,6 +72,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b55fb51_018265d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-26T22:17:28Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "182b516c_f036d286",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "07a7ab86_8bfd13c9",
@@ -103,6 +121,24 @@
       "side": 1,
       "message": "Then for fxr/672997, keep the old workaround, but log the new metric as well. Later on we (WLAN) will remove the old workaround.",
       "parentUuid": "07a7ab86_8bfd13c9",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6143f4e6_0b83019e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-26T22:17:28Z",
+      "side": 1,
+      "message": "Okay sounds good, I will also put a TODO for the removal of the workaround.",
+      "parentUuid": "dfff935b_9f2157bb",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
