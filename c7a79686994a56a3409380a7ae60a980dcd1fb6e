@@ -87,6 +87,24 @@
       "message": "Could you add these reports to the template at ID 913 as well? Then add a replacement metric for \"device connected to AP OUI\" that uses template 913.",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfff935b_9f2157bb",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-26T21:48:01Z",
+      "side": 1,
+      "message": "Then for fxr/672997, keep the old workaround, but log the new metric as well. Later on we (WLAN) will remove the old workaround.",
+      "parentUuid": "07a7ab86_8bfd13c9",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
