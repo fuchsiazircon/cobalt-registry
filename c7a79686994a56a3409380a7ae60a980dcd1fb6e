@@ -34,6 +34,24 @@
       "parentUuid": "3c9830b1_f01fda0c",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b98eeb08_cbc8feec",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-26T21:08:04Z",
+      "side": 1,
+      "message": "The two report types do have the same columns, but they don\u0027t use the same schema for on-device aggregation, so for each device there will be a period of time (a short time, but not necessarily coordinated cleanly between devices) where the on-device data for the new report type may not reflect the device\u0027s actual activity.\n\nAdding two new reports will be cleaner, since a device will only start contributing to a new report once it gets the updated version of the registry. Since the old and new reports should produce identical data, I think it would be a good idea to keep the old reports for at least a short time, and remove them later once the new reports are verified.",
+      "parentUuid": "3c9830b1_f01fda0c",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
