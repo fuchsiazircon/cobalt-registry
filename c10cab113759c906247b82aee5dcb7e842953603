@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad5ea579_f43b6dee",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3650,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-26T23:19:20Z",
+      "side": 1,
+      "message": "Looks like the convention is 2 underscores after `template`.",
+      "range": {
+        "startLine": 3650,
+        "startChar": 48,
+        "endLine": 3650,
+        "endChar": 49
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce27d6d7_e2244c50",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3656,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-26T23:19:20Z",
+      "side": 1,
+      "message": "Just making sure, should the `string_buffer_max` for this daily report be the same as the max for the hourly report above, or bigger?",
+      "range": {
+        "startLine": 3656,
+        "startChar": 8,
+        "endLine": 3656,
+        "endChar": 29
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "92c57153_0220ffa6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3704,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-26T23:19:20Z",
+      "side": 1,
+      "message": "It\u0027s problematic to reuse report names within a metric, since the generated table and script names are based on the customer/project/metric/report names, so the new reports should be renamed.",
+      "range": {
+        "startLine": 3704,
+        "startChar": 8,
+        "endLine": 3704,
+        "endChar": 47
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24f7df97_afb78dc5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3705,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-26T23:19:20Z",
+      "side": 1,
+      "message": "--\u003e id: 3 (report IDs should be unique within a metric)",
+      "range": {
+        "startLine": 3705,
+        "startChar": 7,
+        "endLine": 3705,
+        "endChar": 13
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c5aaa90_ad83acdc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3714,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-26T23:19:20Z",
+      "side": 1,
+      "message": "--\u003e id: 4",
+      "range": {
+        "startLine": 3714,
+        "startChar": 7,
+        "endLine": 3714,
+        "endChar": 13
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
