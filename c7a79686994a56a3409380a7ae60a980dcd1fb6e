@@ -177,6 +177,24 @@
       "parentUuid": "bf5064d0_686a1817",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fcb94be5_196091e7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-26T23:37:34Z",
+      "side": 1,
+      "message": "Sorry for the back and forth, but comparing between patchset 1 and patchset 5, I feel that I prefer the former. Could you revert it to patchset 1? Then I just have a few nits on anchor names.\n\nI believe we can just check in patchset 1 and hold off submitting fxr/672997 until this one is live.",
+      "parentUuid": "bf5064d0_686a1817",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
