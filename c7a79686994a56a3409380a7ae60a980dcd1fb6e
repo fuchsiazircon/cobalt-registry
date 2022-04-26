@@ -16,6 +16,24 @@
       "message": "Will it be a problem for Cobalt backend to change the report type? Do the two reports output the same columns?",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "20e342ec_300446a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-26T20:59:37Z",
+      "side": 1,
+      "message": "@pesk correct me if I\u0027m wrong, Cobalt backend already has support for UNIQUE_DEVICE_STRING_COUNTS and should not need change, the backend will respect the report type and handle it appropriately. The two reports both output the same columns.",
+      "parentUuid": "3c9830b1_f01fda0c",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
