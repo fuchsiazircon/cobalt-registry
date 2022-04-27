@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "59e5abf1_c195ae84",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-04-27T19:37:28Z",
+      "side": 1,
+      "message": "Ah fair, will remove",
+      "parentUuid": "ef118b58_45573e36",
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "1a2ee1db_e9f50e0a",
@@ -35,6 +53,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2286062d_8595e30e",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-04-27T19:37:28Z",
+      "side": 1,
+      "message": "This one is just a default to catch any time we fail to set it before writing to inspect, or if we add a new variant that we forget to update in other places.",
+      "parentUuid": "1a2ee1db_e9f50e0a",
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b5d2ebb5_1b36d7af",
@@ -48,6 +84,30 @@
       "writtenOn": "2022-04-27T19:30:43Z",
       "side": 1,
       "message": "What does the expiration date mean here?",
+      "range": {
+        "startLine": 147,
+        "startChar": 4,
+        "endLine": 147,
+        "endChar": 19
+      },
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "732c69eb_f2848842",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-04-27T19:37:28Z",
+      "side": 1,
+      "message": "I\u0027m not sure exactly, our other report expires on 2022/10/31, so I just set it to a year out. Will look at the cobalt definition",
+      "parentUuid": "b5d2ebb5_1b36d7af",
       "range": {
         "startLine": 147,
         "startChar": 4,
