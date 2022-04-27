@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef118b58_45573e36",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-04-27T18:45:40Z",
+      "side": 1,
+      "message": "Unknown is only used for tests (it\u0027s cfg\u0027ed out in non-test builds). I think we can remove it from here, right?",
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a2ee1db_e9f50e0a",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 101,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-04-27T18:45:40Z",
+      "side": 1,
+      "message": "Is this one also tied to tests or is this our general fallback error?",
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
