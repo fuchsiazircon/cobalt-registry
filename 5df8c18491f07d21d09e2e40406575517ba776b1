@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ebb4e57_dd3aa71a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-04-27T22:47:24Z",
+      "side": 1,
+      "message": "@frousseau, do you know if it would break anything if we submitted this before the sampler/inspect code is actually there?",
+      "revId": "5df8c18491f07d21d09e2e40406575517ba776b1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
