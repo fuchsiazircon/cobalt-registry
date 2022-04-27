@@ -242,6 +242,30 @@
       },
       "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f4e45eef_17eccf8a",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-27T22:59:52Z",
+      "side": 1,
+      "message": "Note that you will receive an email when metrics are about to expire.",
+      "parentUuid": "e9651592_82865322",
+      "range": {
+        "startLine": 147,
+        "startChar": 4,
+        "endLine": 147,
+        "endChar": 19
+      },
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
