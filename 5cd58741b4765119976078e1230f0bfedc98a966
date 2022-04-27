@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "614f9f03_796c02c6",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-27T23:54:21Z",
+      "side": 1,
+      "message": "I don\u0027t think it\u0027s safe to re-order values like this - consider adding Keyboard and LightSensor at the end",
+      "range": {
+        "startLine": 39,
+        "startChar": 11,
+        "endLine": 44,
+        "endChar": 17
+      },
+      "revId": "5cd58741b4765119976078e1230f0bfedc98a966",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
