@@ -194,6 +194,30 @@
       },
       "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "16e79aae_17c1c82c",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-04-27T22:49:38Z",
+      "side": 1,
+      "message": "Hmm, seems we\u0027re not far from the previous metric expiring then. Could you file a bug to consider refreshing our metrics? Can be unassigned for now, but set the NextActionDate to beginning of October, I suppose.",
+      "parentUuid": "68fe167d_9bbc743f",
+      "range": {
+        "startLine": 147,
+        "startChar": 4,
+        "endLine": 147,
+        "endChar": 19
+      },
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
