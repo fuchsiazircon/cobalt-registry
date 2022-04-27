@@ -116,6 +116,30 @@
       },
       "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "68fe167d_9bbc743f",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-04-27T19:39:31Z",
+      "side": 1,
+      "message": "Apparently it\u0027s the end date for validity of the metric, so I would guess we have to keep updating it. The documentation says it may be at most one year in the future",
+      "parentUuid": "732c69eb_f2848842",
+      "range": {
+        "startLine": 147,
+        "startChar": 4,
+        "endLine": 147,
+        "endChar": 19
+      },
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
