@@ -22,6 +22,30 @@
       },
       "revId": "5cd58741b4765119976078e1230f0bfedc98a966",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bbda22c2_74551adc",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-27T23:57:26Z",
+      "side": 1,
+      "message": "This would cause any data reported from a client with the old ordering to be misattributed so it would only be safe if we could guarantee 9-12 have never been reported before, which is likely not the case.",
+      "parentUuid": "614f9f03_796c02c6",
+      "range": {
+        "startLine": 39,
+        "startChar": 11,
+        "endLine": 44,
+        "endChar": 17
+      },
+      "revId": "5cd58741b4765119976078e1230f0bfedc98a966",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
