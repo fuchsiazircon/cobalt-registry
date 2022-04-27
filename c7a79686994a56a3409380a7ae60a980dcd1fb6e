@@ -249,6 +249,24 @@
       "parentUuid": "a0dab194_6c1c9cb5",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e11eb1b_bd7f5fc4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-27T00:29:48Z",
+      "side": 1,
+      "message": "Ack.\n\n@anhwang: In that case, could you revert templates 912-914 to previous state (base)? Then define template IDs 916 and 917 that mirror templates 914 and 915, respectively, except they use the new report types. Additionally, toward the bottom of this file, define a new metric 5011 that mirrors 5010 except it uses the new template.",
+      "parentUuid": "8a60c53b_832dfe86",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
