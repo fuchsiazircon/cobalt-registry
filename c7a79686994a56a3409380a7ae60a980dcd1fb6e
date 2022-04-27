@@ -213,6 +213,24 @@
       "parentUuid": "fcb94be5_196091e7",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0dab194_6c1c9cb5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-27T00:07:16Z",
+      "side": 1,
+      "message": "Yea, I\u0027m sure. I think the transition should either be patchset 1 (replace report in-place) or creating a new replacement metric.\n\nJust adding more reports to this metric template doesn\u0027t seem to help with transition because we would still need to wait before submitting fxr/672997.\n\nI think we may have to leave fxr/672997 as a TODO for now because (I\u0027m guessing) the local aggregation on the user prod devices may not be updated for a long time.",
+      "parentUuid": "997bd336_9b8fade4",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
