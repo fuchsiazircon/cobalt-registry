@@ -267,6 +267,24 @@
       "parentUuid": "8a60c53b_832dfe86",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "edc479a7_d201034b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-27T16:48:49Z",
+      "side": 1,
+      "message": "Sounds good! I can do that.",
+      "parentUuid": "2e11eb1b_bd7f5fc4",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

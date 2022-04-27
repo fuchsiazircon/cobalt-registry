@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "70df87c0_defc6115",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3650,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-27T16:48:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ad5ea579_f43b6dee",
+      "range": {
+        "startLine": 3650,
+        "startChar": 48,
+        "endLine": 3650,
+        "endChar": 49
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ce27d6d7_e2244c50",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-04-26T23:19:20Z",
       "side": 1,
       "message": "Just making sure, should the `string_buffer_max` for this daily report be the same as the max for the hourly report above, or bigger?",
+      "range": {
+        "startLine": 3656,
+        "startChar": 8,
+        "endLine": 3656,
+        "endChar": 29
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45211d99_c7148ac6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3656,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-27T16:48:49Z",
+      "side": 1,
+      "message": "I\u0027m not sure. @Kiet Tran, from observing your dashboard what would be a good `string_buffer_max` for the daily report?\n\nFrom the workaround implementation, it appears that the `string_buffer_max` value being 20 is used for a days worth. Since the original metric using `STRING_COUNTS` is not logged until after 24 hours. Is that correct @Kiet Tran?",
+      "parentUuid": "ce27d6d7_e2244c50",
       "range": {
         "startLine": 3656,
         "startChar": 8,
@@ -70,6 +118,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f22249a0_7d12ff03",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3704,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-27T16:48:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "92c57153_0220ffa6",
+      "range": {
+        "startLine": 3704,
+        "startChar": 8,
+        "endLine": 3704,
+        "endChar": 47
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "24f7df97_afb78dc5",
@@ -93,6 +165,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8ac2d93_ea0633a6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3705,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-27T16:48:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "24f7df97_afb78dc5",
+      "range": {
+        "startLine": 3705,
+        "startChar": 7,
+        "endLine": 3705,
+        "endChar": 13
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7c5aaa90_ad83acdc",
@@ -106,6 +202,30 @@
       "writtenOn": "2022-04-26T23:19:20Z",
       "side": 1,
       "message": "--\u003e id: 4",
+      "range": {
+        "startLine": 3714,
+        "startChar": 7,
+        "endLine": 3714,
+        "endChar": 13
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b55a9460_738e2a42",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3714,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-04-27T16:48:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7c5aaa90_ad83acdc",
       "range": {
         "startLine": 3714,
         "startChar": 7,
