@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9af91002_9228415c",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-04-27T19:50:39Z",
+      "side": 1,
+      "message": "Oh actually it\u0027s already in our other report definition, do we want to remove both or keep them? It won\u0027t allow deleting an event code so they would both start at 1 fyi",
+      "parentUuid": "59e5abf1_c195ae84",
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1a2ee1db_e9f50e0a",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 2
