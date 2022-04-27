@@ -77,6 +77,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "de8c1eb1_e3af3b13",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-04-27T23:32:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c5725e5_2add5c30",
+      "range": {
+        "startLine": 29,
+        "startChar": 6,
+        "endLine": 29,
+        "endChar": 18
+      },
+      "revId": "5df8c18491f07d21d09e2e40406575517ba776b1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e53e24ee_6e0c25a0",
@@ -100,6 +124,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d29b2d4_72f0265e",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 98,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-04-27T23:32:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e53e24ee_6e0c25a0",
+      "range": {
+        "startLine": 83,
+        "startChar": 6,
+        "endLine": 98,
+        "endChar": 17
+      },
+      "revId": "5df8c18491f07d21d09e2e40406575517ba776b1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bfccdb9a_2c9df91b",
@@ -113,6 +161,30 @@
       "writtenOn": "2022-04-27T22:59:52Z",
       "side": 1,
       "message": "I think that would be for \"linear\", not \"exponential\"",
+      "range": {
+        "startLine": 123,
+        "startChar": 64,
+        "endLine": 124,
+        "endChar": 54
+      },
+      "revId": "5df8c18491f07d21d09e2e40406575517ba776b1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6898a891_511c25b2",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-04-27T23:32:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bfccdb9a_2c9df91b",
       "range": {
         "startLine": 123,
         "startChar": 64,
