@@ -231,6 +231,24 @@
       "parentUuid": "997bd336_9b8fade4",
       "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a60c53b_832dfe86",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3679,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-27T00:17:11Z",
+      "side": 1,
+      "message": "Let\u0027s go with a replacement metric rather than changing the report type in place. It\u0027ll make it much easier to tell when the config change has fully rolled out, and will avoid leaving the local aggregate store in an unexpected state.",
+      "parentUuid": "a0dab194_6c1c9cb5",
+      "revId": "c7a79686994a56a3409380a7ae60a980dcd1fb6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
