@@ -33,6 +33,29 @@
       "message": "Is this one also tied to tests or is this our general fallback error?",
       "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b5d2ebb5_1b36d7af",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-04-27T19:30:43Z",
+      "side": 1,
+      "message": "What does the expiration date mean here?",
+      "range": {
+        "startLine": 147,
+        "startChar": 4,
+        "endLine": 147,
+        "endChar": 19
+      },
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
