@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "626a5bb2_91443786",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 3708,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-27T18:24:16Z",
+      "side": 1,
+      "message": "Nit: remove the \"log_daily_\" prefix on these anchor names, as we don\u0027t log daily for these metrics (it\u0027s the reports that are aggregated daily).",
+      "range": {
+        "startLine": 3708,
+        "startChar": 7,
+        "endLine": 3708,
+        "endChar": 17
+      },
+      "revId": "e412cb0f187bbc544158933f7e48434958f87432",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
