@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8b4b39d4_b6f9ac4a",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-04-27T22:06:01Z",
+      "side": 1,
+      "message": "We can keep it. It won\u0027t hurt to keep it but would let us know if tests somehow get reported incorrectly.",
+      "parentUuid": "9af91002_9228415c",
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1a2ee1db_e9f50e0a",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 2
