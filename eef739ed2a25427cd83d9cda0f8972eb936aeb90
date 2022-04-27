@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ebc7739f_6bd63863",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-27T20:44:11Z",
+      "side": 1,
+      "message": "LGTM with one nit. I\u0027ll add privacy approval once you update that -- the new metric should be identical to the old one so no privacy issues.",
+      "revId": "eef739ed2a25427cd83d9cda0f8972eb936aeb90",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2672850_bc6bb646",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 3661,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-04-27T20:44:11Z",
+      "side": 1,
+      "message": "nit: standard TODO format is `TODO(fxbug.dev/98997)` (also in a few other places below)",
+      "range": {
+        "startLine": 3661,
+        "startChar": 2,
+        "endLine": 3661,
+        "endChar": 24
+      },
+      "revId": "eef739ed2a25427cd83d9cda0f8972eb936aeb90",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
