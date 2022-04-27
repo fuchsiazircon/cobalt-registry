@@ -95,6 +95,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "546c8fad_3ac4e67b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3656,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-27T17:24:19Z",
+      "side": 1,
+      "message": "Yea, 20 should still be good for a day worth. We generally don\u0027t expect a device to connect to more than 20 different APs in a day after all.",
+      "parentUuid": "45211d99_c7148ac6",
+      "range": {
+        "startLine": 3656,
+        "startChar": 8,
+        "endLine": 3656,
+        "endChar": 29
+      },
+      "revId": "c10cab113759c906247b82aee5dcb7e842953603",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "92c57153_0220ffa6",

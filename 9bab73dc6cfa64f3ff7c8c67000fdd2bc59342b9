@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6aba1a24_40282ca3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3670,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-27T17:24:19Z",
+      "side": 1,
+      "message": "Put this TODO above the line \"id: 914\" to remove the whole metric template (also change the wording). Put the same TODO above metric ID 915, too.",
+      "revId": "9bab73dc6cfa64f3ff7c8c67000fdd2bc59342b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5bb55f9_adabd96c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3698,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-27T17:24:19Z",
+      "side": 1,
+      "message": "Nit: to count*",
+      "range": {
+        "startLine": 3698,
+        "startChar": 65,
+        "endLine": 3698,
+        "endChar": 71
+      },
+      "revId": "9bab73dc6cfa64f3ff7c8c67000fdd2bc59342b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "086544da_558e80f9",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3699,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-27T17:24:19Z",
+      "side": 1,
+      "message": "Nit: trailing space",
+      "range": {
+        "startLine": 3699,
+        "startChar": 64,
+        "endLine": 3699,
+        "endChar": 65
+      },
+      "revId": "9bab73dc6cfa64f3ff7c8c67000fdd2bc59342b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6c40017_4110f3c6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3703,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-27T17:24:19Z",
+      "side": 1,
+      "message": "Nit: Rename to `device_string_counts_metric_template` (change the anchor names correspondingly, too)",
+      "range": {
+        "startLine": 3703,
+        "startChar": 15,
+        "endLine": 3703,
+        "endChar": 48
+      },
+      "revId": "9bab73dc6cfa64f3ff7c8c67000fdd2bc59342b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "70b44954_a976933e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 5325,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-04-27T17:24:19Z",
+      "side": 1,
+      "message": "Nit: just name this `device_connected_to_ap_oui_2`",
+      "range": {
+        "startLine": 5325,
+        "startChar": 15,
+        "endLine": 5325,
+        "endChar": 48
+      },
+      "revId": "9bab73dc6cfa64f3ff7c8c67000fdd2bc59342b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
