@@ -16,6 +16,24 @@
       "message": "@frousseau, do you know if it would break anything if we submitted this before the sampler/inspect code is actually there?",
       "revId": "5df8c18491f07d21d09e2e40406575517ba776b1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31c77ebc_e194a088",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-04-27T22:49:28Z",
+      "side": 1,
+      "message": "It is actually recommended to land the cobalt-registry CL first. Otherwise whenever Sampler logs to Cobalt, Cobalt will reject the event because associated with a metric that doesn\u0027t exist yet.",
+      "parentUuid": "0ebb4e57_dd3aa71a",
+      "revId": "5df8c18491f07d21d09e2e40406575517ba776b1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
