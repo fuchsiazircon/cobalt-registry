@@ -266,6 +266,30 @@
       },
       "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e425af3_017c3bf1",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-04-28T19:54:14Z",
+      "side": 1,
+      "message": "Oh nice, where does the email go?",
+      "parentUuid": "f4e45eef_17eccf8a",
+      "range": {
+        "startLine": 147,
+        "startChar": 4,
+        "endLine": 147,
+        "endChar": 19
+      },
+      "revId": "42181fec6d8738aa2486aef3de1399babe5da7a5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
