@@ -238,7 +238,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/05/04"
 
 
 #####################################################################
@@ -327,7 +327,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/05/04"
 
 
 #####################################################################
@@ -462,7 +462,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/05/04"
 
 #####################################################################
 # fuchsia CPU% * 100 averaged over all cores taken per sec
@@ -522,7 +522,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/05/04"
 
 ################################################################################
 # Active Minutes
@@ -556,7 +556,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/05/04"
 
 
 ################################################################################
@@ -605,7 +605,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/05/04"
 
 ################################################################################
 # Per-component error log count
@@ -682,7 +682,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/05/04"
 
 ################################################################################
 # Kernel log count
@@ -715,7 +715,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/05/04"
 
 ################################################################################
 # Granular error log count
@@ -757,7 +757,7 @@ metric_definitions:
       string_buffer_max: 500 # 400/hour + 100 buffer
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/05/04"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [3,4,5,7]
