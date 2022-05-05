@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3201aa24_c10ccd4d",
+        "filename": "fuchsia/session_framework/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 25,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-05-05T17:58:46Z",
+      "side": 1,
+      "message": "I think this dimension is still referred to under the old name:\nhttps://fuchsia.googlesource.com/fuchsia/+/refs/heads/main/src/session/bin/session_manager/src/cobalt.rs#110",
+      "range": {
+        "startLine": 25,
+        "startChar": 6,
+        "endLine": 25,
+        "endChar": 15
+      },
+      "revId": "b3519a3565a25a46d56889a04d3e4f98bcba7a70",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
