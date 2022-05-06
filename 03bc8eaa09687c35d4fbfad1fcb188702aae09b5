@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "76b53902_b10784c1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2022-05-06T18:53:27Z",
+      "side": 1,
+      "message": "I\u0027m not sure if this is the right place for this.  I found it useful to update 76 metrics at once, maybe someone else will too.",
+      "revId": "03bc8eaa09687c35d4fbfad1fcb188702aae09b5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
