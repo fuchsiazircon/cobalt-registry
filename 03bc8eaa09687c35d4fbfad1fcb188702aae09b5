@@ -51,6 +51,24 @@
       "parentUuid": "287eb95d_606e194e",
       "revId": "03bc8eaa09687c35d4fbfad1fcb188702aae09b5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "faf11cb9_132e3302",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29645
+      },
+      "writtenOn": "2022-05-09T23:31:10Z",
+      "side": 1,
+      "message": "Fair points. I\u0027ll abandon this CL.\n\nI understand the desire to periodically review metrics, and updating expiration times is a good time to do so.",
+      "parentUuid": "bda7ffa5_7e85e60a",
+      "revId": "03bc8eaa09687c35d4fbfad1fcb188702aae09b5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
