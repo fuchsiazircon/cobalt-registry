@@ -16,6 +16,23 @@
       "message": "I\u0027m not sure if this is the right place for this.  I found it useful to update 76 metrics at once, maybe someone else will too.",
       "revId": "03bc8eaa09687c35d4fbfad1fcb188702aae09b5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "287eb95d_606e194e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-09T20:12:28Z",
+      "side": 1,
+      "message": "I\u0027ll let Cameron chime in, but I\u0027d be hesitant to add this to the repository.  Part of the goal of expiration dates is as a forcing function to have users review what data they\u0027re collecting to make sure they\u0027re still collecting data that is useful.  While some users might be using their own scripts or find-and-replace-all to update expiration dates without really doing a thorough review, I think providing a tool itself in the Cobalt repo would just prompt even more users to do that without proper review of their metrics.",
+      "revId": "03bc8eaa09687c35d4fbfad1fcb188702aae09b5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
