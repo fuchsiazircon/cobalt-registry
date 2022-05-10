@@ -69,6 +69,24 @@
       "parentUuid": "1029c4fb_fdf23812",
       "revId": "865b616663b4734d3a371e628fcad9155895b394",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1ccc659_8397d35f",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-05-10T16:41:57Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "1848b0cf_48330b66",
+      "revId": "865b616663b4734d3a371e628fcad9155895b394",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
