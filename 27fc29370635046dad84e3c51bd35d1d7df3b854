@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dec36384_43c265de",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-10T01:46:22Z",
+      "side": 1,
+      "message": "optional: many teams tend to save the 0 valued dimension for \"Unknown\" or \"unset\".  Since Cobalt uses protos in its transport layer, for any messages missing a dimension (i.e. if a misbehaving client somehow calls Cobalt to log without specifying a dimension event code), the server backend will treat the missing event code as event code 0 (this is normally seen when adding dimensions to an existing metric, but also applies to a misbehaving client: go/tq-cobalt-registry-changes#adding-dimensions-to-an-existing-metric).",
+      "revId": "27fc29370635046dad84e3c51bd35d1d7df3b854",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec92c33a_a008df86",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 69,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-10T01:46:22Z",
+      "side": 1,
+      "message": "This field is also a 1.0 field, and you\u0027ll instead need to set the `privacy_level` field, similar to the report in metric 1 above.  If you run the presubmit trybot, I believe it should test the definition and provide a failure message for any 1.0/1.1 fields that are incorrectly set, as some report types do require additional fields be set.",
+      "range": {
+        "startLine": 69,
+        "startChar": 6,
+        "endLine": 69,
+        "endChar": 31
+      },
+      "revId": "27fc29370635046dad84e3c51bd35d1d7df3b854",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

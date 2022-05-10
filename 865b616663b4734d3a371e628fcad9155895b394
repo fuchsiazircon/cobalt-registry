@@ -51,6 +51,24 @@
       "parentUuid": "95077a9f_59a02c1f",
       "revId": "865b616663b4734d3a371e628fcad9155895b394",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1848b0cf_48330b66",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-10T01:46:22Z",
+      "side": 1,
+      "message": "The `HOURLY_VALUE_NUMERIC_STATS` definition is here: https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/report_definition.proto#469\n\nThe `FLEETWIDE_OCCURRENCE_COUNTS` definition is here: https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/report_definition.proto#234\n\nIf you\u0027re only interested in the total number of counts across the fleet (and are setting `NO_ADDED_PRIVACY` as the privacy level), then I think both report types would work, as both will report the accumulated counts for each day.\n\nIf you\u0027re interested in the other statistics that are also part of the `HOURLY_VALUE_NUMERIC_STATS` report type, there are some other intricacies about the report that are called out in the definition linked above.",
+      "parentUuid": "1029c4fb_fdf23812",
+      "revId": "865b616663b4734d3a371e628fcad9155895b394",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
