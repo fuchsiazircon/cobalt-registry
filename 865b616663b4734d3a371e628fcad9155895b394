@@ -33,6 +33,24 @@
       "message": "FYI this is a Cobalt 1.0 metric type, which is deprecated (see http://fxbug.dev/95836).  New metrics should use Cobalt 1.1 metric and report types.\n\nFor this specific metric and report, depending on how you plan to log the counts and what aggregation level you want for the output reports, you\u0027ll probably want to either use: \n\n-  an `OCCURRENCE` metric type, with a `FLEETWIDE_OCCURRENCE_COUNTS`, `UNIQUE_DEVICE_COUNTS`, `HOURLY_VALUE_NUMERIC_STATS`, or `UNIQUE_DEVICE_NUMERIC_STATS` report\n\n-  an `INTEGER` metric type, with a `FLEETWIDE_MEANS `, `HOURLY_VALUE_NUMERIC_STATS`, or `UNIQUE_DEVICE_NUMERIC_STATS` report",
       "revId": "865b616663b4734d3a371e628fcad9155895b394",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1029c4fb_fdf23812",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-05-10T01:11:09Z",
+      "side": 1,
+      "message": "Revised. If we don\u0027t use HOURLY_VALUE_NUMERIC_STATS, but instead use FLEETWIDE_OCCURRENCE_COUNTS, does it accumulate the count for each day?",
+      "parentUuid": "95077a9f_59a02c1f",
+      "revId": "865b616663b4734d3a371e628fcad9155895b394",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
