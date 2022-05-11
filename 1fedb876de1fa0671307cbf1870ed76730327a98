@@ -16,6 +16,75 @@
       "message": "Revised.\n\nAdded metrics_semantics but would like to confirm that makes sense.",
       "revId": "1fedb876de1fa0671307cbf1870ed76730327a98",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb968e3b_7e340c25",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-11T04:16:02Z",
+      "side": 1,
+      "message": "nit: This isn\u0027t true anymore with the recent patchset.  With the change to an  INTEGER  metric type, client code will log a single number to Cobalt and Cobalt will do the aggregation into a histogram, rather than the aggregation being in-process.",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 18,
+        "endChar": 36
+      },
+      "revId": "1fedb876de1fa0671307cbf1870ed76730327a98",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a0ac860b_39686e8c",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-11T04:16:02Z",
+      "side": 1,
+      "message": "optional nit: this anchor, as well as the \"\u0026ota_download_dimensions\" one on line 51 below, aren\u0027t necessary since you\u0027re not referencing it from any aliases.  If you plan on adding more reports in the future that would use the same buckets/dimensions that the anchors set up, it\u0027s fine to leave them, but otherwise it\u0027s unnecessary to include them here since they don\u0027t really add any value.",
+      "range": {
+        "startLine": 32,
+        "startChar": 19,
+        "endLine": 32,
+        "endChar": 40
+      },
+      "revId": "1fedb876de1fa0671307cbf1870ed76730327a98",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a80e71c_602d0b56",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-11T04:16:02Z",
+      "side": 1,
+      "message": "As an FYI, the max event code cannot be changed later: go/tq-cobalt-registry-changes#changing-max-event-code-in-event-occurred-metrics.\n\nSo if in the future you might want to report separate error codes rather than just a generic \"Failure\" (you mention in the report comment about reporting \"each error type\"), you might want to omit the `max_event_code` field so that the list of event_codes can expand in the future.",
+      "range": {
+        "startLine": 57,
+        "startChar": 4,
+        "endLine": 57,
+        "endChar": 21
+      },
+      "revId": "1fedb876de1fa0671307cbf1870ed76730327a98",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
