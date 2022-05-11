@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "47cbe8c2_0cec082f",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-11T02:37:57Z",
+      "side": 1,
+      "message": "FYI, since you\u0027ve set the `privacy_level` to `NO_ADDED_PRIVACY`, this isn\u0027t true, no noise is added in the clients at that privacy level.",
+      "range": {
+        "startLine": 63,
+        "startChar": 32,
+        "endLine": 64,
+        "endChar": 13
+      },
+      "revId": "a6baf2a5b4044667620ca4abc954c170bce222f6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2a93cd7_2dc40604",
+        "filename": "projects.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-11T02:37:57Z",
+      "side": 1,
+      "message": "Before this can be submitted, you\u0027ll also need to add the new project to the go/tq-cobalt-metadata: go/tq-cobalt-getting-started#create-or-choose-a-project.  I can update to CR+2 once the metadata CL is submitted.",
+      "revId": "a6baf2a5b4044667620ca4abc954c170bce222f6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
