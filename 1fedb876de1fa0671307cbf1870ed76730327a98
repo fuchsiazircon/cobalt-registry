@@ -43,6 +43,30 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "e748248b_bf801bac",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-05-11T21:03:39Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "bb968e3b_7e340c25",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 18,
+        "endChar": 36
+      },
+      "revId": "1fedb876de1fa0671307cbf1870ed76730327a98",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "a0ac860b_39686e8c",
         "filename": "fuchsia/recovery/metrics.yaml",
         "patchSetId": 7
