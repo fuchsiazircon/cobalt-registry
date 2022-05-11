@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3cdeba92_c9b02cf7",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-11T02:46:27Z",
+      "side": 1,
+      "message": "I _think_ this is indented too far, which is causing the presubmit error.  Try removing one level of indent, and re-running presubmit dry run.",
+      "range": {
+        "startLine": 52,
+        "startChar": 6,
+        "endLine": 56,
+        "endChar": 23
+      },
+      "revId": "a6baf2a5b4044667620ca4abc954c170bce222f6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "47cbe8c2_0cec082f",
         "filename": "fuchsia/recovery/metrics.yaml",
         "patchSetId": 4
