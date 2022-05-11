@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f846154d_c77e4657",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-05-11T03:53:54Z",
+      "side": 1,
+      "message": "Revised.\n\nAdded metrics_semantics but would like to confirm that makes sense.",
+      "revId": "1fedb876de1fa0671307cbf1870ed76730327a98",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

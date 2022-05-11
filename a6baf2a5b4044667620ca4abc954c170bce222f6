@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b482de5a_ed4d97ef",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 56,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-05-11T03:53:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3cdeba92_c9b02cf7",
+      "range": {
+        "startLine": 52,
+        "startChar": 6,
+        "endLine": 56,
+        "endChar": 23
+      },
+      "revId": "a6baf2a5b4044667620ca4abc954c170bce222f6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "47cbe8c2_0cec082f",
@@ -47,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fe4d15aa_e37ed514",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-05-11T03:53:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "47cbe8c2_0cec082f",
+      "range": {
+        "startLine": 63,
+        "startChar": 32,
+        "endLine": 64,
+        "endChar": 13
+      },
+      "revId": "a6baf2a5b4044667620ca4abc954c170bce222f6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c2a93cd7_2dc40604",
@@ -60,6 +108,24 @@
       "writtenOn": "2022-05-11T02:37:57Z",
       "side": 1,
       "message": "Before this can be submitted, you\u0027ll also need to add the new project to the go/tq-cobalt-metadata: go/tq-cobalt-getting-started#create-or-choose-a-project.  I can update to CR+2 once the metadata CL is submitted.",
+      "revId": "a6baf2a5b4044667620ca4abc954c170bce222f6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6f7f91e2_731704a8",
+        "filename": "projects.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-05-11T03:53:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c2a93cd7_2dc40604",
       "revId": "a6baf2a5b4044667620ca4abc954c170bce222f6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
