@@ -307,7 +307,7 @@ metric_definitions:
     - report_name: fuchsia_lifetime_event_counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       privacy_level: NO_ADDED_PRIVACY
       #####################################################################
       # fuchsia_unique_device_lifetime_event_counts
@@ -323,7 +323,7 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
