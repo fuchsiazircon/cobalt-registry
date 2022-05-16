@@ -26,6 +26,7 @@ metric_definitions:
         1: fvm
         2: blobfs
         3: minfs
+        4: fxfs
   int_buckets: &ll_buckets
     exponential:
       floor: 0
@@ -680,6 +681,7 @@ metric_definitions:
         1: Fvm
         2: BlobFs
         3: MinFs
+        4: FxFs
     - dimension: "corruption_type"
       event_codes:
         0: Unknown
