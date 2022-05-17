@@ -9,7 +9,7 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 4
+# Next Metric ID: 6
 #####################################################################
 
 #####################################################################
@@ -160,3 +160,88 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/06/01"
+#####################################################################
+# active_migrations
+#
+# Records the final migration number after a device updates its
+# settings service storage. This value is logged at most once per
+# boot.
+#####################################################################
+- id: 4
+  metric_name: active_migrations
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: migration_id
+      event_codes:
+        0: Unknown
+        1: Stash
+  reports:
+      #####################################################################
+      # unique_devices
+      #
+      # Gives a count of the number of devices on each particular
+      # migration. Only devices running within the last 7 days will be
+      # tracked.
+      #####################################################################
+    - report_name: unique_devices
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_7_DAYS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      reporting_threshold: 1
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2023/05/17"
+#####################################################################
+# active_migrations
+#
+# Records the final migration error after a device fails to updates
+# its settings service storage. This value is logged at most once per
+# boot.
+#####################################################################
+- id: 5
+  metric_name: migration_errors
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: error
+      event_codes:
+        0: Unknown
+        1: NoData
+        2: DiskFull
+        3: Unrecoverable
+  reports:
+      #####################################################################
+      # error_counts
+      #
+      # Gives a count of the number of errors being seen when attempting
+      # migrations. This will give us an idea of how common the errors are
+      # across the field.
+      #####################################################################
+    - report_name: error_counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      #####################################################################
+      # unique_error
+      #
+      # Gives a count of the number of devices experiencing migration
+      # errors over a 7 day rolling window.
+      #####################################################################
+    - report_name: unique_devices
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      local_aggregation_period: WINDOW_7_DAYS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2023/05/17"
+
