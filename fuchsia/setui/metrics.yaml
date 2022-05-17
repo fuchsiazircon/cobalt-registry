@@ -9,7 +9,7 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 3
+# Next Metric ID: 5
 #####################################################################
 
 #####################################################################
@@ -129,3 +129,71 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/04/21"
+- id: 3
+  metric_name: active_migrations
+  metric_type: STRING
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    # - dimension: migration_id
+  string_candidate_file: "migration_ids.txt"
+  reports:
+    - report_name: active_migrations_unique_devices
+      id: 1
+      report_type: UNIQUE_DEVICE_STRING_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: NO_ADDED_PRIVACY
+      string_buffer_max: 30
+      local_aggregation_period: WINDOW_7_DAYS
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      reporting_threshold: 1
+    - report_name: active_migrations_unique_devices_privacy
+      id: 2
+      report_type: UNIQUE_DEVICE_STRING_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: LOW_PRIVACY
+      string_buffer_max: 30
+      local_aggregation_period: WINDOW_7_DAYS
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2023/05/17"
+- id: 4
+  metric_name: migration_errors
+  metric_type: STRING
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    # - dimension: status
+  string_candidate_file: "migration_errors.txt"
+  reports:
+    - report_name: error_counts
+      id: 1
+      report_type: STRING_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      string_buffer_max: 100
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: error_counts_privacy
+      id: 2
+      report_type: STRING_COUNTS
+      privacy_level: LOW_PRIVACY
+      string_buffer_max: 100
+      max_count: 10
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: unique_error
+      id: 3
+      report_type: UNIQUE_DEVICE_STRING_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: NO_ADDED_PRIVACY
+      string_buffer_max: 100
+      local_aggregation_period: WINDOW_7_DAYS
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: unique_error_with_privacy
+      id: 4
+      report_type: UNIQUE_DEVICE_STRING_COUNTS
+      system_profile_selection: SELECT_LAST
+      privacy_level: LOW_PRIVACY
+      string_buffer_max: 100
+      local_aggregation_period: WINDOW_7_DAYS
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2023/05/17"
