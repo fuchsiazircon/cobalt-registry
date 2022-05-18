@@ -34,6 +34,24 @@
       "parentUuid": "151ca037_daaa6f68",
       "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6eb6a3a_c0e5a9c8",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-18T22:31:43Z",
+      "side": 1,
+      "message": "Chatted with Chip offline. This will not go through the inspect sampler, but call cobalt directly, so there\u0027s no way to test this (that I\u0027m aware of) without submitting the config first. I have restricted the data collection to debug only, so this should not be collecting data in prod yet.",
+      "parentUuid": "151ca037_daaa6f68",
+      "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
