@@ -52,6 +52,47 @@
       "parentUuid": "151ca037_daaa6f68",
       "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8d13e47_79a57def",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-18T23:00:33Z",
+      "side": 1,
+      "message": "In the meta_data field of each metric, you can put \"also_log_locally: true\" and then whenever SetUI logs the Cobalt event, you can see whether Cobalt is accepting the event or not. It\u0027s all in the same Fuchsia checkout, even if this change and the fuchsia.git change are all local.",
+      "parentUuid": "f6eb6a3a_c0e5a9c8",
+      "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7954376e_acb9a218",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 132,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-18T23:00:33Z",
+      "side": 1,
+      "message": "we are missing a metric description for each",
+      "range": {
+        "startLine": 132,
+        "startChar": 0,
+        "endLine": 132,
+        "endChar": 1
+      },
+      "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
