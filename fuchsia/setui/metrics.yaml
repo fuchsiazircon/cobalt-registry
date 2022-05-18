@@ -9,7 +9,7 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 3
+# Next Metric ID: 4
 #####################################################################
 
 #####################################################################
@@ -129,3 +129,34 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/04/21"
+######################################################################
+# active_listeners
+#
+# Records statistics about the number of active listeners that exist
+# on the settings service, broken down by setting type
+######################################################################
+- id: 3
+  metric_name: active_listeners
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: LISTENERS
+  metric_dimensions:
+    - dimension: setting
+      event_codes: *settings
+  reports:
+      #####################################################################
+      # max_listeners_day
+      #
+      # Gives the max number of listeners encountered over the daily window
+      # per setting type
+      #####################################################################
+    - report_name: max_listeners_day
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/06/01"
