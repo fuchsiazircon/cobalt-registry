@@ -22,6 +22,30 @@
       },
       "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63ee1432_0540489a",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-05-19T22:20:49Z",
+      "side": 1,
+      "message": "I\u0027m not sure what the difference is from what the current report is. I think this will give us average actives per setting type over the whole fleet. The metric_dimensions contain the reference to the settings, so I believe it will be broken down by setting type. Do you mean something else?",
+      "parentUuid": "abe0cb96_168a0f7c",
+      "range": {
+        "startLine": 215,
+        "startChar": 8,
+        "endLine": 215,
+        "endChar": 26
+      },
+      "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
