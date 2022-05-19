@@ -46,6 +46,30 @@
       },
       "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "782a41c2_5d32fda3",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-05-19T22:26:52Z",
+      "side": 1,
+      "message": "For example, take a look at the \"Device Count Distribution of Minfs Usage\" pie chart here: https://data.corp.google.com/sites/dsehsvy0oxjn/minfs_total_usage_distribution/\n\nPerhaps buckets are the best way to do it as there\u0027s a limited range of possible minfs usages (I\u0027m not sure what the best solution is), but the goal is similar: to be able to identify which setting types may have outliers. Such as, if 98% of devices have \u003c100 listeners for audio, but 2% have a bug and have \u003e1000, we want to be able to see that in the metrics easily",
+      "parentUuid": "63ee1432_0540489a",
+      "range": {
+        "startLine": 215,
+        "startChar": 8,
+        "endLine": 215,
+        "endChar": 26
+      },
+      "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
