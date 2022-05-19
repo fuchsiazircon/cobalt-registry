@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "abe0cb96_168a0f7c",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-05-19T22:10:19Z",
+      "side": 1,
+      "message": "Is it possible to also have a metric that buckets devices by number of actives/setting? That may make it easier to spot outliers, ex. we discover a lot of devices have 1000 privacy listeners or such. The fleetwide average may be less sensitive to outlier if only a few devices get into a bad state",
+      "range": {
+        "startLine": 215,
+        "startChar": 8,
+        "endLine": 215,
+        "endChar": 26
+      },
+      "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
