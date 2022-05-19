@@ -70,6 +70,30 @@
       },
       "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "db230915_89342ee6",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-05-19T22:48:56Z",
+      "side": 1,
+      "message": "I believe that would require research into how to use the PER_DEVICE_NUMERIC_STATS report type, which we could add as a second report in a later CL if the general averages still seem useful. WDYT?",
+      "parentUuid": "782a41c2_5d32fda3",
+      "range": {
+        "startLine": 215,
+        "startChar": 8,
+        "endLine": 215,
+        "endChar": 26
+      },
+      "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
