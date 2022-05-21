@@ -168,6 +168,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "97a9b27c_387e95f9",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-21T00:01:42Z",
+      "side": 1,
+      "message": "As discussed offline, named dimensions are easier to work with when the strings are known to the client at build time.",
+      "parentUuid": "655cfc03_7146f5d5",
+      "range": {
+        "startLine": 134,
+        "startChar": 15,
+        "endLine": 134,
+        "endChar": 21
+      },
+      "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "83bac79a_dcab4162",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 2
