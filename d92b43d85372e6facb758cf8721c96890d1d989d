@@ -216,6 +216,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "33cd2d7b_7c2952d8",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-21T00:38:48Z",
+      "side": 1,
+      "message": "Totally, with a UNIQUE_DEVICE_COUNT report for instance.",
+      "parentUuid": "1c8db5fe_30b4e579",
+      "range": {
+        "startLine": 134,
+        "startChar": 15,
+        "endLine": 134,
+        "endChar": 21
+      },
+      "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "83bac79a_dcab4162",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 2
