@@ -192,6 +192,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1c8db5fe_30b4e579",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-21T00:30:47Z",
+      "side": 1,
+      "message": "With Occurrence, am I still able to get a count for how many devices are on a particular migration number?",
+      "parentUuid": "97a9b27c_387e95f9",
+      "range": {
+        "startLine": 134,
+        "startChar": 15,
+        "endLine": 134,
+        "endChar": 21
+      },
+      "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "83bac79a_dcab4162",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 2
