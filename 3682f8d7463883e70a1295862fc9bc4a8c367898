@@ -94,6 +94,30 @@
       },
       "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9cbe9ce7_e111d709",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-05-23T20:45:26Z",
+      "side": 1,
+      "message": "I\u0027m fine with this CL as-is as long as we remember to investigate that. Maybe leave a comment on the bug or file a new one?",
+      "parentUuid": "db230915_89342ee6",
+      "range": {
+        "startLine": 215,
+        "startChar": 8,
+        "endLine": 215,
+        "endChar": 26
+      },
+      "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
