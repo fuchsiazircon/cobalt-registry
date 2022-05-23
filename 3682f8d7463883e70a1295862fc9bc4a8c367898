@@ -142,6 +142,30 @@
       },
       "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e61798b7_daaa8c9f",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-23T23:35:04Z",
+      "side": 1,
+      "message": "If the goal is to help with fxbug.dev/84201 then it\u0027s unlikely a fleetwide mean will do the job given the number of devices in the fleet. The outliers will most likely be drown or if really really high move the mean to a new number for which we don\u0027t have a baseline. E.g., if the mean comes out at 4.2 every day, what will we able to conclude?\n\nI think a per device histogram/percentiles would be better suited no? E.g., with UNIQUE_DEVICE_NUMERIC_STATS, we would get the median, the 95th percentile, etc.",
+      "parentUuid": "6a5788b6_366fd326",
+      "range": {
+        "startLine": 215,
+        "startChar": 8,
+        "endLine": 215,
+        "endChar": 26
+      },
+      "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
