@@ -190,6 +190,30 @@
       },
       "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "09ac83f6_a2bcfa91",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-25T19:30:09Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "44d1df1e_b0732b78",
+      "range": {
+        "startLine": 215,
+        "startChar": 8,
+        "endLine": 215,
+        "endChar": 26
+      },
+      "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

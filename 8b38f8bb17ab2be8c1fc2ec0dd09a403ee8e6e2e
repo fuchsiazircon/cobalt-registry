@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c78939ec_d630a249",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-25T19:30:09Z",
+      "side": 1,
+      "message": "I think locally (i.e. on the device) we only want the max no? I.e. we only need a single report with local_aggregation_procedure set to MAX_PROCEDURE. And then the UNIQUE_DEVICE_NUMERIC_STATS will give us the 1, 5, 10, 25, 50, 75, 90, 95 and 99 percentiles across the fleet. I.e. we want to answer \"what\u0027s the median number of listeners across devices\" where the number of listeners is defined as the maximum number of listeners the device saw that day, more so than \"what\u0027s the median number of listeners across devices\" where the number of listeners is defined as the maximum/median/90th/99th percentile.",
+      "range": {
+        "startLine": 214,
+        "startChar": 0,
+        "endLine": 268,
+        "endChar": 0
+      },
+      "revId": "8b38f8bb17ab2be8c1fc2ec0dd09a403ee8e6e2e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
