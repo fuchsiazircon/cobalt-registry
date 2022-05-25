@@ -22,6 +22,30 @@
       },
       "revId": "8b38f8bb17ab2be8c1fc2ec0dd09a403ee8e6e2e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "55bd1d97_b8f37208",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 268,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-05-25T19:58:28Z",
+      "side": 1,
+      "message": "Talked offline, note for self: local_aggregation_* is the per-device candidate, UNIQUE_DEVICE_NUMERIC_STATS gives all measures.\n\nWill work on changes",
+      "parentUuid": "c78939ec_d630a249",
+      "range": {
+        "startLine": 214,
+        "startChar": 0,
+        "endLine": 268,
+        "endChar": 0
+      },
+      "revId": "8b38f8bb17ab2be8c1fc2ec0dd09a403ee8e6e2e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
