@@ -166,6 +166,30 @@
       },
       "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "44d1df1e_b0732b78",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-05-25T18:21:01Z",
+      "side": 1,
+      "message": "Reports have been updated with numeric stats, PTAL",
+      "parentUuid": "e61798b7_daaa8c9f",
+      "range": {
+        "startLine": 215,
+        "startChar": 8,
+        "endLine": 215,
+        "endChar": 26
+      },
+      "revId": "3682f8d7463883e70a1295862fc9bc4a8c367898",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
