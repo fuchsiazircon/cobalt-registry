@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4dd737f9_7f0c90b2",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "36feb7eb_52ce6077",
+      "range": {
+        "startLine": 147,
+        "startChar": 8,
+        "endLine": 148,
+        "endChar": 19
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6b3e71a1_8f847085",
@@ -54,6 +78,30 @@
       "writtenOn": "2022-05-26T21:57:12Z",
       "side": 1,
       "message": "I don\u0027t recommend setting a max if not required",
+      "range": {
+        "startLine": 149,
+        "startChar": 0,
+        "endLine": 149,
+        "endChar": 24
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "643ff10a_b0d41e8b",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6b3e71a1_8f847085",
       "range": {
         "startLine": 149,
         "startChar": 0,
@@ -89,6 +137,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b4a9c6ce_4df3432f",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "I wasn\u0027t sure whether REPORT_ALL would show multiple versions per device, potentially causing a confusing display where more versions are listed compared to total number of devices. I was under the (possibly wrong) impression that SELECT_LAST would select the most recently reported value, which would be the most up-to-date version.",
+      "parentUuid": "0148e915_ea31930a",
+      "range": {
+        "startLine": 161,
+        "startChar": 32,
+        "endLine": 161,
+        "endChar": 43
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e88258c1_437cb2b8",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 7
@@ -100,6 +172,30 @@
       "writtenOn": "2022-05-26T21:57:12Z",
       "side": 1,
       "message": "obsolete\n\ngiven that we switched away from STRING",
+      "range": {
+        "startLine": 163,
+        "startChar": 0,
+        "endLine": 163,
+        "endChar": 27
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef0ef450_88e21cfd",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e88258c1_437cb2b8",
       "range": {
         "startLine": 163,
         "startChar": 0,
@@ -135,6 +231,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "90667516_447fe5b6",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "I intended to debug whether the metrics made sense the way I was collecting them before upgrading the release to USER.",
+      "parentUuid": "0a39e584_b5bccae2",
+      "range": {
+        "startLine": 169,
+        "startChar": 23,
+        "endLine": 169,
+        "endChar": 28
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4864fb32_ae9975e0",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 7
@@ -146,6 +266,30 @@
       "writtenOn": "2022-05-26T21:57:12Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 189,
+        "startChar": 0,
+        "endLine": 189,
+        "endChar": 18
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a22bdc39_8cffae42",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4864fb32_ae9975e0",
       "range": {
         "startLine": 189,
         "startChar": 0,
@@ -169,6 +313,30 @@
       "writtenOn": "2022-05-26T21:57:12Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 190,
+        "startChar": 0,
+        "endLine": 190,
+        "endChar": 23
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1789d8d0_38e2ca2b",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "929ba6cc_43043286",
       "range": {
         "startLine": 190,
         "startChar": 0,
@@ -204,6 +372,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "c863e583_84a55b47",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "I accidentally left this comment from the previous definition. FLEETWIDE_OCCURRENCE_COUNTS doesn\u0027t support that field:\n```\nFailed to validate registry:                                                                                                                                                                                         customer/project `fuchsia/setui`:                                                                                                                                                                                      \n  metric `migration_errors`:                                                                                                                                                                                             \n    report `error_counts`:                                                                                                                                                                                                 \n      field `local_aggregation_period`: hour based metrics must not specify a local_aggregation_period\n      field `local_aggregation_procedure`: reports of type FLEETWIDE_OCCURRENCE_COUNTS do not support local_aggregation_procedure\n```",
+      "parentUuid": "d5ecfac7_de6c7519",
+      "range": {
+        "startLine": 197,
+        "startChar": 32,
+        "endLine": 197,
+        "endChar": 52
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8291f7e0_7a29517c",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 7
@@ -215,6 +407,30 @@
       "writtenOn": "2022-05-26T21:57:12Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 203,
+        "startChar": 0,
+        "endLine": 203,
+        "endChar": 28
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "896fda9d_de728126",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8291f7e0_7a29517c",
       "range": {
         "startLine": 203,
         "startChar": 0,
@@ -248,6 +464,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "28da53d9_a2ef83c7",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0c33ce17_4997ab22",
+      "range": {
+        "startLine": 211,
+        "startChar": 19,
+        "endLine": 211,
+        "endChar": 31
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "45e22082_00e7e5a7",
@@ -271,6 +511,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ad07702_d7876548",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "45e22082_00e7e5a7",
+      "range": {
+        "startLine": 212,
+        "startChar": 10,
+        "endLine": 212,
+        "endChar": 11
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "20b8ee72_9ce26cff",
@@ -284,6 +548,30 @@
       "writtenOn": "2022-05-26T21:57:12Z",
       "side": 1,
       "message": "ditto",
+      "range": {
+        "startLine": 216,
+        "startChar": 0,
+        "endLine": 216,
+        "endChar": 28
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75b9adba_872cf203",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T23:23:43Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "20b8ee72_9ce26cff",
       "range": {
         "startLine": 216,
         "startChar": 0,
