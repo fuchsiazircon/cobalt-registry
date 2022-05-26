@@ -74,6 +74,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d7e05942_e709c99a",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T18:06:55Z",
+      "side": 1,
+      "message": "I finally got the migrations working on a device (emulator wasn\u0027t working on a core image, need to look into it more), but I can\u0027t see any cobalt logs in `fx log`. Am I looking in the right place? Where/what should I be looking for?",
+      "parentUuid": "f8d13e47_79a57def",
+      "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7954376e_acb9a218",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 2
