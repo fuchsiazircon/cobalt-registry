@@ -16,6 +16,282 @@
       "message": "All comments addressed. PTAL",
       "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36feb7eb_52ce6077",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 148,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "I usually recommend 0 for Unknown as the \"default\" value if the client forgot to send anything.",
+      "range": {
+        "startLine": 147,
+        "startChar": 8,
+        "endLine": 148,
+        "endChar": 19
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6b3e71a1_8f847085",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 149,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "I don\u0027t recommend setting a max if not required",
+      "range": {
+        "startLine": 149,
+        "startChar": 0,
+        "endLine": 149,
+        "endChar": 24
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0148e915_ea31930a",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "is it clear that this will end up reporting a single record with the last version in the window? as opposed to let\u0027s say REPORT_ALL where you would get multiple records, one for each version where there was an event in the window.",
+      "range": {
+        "startLine": 161,
+        "startChar": 32,
+        "endLine": 161,
+        "endChar": 43
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e88258c1_437cb2b8",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 163,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "obsolete\n\ngiven that we switched away from STRING",
+      "range": {
+        "startLine": 163,
+        "startChar": 0,
+        "endLine": 163,
+        "endChar": 27
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a39e584_b5bccae2",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "it won\u0027t be collected in user builds. is this intended?",
+      "range": {
+        "startLine": 169,
+        "startChar": 23,
+        "endLine": 169,
+        "endChar": 28
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4864fb32_ae9975e0",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 189,
+        "startChar": 0,
+        "endLine": 189,
+        "endChar": 18
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "929ba6cc_43043286",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 190,
+        "startChar": 0,
+        "endLine": 190,
+        "endChar": 23
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d5ecfac7_de6c7519",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "aren\u0027t we missing a \"local_aggregation_period: WINDOW_7_DAYS\" for this?",
+      "range": {
+        "startLine": 197,
+        "startChar": 32,
+        "endLine": 197,
+        "endChar": 52
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8291f7e0_7a29517c",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 203,
+        "startChar": 0,
+        "endLine": 203,
+        "endChar": 28
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c33ce17_4997ab22",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "unique_devices\n\nto match the other metric?",
+      "range": {
+        "startLine": 211,
+        "startChar": 19,
+        "endLine": 211,
+        "endChar": 31
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45e22082_00e7e5a7",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "2",
+      "range": {
+        "startLine": 212,
+        "startChar": 10,
+        "endLine": 212,
+        "endChar": 11
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20b8ee72_9ce26cff",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 216,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-26T21:57:12Z",
+      "side": 1,
+      "message": "ditto",
+      "range": {
+        "startLine": 216,
+        "startChar": 0,
+        "endLine": 216,
+        "endChar": 28
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
