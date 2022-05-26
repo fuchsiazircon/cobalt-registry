@@ -90,6 +90,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1f352d3b_a59a6528",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T21:12:18Z",
+      "side": 1,
+      "message": "Figured out how to enable the logs. I was able to manually verify.",
+      "parentUuid": "d7e05942_e709c99a",
+      "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7954376e_acb9a218",
@@ -246,6 +264,30 @@
       "side": 1,
       "message": "Totally, with a UNIQUE_DEVICE_COUNT report for instance.",
       "parentUuid": "1c8db5fe_30b4e579",
+      "range": {
+        "startLine": 134,
+        "startChar": 15,
+        "endLine": 134,
+        "endChar": 21
+      },
+      "revId": "d92b43d85372e6facb758cf8721c96890d1d989d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "29ff44a6_b81c396e",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 134,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-05-26T21:12:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "33cd2d7b_7c2952d8",
       "range": {
         "startLine": 134,
         "startChar": 15,
