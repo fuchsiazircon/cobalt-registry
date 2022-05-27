@@ -82,6 +82,7 @@ metric_definitions:
         63: "DriverFramework"
         64: "EngTools"
         65: "Power"
+        66: "Code66"
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/01/07"
