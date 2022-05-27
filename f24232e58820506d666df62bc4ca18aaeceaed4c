@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa4b83e2_ba4d706c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-05-27T21:15:59Z",
+      "side": 1,
+      "message": "Privacy approval: Only changes comments, does not add or change metric definitions.",
+      "revId": "f24232e58820506d666df62bc4ca18aaeceaed4c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
