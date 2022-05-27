@@ -1516,6 +1516,8 @@ metric_definitions:
 #####################################################################
 # Files in use
 #
+# Calculated on mount.
+#
 # Total number of files, (or blobs in case of blobfs), in use in the system.
 # This number may vary largely across builds or when the device has additional
 # packages installed other than system base packages.
@@ -1561,6 +1563,8 @@ metric_definitions:
 #####################################################################
 # Extent containers in use
 #
+# Calculated on mount.
+#
 # File/blob may use one or more extents, a pointer to a set of blocks. Extent
 # containers are collection of one or more extents. Large the number of extent
 # containers in use indicate higher fragmentation of the storage.
@@ -1605,8 +1609,8 @@ metric_definitions:
 ################################################################################
 # Extents per file fragmentation
 #
-# A histogram, aggregated in-process and logged to Cobalt every time filesystem
-# is mounted or unmounted, of extents used by a file/blob.
+# A histogram of extents used by a file/blob calculated on mount.
+#
 # The histogram presents fragmentation at file/blob level. This metric will help
 # in understanding how defragmentation of certain files will help either to
 # recover extents or to improve read performance.
@@ -1657,9 +1661,9 @@ metric_definitions:
 ################################################################################
 # In use block fragmentation
 #
-# A histogram, aggregated in-process and logged to Cobalt every time filesystem
-# is mounted or unmounted, of used contiguous blocks that represent contiguous
-# offset of a file.
+# A histogram of used contiguous blocks (representing contiguous offsets of a
+# file) calculated on mount.
+#
 # The histogram shows used block fragmentation. This metric will help
 # in understand the effects of block allocation policy. The metric will also
 # help in targeting what blocks to move if we decide to defragment the system.
@@ -1710,8 +1714,8 @@ metric_definitions:
 ################################################################################
 # Free fragments.
 #
-# A histogram, aggregated in-process and logged to Cobalt every time filesystem
-# is mounted or unmounted, of contiguous free blocks.
+# A histogram of contiguous free blocks calculated on each mount.
+#
 # The histogram shows free block fragmentation. This metric will help
 # in understand likelyhood of running out of extents during a OTA.
 ################################################################################
