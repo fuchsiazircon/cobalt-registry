@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9cb9ef82_9566bfb2",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 29355
+      },
+      "writtenOn": "2022-05-27T02:02:54Z",
+      "side": 1,
+      "message": "Please add a Bug: link that indicates what this new platform bucket is for.",
+      "range": {
+        "startLine": 11,
+        "startChar": 0,
+        "endLine": 11,
+        "endChar": 52
+      },
+      "revId": "e32b4c51f3dcf1e3acb91bfefa964a3b6fd9969d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
