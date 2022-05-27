@@ -159,6 +159,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "875e1191_6de28f9a",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 161,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-27T02:36:47Z",
+      "side": 1,
+      "message": "You are correct. I just wanted to make sure it was clear with you.",
+      "parentUuid": "b4a9c6ce_4df3432f",
+      "range": {
+        "startLine": 161,
+        "startChar": 32,
+        "endLine": 161,
+        "endChar": 43
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e88258c1_437cb2b8",
@@ -243,6 +267,30 @@
       "side": 1,
       "message": "I intended to debug whether the metrics made sense the way I was collecting them before upgrading the release to USER.",
       "parentUuid": "0a39e584_b5bccae2",
+      "range": {
+        "startLine": 169,
+        "startChar": 23,
+        "endLine": 169,
+        "endChar": 28
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abf2f5cb_bb5cfd7a",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-27T02:36:47Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "90667516_447fe5b6",
       "range": {
         "startLine": 169,
         "startChar": 23,
@@ -384,6 +432,30 @@
       "side": 1,
       "message": "I accidentally left this comment from the previous definition. FLEETWIDE_OCCURRENCE_COUNTS doesn\u0027t support that field:\n```\nFailed to validate registry:                                                                                                                                                                                         customer/project `fuchsia/setui`:                                                                                                                                                                                      \n  metric `migration_errors`:                                                                                                                                                                                             \n    report `error_counts`:                                                                                                                                                                                                 \n      field `local_aggregation_period`: hour based metrics must not specify a local_aggregation_period\n      field `local_aggregation_procedure`: reports of type FLEETWIDE_OCCURRENCE_COUNTS do not support local_aggregation_procedure\n```",
       "parentUuid": "d5ecfac7_de6c7519",
+      "range": {
+        "startLine": 197,
+        "startChar": 32,
+        "endLine": 197,
+        "endChar": 52
+      },
+      "revId": "5cbb3e16b062626dc4a26631c06dfb50eadbfe8d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3149527_e5c4201d",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 197,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-05-27T02:36:47Z",
+      "side": 1,
+      "message": "I guess it makes sense in hindsight. This is counting the total count so one can just sum over 7 days the daily data if need be.",
+      "parentUuid": "c863e583_84a55b47",
       "range": {
         "startLine": 197,
         "startChar": 32,
