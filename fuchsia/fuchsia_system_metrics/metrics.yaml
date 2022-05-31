@@ -724,5 +724,28 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/05/04"
 
+################################################################################
+# Active Time
+#
+# Every 15 minutes we report the number of seconds the device has been active since the last log.
+# This will allow us to understand the daily active usage of our devices.
+################################################################################
+- id: 114
+  metric_name: active_time
+  metric_type: INTEGER
+  metric_semantics: [CPU, USAGE_COUNTING]
+  metric_units: SECONDS
+  reports:
+    - report_name: per_device_daily_sum
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SUM_PROCEDURE
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/05/31"
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [3,4,5,7,9,109]
