@@ -724,5 +724,40 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/05/04"
 
+- id: 113
+  metric_name: granular_error_log_count_migrated
+  metric_type: STRING
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions: *gelc_dimensions
+  string_candidate_file: fuchsia/fuchsia_system_metrics/error_log_file_paths.txt
+  reports:
+    - report_name: granular_error_log_stats
+      id: 1
+      report_type: STRING_COUNTS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
+    # STRING_COUNT reports are uploaded hourly
+    # This report is estimated to receive 100 errors/15 minutes (~400/hour)
+      string_buffer_max: 500 # 400/hour + 100 buffer
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/05/04"
+
+- id: 114
+  metric_name: active_time
+  metric_type: INTEGER
+  metric_units: SECONDS
+  reports:
+    - report_name: active_time_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SUM_PROCEDURE
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/05/31"
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [3,4,5,7,9,109]
