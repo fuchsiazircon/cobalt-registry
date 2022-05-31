@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ef73b66_46ebe331",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 727,
+      "author": {
+        "id": 24558
+      },
+      "writtenOn": "2022-05-31T22:24:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8a0c3d8d_1f7762da",
+      "range": {
+        "startLine": 727,
+        "startChar": 6,
+        "endLine": 727,
+        "endChar": 9
+      },
+      "revId": "e20bb9dcbee8889da80a3473dbab7a781a15dd46",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a74968cb_4d22a525",
@@ -47,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "661bea3f_465b65e6",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 730,
+      "author": {
+        "id": 24558
+      },
+      "writtenOn": "2022-05-31T22:24:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a74968cb_4d22a525",
+      "range": {
+        "startLine": 730,
+        "startChar": 2,
+        "endLine": 730,
+        "endChar": 14
+      },
+      "revId": "e20bb9dcbee8889da80a3473dbab7a781a15dd46",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e613fc0c_de9d38dd",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-05-31T21:52:30Z",
       "side": 1,
       "message": "Report names are always prefixed by metric names wherever they are used, so repeating the metric name here is unnecessary. We usually recommend describing how the metric is aggregated. I suggest calling this something like \"per_device_daily_sum\".",
+      "range": {
+        "startLine": 732,
+        "startChar": 19,
+        "endLine": 732,
+        "endChar": 36
+      },
+      "revId": "e20bb9dcbee8889da80a3473dbab7a781a15dd46",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d282bccf_b5395cfc",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 732,
+      "author": {
+        "id": 24558
+      },
+      "writtenOn": "2022-05-31T22:24:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e613fc0c_de9d38dd",
       "range": {
         "startLine": 732,
         "startChar": 19,
