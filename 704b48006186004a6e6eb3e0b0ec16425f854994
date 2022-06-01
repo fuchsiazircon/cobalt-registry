@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21523f62_a7b4895e",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 730,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-06-01T00:35:41Z",
+      "side": 1,
+      "message": "nit: 80-char limit",
+      "revId": "704b48006186004a6e6eb3e0b0ec16425f854994",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
