@@ -22,7 +22,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/01"
+    expiration_date: "2023/02/01"
 
 #####################################################################
 # amlogic_rdma_stalls
@@ -42,4 +42,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/01"
+    expiration_date: "2023/02/01"
