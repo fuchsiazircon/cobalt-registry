@@ -1228,7 +1228,57 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/03/01"
 
-# Next ID: 70
+
+################################################################################
+# Vnode Operation Latency
+#
+# A histogram of the latency of Vnode-level operations. This is a replacement
+# for metrics 35-47.
+################################################################################
+- id: 70
+  metric_name: vnode_operation_latency
+  metric_type: INTEGER_HISTOGRAM
+  metric_dimensions: &vnode_op_dimensions
+  - *source_dimension
+  - dimension: operation
+    event_codes:
+      0: append
+      1: close
+      2: create
+      3: get_attr
+      4: link
+      5: lookup
+      6: read
+      7: read_dir
+      8: set_attr
+      9: sync
+      10: truncate
+      11: unlink
+      12: write
+  metric_units: MICROSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets:
+    exponential:
+      floor: 0
+      initial_step: 5
+      step_multiplier: 2
+      num_buckets: 16
+  reports:
+    ############################################################################
+    # A fleet-wide histogram report
+    ############################################################################
+    - report_name: vnode_operation_latency_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/03/01"
+
+
+# Next ID: 71
+
 
 ################################################################################
 
