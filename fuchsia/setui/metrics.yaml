@@ -176,6 +176,8 @@ metric_definitions:
       event_codes:
         0: Unknown
         1: Stash
+        2: V_1653667208
+        3: V_1653667210
   reports:
       #####################################################################
       # unique_devices
