@@ -70,6 +70,30 @@
       },
       "revId": "61dc722dae39a3148f9283d410f831599c230c61",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "479ac186_9d02fc09",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3936,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-06-09T22:40:30Z",
+      "side": 1,
+      "message": "I think you should consider where in the data you need to see more details. For example, with a connection success rate metric, I might expect most data to be in the 95-100% range, with some bad devices perhaps in the 0-10%. In this case, it\u0027s not worthwhile to generate 9,000 buckets (per day, per system profile, per unique dimensions) that are going to contain zero counts almost always.\n\nAn alternative would be to create a report with 50 buckets from 0-95%, and then a second report with 50 buckets from 95% to 100%. That way you can get 0.1% precision in an area where you need that resolution, and larger buckets where it is less important.",
+      "parentUuid": "05f784fb_27d3f3f3",
+      "range": {
+        "startLine": 3936,
+        "startChar": 23,
+        "endLine": 3936,
+        "endChar": 28
+      },
+      "revId": "61dc722dae39a3148f9283d410f831599c230c61",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
