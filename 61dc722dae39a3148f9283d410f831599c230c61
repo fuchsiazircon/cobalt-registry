@@ -22,6 +22,30 @@
       },
       "revId": "61dc722dae39a3148f9283d410f831599c230c61",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "502ac6d1_74b1f1d0",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3936,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-06-09T21:00:49Z",
+      "side": 1,
+      "message": "What about size 201? (0.5% per bucket)",
+      "parentUuid": "efc764bd_b7ec9452",
+      "range": {
+        "startLine": 3936,
+        "startChar": 23,
+        "endLine": 3936,
+        "endChar": 28
+      },
+      "revId": "61dc722dae39a3148f9283d410f831599c230c61",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
