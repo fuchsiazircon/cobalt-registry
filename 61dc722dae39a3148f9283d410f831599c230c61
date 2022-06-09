@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efc764bd_b7ec9452",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3936,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-06-09T17:31:53Z",
+      "side": 1,
+      "message": "I think this is way too many buckets. Our reports contain rows for all the buckets, even if they have zero counts, so this will result in a lot of processing and storage overhead for these reports. I think a reasonable limit on bucket size is something like 50 or 100.",
+      "range": {
+        "startLine": 3936,
+        "startChar": 23,
+        "endLine": 3936,
+        "endChar": 28
+      },
+      "revId": "61dc722dae39a3148f9283d410f831599c230c61",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
