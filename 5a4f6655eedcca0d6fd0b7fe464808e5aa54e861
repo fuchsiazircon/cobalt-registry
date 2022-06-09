@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2ca90d02_5a2097e0",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 1236,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-06-09T00:23:15Z",
+      "side": 1,
+      "message": "nit: its usually helpful for other team members looking at the metrics in the future if the comment also specifies how often/when the metric is collected, so they can get expectations for the number of counts and/or maintain consistency when refactoring code.  So from looking at the comments on the metrics this is replacing, something like \"A histogram, aggregated in-process and logged to Cobalt every few minutes, of the latency of Vnode-level operations, in microseconds.\"",
+      "revId": "5a4f6655eedcca0d6fd0b7fe464808e5aa54e861",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "152cf1bd_ccad75c5",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 1245,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-06-09T00:23:15Z",
+      "side": 1,
+      "message": "optional nit: many teams choose to set the 0-based event code as \"unset\" or \"unknown\" and start their numbering at 1, as a safety precaution in case the Cobalt API ever gets called without specifying an event code, or if the dimension is ever removed.  This is due to Cobalt using protos for the data transfer, which treats the lack of a value as the 0-value: go/tq-cobalt-registry-changes#adding-dimensions-to-an-existing-metric",
+      "revId": "5a4f6655eedcca0d6fd0b7fe464808e5aa54e861",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a386e16_6ca93e5f",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 1270,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-06-09T00:23:15Z",
+      "side": 1,
+      "message": "optional nit: Pretty much everywhere that Cobalt uses the report name (generated dashboards, constants, etc) the report name is appended on to the metric name.  So including \"vnode_operation_latency_\" in the report name is redundant and many teams find it easier to read code and dashboards if they don\u0027t repeat it and just name the report e.g. \"histogram\".  It looks like the other reports in this file do repeat the metric name in most report names, though, so if you want to keep it for consistency thats fine.",
+      "range": {
+        "startLine": 1270,
+        "startChar": 19,
+        "endLine": 1270,
+        "endChar": 52
+      },
+      "revId": "5a4f6655eedcca0d6fd0b7fe464808e5aa54e861",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
