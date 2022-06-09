@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9c21b081_8495de2e",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 1236,
+      "author": {
+        "id": 59949
+      },
+      "writtenOn": "2022-06-09T15:20:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "2ca90d02_5a2097e0",
+      "revId": "5a4f6655eedcca0d6fd0b7fe464808e5aa54e861",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "152cf1bd_ccad75c5",
@@ -35,6 +53,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "67613345_e5e9a4c5",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 1245,
+      "author": {
+        "id": 59949
+      },
+      "writtenOn": "2022-06-09T15:20:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "152cf1bd_ccad75c5",
+      "revId": "5a4f6655eedcca0d6fd0b7fe464808e5aa54e861",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0a386e16_6ca93e5f",
@@ -48,6 +84,30 @@
       "writtenOn": "2022-06-09T00:23:15Z",
       "side": 1,
       "message": "optional nit: Pretty much everywhere that Cobalt uses the report name (generated dashboards, constants, etc) the report name is appended on to the metric name.  So including \"vnode_operation_latency_\" in the report name is redundant and many teams find it easier to read code and dashboards if they don\u0027t repeat it and just name the report e.g. \"histogram\".  It looks like the other reports in this file do repeat the metric name in most report names, though, so if you want to keep it for consistency thats fine.",
+      "range": {
+        "startLine": 1270,
+        "startChar": 19,
+        "endLine": 1270,
+        "endChar": 52
+      },
+      "revId": "5a4f6655eedcca0d6fd0b7fe464808e5aa54e861",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4f65f6a_f08b0414",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 1270,
+      "author": {
+        "id": 59949
+      },
+      "writtenOn": "2022-06-09T15:20:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0a386e16_6ca93e5f",
       "range": {
         "startLine": 1270,
         "startChar": 19,
