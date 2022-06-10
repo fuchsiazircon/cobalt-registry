@@ -39,6 +39,29 @@
       },
       "revId": "1bf063239cc223098b3fbf8cbecdbf395cf9966c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2175927e_098de91a",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-06-10T00:48:43Z",
+      "side": 1,
+      "message": "Is this step size maybe too high, for the given number of buckets?  Or do we expect the number of calls to be going up soon?  The current dashboard (the script I think combines together buckets) doesn\u0027t have very many reporting more than the 5000 bucket: http://shortn/_Ah1yuAUnJX",
+      "range": {
+        "startLine": 247,
+        "startChar": 21,
+        "endLine": 247,
+        "endChar": 25
+      },
+      "revId": "1bf063239cc223098b3fbf8cbecdbf395cf9966c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
