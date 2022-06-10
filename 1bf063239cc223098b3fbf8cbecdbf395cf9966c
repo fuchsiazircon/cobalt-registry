@@ -86,6 +86,30 @@
       },
       "revId": "1bf063239cc223098b3fbf8cbecdbf395cf9966c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c84ad129_008978b0",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-06-10T22:00:45Z",
+      "side": 1,
+      "message": "This is what I see in the dashboard: http://screen/C2AbJhiCZrakdRQ\n\nThe majority of values fall under 1000, thus why I felt that 2000 step size was too small.  Even at 1000 as the step size, we won\u0027t see a lot of distribution of the values.  So I guess the question is, what are we trying to get out of this data?  \n\nDo we care to differentiate between projects that fall in the 0-1000 range? Or do we care more about differentiating between the different top buckets?  My guess is that 1000 would be reasonable, and if we do want to differentiate more between all the projects in the 0-1000 range, we can add a second report with a smaller step size and bucket count to have the max bucket top out at 1000.",
+      "parentUuid": "3e8992cd_9b1f060b",
+      "range": {
+        "startLine": 247,
+        "startChar": 21,
+        "endLine": 247,
+        "endChar": 25
+      },
+      "revId": "1bf063239cc223098b3fbf8cbecdbf395cf9966c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
