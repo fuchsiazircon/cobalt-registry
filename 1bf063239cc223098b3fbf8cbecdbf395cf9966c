@@ -62,6 +62,30 @@
       },
       "revId": "1bf063239cc223098b3fbf8cbecdbf395cf9966c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e8992cd_9b1f060b",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-06-10T21:34:15Z",
+      "side": 1,
+      "message": "Unfortunately I\u0027m having trouble running the script/loading the dashboard even with a lot of filters. Does a step size of 1000 sound reasonable with 25 buckets? I don\u0027t think we need much more granularity than that.",
+      "parentUuid": "2175927e_098de91a",
+      "range": {
+        "startLine": 247,
+        "startChar": 21,
+        "endLine": 247,
+        "endChar": 25
+      },
+      "revId": "1bf063239cc223098b3fbf8cbecdbf395cf9966c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
