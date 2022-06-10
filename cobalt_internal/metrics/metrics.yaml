@@ -162,8 +162,8 @@ metric_definitions:
       int_buckets:
         linear:
           floor: 0
-          step_size: 100000  # 100KB
-          num_buckets: 1000  # max: 100MB
+          step_size: 1000000 # 1MB
+          num_buckets: 100  # max: 100MB
       local_aggregation_procedure: SUM_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -243,8 +243,8 @@ metric_definitions:
       int_buckets:
         linear:
           floor: 0
-          num_buckets: 1000
-          step_size: 50
+          num_buckets: 25
+          step_size: 1000
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
       system_profile_selection: REPORT_ALL
