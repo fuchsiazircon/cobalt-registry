@@ -110,6 +110,30 @@
       },
       "revId": "1bf063239cc223098b3fbf8cbecdbf395cf9966c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1c1c0a91_9a5d46fc",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 247,
+      "author": {
+        "id": 26812
+      },
+      "writtenOn": "2022-06-10T22:08:56Z",
+      "side": 1,
+      "message": "Thanks for the screenshot!\n\nI think we mainly want to use this to learn how many projects are making \"a lot\" of calls, which from the Fuchsia data looks like it\u0027s \u003e5000/day. As far as I know, we don\u0027t have a reason in mind to distinguish between, say, 500 and 1000 calls/day. So a step size of 1000 (with the option of adding a report later for the lower range if needed) sounds good to me.",
+      "parentUuid": "c84ad129_008978b0",
+      "range": {
+        "startLine": 247,
+        "startChar": 21,
+        "endLine": 247,
+        "endChar": 25
+      },
+      "revId": "1bf063239cc223098b3fbf8cbecdbf395cf9966c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
