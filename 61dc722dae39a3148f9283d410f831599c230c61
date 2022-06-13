@@ -94,6 +94,30 @@
       },
       "revId": "61dc722dae39a3148f9283d410f831599c230c61",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0878f5d2_d80eb324",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3936,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-06-13T22:38:37Z",
+      "side": 1,
+      "message": "Oh, I was thinking of trying out an alternative metric setup where I generate high-resolution histograms and use those to compute other metrics (avg, percentile, device count above/below performance threshold, device breakdown by bands of performance). It\u0027ll provide us a canonical source for each metric from which there are multiple ways to visualize them (thus decoupling the globally-aggregated report from the visualization). I also want (myself and others on the team) to not worry too much about what output to define and how to define them (at least for metrics with no dimensions), so having to think about where in the data to define further histograms would defeat the purpose.\n\n\u003e In this case, it\u0027s not worthwhile to generate 9,000 buckets (per day, per system profile, per unique dimensions) that are going to contain zero counts almost always.\n\nI agree, but what about if a sparse histogram were to be generated? Generating all the buckets seems to be more for visualization, whereas my purpose is computation. Depending on how I want to visualize the histogram, I can always join it with another table containing all the histogram buckets at the same or lower resolution.\n\nI\u0027ll give some more thoughts on what I want to do with our metric setups, then I may reach out to make requests.",
+      "parentUuid": "479ac186_9d02fc09",
+      "range": {
+        "startLine": 3936,
+        "startChar": 23,
+        "endLine": 3936,
+        "endChar": 28
+      },
+      "revId": "61dc722dae39a3148f9283d410f831599c230c61",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
