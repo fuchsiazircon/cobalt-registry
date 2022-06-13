@@ -118,6 +118,30 @@
       },
       "revId": "61dc722dae39a3148f9283d410f831599c230c61",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d908fe3f_32f253b4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3936,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-06-13T22:47:28Z",
+      "side": 1,
+      "message": "I don\u0027t think we could change our current behavior of generating zero count buckets, as I know some customers rely on it. However, I think we could have an option in the registry to specify no zero count buckets should be generated for a specific report. And if a report enabled that, and there was some assurance that there wouldn\u0027t be too many non-zero buckets containing data, then we could allow more buckets for that report. If this sounds useful to you, please file a feature request for it at go/tq-cobalt-feature-request.",
+      "parentUuid": "0878f5d2_d80eb324",
+      "range": {
+        "startLine": 3936,
+        "startChar": 23,
+        "endLine": 3936,
+        "endChar": 28
+      },
+      "revId": "61dc722dae39a3148f9283d410f831599c230c61",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
