@@ -142,6 +142,30 @@
       },
       "revId": "61dc722dae39a3148f9283d410f831599c230c61",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e4b3035_8ab27ef8",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3936,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-06-13T23:19:47Z",
+      "side": 1,
+      "message": "Hmm, the \"assurance that there wouldn\u0027t be too many non-zero buckets containing data\" part would make it a no-go, I think, as that would add friction to the process of defining metrics (plus there isn\u0027t a way to provide such assurance since metrics change between different days, versions, channels, and products).\n\nIn that case, I\u0027ll probably just go with defining a low-resolution histograms mainly for the purpose of visualization.",
+      "parentUuid": "d908fe3f_32f253b4",
+      "range": {
+        "startLine": 3936,
+        "startChar": 23,
+        "endLine": 3936,
+        "endChar": 28
+      },
+      "revId": "61dc722dae39a3148f9283d410f831599c230c61",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
