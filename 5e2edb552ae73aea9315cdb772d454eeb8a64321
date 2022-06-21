@@ -22,6 +22,30 @@
       },
       "revId": "5e2edb552ae73aea9315cdb772d454eeb8a64321",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "85861d53_99067cd5",
+        "filename": "fuchsia/frame_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 74,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-06-21T17:17:50Z",
+      "side": 1,
+      "message": "Oops, looks like the auto-formatter got over-excited.",
+      "parentUuid": "c62f17c0_e542b3ba",
+      "range": {
+        "startLine": 74,
+        "startChar": 0,
+        "endLine": 74,
+        "endChar": 8
+      },
+      "revId": "5e2edb552ae73aea9315cdb772d454eeb8a64321",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
