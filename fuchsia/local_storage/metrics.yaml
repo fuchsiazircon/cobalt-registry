@@ -819,12 +819,7 @@ metric_definitions:
 # pager-backed VMO), the latency of the userspace fault handling is recorded
 # and its latency (in nanoseconds) is added to the histogram.
 #
-# Blobfs currently flushes this metric to Cobalt every five minutes (at the
-# same time all other metrics are flushed.)
-#
-# Currently only supported by blobfs, and only when blobfs.userpager=true is set
-# in the build.
-#
+# This metric is not currently populated by any code.
 ################################################################################
 - id: 17
   replacement_metric_id: 50
@@ -1233,7 +1228,7 @@ metric_definitions:
 # Vnode Operation Latency
 #
 # A histogram of the latency of Vnode-level operations, in microseconds, logged
-# every few minutes. This is a replacement for metrics 35-47.
+# every few minutes. This is a replacement for metrics 35-47 and 50.
 ################################################################################
 - id: 70
   metric_name: vnode_operation_latency
@@ -1256,6 +1251,7 @@ metric_definitions:
       11: truncate
       12: unlink
       13: write
+      14: vmo_read
   metric_units: MICROSECONDS
   metric_semantics: [LATENCY]
   int_buckets:
