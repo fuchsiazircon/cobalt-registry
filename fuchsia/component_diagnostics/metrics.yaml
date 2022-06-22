@@ -13,10 +13,8 @@ metric_definitions:
 # was read and the data type of the batch read.
 #
 ################################################################################
-- id: 1
-  metric_name: batch_iterator_get_next_requests
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 101
+- id: 101
+  metric_name: batch_iterator_get_next_requests_migrated
   metric_dimensions: &bignr_dimensions
     - dimension: pipeline
       event_codes:
@@ -28,18 +26,6 @@ metric_definitions:
         0: Inspect
         1: Logs
         2: Lifecycle
-  reports:
-    - report_name: batch_iterator_get_next_requests
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/07/01"
-
-- id: 101
-  metric_name: batch_iterator_get_next_requests_migrated
-  metric_dimensions: *bignr_dimensions
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
@@ -61,10 +47,8 @@ metric_definitions:
 # and data type experienced the error.
 #
 ################################################################################
-- id: 2
-  metric_name: batch_iterator_get_next_errors
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 102
+- id: 102
+  metric_name: batch_iterator_get_next_errors_migrated
   metric_dimensions: &bigne_dimensions
     - dimension: pipeline
       event_codes:
@@ -76,18 +60,6 @@ metric_definitions:
         0: Inspect
         1: Logs
         2: Lifecycle
-  reports:
-    - report_name: batch_iterator_get_next_errors
-      id: 2
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/07/01"
-
-- id: 102
-  metric_name: batch_iterator_get_next_errors_migrated
-  metric_dimensions: *bigne_dimensions
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
@@ -108,10 +80,8 @@ metric_definitions:
 # along with event codes specifying which pipeline and data type was returned.
 #
 ################################################################################
-- id: 3
-  metric_name: batch_iterator_get_next_result_count
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 103
+- id: 103
+  metric_name: batch_iterator_get_next_result_count_migrated
   metric_dimensions: &bignrc_dimensions
     - dimension: pipeline
       event_codes:
@@ -123,18 +93,6 @@ metric_definitions:
         0: Inspect
         1: Logs
         2: Lifecycle
-  reports:
-    - report_name: batch_iterator_get_next_result_count
-      id: 3
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/07/01"
-
-- id: 103
-  metric_name: batch_iterator_get_next_result_count_migrated
-  metric_dimensions: *bignrc_dimensions
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
@@ -155,10 +113,8 @@ metric_definitions:
 # along with event codes specifying which pipeline and data type was returned.
 #
 ################################################################################
-- id: 4
-  metric_name: batch_iterator_get_next_result_errors
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 104
+- id: 104
+  metric_name: batch_iterator_get_next_result_errors_migrated
   metric_dimensions: &bignre_dimensions
     - dimension: pipeline
       event_codes:
@@ -170,18 +126,6 @@ metric_definitions:
         0: Inspect
         1: Logs
         2: Lifecycle
-  reports:
-    - report_name: batch_iterator_get_next_result_errors
-      id: 4
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/07/01"
-
-- id: 104
-  metric_name: batch_iterator_get_next_result_errors_migrated
-  metric_dimensions: *bignre_dimensions
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
@@ -203,10 +147,8 @@ metric_definitions:
 # specifying which pipeline and data type Archivist was attempting to read.
 #
 ################################################################################
-- id: 5
-  metric_name: component_timeouts_count
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 105
+- id: 105
+  metric_name: component_timeouts_count_migrated
   metric_dimensions: &ctc_dimensions
     - dimension: pipeline
       event_codes:
@@ -218,18 +160,6 @@ metric_definitions:
         0: Inspect
         1: Logs
         2: Lifecycle
-  reports:
-    - report_name: component_timeouts_count
-      id: 5
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/07/01"
-
-- id: 105
-  metric_name: component_timeouts_count_migrated
-  metric_dimensions: *ctc_dimensions
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
@@ -250,28 +180,14 @@ metric_definitions:
 # along with an event code specifying which pipeline was connected to.
 #
 ################################################################################
-- id: 6
-  metric_name: archive_accessor_connections_opened
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 106
-  metric_dimensions: &aaco_dimensions
+- id: 106
+  metric_name: archive_accessor_connections_opened_migrated
+  metric_dimensions:  &aaco_dimensions
     - dimension: pipeline
       event_codes:
         0: All
         1: Feedback
         2: LegacyMetrics
-  reports:
-    - report_name: archive_accessor_connections_opened
-      id: 6
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/07/01"
-
-- id: 106
-  metric_name: archive_accessor_connections_opened_migrated
-  metric_dimensions: *aaco_dimensions
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
@@ -292,28 +208,14 @@ metric_definitions:
 # since the last logging.
 #
 ################################################################################
-- id: 7
-  metric_name: lifecycle_events_observed
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 107
+- id: 107
+  metric_name: lifecycle_events_observed_migrated
   metric_dimensions: &leo_dimensions
     - dimension: lifecycle_event
       event_codes:
         0: ComponentStart
         1: ComponentStop
         2: DiagnosticsReady
-  reports:
-    - report_name: lifecycle_events_observed
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/07/01"
-
-- id: 107
-  metric_name: lifecycle_events_observed_migrated
-  metric_dimensions: *leo_dimensions
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
@@ -334,10 +236,8 @@ metric_definitions:
 # Every minute we log a uint counter that increments each time a schema is truncated.
 #
 ################################################################################
-- id: 8
-  metric_name: schema_truncation_count
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 108
+- id: 108
+  metric_name: schema_truncation_count_migrated
   metric_dimensions: &stc_dimensions
     - dimension: pipeline
       event_codes:
@@ -349,18 +249,6 @@ metric_definitions:
         0: Inspect
         1: Logs
         2: Lifecycle
-  reports:
-    - report_name: schema_truncation_count
-      id: 8
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/07/01"
-
-- id: 108
-  metric_name: schema_truncation_count_migrated
-  metric_dimensions: *stc_dimensions
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
@@ -372,3 +260,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/07/01"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [1,2,3,4,5,6,7,8]
