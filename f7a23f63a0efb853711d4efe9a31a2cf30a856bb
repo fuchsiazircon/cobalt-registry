@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e0bbaf6_9f5b06a8",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-06-23T18:47:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c7972f2c_1a4408d7",
+      "range": {
+        "startLine": 18,
+        "startChar": 22,
+        "endLine": 18,
+        "endChar": 38
+      },
+      "revId": "f7a23f63a0efb853711d4efe9a31a2cf30a856bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4e1af5c5_18e5a2ac",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-06-23T17:01:37Z",
       "side": 1,
       "message": "metric_dimensions usually come last of the metric fields, just before the reports.",
+      "range": {
+        "startLine": 29,
+        "startChar": 2,
+        "endLine": 29,
+        "endChar": 13
+      },
+      "revId": "f7a23f63a0efb853711d4efe9a31a2cf30a856bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72a32ca1_f41abca8",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-06-23T18:47:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4e1af5c5_18e5a2ac",
       "range": {
         "startLine": 29,
         "startChar": 2,
