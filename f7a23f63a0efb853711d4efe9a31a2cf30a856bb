@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7972f2c_1a4408d7",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-06-23T17:01:37Z",
+      "side": 1,
+      "message": "Remove these anchors if they aren\u0027t used any more.",
+      "range": {
+        "startLine": 18,
+        "startChar": 22,
+        "endLine": 18,
+        "endChar": 38
+      },
+      "revId": "f7a23f63a0efb853711d4efe9a31a2cf30a856bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4e1af5c5_18e5a2ac",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-06-23T17:01:37Z",
+      "side": 1,
+      "message": "metric_dimensions usually come last of the metric fields, just before the reports.",
+      "range": {
+        "startLine": 29,
+        "startChar": 2,
+        "endLine": 29,
+        "endChar": 13
+      },
+      "revId": "f7a23f63a0efb853711d4efe9a31a2cf30a856bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
