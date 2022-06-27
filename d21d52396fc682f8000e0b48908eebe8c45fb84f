@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58f45c5a_d3fc8041",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-06-27T22:07:54Z",
+      "side": 1,
+      "message": "Privacy approval: trivial addition of new event code to existing metric",
+      "revId": "d21d52396fc682f8000e0b48908eebe8c45fb84f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
