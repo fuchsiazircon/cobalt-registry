@@ -16,6 +16,46 @@
       "message": "LGTM but I will leave +2 for Zac as he can confirm whether dashboards have been updated correctly.",
       "revId": "9898d45eb5229e068af87df4db2dad1bce1a4f59",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6fb6798a_b4ba7dd9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-06-29T17:59:05Z",
+      "side": 1,
+      "message": "You might want to refer to go/tq-cobalt-migrate-to-1.1#registry for tips on this migration step.",
+      "revId": "9898d45eb5229e068af87df4db2dad1bce1a4f59",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fdb99372_264e0483",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 643,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-06-29T17:59:05Z",
+      "side": 1,
+      "message": "You need to list the deleted metric IDs here.",
+      "range": {
+        "startLine": 643,
+        "startChar": 0,
+        "endLine": 643,
+        "endChar": 18
+      },
+      "revId": "9898d45eb5229e068af87df4db2dad1bce1a4f59",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
