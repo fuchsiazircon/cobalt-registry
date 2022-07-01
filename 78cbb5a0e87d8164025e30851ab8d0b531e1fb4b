@@ -34,6 +34,24 @@
       "parentUuid": "4fcb3717_7557f415",
       "revId": "78cbb5a0e87d8164025e30851ab8d0b531e1fb4b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c7ef4aeb_82ee1b7e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-07-01T23:36:35Z",
+      "side": 1,
+      "message": "I meant the plx tables that are created for every report in the registry.",
+      "parentUuid": "18996b5e_cf51ef37",
+      "revId": "78cbb5a0e87d8164025e30851ab8d0b531e1fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
