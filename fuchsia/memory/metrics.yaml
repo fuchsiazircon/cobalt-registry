@@ -9,11 +9,12 @@ metric_definitions:
 #
 # Every five minutes, we log the current memory usage in bytes, divided into buckets:
 #####################################################################
-- id: 1
-  replacement_metric_id: 101
-  metric_name: memory
-  metric_type: MEMORY_USAGE
-  metric_dimensions: &m_buckets
+- id: 101
+  metric_name: memory_migrated
+  metric_type: INTEGER
+  metric_semantics: [MEMORY_USAGE]
+  metric_units: BYTES
+  metric_dimensions:
     - dimension: bucket
       event_codes:
         0: TotalBytes
@@ -84,41 +85,6 @@ metric_definitions:
         65: "Power"
         66: "Code66"
         67: "Code67"
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/01/07"
-  reports:
-    - report_name: memory_bucket_bytes
-      id: 418864817 # legacy long report_id
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [5, 10, 90, 95, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-    - report_name: memory_bucket_histograms
-      id: 1374084281 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &mbh_buckets
-        linear:
-          floor: 0
-          num_buckets: 100
-          step_size: 10485760 # 10 MiB
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-    - report_name: memory_bucket_per_device_max
-      id: 416922189 # legacy long report_id
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-
-- id: 101
-  metric_name: memory_migrated
-  metric_type: INTEGER
-  metric_semantics: [MEMORY_USAGE]
-  metric_units: BYTES
-  metric_dimensions: *m_buckets
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/01/07"
   reports:
     - report_name: memory_bucket_bytes_per_hour_max
       id: 1
@@ -129,7 +95,11 @@ metric_definitions:
     - report_name: memory_bucket_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *mbh_buckets
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 10485760 # 10 MiB
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
     - report_name: memory_bucket_per_device_max
@@ -139,6 +109,9 @@ metric_definitions:
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/07/01"
 
 #####################################################################
 # fuchsia memory usage with general breakdown
@@ -149,11 +122,12 @@ metric_definitions:
 # metric in fuchsia_system_metrics project. The original one will be removed once
 # this one get enough data to be shown on dashboard.
 #####################################################################
-- id: 2
-  replacement_metric_id: 102
-  metric_name: memory_general_breakdown
-  metric_type: MEMORY_USAGE
-  metric_dimensions: &mgb_dimensions
+- id: 102
+  metric_name: memory_general_breakdown_migrated
+  metric_type: INTEGER
+  metric_semantics: [MEMORY_USAGE]
+  metric_units: BYTES
+  metric_dimensions:
     - dimension: general_breakdown
       event_codes: &general_breakdown_event_codes
         0: TotalBytes
@@ -166,33 +140,6 @@ metric_definitions:
         7: KernelTotalHeapBytes
         8: WiredBytes
         9: OtherBytes
-  reports:
-      #####################################################################
-      # fuchsia_memory_usage
-      #
-      #####################################################################
-    - report_name: numeric_aggr
-      id: 3919360026 # legacy long report_id
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [5, 10, 90, 95, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-    - report_name: numeric_aggr_per_device_max
-      id: 1478375832 # legacy long report_id
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/01/07"
-
-- id: 102
-  metric_name: memory_general_breakdown_migrated
-  metric_type: INTEGER
-  metric_semantics: [MEMORY_USAGE]
-  metric_units: BYTES
-  metric_dimensions: *mgb_dimensions
   reports:
       #####################################################################
       # fuchsia_memory_usage
@@ -213,7 +160,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/07/01"
 
 #####################################################################
 # fuchsia memory usage with general breakdown and time-since-boot breakdown
@@ -225,11 +172,12 @@ metric_definitions:
 # metric in fuchsia_system_metrics project. The original one will be removed once
 # this one get enough data to be shown on dashboard.
 #####################################################################
-- id: 3
-  replacement_metric_id: 103
-  metric_name: memory_leak
-  metric_type: MEMORY_USAGE
-  metric_dimensions: &ml_dimensions
+- id: 103
+  metric_name: memory_leak_migrated
+  metric_type: INTEGER
+  metric_semantics: [MEMORY_USAGE]
+  metric_units: BYTES
+  metric_dimensions:
     - dimension: general_breakdown
       event_codes: *general_breakdown_event_codes
     - dimension: time_since_boot
@@ -248,50 +196,6 @@ metric_definitions:
       #####################################################################
       # fuchsia_memory_usage
       #####################################################################
-    - report_name: numeric_aggr
-      id: 3919360026 # legacy long report_id
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [5, 10, 90, 95, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-    - report_name: histogram
-      id: 448373949 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-      int_buckets: &ml_h_buckets
-        linear: &linear_buckets
-          floor: 0
-          num_buckets: 205    # 2 GiB / 10 MiB
-          step_size: 10485760 # 10 MiB
-    - report_name: numeric_aggr_per_device_max
-      id: 1478375832 # legacy long report_id
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-    - report_name: histogram_per_device_max
-      id: 3009231037 # legacy long report_id
-      report_type: PER_DEVICE_HISTOGRAM
-      aggregation_type: MAX
-      window_size:
-        - 1
-      int_buckets:
-        linear: *linear_buckets
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/01/07"
-
-- id: 103
-  metric_name: memory_leak_migrated
-  metric_type: INTEGER
-  metric_semantics: [MEMORY_USAGE]
-  metric_units: BYTES
-  metric_dimensions: *ml_dimensions
-  reports:
-      #####################################################################
-      # fuchsia_memory_usage
-      #####################################################################
     - report_name: numeric_aggr_per_hour_max
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
@@ -303,7 +207,11 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-      int_buckets: *ml_h_buckets
+      int_buckets:
+        linear: &linear_buckets
+          floor: 0
+          num_buckets: 205    # 2 GiB / 10 MiB
+          step_size: 10485760 # 10 MiB
     - report_name: numeric_aggr_per_device_max
       id: 3
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
@@ -323,7 +231,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/01/07"
+    expiration_date: "2023/07/01"
 
 ################################################################################
 # Sysmem free memory at memory high water
@@ -332,11 +240,12 @@ metric_definitions:
 # allocator at any time since the system was booted. Updated by Lapis (using
 # the sysmem inspect data) once every 5 minutes.
 ################################################################################
-- id: 4
-  replacement_metric_id: 104
-  metric_name: memory_free_high_water
-  metric_type: EVENT_COUNT
-  metric_dimensions: &mfhw_dimensions
+- id: 104
+  metric_name: memory_free_high_water_migrated
+  metric_type: INTEGER
+  metric_semantics: [MEMORY_USAGE]
+  metric_units: BYTES
+  metric_dimensions:
     - dimension: allocator
       event_codes: &allocator_event_codes
         0: Ram
@@ -345,53 +254,6 @@ metric_definitions:
         3: AmlogicSecureVdec
         4: GoldfishDeviceLocal
         5: GoldfishHostVisible
-  reports:
-    # This report picks the minimum value for a device each week and generates
-    # summary statistics. This aggregation helps us ignore samples taken right
-    # after a device reboots so we can focus on how many devices ever use a
-    # particular amount of memory.
-    - report_name: free_min_per_device
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MIN
-      window_size: &sysmem_aggregation_window
-        # Seven days is a bit arbitrary, but for now we can assume the device
-        # will hit its maximum memory usage within that amount of time.
-        - 7
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    # This report just gets the current value from all devices, which can be
-    # useful for determining how long it takes for devices to reach
-    # high-memory-usage states.
-    - report_name: free_min_histogram
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &fmh_buckets
-        exponential: &exponential_buckets
-          floor: 0
-          num_buckets: 32
-          initial_step: 4096
-          step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    # Similar to report 1, but gives the whole histogram and not just summary
-    # statistics.
-    - report_name: free_min_histogram_per_device
-      id: 3
-      report_type: PER_DEVICE_HISTOGRAM
-      aggregation_type: MIN
-      window_size: *sysmem_aggregation_window
-      int_buckets: &fmhpd_buckets
-        exponential: *exponential_buckets
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2021/12/17"
-
-- id: 104
-  metric_name: memory_free_high_water_migrated
-  metric_type: INTEGER
-  metric_semantics: [MEMORY_USAGE]
-  metric_units: BYTES
-  metric_dimensions: *mfhw_dimensions
   reports:
     # This report picks the minimum value for a device each week and generates
     # summary statistics. This aggregation helps us ignore samples taken right
@@ -412,7 +274,12 @@ metric_definitions:
     - report_name: free_min_histogram
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *fmh_buckets
+      int_buckets:
+        exponential: &exponential_buckets
+          floor: 0
+          num_buckets: 32
+          initial_step: 4096
+          step_multiplier: 2
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     # Similar to report 1, but gives the whole histogram and not just summary
@@ -426,12 +293,13 @@ metric_definitions:
       # will hit its maximum memory usage within that amount of time.
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: MIN_PROCEDURE
-      int_buckets: *fmhpd_buckets
+      int_buckets:
+        exponential: *exponential_buckets
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/17"
+    expiration_date: "2023/07/01"
 
 ################################################################################
 # Sysmem Memory usage
@@ -439,39 +307,14 @@ metric_definitions:
 # The current memory consumption from a sysmem allocator. Updated by Lapis
 # (using the sysmem inspect data) once every 5 minutes.
 ################################################################################
-- id: 5
-  replacement_metric_id: 105
-  metric_name: memory_usage
-  metric_type: EVENT_COUNT
-  metric_dimensions: &mu_dimensions
-    - dimension: allocator
-      event_codes: *allocator_event_codes
-  reports:
-    # This report gives the max memory usage on a device each week. This can
-    # miss transient spikes in memory usage.
-    - report_name: memory_usage_max_per_device
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size: *sysmem_aggregation_window
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    # Raw histogram of the memory usage on a device.
-    - report_name: memory_usage_histogram
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &muh_buckets
-        linear: *linear_buckets
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2021/12/17"
-
 - id: 105
   metric_name: memory_usage_migrated
   metric_type: INTEGER
   metric_semantics: [MEMORY_USAGE]
   metric_units: BYTES
-  metric_dimensions: *mu_dimensions
+  metric_dimensions:
+    - dimension: allocator
+      event_codes: *allocator_event_codes
   reports:
     # This report gives the max memory usage on a device each week. This can
     # miss transient spikes in memory usage.
@@ -488,9 +331,13 @@ metric_definitions:
     - report_name: memory_usage_histogram
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *muh_buckets
+      int_buckets:
+        linear: *linear_buckets
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/17"
+    expiration_date: "2023/07/01"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [1,2,3,4,5]
