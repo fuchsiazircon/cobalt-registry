@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4fcb3717_7557f415",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-07-01T23:11:10Z",
+      "side": 1,
+      "message": "It looks fine. My only concern is that removing it will break any readers of the old tables, and we haven\u0027t done the planned outage yet so there may still be readers out there. Like fuchsia_system_metrics, the memory tables were pretty widely used, so the risk of an outage is more concerning.\n\nHowever, I know that the 1.0 memory metrics use up a lot of our shuffler processing time/storage, and removing the metrics from the registry would help with that (not with shuffler-in storage, but shuffler run time and shuffler-out storage).\n\nI\u0027ll add Francois as a reviewer (based on his comment on the bug), and if he thinks it\u0027s an acceptable risk, he can +2 it.",
+      "revId": "78cbb5a0e87d8164025e30851ab8d0b531e1fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
