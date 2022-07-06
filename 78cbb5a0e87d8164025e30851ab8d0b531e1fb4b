@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "81c9a940_64620a53",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-07-06T16:49:21Z",
+      "side": 1,
+      "message": "Fixed",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 3
+      },
+      "revId": "78cbb5a0e87d8164025e30851ab8d0b531e1fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4fcb3717_7557f415",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 2
@@ -68,6 +91,47 @@
       "side": 1,
       "message": "Oh gotcha.",
       "parentUuid": "c7ef4aeb_82ee1b7e",
+      "revId": "78cbb5a0e87d8164025e30851ab8d0b531e1fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f8bf3d59_584c712d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-07-06T16:49:21Z",
+      "side": 1,
+      "message": "I think it\u0027s fine. We use some of these metrics/reports on a daily basis and we have been able to switch to 1.1 without trouble AFAIK. Worth the server-side savings.",
+      "parentUuid": "95a6d12c_a53cfebe",
+      "revId": "78cbb5a0e87d8164025e30851ab8d0b531e1fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "05aacae5_6719e792",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-07-06T16:49:21Z",
+      "side": 1,
+      "message": "2023/07/01\n\ngiven that this is technically added to the replacement metric, a date in the future would be good :-)",
+      "range": {
+        "startLine": 114,
+        "startChar": 22,
+        "endLine": 114,
+        "endChar": 32
+      },
       "revId": "78cbb5a0e87d8164025e30851ab8d0b531e1fb4b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
