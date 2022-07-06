@@ -36,7 +36,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/01"
+    expiration_date: "2023/07/01"
 ################################################################################
 # GetNext Errors
 #
@@ -70,7 +70,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/01"
+    expiration_date: "2023/07/01"
 ################################################################################
 # GetNext Result Count
 #
@@ -103,7 +103,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/01"
+    expiration_date: "2023/07/01"
 ################################################################################
 # GetNext Result Errors
 #
@@ -136,7 +136,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/01"
+    expiration_date: "2023/07/01"
 ################################################################################
 # Component timeouts count
 #
@@ -170,7 +170,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/01"
+    expiration_date: "2023/07/01"
 ################################################################################
 # Archive Accessor Connections
 #
@@ -198,7 +198,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/01"
+    expiration_date: "2023/07/01"
 ################################################################################
 # Lifecycle Events Observed
 #
@@ -226,7 +226,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/01"
+    expiration_date: "2023/07/01"
 ################################################################################
 # Schema Truncation Count
 #
@@ -259,7 +259,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/01"
+    expiration_date: "2023/07/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8]
