@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f73e8a86_b1070920",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-07-06T17:53:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "81c9a940_64620a53",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 3
+      },
+      "revId": "78cbb5a0e87d8164025e30851ab8d0b531e1fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4fcb3717_7557f415",
@@ -126,6 +150,30 @@
       "writtenOn": "2022-07-06T16:49:21Z",
       "side": 1,
       "message": "2023/07/01\n\ngiven that this is technically added to the replacement metric, a date in the future would be good :-)",
+      "range": {
+        "startLine": 114,
+        "startChar": 22,
+        "endLine": 114,
+        "endChar": 32
+      },
+      "revId": "78cbb5a0e87d8164025e30851ab8d0b531e1fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "87e3279b_0b90113d",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 114,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-07-06T17:53:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "05aacae5_6719e792",
       "range": {
         "startLine": 114,
         "startChar": 22,
