@@ -52,6 +52,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "11b44b4d_6d73e4ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-07-12T02:35:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6fb6798a_b4ba7dd9",
+      "revId": "9898d45eb5229e068af87df4db2dad1bce1a4f59",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fdb99372_264e0483",
@@ -65,6 +83,30 @@
       "writtenOn": "2022-06-29T17:59:05Z",
       "side": 1,
       "message": "You need to list the deleted metric IDs here.",
+      "range": {
+        "startLine": 643,
+        "startChar": 0,
+        "endLine": 643,
+        "endChar": 18
+      },
+      "revId": "9898d45eb5229e068af87df4db2dad1bce1a4f59",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2d7befa_a14a71a9",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 643,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-07-12T02:35:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fdb99372_264e0483",
       "range": {
         "startLine": 643,
         "startChar": 0,
