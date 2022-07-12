@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c797042a_a5c1a127",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-07-12T22:19:08Z",
+      "side": 1,
+      "message": "Where do these IDs come from? Are they defined somewhere or auto-generated?",
+      "range": {
+        "startLine": 179,
+        "startChar": 11,
+        "endLine": 179,
+        "endChar": 23
+      },
+      "revId": "6f419456483cac743c5d619122a4cfc60495711a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
