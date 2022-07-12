@@ -16,6 +16,75 @@
       "message": "Thank you for the pointers!",
       "revId": "928c194157b9e74441fd783fe1d2192c708e764a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "daa4577c_21b51659",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-07-12T23:56:08Z",
+      "side": 1,
+      "message": "If these metric_dimensions anchors aren\u0027t needed any more, they should be removed.",
+      "range": {
+        "startLine": 17,
+        "startChar": 22,
+        "endLine": 17,
+        "endChar": 36
+      },
+      "revId": "928c194157b9e74441fd783fe1d2192c708e764a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec7378a4_f576ea80",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-07-12T23:56:08Z",
+      "side": 1,
+      "message": "I think you indented this, which is causing the CQ to fail.",
+      "range": {
+        "startLine": 223,
+        "startChar": 4,
+        "endLine": 223,
+        "endChar": 6
+      },
+      "revId": "928c194157b9e74441fd783fe1d2192c708e764a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30130147_de8a7510",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-07-12T23:56:08Z",
+      "side": 1,
+      "message": "This report type requires a privacy level:\n\n\n      privacy_level: NO_ADDED_PRIVACY",
+      "range": {
+        "startLine": 237,
+        "startChar": 19,
+        "endLine": 237,
+        "endChar": 39
+      },
+      "revId": "928c194157b9e74441fd783fe1d2192c708e764a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
