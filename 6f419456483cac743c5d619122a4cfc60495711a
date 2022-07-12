@@ -22,6 +22,30 @@
       },
       "revId": "6f419456483cac743c5d619122a4cfc60495711a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7c5eb00d_6a8711d5",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-07-12T22:21:51Z",
+      "side": 1,
+      "message": "They\u0027re timestamps generated when I wrote the migrations in https://fuchsia-review.googlesource.com/c/fuchsia/+/693311/18/src/settings/service/src/storage_migrations.rs\n\nIt follows the pattern described in the design doc.",
+      "parentUuid": "c797042a_a5c1a127",
+      "range": {
+        "startLine": 179,
+        "startChar": 11,
+        "endLine": 179,
+        "endChar": 23
+      },
+      "revId": "6f419456483cac743c5d619122a4cfc60495711a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
