@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e5fcb8b7_f12eae8d",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-07-13T19:58:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "daa4577c_21b51659",
+      "range": {
+        "startLine": 17,
+        "startChar": 22,
+        "endLine": 17,
+        "endChar": 36
+      },
+      "revId": "928c194157b9e74441fd783fe1d2192c708e764a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ec7378a4_f576ea80",
@@ -64,6 +88,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "97afba50_a74255d7",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-07-13T19:58:39Z",
+      "side": 1,
+      "message": "Thank you for catching this!",
+      "parentUuid": "ec7378a4_f576ea80",
+      "range": {
+        "startLine": 223,
+        "startChar": 4,
+        "endLine": 223,
+        "endChar": 6
+      },
+      "revId": "928c194157b9e74441fd783fe1d2192c708e764a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "30130147_de8a7510",
@@ -77,6 +125,30 @@
       "writtenOn": "2022-07-12T23:56:08Z",
       "side": 1,
       "message": "This report type requires a privacy level:\n\n\n      privacy_level: NO_ADDED_PRIVACY",
+      "range": {
+        "startLine": 237,
+        "startChar": 19,
+        "endLine": 237,
+        "endChar": 39
+      },
+      "revId": "928c194157b9e74441fd783fe1d2192c708e764a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "08e51f51_64cbfa5c",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-07-13T19:58:39Z",
+      "side": 1,
+      "message": "Thank you! I picked `FLEETWIDE_HISTOGRAM` since the report type seems to match the previous `INT_RANGE_HISTOGRAM` the most for the purpose. Would this type work or do you suggest any other report type that may be more suitable?",
+      "parentUuid": "30130147_de8a7510",
       "range": {
         "startLine": 237,
         "startChar": 19,
