@@ -157,6 +157,30 @@
       },
       "revId": "928c194157b9e74441fd783fe1d2192c708e764a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "787da150_7c705b36",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 237,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-07-14T17:44:36Z",
+      "side": 1,
+      "message": "This is what we usually migrate INT_RANGE_HISTOGRAM reports on ELAPSED_TIME metrics to.",
+      "parentUuid": "08e51f51_64cbfa5c",
+      "range": {
+        "startLine": 237,
+        "startChar": 19,
+        "endLine": 237,
+        "endChar": 39
+      },
+      "revId": "928c194157b9e74441fd783fe1d2192c708e764a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
