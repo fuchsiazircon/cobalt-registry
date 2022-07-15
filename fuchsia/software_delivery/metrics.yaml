@@ -156,6 +156,7 @@ metric_definitions:
         3: ImageWrite
         4: SuccessPendingReboot
         5: Success
+        6: ImageCommit
     - dimension: status_code
       event_codes: &ota_result_status_codes
         0: success
