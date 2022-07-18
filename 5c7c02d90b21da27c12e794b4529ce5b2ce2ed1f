@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12e254e5_6f05dbcd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35634
+      },
+      "writtenOn": "2022-07-18T19:16:14Z",
+      "side": 1,
+      "message": "@zach I think you\u0027re the only owner. this looks good for our system-updater purposes. is there anything else you need to give owner\u0027s approval?",
+      "revId": "5c7c02d90b21da27c12e794b4529ce5b2ce2ed1f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
