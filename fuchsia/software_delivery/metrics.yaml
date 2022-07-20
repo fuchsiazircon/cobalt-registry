@@ -295,16 +295,6 @@ metric_definitions:
       local_aggregation_procedure: SUM_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-    # Replaced by ota_result_duration_hist2 around 2020-11-17 with more buckets
-    - report_name: ota_result_duration_hist
-      id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets: *ordh_buckets
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: ota_result_duration_hist2
       id: 3
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -314,6 +304,8 @@ metric_definitions:
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+# Deleted report IDs that must not be reused.
+  deleted_report_ids: [2]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/06"
@@ -607,16 +599,6 @@ metric_definitions:
   metric_units: MICROSECONDS
   metric_semantics: [LATENCY]
   reports:
-    # Replaced by pkg_resolver_startup_duration_hist2 around 2020-11-17 with more buckets
-    - report_name: pkg_resolver_startup_duration_hist
-      id: 1
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets: *prsdh_buckets
-      local_aggregation_procedure: MAX_PROCEDURE
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: pkg_resolver_startup_duration_hist2
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -626,6 +608,8 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+# Deleted report IDs that must not be reused.
+  deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/06"
@@ -1165,16 +1149,6 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-    # Replaced by resolve_duration_hist2 around 2020-11-17 with more buckets
-    - report_name: resolve_duration_hist
-      id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets: *rdh_buckets
-      local_aggregation_procedure: MAX_PROCEDURE
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
     - report_name: resolve_duration_hist2
       id: 3
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -1184,6 +1158,8 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+# Deleted report IDs that must not be reused.
+  deleted_report_ids: [2]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/06"
@@ -1581,22 +1557,6 @@ metric_definitions:
   metric_dimensions: *ovd_dimensions
   reports:
     #####################################################################
-    # ota_verification_duration_histogram
-    #
-    # Exponential histogram starting from .1 seconds to 110 minutes.
-    # Replaced by ota_verification_duration_histogram2 around 2021-03-22
-    # with more accurate buckets.
-    #####################################################################
-    - report_name: ota_verification_duration_histogram
-      id: 1
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets: *ovdh_buckets
-      local_aggregation_procedure: MAX_PROCEDURE
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
-    #####################################################################
     # ota_verification_duration_histogram2
     #
     # Exponential histogram starting from .01 seconds to ~1.5 hours.
@@ -1610,6 +1570,8 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+# Deleted report IDs that must not be reused.
+  deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/06"
