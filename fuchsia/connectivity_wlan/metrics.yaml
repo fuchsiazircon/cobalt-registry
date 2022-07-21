@@ -3277,6 +3277,20 @@ metric_definitions:
         local_aggregation_procedure: SUM_PROCEDURE
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION, EXPERIMENT_IDS]
+    - id: 102
+      report_name: device_daily_total_histogram
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1_000_000
+      <<: &fleetwide_total_time_quality_metric_template__report_device_daily_total_histogram
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: SUM_PROCEDURE
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, CHANNEL, SYSTEM_VERSION]
 
 # Setup for metrics that simply log and sum up fleetwide occurrence. This
 # metric is highly aggregatable, hence only one default report that has all
@@ -3783,6 +3797,16 @@ metric_definitions:
       id: 101
       report_name: fleetwide_hourly_local_sum__ps_exp
       experiment_id: *ps_exp_ids
+    - <<: *fleetwide_total_time_quality_metric_template__report_device_daily_total_histogram
+      id: 102
+      report_name: device_daily_total_histogram
+      # The connected uptime reports will be a linear histogram with a step size
+      # of ten minutes.
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 144
+          step_size: 600_000_000
 
 ################################################################################
 # Total number of disconnects
@@ -5210,6 +5234,165 @@ metric_definitions:
         linear:
           floor: 0
           num_buckets: 10
+          step_size: 1
+
+################################################################################
+# Device attempts to create an interface and fails
+#
+# Interfaces are created in the course of service the WLAN policy API in an
+# attempt to service client requests (eg: connecting to a network or starting
+# and access point).  This metric represents a failure to create an interface.
+#
+# This metric will be used for setting thresholds beyond which the WLAN stack
+# will attempt to reset and recover a PHY.
+################################################################################
+- id: 4045
+  metric_name: interface_creation_failure
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 1
+
+################################################################################
+# Device attempts to destroy an interface and fails
+#
+# Interfaces are torn down when policy layer API clients request that client or
+# AP functionality be disabled.  This metric represents a failure to destroy a
+# WLAN interface.
+#
+# This metric will be used for setting thresholds beyond which the WLAN stack
+# will attempt to reset and recover a PHY.
+################################################################################
+- id: 4046
+  metric_name: interface_destruction_failure
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 1
+
+################################################################################
+# Access point fails to start
+#
+# This metric represents a failure to bring up a soft AP
+#
+# This metric will be used for setting thresholds beyond which the WLAN stack
+# will attempt to reset and recover a PHY.
+################################################################################
+- id: 4047
+  metric_name: ap_start_failure
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 1
+
+################################################################################
+# Client scan failures
+#
+# Scans are initiated to fulfill a variety of client functions.  This metric
+# represents a failure to initiate a scan or a failure in the scanning process.
+#
+# One of the reasons for device connectivity issues that has been observed in
+# the field is a repeated inability to scan.  This metric will help to quantify
+# the prevalence of this defect and judge whether or not eventual recovery
+# measures are effective in reducing it.
+################################################################################
+- id: 4048
+  metric_name: client_scan_failure
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 501
+          step_size: 1
+
+################################################################################
+# Aborted client scan
+#
+# Scans are periodically cancelled due to competing API requests.  This metric
+# represents a scan that is internally cancelled to differentiate it from the
+# scan failures.
+################################################################################
+- id: 4049
+  metric_name: aborted_scan
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 501
+          step_size: 1
+
+################################################################################
+# Empty scan results
+#
+# Scanning for WLAN networks is expected to yield some results.  This metric
+# represents the situations in which scan results are empty.
+#
+# One of the reasons that devices in the field are observed to have trouble
+# reconnecting to an AP is because they repeatedly see empty scan results.  This
+# metric will help to quantify how often this occurs and whether or not recovery
+# measures are effective in reducing it.
+################################################################################
+- id: 4050
+  metric_name: empty_scan_results
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 501
+          step_size: 1
+
+################################################################################
+# Connection failures
+#
+# This metric represents a failure of a WLAN client interface to connect to an
+# access point.
+#
+# One of the symptoms that some devices in the field exhibit is a repeated
+# inability to connect to an AP despite the fact that it is suspected that they
+# have valid credentials.  This metric will convey the frequency of this defect
+# and allow the tracking of its prevalence once recovery is implemented.
+################################################################################
+- id: 4051
+  metric_name: connection_failures
+  <<: *total_occurrence_counts_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *total_occurrence_counts_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 501
           step_size: 1
 
 ##################################################
