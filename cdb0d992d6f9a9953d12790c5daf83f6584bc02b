@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "67ac4576_68ac5043",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-07-21T17:00:29Z",
+      "side": 1,
+      "message": "This looks fine to me so long as the generated reports are not used by anyone.",
+      "revId": "cdb0d992d6f9a9953d12790c5daf83f6584bc02b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
