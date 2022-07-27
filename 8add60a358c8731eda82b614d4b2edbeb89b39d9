@@ -16,6 +16,23 @@
       "message": "Heya.  Could you please take a quick look over my change before I send it on to the repository\u0027s owners?",
       "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e930ea0_73ad0183",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-07-27T22:44:52Z",
+      "side": 1,
+      "message": "Kiet, my sources tell me you have the expert eye for this yaml file.  This is just the preliminary set of metrics that we\u0027ll use to threshold things.  The post-recovery metrics that we discussed will be part of a follow-up somewhere down the road.",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
