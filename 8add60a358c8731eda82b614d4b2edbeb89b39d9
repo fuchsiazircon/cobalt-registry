@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "51909fa9_c5d2fb59",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-07-27T22:25:47Z",
+      "side": 1,
+      "message": "Heya.  Could you please take a quick look over my change before I send it on to the repository\u0027s owners?",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
