@@ -33,6 +33,57 @@
       "message": "Kiet, my sources tell me you have the expert eye for this yaml file.  This is just the preliminary set of metrics that we\u0027ll use to threshold things.  The post-recovery metrics that we discussed will be part of a follow-up somewhere down the road.",
       "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53d9908c_9c12ebf5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5345,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-07-28T14:33:52Z",
+      "side": 1,
+      "message": "Include the use case in the comment for all these metrics (that this and the next two will be used to set the appropriate threshold for recovery--I don\u0027t know about the rest).",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "72671dad_2a859525",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5347,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-07-28T14:33:52Z",
+      "side": 1,
+      "message": "Could you move all these metrics to category 4XXX?",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b1ae2de_68b6d9df",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5405,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-07-28T14:33:52Z",
+      "side": 1,
+      "message": "Could you give some details on how you will use these scan metrics and the connect failure metric? In your doc, it says \"Metrics for Quality Monitoring\", but I think these are too low-leveled details for that. Will your primary way of monitoring for quality be checking to see the population with extremely high scan failures and connect failures decrease before and after recovery is implemented?\n\nIn your doc, you mention the connection duration being a good existing metric to use for recovery. But you\u0027ll need to add histograms for it for your use case. I think a per-connection histogram would be good to help set up threshold, and a device daily histogram would be good for quality monitoring (you examine whether the population with extremely low daily connected duration will decrease after recovery is implemented).",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
