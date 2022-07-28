@@ -156,6 +156,24 @@
       "parentUuid": "d0621b48_77b62fb9",
       "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f6a49c0_e12199cc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5405,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-07-28T21:29:02Z",
+      "side": 1,
+      "message": "\u003e My understanding is that you are trying to decrease the population with extremely low connected duration. So for the purpose of quality monitoring, it\u0027d be what you would look at first--the metrics on scan result and connect failures are explanatory metrics.\n\nAs a first step, we\u0027re trying to isolate the situations where WLAN just isn\u0027t working at all.\n\n\u003e Now, what I want to ask is if you think any new metric would need to be added to the Quality \u0026 Monitoring dashboard that\u0027d be representative of what recovery is trying to achieve. Ideally, such metric would go into the 1XXX, 2XXX, and 3XXX categories.\n\nI\u0027m taking a look at the dashboard and nothing is really coming to mind that I would like to add.  Is the \"devices with low uptime\" based on the metric that is no longer being logged?\n\n\u003e I was thinking of (A) a histogram of duration of connected sessions and (B) a histogram of each device\u0027s daily connected duration. The connection_count_by_duration metric is essentially equivalent to (A). However, it\u0027s deprecated and no longer being logged. I think for (B), you can just add a histogram to  total_connected_uptime  and for (A),  connected_duration_before_disconnect  already has a histogram. Its buckets are only for low connected durations, but that fits what you are looking for.\n\nOoooo, thanks for explaining that.  So for (B), can I just tweak the yaml file, or do I need a duplicate metric definition?",
+      "parentUuid": "0dc2089a_875d73c4",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
