@@ -138,6 +138,24 @@
       "parentUuid": "2b1ae2de_68b6d9df",
       "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0dc2089a_875d73c4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5405,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-07-28T19:19:16Z",
+      "side": 1,
+      "message": "\u003e I wish I had some heavier data for this and some bug references, but unfortunately I do not.  The scan failures, empty scan results, and repeated connection failures are all strange symptoms that we have seen in logs where the device seems to get stuck exhibiting the mode of failure until a reboot at which point WLAN starts working again.\n\nOh, I\u0027m not saying these are not useful to log or look at. I\u0027m only saying that these are not the most representative metrics for what recovery is trying to achieve, and it\u0027s also somewhat difficult to translate them into the term of user experience. For example, say you tell me that the device saw 30 scan failures, aborted scans, or scans with empty results. It\u0027d be difficult to say how bad it is as I would have to think about how frequently and in what situations scans are attempted.\n\nMy understanding is that you are trying to decrease the population with extremely low connected duration. So for the purpose of quality monitoring, it\u0027d be what you would look at first--the metrics on scan result and connect failures are explanatory metrics.\n\nNow, what I want to ask is if you think any new metric would need to be added to the Quality \u0026 Monitoring dashboard that\u0027d be representative of what recovery is trying to achieve. Ideally, such metric would go into the 1XXX, 2XXX, and 3XXX categories.\n\n\u003e Sorry, I\u0027m being n00b and I don\u0027t quite get it.  I was thinking that I would hope to observe a general skew upward in connection_count_by_duration event counts.  Is the recommendation to create\n\u003e \n\u003e 1. A metric that measures the duration of each individual connection\n\u003e 2. Another metrics that reports every 24 hours and logs how long the current connection has been alive\n\u003e \n\u003e Is that right?\n\nI was thinking of (A) a histogram of duration of connected sessions and (B) a histogram of each device\u0027s daily connected duration. The connection_count_by_duration metric is essentially equivalent to (A). However, it\u0027s deprecated and no longer being logged. I think for (B), you can just add a histogram to `total_connected_uptime` and for (A), `connected_duration_before_disconnect` already has a histogram. Its buckets are only for low connected durations, but that fits what you are looking for.",
+      "parentUuid": "d0621b48_77b62fb9",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
