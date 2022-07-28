@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7bbed08a_d7fc163a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-07-28T18:14:55Z",
+      "side": 1,
+      "message": "fxr/705032 needs to be submitted before this one can go through",
+      "revId": "4abd3235b3f1d2dbfa545ca1fec27574591422e3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
