@@ -1709,5 +1709,135 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/05/06"
 
+################################################################################
+# fuchsia.pkg.Cup.Write
+#
+# Occurs when Cup.Write FIDL was called to install an eager package update,
+# might not occur for several days, might occur once per eager package every 5
+# hours if it kept failing.
+################################################################################
+- id: 25
+  metric_name: cup_write
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        1: success
+        2: unknown_url
+        3: verification
+        4: download
+        5: storage
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/07/28"
+
+################################################################################
+# fuchsia.pkg.Cup.GetInfo
+#
+# Occurs whenever Cup.GetInfo FIDL was called. This is expected to occur once
+# per eager package per boot.
+################################################################################
+- id: 26
+  metric_name: cup_getinfo
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        1: success
+        2: unknown_url
+        3: verification
+        4: not_available
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 20
+          step_size: 1
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/07/28"
+
+################################################################################
+# pkg-resolver load persistent eager package
+#
+# Occurs when pkg-resolver load persistent eager package on startup, will happen
+# once per eager package per boot.
+################################################################################
+- id: 27
+  metric_name: load_persistent_eager_package
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        1: success
+        2: success_fallback
+        3: not_available
+        4: storage
+        5: verification
+        # if the package is not compatible with the current system
+        6: compatibility
+        # if not all of the blobs of the package is already available in cache
+        7: resolve
+    # The index of the package in eager package config.
+    - dimension: package_index
+      max_event_code: 10
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    - report_name: hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 20
+          step_size: 1
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/07/28"
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [5]
