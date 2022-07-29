@@ -51,6 +51,24 @@
       "parentUuid": "d75a8960_83487430",
       "revId": "4abd3235b3f1d2dbfa545ca1fec27574591422e3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "926e4e48_cf94a717",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-07-29T17:22:08Z",
+      "side": 1,
+      "message": "One test would be to make the change in the Cobalt Registry that is in a Fuchsia tree, in the third_party/cobalt_config directory. Then you can run an fx build to make sure that the non-test code builds with the metrics deleted.\n\nIf you know all of the tests that could possibly use the metrics, then you could also add them to your `fx set` and build and run them locally to be sure they still pass.\n\nThe best way to test that the change will definitely roll, is to manually create an integration patch CL and run the CQ on it. We have this documented for our code at go/tq-cobalt-size#integration-patch (in this case you would use \"cobalt-registry\" for the project).",
+      "parentUuid": "f5bcf842_c93ffb79",
+      "revId": "4abd3235b3f1d2dbfa545ca1fec27574591422e3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
