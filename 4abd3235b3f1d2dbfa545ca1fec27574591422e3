@@ -16,6 +16,23 @@
       "message": "fxr/705032 needs to be submitted before this one can go through",
       "revId": "4abd3235b3f1d2dbfa545ca1fec27574591422e3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d75a8960_83487430",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-07-29T01:05:59Z",
+      "side": 1,
+      "message": "That\u0027s a lot of deleted metrics. My only concern is that some of them are still in use somewhere in the Fuchsia tree, which would cause this to fail to roll. How have you verified that none of the metrics or dimensions are still used?",
+      "revId": "4abd3235b3f1d2dbfa545ca1fec27574591422e3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
