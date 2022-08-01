@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3d8c28bd_788c06f0",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1715,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-08-01T19:25:09Z",
+      "side": 1,
+      "message": "Please add more details to this comment, especially about what triggers this event to occur, and how frequently it is expected to occur. See the other comments on metric in this file.\n\nSame for the other new metrics.",
+      "range": {
+        "startLine": 1715,
+        "startChar": 2,
+        "endLine": 1715,
+        "endChar": 44
+      },
+      "revId": "219a8ec9731bb60c4784fef8b9d9721bc56c1d6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b886e527_a36a30c5",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1718,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-08-01T19:25:09Z",
+      "side": 1,
+      "message": "It may make sense to only include the replacement metric, and not this obsolete Cobalt 1.0 metric. The migration of the code that writes to the software_delivery metrics is currently in progress, see fxb/96031. Depending on where this logging will occur, it may already have been migrated; or this might be new logging to Cobalt, which should only be done using Cobalt 1.1. See go/tq-cobalt-migrate-to-1.1 for more details about the migration.\n\nCan you point me to where in the code you expect to log these new metrics?",
+      "range": {
+        "startLine": 1718,
+        "startChar": 2,
+        "endLine": 1718,
+        "endChar": 23
+      },
+      "revId": "219a8ec9731bb60c4784fef8b9d9721bc56c1d6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "81d33085_0f6594d1",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1724,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-08-01T19:25:09Z",
+      "side": 1,
+      "message": "It can be undesirable to have an event code of zero, as described in this comment on the field in the proto:\n\n    // If an event code for a dimension is not passed to the Cobalt logger for\n    // an event that occurred, the value zero will be used. Therefore, it is\n    // not recommended to associate the zero event code with a meaningful\n    // label. Instead, omit the zero event code and your reports will contain\n    // event code labels of `\u003ccode 0\u003e` when the event code was not specified,\n    // or specify an explict zero value with a label of `Unknown` or `Unset`.",
+      "range": {
+        "startLine": 1724,
+        "startChar": 8,
+        "endLine": 1724,
+        "endChar": 9
+      },
+      "revId": "219a8ec9731bb60c4784fef8b9d9721bc56c1d6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
