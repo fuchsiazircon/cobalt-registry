@@ -174,6 +174,24 @@
       "parentUuid": "0dc2089a_875d73c4",
       "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "45efb008_1ef420b7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5405,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-08-01T16:54:52Z",
+      "side": 1,
+      "message": "\u003e So for (B), can I just tweak the yaml file, or do I need a duplicate metric definition?\n\nYou can just tweak the YAML file to include a new report for `total_connected_uptime`",
+      "parentUuid": "2f6a49c0_e12199cc",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
