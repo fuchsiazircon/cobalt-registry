@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "376b4a2c_de9e5f5f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3786,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T20:42:12Z",
+      "side": 1,
+      "message": "Does this metric publish the connected time since the last report or something?  I thought it was logging the total connected time for the day on each report which is why I went with MAX_PROCEDURE.",
+      "parentUuid": "ad84d07e_aaa68f8e",
+      "revId": "ffe26d01710c7db48cc79a2d6b32da4192c1c4ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8389cfe4_172d1831",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 5
@@ -31,6 +49,24 @@
       "writtenOn": "2022-08-02T18:19:35Z",
       "side": 1,
       "message": "Hmm, I would like the step size to be 10 or 15 minutes so we have more resolution on the low end. When we graph, we can write a script to stitch some of the buckets together.",
+      "revId": "ffe26d01710c7db48cc79a2d6b32da4192c1c4ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba28779c_79fc8d9b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3794,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T20:42:12Z",
+      "side": 1,
+      "message": "I went with 10 minute intervals.  Thanks for the idea!",
+      "parentUuid": "8389cfe4_172d1831",
       "revId": "ffe26d01710c7db48cc79a2d6b32da4192c1c4ba",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }

@@ -70,6 +70,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a785745_b9a6f3d1",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5345,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T20:42:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "be1aa09d_bcd75f04",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "72671dad_2a859525",
@@ -208,6 +226,24 @@
       "side": 1,
       "message": "Done?  I think?  I stared at the Cobalt docs and I *think* I added the right histogram type.",
       "parentUuid": "45efb008_1ef420b7",
+      "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d8f3477a_1d835853",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 5405,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T20:42:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "964d459f_9a5b1cdb",
       "revId": "8add60a358c8731eda82b614d4b2edbeb89b39d9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
