@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad84d07e_aaa68f8e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3786,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-08-02T18:19:35Z",
+      "side": 1,
+      "message": "To make it easier on reviewers, we have the convention that we use anchors from the same template together, rather than mix and match anchors from different templates.\n\nI\u0027d define another anchor called `fleetwide_total_time_quality_metric_template__report_device_daily_total_histograms` to metric 901. It would have the same defaults as this anchor (report_type, system_profile_selection, local_aggregation_period, privacy_level, system_profile_field), with an added SUM local_aggregation_procedure.",
+      "revId": "ffe26d01710c7db48cc79a2d6b32da4192c1c4ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8389cfe4_172d1831",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3794,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-08-02T18:19:35Z",
+      "side": 1,
+      "message": "Hmm, I would like the step size to be 10 or 15 minutes so we have more resolution on the low end. When we graph, we can write a script to stitch some of the buckets together.",
+      "revId": "ffe26d01710c7db48cc79a2d6b32da4192c1c4ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
