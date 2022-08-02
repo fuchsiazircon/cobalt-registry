@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "320a6c90_4ba36e7e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3281,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T22:26:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e026bc1e_802cc0c4",
+      "range": {
+        "startLine": 3281,
+        "startChar": 19,
+        "endLine": 3281,
+        "endChar": 57
+      },
+      "revId": "81e602c4cd0690d51a79010b07e62f69e62e3970",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cfa9f97f_98b08ce9",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-08-02T20:59:44Z",
       "side": 1,
       "message": "My bad, this has to be SUM_PROCEDURE instead of just SUM",
+      "range": {
+        "startLine": 3286,
+        "startChar": 37,
+        "endLine": 3286,
+        "endChar": 40
+      },
+      "revId": "81e602c4cd0690d51a79010b07e62f69e62e3970",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ea4964d_a9271275",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3286,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T22:26:58Z",
+      "side": 1,
+      "message": "No problem, the docs tricked me too.",
+      "parentUuid": "cfa9f97f_98b08ce9",
       "range": {
         "startLine": 3286,
         "startChar": 37,
@@ -64,6 +112,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b16418fa_6b1da45a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3288,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T22:26:58Z",
+      "side": 1,
+      "message": "Looks like it!",
+      "parentUuid": "d1d94ca7_3fc17b49",
+      "revId": "81e602c4cd0690d51a79010b07e62f69e62e3970",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5769270c_ee0d98a2",
@@ -77,6 +143,30 @@
       "writtenOn": "2022-08-02T20:59:44Z",
       "side": 1,
       "message": "Nit: device_daily_total_histogram",
+      "range": {
+        "startLine": 3797,
+        "startChar": 19,
+        "endLine": 3797,
+        "endChar": 51
+      },
+      "revId": "81e602c4cd0690d51a79010b07e62f69e62e3970",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b2c984ba_c0642abc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3797,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T22:26:58Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5769270c_ee0d98a2",
       "range": {
         "startLine": 3797,
         "startChar": 19,
