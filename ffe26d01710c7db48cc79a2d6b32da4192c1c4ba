@@ -36,6 +36,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1e0bd4e8_916256a7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3786,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-08-02T22:51:46Z",
+      "side": 1,
+      "message": "Yea, every hour it logs how much of the last hour was spent connected.\n\nThis approach is more robust against device reboot.",
+      "parentUuid": "376b4a2c_de9e5f5f",
+      "revId": "ffe26d01710c7db48cc79a2d6b32da4192c1c4ba",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8389cfe4_172d1831",
