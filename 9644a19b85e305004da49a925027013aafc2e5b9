@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cae4803b_43d9a0c4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 3286,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T22:59:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8b145fe7_8984763e",
+      "revId": "9644a19b85e305004da49a925027013aafc2e5b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b1b55620_d6f93f2b",
@@ -41,6 +59,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "92d22096_7915fbe1",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 3287,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T22:59:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b1b55620_d6f93f2b",
+      "range": {
+        "startLine": 3287,
+        "startChar": 92,
+        "endLine": 3287,
+        "endChar": 93
+      },
+      "revId": "9644a19b85e305004da49a925027013aafc2e5b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "cbe7d7e7_15552ed1",
@@ -54,6 +96,24 @@
       "writtenOn": "2022-08-02T22:51:46Z",
       "side": 1,
       "message": "Nit: write this as `600_000_000`\n\nAlso, add comment that step size is 10 minutes.",
+      "revId": "9644a19b85e305004da49a925027013aafc2e5b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05880010_ffc2b019",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 9
+      },
+      "lineNbr": 3807,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-02T22:59:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "cbe7d7e7_15552ed1",
       "revId": "9644a19b85e305004da49a925027013aafc2e5b9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
