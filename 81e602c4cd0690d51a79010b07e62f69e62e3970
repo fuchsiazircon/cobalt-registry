@@ -95,6 +95,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "782a4f1e_13dcd48a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3286,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-08-03T23:10:30Z",
+      "side": 1,
+      "message": "If theres something specific thats confusing about any of Cobalt\u0027s docs that you think we can improve, please file a bug: go/tq-cobalt-bug or go/tq-cobalt-feature-request",
+      "parentUuid": "8ea4964d_a9271275",
+      "range": {
+        "startLine": 3286,
+        "startChar": 37,
+        "endLine": 3286,
+        "endChar": 40
+      },
+      "revId": "81e602c4cd0690d51a79010b07e62f69e62e3970",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d1d94ca7_3fc17b49",

@@ -16,6 +16,46 @@
       "message": "Hi Steve.  Could you please take a look for privacy and owners\u0027 approval?",
       "revId": "6d74e43ebb0d5178ea2fa57bdecffc08b119f824",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "90b02d45_ec3ceea6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 3286,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-08-03T23:10:30Z",
+      "side": 1,
+      "message": "Neat.  I wasn\u0027t aware that YAML will strip underscores from integers.",
+      "revId": "6d74e43ebb0d5178ea2fa57bdecffc08b119f824",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22fa9995_a337b28e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 5310,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-08-03T23:10:30Z",
+      "side": 1,
+      "message": "somewhat outside the Cobalt scope of this review (especially since I don\u0027t actually know what triggers these failures and what the recovery process is), but from a usefulness perspective, this seems like something that might benefit from having a metric dimension attached to it, so that you can count the total number of failures but also differentiate between these two cases to perhaps better triage down to why the failures occur.",
+      "range": {
+        "startLine": 5310,
+        "startChar": 15,
+        "endLine": 5310,
+        "endChar": 78
+      },
+      "revId": "6d74e43ebb0d5178ea2fa57bdecffc08b119f824",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
