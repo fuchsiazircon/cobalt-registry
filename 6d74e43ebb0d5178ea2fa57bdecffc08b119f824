@@ -20,6 +20,23 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "f68a951a_87537d7d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-03T23:55:01Z",
+      "side": 1,
+      "message": "Thanks for the review, Steve!",
+      "revId": "6d74e43ebb0d5178ea2fa57bdecffc08b119f824",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "90b02d45_ec3ceea6",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 10
@@ -48,6 +65,30 @@
       "writtenOn": "2022-08-03T23:10:30Z",
       "side": 1,
       "message": "somewhat outside the Cobalt scope of this review (especially since I don\u0027t actually know what triggers these failures and what the recovery process is), but from a usefulness perspective, this seems like something that might benefit from having a metric dimension attached to it, so that you can count the total number of failures but also differentiate between these two cases to perhaps better triage down to why the failures occur.",
+      "range": {
+        "startLine": 5310,
+        "startChar": 15,
+        "endLine": 5310,
+        "endChar": 78
+      },
+      "revId": "6d74e43ebb0d5178ea2fa57bdecffc08b119f824",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6daf7c86_77db9c2c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 5310,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-03T23:55:01Z",
+      "side": 1,
+      "message": "With the API that we have for triggering scans, we\u0027re not able to distinguish between an operation that failed to start and an operation that failed while doing useful work, so I sort of lumped them together here.",
+      "parentUuid": "22fa9995_a337b28e",
       "range": {
         "startLine": 5310,
         "startChar": 15,

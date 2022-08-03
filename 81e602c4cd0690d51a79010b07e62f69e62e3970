@@ -119,6 +119,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "90f79089_0f5072b8",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3286,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2022-08-03T23:55:01Z",
+      "side": 1,
+      "message": "I was using go/cobalt-1.1 as my reference.  Not sure if there are other documentation pages I should look at instead.\n\nI got confused around the `UNIQUE_DEVICE_HISTOGRAMS` local aggregation procedure for integers when it mentioned `NUMERIC_STAT`.  I think a couple of the CLs in this chain are me trying out a few strings before I found the proto file in code search and figured out what should go in that field.",
+      "parentUuid": "782a4f1e_13dcd48a",
+      "range": {
+        "startLine": 3286,
+        "startChar": 37,
+        "endLine": 3286,
+        "endChar": 40
+      },
+      "revId": "81e602c4cd0690d51a79010b07e62f69e62e3970",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d1d94ca7_3fc17b49",
