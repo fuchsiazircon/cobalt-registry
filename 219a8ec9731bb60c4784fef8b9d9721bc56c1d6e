@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "37b3b35b_97d12f7b",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1715,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2022-08-04T00:57:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3d8c28bd_788c06f0",
+      "range": {
+        "startLine": 1715,
+        "startChar": 2,
+        "endLine": 1715,
+        "endChar": 44
+      },
+      "revId": "219a8ec9731bb60c4784fef8b9d9721bc56c1d6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b886e527_a36a30c5",
@@ -47,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8437919a_a9b995d2",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1718,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2022-08-04T00:57:22Z",
+      "side": 1,
+      "message": "I ended up migrating it myself in fxrev.dev/707084 :)",
+      "parentUuid": "b886e527_a36a30c5",
+      "range": {
+        "startLine": 1718,
+        "startChar": 2,
+        "endLine": 1718,
+        "endChar": 23
+      },
+      "revId": "219a8ec9731bb60c4784fef8b9d9721bc56c1d6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "81d33085_0f6594d1",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-08-01T19:25:09Z",
       "side": 1,
       "message": "It can be undesirable to have an event code of zero, as described in this comment on the field in the proto:\n\n    // If an event code for a dimension is not passed to the Cobalt logger for\n    // an event that occurred, the value zero will be used. Therefore, it is\n    // not recommended to associate the zero event code with a meaningful\n    // label. Instead, omit the zero event code and your reports will contain\n    // event code labels of `\u003ccode 0\u003e` when the event code was not specified,\n    // or specify an explict zero value with a label of `Unknown` or `Unset`.",
+      "range": {
+        "startLine": 1724,
+        "startChar": 8,
+        "endLine": 1724,
+        "endChar": 9
+      },
+      "revId": "219a8ec9731bb60c4784fef8b9d9721bc56c1d6e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9a5f53a_5b377a0a",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1724,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2022-08-04T00:57:22Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "81d33085_0f6594d1",
       "range": {
         "startLine": 1724,
         "startChar": 8,
