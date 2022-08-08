@@ -45,7 +45,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/20"
+    expiration_date: "2023/08/08"
 
 ################################################################################
 # sdio_rx_error_occurrence
@@ -74,7 +74,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/20"
+    expiration_date: "2023/08/08"
 
 ################################################################################
 # sdio_tx_error_integer
@@ -115,7 +115,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/27"
+    expiration_date: "2023/08/08"
 
 ################################################################################
 # sdio_rx_error_integer
@@ -156,7 +156,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/27"
+    expiration_date: "2023/08/08"
 
 ################################################################################
 # sdmmc_io_error
@@ -177,7 +177,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/02"
+    expiration_date: "2023/08/08"
 
 ################################################################################
 # sdmmc_io_retries
@@ -197,4 +197,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/09/28"
+    expiration_date: "2023/08/08"
