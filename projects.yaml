@@ -108,9 +108,6 @@
     - project_name:    display
       project_id:      10
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
-    - project_name:    input
-      project_id:      11
-      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    radar
       project_id:      12
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
@@ -131,4 +128,4 @@
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
 
   # Deleted project IDs that must not be reused.
-  deleted_project_ids: [100,101,102,103,104,105,106,107,108,109,1672220376]
+  deleted_project_ids: [11,100,101,102,103,104,105,106,107,108,109,1672220376]
