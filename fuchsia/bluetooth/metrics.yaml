@@ -740,5 +740,41 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/04/08"
 
+#####################################################################
+# avrcp_target_distinct_peer_player_capabilities
+# We log the players that are available from a AVRCP remote
+# peer with TG role when we discover a remote TG peer. This metric will be
+# logged only for distinct peers in the lifetime of the component.
+# Each dimension represents particular feature we are interested in.
+#####################################################################
+- id: 22
+  metric_name: avrcp_target_distinct_peer_player_capabilities
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: "browsing"
+      event_codes:
+        0: unsupported
+        1: supported    # if a player supports both 1 and 2, log 1.
+        2: supported_when_addressed
+    - dimension: "searching"
+      event_codes:
+        0: unsupported
+        1: supported    # if a player supports both 1 and 2, log 1.
+        2: supported_when_addressed
+    - dimension: "now_playing"
+      event_codes:
+        0: unsupported
+        1: supported
+  reports:
+    - report_name: fleetwide_occurences
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/08/09"
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8]
