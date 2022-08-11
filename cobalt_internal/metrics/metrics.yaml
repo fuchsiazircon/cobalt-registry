@@ -151,6 +151,8 @@ metric_definitions:
         37: "200000/3"
         38: "200001/1"
         39: "299999/1"
+        40: "200001/2"
+        41: "200001/3"
     - dimension: status
       event_codes:
         1: Attempted
