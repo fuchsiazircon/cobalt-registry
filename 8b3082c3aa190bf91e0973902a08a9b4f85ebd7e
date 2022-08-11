@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b2d17e3c_b1e0e882",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-08-11T16:59:26Z",
+      "side": 1,
+      "message": "Have you tried running `fx build` in a Fuchsia checkout that has this change? I think it will cause build failures.",
+      "revId": "8b3082c3aa190bf91e0973902a08a9b4f85ebd7e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
