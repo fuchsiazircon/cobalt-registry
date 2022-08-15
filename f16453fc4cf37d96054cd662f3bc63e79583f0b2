@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "64bc9a6b_6fe2260d",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-08-15T19:41:46Z",
+      "side": 1,
+      "message": "Please also add a comment about what situation triggers the logging to occur.",
+      "range": {
+        "startLine": 744,
+        "startChar": 2,
+        "endLine": 744,
+        "endChar": 32
+      },
+      "revId": "f16453fc4cf37d96054cd662f3bc63e79583f0b2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5104afa2_7ccf177a",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-08-15T19:41:46Z",
+      "side": 1,
+      "message": "It\u0027s quite common on Fuchsia to also include system version and channel, to help you distinguish test devices (on unofficial builds) and different stages of a rollout (i.e. dogfood, teamfood, prod) in the data.",
+      "range": {
+        "startLine": 773,
+        "startChar": 28,
+        "endLine": 773,
+        "endChar": 54
+      },
+      "revId": "f16453fc4cf37d96054cd662f3bc63e79583f0b2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
