@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf5ef9e6_bfe2a330",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 744,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-08-18T01:11:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "64bc9a6b_6fe2260d",
+      "range": {
+        "startLine": 744,
+        "startChar": 2,
+        "endLine": 744,
+        "endChar": 32
+      },
+      "revId": "f16453fc4cf37d96054cd662f3bc63e79583f0b2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5104afa2_7ccf177a",
@@ -37,6 +61,30 @@
       "writtenOn": "2022-08-15T19:41:46Z",
       "side": 1,
       "message": "It\u0027s quite common on Fuchsia to also include system version and channel, to help you distinguish test devices (on unofficial builds) and different stages of a rollout (i.e. dogfood, teamfood, prod) in the data.",
+      "range": {
+        "startLine": 773,
+        "startChar": 28,
+        "endLine": 773,
+        "endChar": 54
+      },
+      "revId": "f16453fc4cf37d96054cd662f3bc63e79583f0b2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8885ed2_c4c70afd",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 773,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-08-18T01:11:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5104afa2_7ccf177a",
       "range": {
         "startLine": 773,
         "startChar": 28,
