@@ -16,6 +16,69 @@
       "message": "Thank you for the review!",
       "revId": "afe47ed26cfa7374691634967b1419958e29e8f0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9a47a4dc_76bd2420",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-08-18T20:58:53Z",
+      "side": 1,
+      "message": "LGTM % one suggestion for naming",
+      "revId": "afe47ed26cfa7374691634967b1419958e29e8f0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51a92d3d_9fec0494",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 751,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-08-18T20:58:53Z",
+      "side": 1,
+      "message": "we might want to call this _distinct_peer_player_capabilities since we will want to log this only for distinct peers in the lifetime of the component (to make it relative to the distinct_peers metrics from elsewhere here)",
+      "range": {
+        "startLine": 751,
+        "startChar": 21,
+        "endLine": 751,
+        "endChar": 28
+      },
+      "revId": "afe47ed26cfa7374691634967b1419958e29e8f0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bdc367cc_5d381f57",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 774,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-08-18T20:58:53Z",
+      "side": 1,
+      "message": "we should probably cut these re:profiles the same as the other avrcp metrics:  [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]",
+      "range": {
+        "startLine": 774,
+        "startChar": 54,
+        "endLine": 774,
+        "endChar": 69
+      },
+      "revId": "afe47ed26cfa7374691634967b1419958e29e8f0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
