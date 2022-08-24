@@ -16,6 +16,23 @@
       "message": "I\u0027m not familiar with COBALT config (yet! but hope to learn more - thanks for this introduction!)\n\nBased on reading:\n\nhttps://source.corp.google.com/piper///depot/google3/third_party/tq_cobalt_config/README.md\n\nthis CL LGTM to me based on these observations:\n\nLots of other metrics in this file use \"METRICS_SEMANTICS_UNSPECIFIED\" for metrics_semantics.\nBucket definition is in-line with other bucket definitions in the file.\nDefining buckets in one metric and \"referencing\" from other metrics is common in the file.\nHaving expiration dates on new metrics \"different\" than expiration dates on existing metrics doesn\u0027t seem to be a big deal (gets updated automatically? Eg,  https://critique.corp.google.com/cl/466155483).\n",
       "revId": "d7cced8f5c875d656ef214bf79a41ee00a35277a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "60efd46f_0c4c3e56",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2022-08-24T20:14:19Z",
+      "side": 1,
+      "message": "Thanks Braden!",
+      "revId": "d7cced8f5c875d656ef214bf79a41ee00a35277a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
