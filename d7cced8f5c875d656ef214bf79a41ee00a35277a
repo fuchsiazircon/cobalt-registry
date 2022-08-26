@@ -50,6 +50,24 @@
       "message": "Sorry to sideline this CL, but I just noticed that this project has been using `METRIC_SEMANTICS_UNSPECIFIED` for all of the metric semantics. \n\nI would ask that you please pick metric semantics for these new metrics (and ideally go back and add them to all the old metrics as well)\n\nIf our existing metric semantics do not fit, you may also use metric_semantics_other.",
       "revId": "d7cced8f5c875d656ef214bf79a41ee00a35277a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5a030b0_735d287b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-08-26T19:20:52Z",
+      "side": 1,
+      "message": "Apologies, I misremembered, `metric_semantics_other` does not exist. Please let me know if the existing metric semantics are insufficient, and we can try to remedy that.",
+      "parentUuid": "befb529c_f5d95ce0",
+      "revId": "d7cced8f5c875d656ef214bf79a41ee00a35277a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
