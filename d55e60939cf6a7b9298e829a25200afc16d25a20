@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "82a6da3a_62addb71",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 10
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-08-26T00:30:11Z",
+      "side": 1,
+      "message": "Andrew,\n\nCould you check if we used a report type that is similar to what was recommended?",
+      "revId": "d55e60939cf6a7b9298e829a25200afc16d25a20",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
