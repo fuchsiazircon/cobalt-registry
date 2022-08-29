@@ -60,6 +60,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5f0eeb4c_f8ec57ba",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 751,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-08-29T13:48:02Z",
+      "side": 1,
+      "message": "I was thinking that we would log this here: https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/profiles/bt-avrcp/src/main.rs;l\u003d103;drc\u003d276dfad452fc541f0d26b307a05965a0aa3f8361. After we discover a target peer, we would fetch for its available players and log the player types using the new metrics.\n\nWould this ensure that it is distinct (i.e. logged only once in the lifetime of the component)? Or should I just keep the name as `avrcp_target_peer_player_capabilities` similar to how the currently existing metrics has `avrcp_distinct_remote_peer_capabilities` and `avrcp_remote_peer_capabilities` metrics",
+      "parentUuid": "51a92d3d_9fec0494",
+      "range": {
+        "startLine": 751,
+        "startChar": 21,
+        "endLine": 751,
+        "endChar": 28
+      },
+      "revId": "afe47ed26cfa7374691634967b1419958e29e8f0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bdc367cc_5d381f57",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 2
