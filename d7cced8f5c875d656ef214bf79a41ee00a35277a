@@ -68,6 +68,24 @@
       "parentUuid": "befb529c_f5d95ce0",
       "revId": "d7cced8f5c875d656ef214bf79a41ee00a35277a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec4ee3f8_4c726f16",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31868
+      },
+      "writtenOn": "2022-08-29T15:57:44Z",
+      "side": 1,
+      "message": "These are the possible metric semantics, right?\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/metric_definition.proto#464\n\nI didn\u0027t see any options there that would cover these new metrics; perhaps something for storage or lifetime or wear could be added. `NETWORK_COMMUNICATION` would probably work for the SDIO metrics, so I will update them in a separate CL.",
+      "parentUuid": "b5a030b0_735d287b",
+      "revId": "d7cced8f5c875d656ef214bf79a41ee00a35277a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
