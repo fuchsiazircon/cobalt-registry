@@ -9,7 +9,7 @@
 metric_definitions:
 
 ################################################################################
-# Next Metric ID: 7
+# Next Metric ID: 9
 ################################################################################
 
 ################################################################################
@@ -198,3 +198,69 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2022/09/28"
+
+################################################################################
+# emmc_type_a_lifetime_used
+#
+# eMMC devices report an estimate of the memory lifetime that has been used
+# based on wear levels. Values are increments of 10% of the lifetime, with 11
+# indicating that the device has exceeded its estimated lifetime. 0 and 12+ are
+# invalid and are not expected to be reported. There are separate values for
+# Type A and Type B memory, although the exact types that these correspond to
+# are not defined by the specification.
+#
+# The Fuchsia eMMC driver writes these values to inspect once during
+# initialization. They are then sampled by Lapis every 30 minutes.
+################################################################################
+- id: 7
+  metric_name: emmc_type_a_lifetime_used
+  metric_units_other: "lifetime used"
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram_weekly
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      privacy_level: NO_ADDED_PRIVACY
+      # Choose the maximum value that the device has reported, which should be
+      # the most pessimistic indicator of the lifetime used if multiple values
+      # were reported in this time.
+      local_aggregation_procedure: MAX_PROCEDURE
+      # 0 and 12 are invalid, all others represent the estimated lifetime that
+      # has been used as per the eMMC specification.
+      # (-inf, 1) [1, 1) [2, 2) ... [11, 11) [12, inf)
+      int_buckets: &emmc_lifetime_buckets
+        linear:
+          floor: 1
+          num_buckets: 11
+          step_size: 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/08/12"
+
+################################################################################
+# emmc_type_b_lifetime_used
+#
+# Same as above, but for eMMC Type B memory.
+################################################################################
+- id: 8
+  metric_name: emmc_type_b_lifetime_used
+  metric_units_other: "lifetime used"
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram_weekly
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      privacy_level: NO_ADDED_PRIVACY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *emmc_lifetime_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/08/12"
