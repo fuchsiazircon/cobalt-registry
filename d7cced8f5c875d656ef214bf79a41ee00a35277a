@@ -104,6 +104,24 @@
       "parentUuid": "ec4ee3f8_4c726f16",
       "revId": "d7cced8f5c875d656ef214bf79a41ee00a35277a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b05fb053_a680397d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2022-08-31T17:51:11Z",
+      "side": 1,
+      "message": "Sorry, no I think the CL looks fine. I\u0027d appreciate if you could open a bug for Cobalt to add a more appropriate metric semantic to support this case.",
+      "parentUuid": "af419f96_304128f8",
+      "revId": "d7cced8f5c875d656ef214bf79a41ee00a35277a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
