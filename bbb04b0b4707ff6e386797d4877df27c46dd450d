@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b5cd33d_2c98a181",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-09-01T20:10:19Z",
+      "side": 1,
+      "message": "I have no further comments, just waiting for Marie\u0027s comments to be addressed before approving.",
+      "revId": "bbb04b0b4707ff6e386797d4877df27c46dd450d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
