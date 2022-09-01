@@ -84,6 +84,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "94ae12a9_3a45ddbd",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 751,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2022-09-01T14:50:41Z",
+      "side": 1,
+      "message": "we want this to be `_distinct_` and then we can figure out how to implement it as only distinct.  We already have methods to ensure distinct peer metrics within avrcp, i.e. https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/bluetooth/profiles/bt-avrcp/src/metrics/mod.rs;drc\u003d00167ee910ac9a613bc1d47680c7a9e6d088d089;l\u003d84\n\nThe current `_distinct_` are what we need for correlation here and already provide a estimate of how many times we re-connect to the same peer, and eliminating a lot of reconnects within the same component lifetime is desirable for these metrics.",
+      "parentUuid": "5f0eeb4c_f8ec57ba",
+      "range": {
+        "startLine": 751,
+        "startChar": 21,
+        "endLine": 751,
+        "endChar": 28
+      },
+      "revId": "afe47ed26cfa7374691634967b1419958e29e8f0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bdc367cc_5d381f57",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 2
