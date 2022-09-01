@@ -47,7 +47,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 11
   metric_name: timekeeper_lifecycle_events_migrated
@@ -78,7 +78,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 ################################################################################
 # Time source events for Timekeeper.
 #
@@ -128,7 +128,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 12
   metric_name: timekeeper_time_source_events_migrated
@@ -150,7 +150,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 ################################################################################
 # Real Time Clock events.
@@ -203,7 +203,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 13
   metric_name: real_time_clock_events_migrated
@@ -234,7 +234,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 ################################################################################
 # HTTPSDate time source poll latency, in microseconds.
 #
@@ -256,7 +256,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 14
   metric_name: httpsdate_poll_latency_migrated
@@ -272,7 +272,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 ################################################################################
 # HTTPSDate time source bound size, in microseconds.
 #
@@ -306,7 +306,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 15
   metric_name: httpsdate_bound_size_migrated
@@ -329,7 +329,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 ################################################################################
 # Track events for Timekeeper.
 #
@@ -376,7 +376,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 16
   metric_name: timekeeper_track_events_migrated
@@ -398,7 +398,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 ################################################################################
 # Square root of Timekeeper Kalman filter covariance, in microseconds.
 #
@@ -434,7 +434,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 17
   metric_name: timekeeper_sqrt_covariance_migrated
@@ -463,7 +463,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 ################################################################################
 # Timekeeper clock corrections, in microseconds.
 #
@@ -513,7 +513,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 18
   metric_name: timekeeper_clock_correction_migrated
@@ -542,7 +542,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 ################################################################################
 # Timekeeper frequency estimates, as a parts per million deviation.
 #
@@ -592,7 +592,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 22
   metric_name: timekeeper_frequency_estimate_migrated
@@ -615,7 +615,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 #
 ################################################################################
 # Timekeeper frequency estimates, as an absolute parts per million rate.
@@ -649,7 +649,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 24
   metric_name: timekeeper_frequency_abs_estimate_migrated
@@ -672,7 +672,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 ################################################################################
 # Timekeeper monitor to primary difference, in microseconds.
 #
@@ -710,7 +710,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 19
   metric_name: timekeeper_monitor_difference_migrated
@@ -733,7 +733,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 ################################################################################
 # HTTPSDate time source poll offset, in microseconds.
 #
@@ -771,7 +771,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
 
 - id: 20
   metric_name: httpsdate_poll_offset_migrated
@@ -788,4 +788,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/07/15"
+    expiration_date: "2023/08/31"
