@@ -106,6 +106,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "41fdf08b_7e9f1b88",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 751,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2022-09-02T04:58:26Z",
+      "side": 1,
+      "message": "Sounds good! I will change this to `_distinct_` and we can discuss how we can implement it as only distinct.",
+      "parentUuid": "94ae12a9_3a45ddbd",
+      "range": {
+        "startLine": 751,
+        "startChar": 21,
+        "endLine": 751,
+        "endChar": 28
+      },
+      "revId": "afe47ed26cfa7374691634967b1419958e29e8f0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bdc367cc_5d381f57",
