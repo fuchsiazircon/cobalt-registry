@@ -228,33 +228,6 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/05/06"
 
-- id: 16
-  metric_name: "per_project_logger_calls_made_migrated"
-  metric_type: OCCURRENCE
-  metric_semantics: [ USAGE_COUNTING ]
-  metric_dimensions:
-    - dimension: projects
-      event_codes: *project_list
-    - dimension: logger_method
-      event_codes: *cobalt_logger_method_list
-      max_event_code: 200
-  reports:
-    - report_name: "unique_device_histograms"
-      id: 1
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 25
-          step_size: 1000
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_selection: REPORT_ALL
-      system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/02"
-
 #####################################################################
 # inaccurate_clock_events_cached
 #
@@ -730,37 +703,5 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/03/09"
 
-############################################################################
-# local_aggregation_quota
-#
-# Whenever Cobalt adds something to local aggregation we log per project
-# whether the storage is under quota, above quota, or rejected for lack of
-# disk space.
-############################################################################
-- id: 18
-  metric_name: local_aggregation_quota
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: projects
-      event_codes: *project_list
-    - dimension: event_type
-      event_codes:
-        1: Under
-        2: Over
-        3: Rejected
-  reports:
-    - id: 1
-      report_name: at_least_once
-      report_type: UNIQUE_DEVICE_COUNTS
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_selection: SELECT_FIRST
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/04/01"
-
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2]
+deleted_metric_ids: [1,2,16,18]
