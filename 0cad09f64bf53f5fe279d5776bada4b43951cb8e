@@ -46,6 +46,30 @@
       },
       "revId": "0cad09f64bf53f5fe279d5776bada4b43951cb8e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd1d6542_4045ccf5",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-09-07T17:17:45Z",
+      "side": 1,
+      "message": "Oh okay nvm.",
+      "parentUuid": "60d5f244_18483221",
+      "range": {
+        "startLine": 31,
+        "startChar": 21,
+        "endLine": 31,
+        "endChar": 33
+      },
+      "revId": "0cad09f64bf53f5fe279d5776bada4b43951cb8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
