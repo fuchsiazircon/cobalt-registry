@@ -22,6 +22,30 @@
       },
       "revId": "0cad09f64bf53f5fe279d5776bada4b43951cb8e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60d5f244_18483221",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-09-07T16:25:02Z",
+      "side": 1,
+      "message": "don\u0027t we own this? it says it\u0027s a fictional metric.",
+      "parentUuid": "c39d3030_5e6c13ab",
+      "range": {
+        "startLine": 31,
+        "startChar": 21,
+        "endLine": 31,
+        "endChar": 33
+      },
+      "revId": "0cad09f64bf53f5fe279d5776bada4b43951cb8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
