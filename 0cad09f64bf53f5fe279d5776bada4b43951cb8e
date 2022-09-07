@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c39d3030_5e6c13ab",
+        "filename": "fuchsia/devel_project/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-09-07T16:22:47Z",
+      "side": 1,
+      "message": "Not sure if we are supposed to extend the expiration for other team\u0027s metrics.",
+      "range": {
+        "startLine": 31,
+        "startChar": 21,
+        "endLine": 31,
+        "endChar": 33
+      },
+      "revId": "0cad09f64bf53f5fe279d5776bada4b43951cb8e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
