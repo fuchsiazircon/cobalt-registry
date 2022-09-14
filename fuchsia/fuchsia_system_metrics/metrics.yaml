@@ -324,26 +324,6 @@ metric_definitions:
 # Every 15 minutes we log the number of error logs that were recorded during the
 # last 15 minutes across all components.
 ################################################################################
-- id: 10
-  metric_name: error_log_count
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 110
-  reports:
-    - report_name: error_log_stats
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-    - report_name: per_device_error_log_stats
-      id: 2
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: SUM
-      window_size:
-      - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/01/07"
-
 - id: 110
   metric_name: error_log_count_migrated
   metric_type: INTEGER
@@ -372,11 +352,11 @@ metric_definitions:
 # Similar to error_log_count, but reported separately for each component in an
 # approve list. Metric is calculated and reported every 15 minutes.
 ################################################################################
-- id: 11
-  metric_name: per_component_error_log_count
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 111
-  metric_dimensions: &pcelc_dimensions
+- id: 111
+  metric_name: per_component_error_log_count_migrated
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
     - dimension: component
       event_codes:
         0: RootPresenter
@@ -404,27 +384,6 @@ metric_definitions:
         22: Archivist
         1000: Other
       max_event_code: 1000
-  reports:
-    - report_name: per_component_error_log_stats
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-    - report_name: per_component_per_device_error_log_stats
-      id: 2
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: SUM
-      window_size:
-      - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/01/07"
-
-- id: 111
-  metric_name: per_component_error_log_count_migrated
-  metric_type: INTEGER
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions: *pcelc_dimensions
   metric_units_other: "errors"
   reports:
     - report_name: per_component_error_log_stats
@@ -449,19 +408,6 @@ metric_definitions:
 # Every 15 minutes we log the number of kernel logs that were recorded during
 # that timeframe.
 ################################################################################
-- id: 12
-  metric_name: kernel_log_count
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 112
-  reports:
-    - report_name: kernel_log_stats
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/01/07"
-
 - id: 112
   metric_name: kernel_log_count_migrated
   metric_type: OCCURRENCE
@@ -482,28 +428,13 @@ metric_definitions:
 # Every 15 minutes we report the file path and (line number - 1) mod 1023 for
 # all error logs that were recorded in that timeframe.
 ################################################################################
-- id: 13
-  metric_name: granular_error_log_count
-  metric_type: EVENT_COUNT
-  replacement_metric_id: 113
-  metric_dimensions: &gelc_dimensions
-    - dimension: line_no
-      max_event_code: 1022
-  reports:
-    - report_name: granular_error_log_stats
-      id: 1
-      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-      candidate_file: fuchsia/fuchsia_system_metrics/error_log_file_paths.txt
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/01/07"
-
 - id: 113
   metric_name: granular_error_log_count_migrated
   metric_type: STRING
   metric_semantics: [USAGE_COUNTING]
-  metric_dimensions: *gelc_dimensions
+  metric_dimensions:
+    - dimension: line_no
+      max_event_code: 1022
   string_candidate_file: fuchsia/fuchsia_system_metrics/error_log_file_paths.txt
   reports:
     - report_name: granular_error_log_stats
@@ -542,4 +473,4 @@ metric_definitions:
     expiration_date: "2023/05/31"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8,9,109]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,109]
