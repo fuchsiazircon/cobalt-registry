@@ -14,10 +14,9 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent to link a file, in nanoseconds.
 ################################################################################
-- id: 1
-  replacement_metric_id: 35
-  metric_name: link_latency
-  metric_type: INT_HISTOGRAM
+- id: 35
+  metric_name: link_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
   metric_dimensions: &vnode_dimensions
     - &source_dimension
       dimension: source
@@ -27,29 +26,12 @@ metric_definitions:
         2: blobfs
         3: minfs
         4: fxfs
-  int_buckets: &ll_buckets
+  int_buckets:
     exponential:
       floor: 0
       num_buckets: 10
       initial_step: 10000
       step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: link_latency_histogram
-      id: 2203712145 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
-- id: 35
-  metric_name: link_latency_migrated
-  metric_type: INTEGER_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: *ll_buckets
   metric_semantics: [LATENCY]
   metric_units: NANOSECONDS
   reports:
@@ -72,36 +54,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent to close an open file, in nanoseconds.
 ################################################################################
-- id: 2
-  replacement_metric_id: 36
-  metric_name: close_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &cl_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: close_latency_histogram
-      id: 3976766327 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 36
   metric_name: close_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *cl_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -121,36 +85,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent to read file contents, in nanoseconds.
 ################################################################################
-- id: 3
-  replacement_metric_id: 37
-  metric_name: read_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &rl_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: read_latency_histogram
-      id: 4000776865 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 37
   metric_name: read_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *rl_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -171,36 +117,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent to write a file, in nanoseconds.
 ################################################################################
-- id: 4
-  replacement_metric_id: 38
-  metric_name: write_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &wl_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: write_latency_histogram
-      id: 2787504078 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 38
   metric_name: write_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *wl_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -221,36 +149,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent appending to a file, in nanoseconds.
 ################################################################################
-- id: 5
-  replacement_metric_id: 39
-  metric_name: append_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &al_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: append_latency_histogram
-      id: 4159068221 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 39
   metric_name: append_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *al_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -271,36 +181,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent truncating a file's size, in nanoseconds.
 ################################################################################
-- id: 6
-  replacement_metric_id: 40
-  metric_name: truncate_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &tl_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: truncate_latency_histogram
-      id: 4157122023 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 40
   metric_name: truncate_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *tl_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -321,36 +213,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent to update its attributes, in nanoseconds.
 ################################################################################
-- id: 7
-  replacement_metric_id: 41
-  metric_name: set_attr_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &sal_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: set_attr_latency_histogram
-      id: 2824692351 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 41
   metric_name: set_attr_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *sal_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -371,36 +245,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent to return its attributes, in nanoseconds.
 ################################################################################
-- id: 8
-  replacement_metric_id: 42
-  metric_name: get_attr_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &gal_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 1
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: get_attr_latency_histogram
-      id: 296311099 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 42
   metric_name: get_attr_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *gal_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 1
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -421,36 +277,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent syncing its state to disk, in nanoseconds.
 ################################################################################
-- id: 9
-  replacement_metric_id: 43
-  metric_name: sync_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &sl_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: sync_latency_histogram
-      id: 3117694120 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 43
   metric_name: sync_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *sl_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -471,36 +309,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent reading directory entries, in nanoseconds.
 ################################################################################
-- id: 10
-  replacement_metric_id: 44
-  metric_name: read_dir_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &rdl_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: read_dir_latency_histogram
-      id: 1707841577 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 44
   metric_name: read_dir_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *rdl_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -521,36 +341,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the time a vnode spent looking up a child, in nanoseconds.
 ################################################################################
-- id: 11
-  replacement_metric_id: 45
-  metric_name: lookup_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &lookupl_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: lookup_latency_histogram
-      id: 3629837219 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 45
   metric_name: lookup_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *lookupl_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -570,36 +372,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the the time spent creating a new vnode, in nanoseconds.
 ################################################################################
-- id: 12
-  replacement_metric_id: 46
-  metric_name: create_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &createl_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: create_latency_histogram
-      id: 3690266605 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 46
   metric_name: create_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *createl_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -620,36 +404,18 @@ metric_definitions:
 # A histogram, aggregated in-process and logged to Cobalt every few minutes,
 # of the the time a vnode spent unlinking, in nanoseconds.
 ################################################################################
-- id: 13
-  replacement_metric_id: 47
-  metric_name: unlink_latency
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *vnode_dimensions
-  int_buckets: &ul_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10000
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: unlink_latency_histogram
-      id: 3128110576 # legacy long report_id
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 47
   metric_name: unlink_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *vnode_dimensions
   metric_units: NANOSECONDS
   metric_semantics: [LATENCY]
-  int_buckets: *ul_buckets
+  int_buckets: &ul_buckets
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10000
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -669,12 +435,12 @@ metric_definitions:
 # A corruption event logs a '1' every time a component detects corruption. This
 # can be either data or metadata corruption depending on the source.
 ################################################################################
-- id: 14
-  replacement_metric_id: 48
-  metric_name: corruption_events
+- id: 48
+  metric_name: corruption_events_migrated
   # This will always log a single event (1).
-  metric_type: EVENT_COUNT
-  metric_dimensions: &ce_dimensions
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
     - dimension: "source"
       event_codes:
         0: Unknown
@@ -691,37 +457,6 @@ metric_definitions:
     ############################################################################
     # A fleet-wide summary.
     ############################################################################
-    - report_name: corruption_summary
-      id: 1809599655 # legacy long report_id
-      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-
-    - report_name: corruption_per_device
-      id: 1110247575 # legacy long report_id
-      report_type: PER_DEVICE_NUMERIC_STATS
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
-- id: 48
-  metric_name: corruption_events_migrated
-  # This will always log a single event (1).
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions: *ce_dimensions
-  reports:
-    ############################################################################
-    # A fleet-wide summary.
-    ############################################################################
-    # This metric relies on component strings, and cannot be automatically migrated to Cobalt 1.1
-    # - report_name: corruption_summary
-    #   id: 1
-    #   report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-    #   system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-
     - report_name: corruption_per_device
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
@@ -731,8 +466,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/03/01"
-
-# id: 15 deprecated.
 
 ################################################################################
 # Compression format
@@ -744,11 +477,12 @@ metric_definitions:
 # and log the counts to Cobalt.
 #
 ################################################################################
-- id: 16
-  replacement_metric_id: 49
-  metric_name: compression_format
-  metric_type: EVENT_COUNT
-  metric_dimensions: &cf_dimensions
+- id: 49
+  metric_name: compression_format_migrated
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [DATA_SIZE]
+  metric_dimensions:
     - dimension: "source"
       event_codes:
         0: Unknown
@@ -767,35 +501,6 @@ metric_definitions:
     ############################################################################
     - report_name: compression_per_device_histogram
       id: 1
-      report_type: PER_DEVICE_HISTOGRAM
-      ##########################################################################
-      # Since we only log the count once per boot, we use MAX here in case a
-      # device reboots several times during the day.
-      ##########################################################################
-      aggregation_type: MAX
-      int_buckets: &cpdh_buckets
-        linear:
-          step_size: 20971520 # 20MB
-          num_buckets: 100
-      window_size:
-        - 1 # 1 day
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
-- id: 49
-  metric_name: compression_format_migrated
-  metric_type: INTEGER
-  metric_units: BYTES
-  metric_semantics: [DATA_SIZE]
-  metric_dimensions: *cf_dimensions
-  reports:
-    ############################################################################
-    # A per-device histogram report.
-    ############################################################################
-    - report_name: compression_per_device_histogram
-      id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       ##########################################################################
@@ -803,13 +508,17 @@ metric_definitions:
       # device reboots several times during the day.
       ##########################################################################
       local_aggregation_procedure: MAX_PROCEDURE
-      int_buckets: *cpdh_buckets
+      int_buckets:
+        linear:
+          step_size: 20971520 # 20MB
+          num_buckets: 100
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/03/01"
+
 ################################################################################
 # Page fault latency
 #
@@ -826,17 +535,18 @@ metric_definitions:
 # in the build.
 #
 ################################################################################
-- id: 17
-  replacement_metric_id: 50
-  metric_name: page_fault_latency
-  metric_type: INT_HISTOGRAM
-  int_buckets: &pfl_buckets
+- id: 50
+  metric_name: page_fault_latency_migrated
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: NANOSECONDS
+  metric_semantics: [LATENCY]
+  int_buckets:
     exponential:
       floor: 0
       num_buckets: 15
       initial_step: 10000
       step_multiplier: 2
-  metric_dimensions: &pfl_dimensions
+  metric_dimensions:
     - dimension: "source"
       event_codes:
         0: Unknown
@@ -865,24 +575,6 @@ metric_definitions:
     ############################################################################
     - report_name: page_fault_latency_histogram
       id: 1
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-- id: 50
-  metric_name: page_fault_latency_migrated
-  metric_type: INTEGER_HISTOGRAM
-  metric_units: NANOSECONDS
-  metric_semantics: [LATENCY]
-  int_buckets: *pfl_buckets
-  metric_dimensions: *pfl_dimensions
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: page_fault_latency_histogram
-      id: 1
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
@@ -898,28 +590,13 @@ metric_definitions:
 # The enumeration of possible version number combinations is tracked by versions.txt. This metric
 # is incremented upon every mount.
 ################################################################################
-- id: 28
-  replacement_metric_id: 61
-  metric_name: version
-  metric_type: EVENT_COUNT
-  metric_dimensions: &v_dimensions
-    - *source_dimension
-  reports:
-    - report_name: version_mount_counts
-      id: 1
-      candidate_file: fuchsia/local_storage/versions.txt
-      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 61
   metric_name: version_migrated
   metric_type: STRING
   string_candidate_file: fuchsia/local_storage/versions.txt
   metric_semantics: [USAGE_COUNTING]
-  metric_dimensions: *v_dimensions
+  metric_dimensions:
+    - *source_dimension
   reports:
     - report_name: version_mount_counts
       id: 1
@@ -941,29 +618,11 @@ metric_definitions:
 # might also help understand other fragmentation metrics, namely file_in_use and
 # extent_containers_in_use better.
 #####################################################################
-- id: 29
-  replacement_metric_id: 62
-  metric_name: total_inodes
-  metric_type: MEMORY_USAGE
-  metric_dimensions: &fragmentation_dimensions
-    - *source_dimension
-  reports:
-    - report_name: total_inodes_count
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 62
   metric_name: total_inodes_migrated
   metric_type: INTEGER
-  metric_dimensions: *fragmentation_dimensions
+  metric_dimensions: &fragmentation_dimensions
+    - *source_dimension
   metric_units_other: "inodes"
   metric_semantics: [MEMORY_USAGE]
   reports:
@@ -988,24 +647,6 @@ metric_definitions:
 # This number may vary largely across builds or when the device has additional
 # packages installed other than system base packages.
 #####################################################################
-- id: 30
-  replacement_metric_id: 63
-  metric_name: file_in_use
-  metric_type: MEMORY_USAGE
-  metric_dimensions: *fragmentation_dimensions
-  reports:
-    - report_name: files_in_use_count
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 63
   metric_name: file_in_use_migrated
   metric_type: INTEGER
@@ -1035,24 +676,6 @@ metric_definitions:
 # containers are collection of one or more extents. Large the number of extent
 # containers in use indicate higher fragmentation of the storage.
 #####################################################################
-- id: 31
-  replacement_metric_id: 64
-  metric_name: extent_containers_in_use
-  metric_type: MEMORY_USAGE
-  metric_dimensions: *fragmentation_dimensions
-  reports:
-    - report_name: extent_containers_in_use_count
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 64
   metric_name: extent_containers_in_use_migrated
   metric_type: INTEGER
@@ -1081,36 +704,18 @@ metric_definitions:
 # in understanding how defragmentation of certain files will help either to
 # recover extents or to improve read performance.
 ################################################################################
-- id: 32
-  replacement_metric_id: 65
-  metric_name: extents_per_file
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *fragmentation_dimensions
-  int_buckets: &epf_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: fragmentation_extents_per_file_histogram
-      id: 1
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 65
   metric_name: extents_per_file_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *fragmentation_dimensions
   metric_units_other: "extent containers"
   metric_semantics: [MEMORY_USAGE]
-  int_buckets: *epf_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -1134,36 +739,18 @@ metric_definitions:
 # in understand the effects of block allocation policy. The metric will also
 # help in targeting what blocks to move if we decide to defragment the system.
 ################################################################################
-- id: 33
-  replacement_metric_id: 66
-  metric_name: in_use_fragments
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *fragmentation_dimensions
-  int_buckets: &iuf_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: fragmentation_in_use_fragments_histogram
-      id: 1
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 66
   metric_name: in_use_fragments_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *fragmentation_dimensions
   metric_units_other: "fragments"
   metric_semantics: [MEMORY_USAGE]
-  int_buckets: *iuf_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -1185,36 +772,18 @@ metric_definitions:
 # The histogram shows free block fragmentation. This metric will help
 # in understand likelyhood of running out of extents during a OTA.
 ################################################################################
-- id: 34
-  replacement_metric_id: 67
-  metric_name: free_fragments
-  metric_type: INT_HISTOGRAM
-  metric_dimensions: *fragmentation_dimensions
-  int_buckets: &ff_buckets
-    exponential:
-      floor: 0
-      num_buckets: 10
-      initial_step: 10
-      step_multiplier: 2
-  reports:
-    ############################################################################
-    # A fleet-wide histogram report
-    ############################################################################
-    - report_name: fragmentation_free_fragments_histogram
-      id: 1
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 67
   metric_name: free_fragments_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_dimensions: *fragmentation_dimensions
   metric_units_other: "fragments"
   metric_semantics: [MEMORY_USAGE]
-  int_buckets: *ff_buckets
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 10
+      initial_step: 10
+      step_multiplier: 2
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -1303,38 +872,6 @@ metric_definitions:
 #
 # Sampling Frequency: 1 sample per hour.
 ################################################################################
-- id: 2000
-  replacement_metric_id: 2003
-  metric_name: ftl_wear_count
-  # Current version of cobalt doesn't support logging an integer sample.
-  # The closest is |MEMORY_USAGE|, which will be mapped to |Integer| once
-  # Cobalt 1.1 is released.
-  metric_type: MEMORY_USAGE
-  reports:
-    ############################################################################
-    # A fleet-wide summary.
-    ############################################################################
-    - report_name: ftl_wear_count_per_device
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: ftl_wear_count_histogram_per_device
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &fwchpd_buckets
-        exponential:
-          floor: 0
-          num_buckets: 20
-          initial_step: 1
-          step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 2003
   metric_name: ftl_wear_count_migrated
   metric_type: INTEGER
@@ -1354,7 +891,12 @@ metric_definitions:
     - report_name: ftl_wear_count_histogram_per_device
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *fwchpd_buckets
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 1
+          step_multiplier: 2
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -1375,11 +917,12 @@ metric_definitions:
 # |operation_type|: Refers to the type of block operation received in the FTL Layer.
 #
 ################################################################################
-- id: 2001
-  replacement_metric_id: 2004
-  metric_name: ftl_block_operation_count
-  metric_type: EVENT_COUNT
-  metric_dimensions: &fboc_dimensions
+- id: 2004
+  metric_name: ftl_block_operation_count_migrated
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: "block operations"
+  metric_dimensions:
    - dimension: operation_type
      event_codes:
        0: Unknown
@@ -1387,44 +930,6 @@ metric_definitions:
        2: BLOCK_WRITE
        3: BLOCK_FLUSH
        4: BLOCK_TRIM
-  reports:
-    ############################################################################
-    # A fleet-wide summary.
-    ############################################################################
-    - report_name: ftl_block_operation_per_device
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: SUM
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: ftl_block_max_operations_per_device
-      id: 2
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: ftl_block_operation_histogram_per_device
-      id: 3
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &fbohpd_buckets
-        exponential:
-          floor: 0
-          num_buckets: 20
-          initial_step: 1
-          step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
-- id: 2004
-  metric_name: ftl_block_operation_count_migrated
-  metric_type: INTEGER
-  metric_semantics: [USAGE_COUNTING]
-  metric_units_other: "block operations"
-  metric_dimensions: *fboc_dimensions
   reports:
     ############################################################################
     # A fleet-wide summary.
@@ -1446,7 +951,12 @@ metric_definitions:
     - report_name: ftl_block_operation_histogram_per_device
       id: 3
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *fbohpd_buckets
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 1
+          step_multiplier: 2
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -1470,11 +980,12 @@ metric_definitions:
 #
 #
 ################################################################################
-- id: 2002
-  replacement_metric_id: 2005
-  metric_name: ftl_nand_operation_count
-  metric_type: EVENT_COUNT
-  metric_dimensions: &fnoc_dimensions
+- id: 2005
+  metric_name: ftl_nand_operation_count_migrated
+  metric_type: INTEGER
+  metric_units_other: "nand operations"
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
    - dimension: operation_type
      event_codes:
        0: Unknown
@@ -1488,44 +999,6 @@ metric_definitions:
        2: BLOCK_WRITE
        3: BLOCK_FLUSH
        4: BLOCK_TRIM
-  reports:
-    ############################################################################
-    # A fleet-wide summary.
-    ############################################################################
-    - report_name: ftl_nand_operations_per_device
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: SUM
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: ftl_nand_operation_max_per_device
-      id: 2
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: ftl_nand_operation_histogram_per_device
-      id: 3
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &fnohpd_buckets
-        exponential:
-          floor: 0
-          num_buckets: 20
-          initial_step: 1
-          step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
-- id: 2005
-  metric_name: ftl_nand_operation_count_migrated
-  metric_type: INTEGER
-  metric_units_other: "nand operations"
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions: *fnoc_dimensions
   reports:
     ############################################################################
     # A fleet-wide summary.
@@ -1547,7 +1020,12 @@ metric_definitions:
     - report_name: ftl_nand_operation_histogram_per_device
       id: 3
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *fnohpd_buckets
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 20
+          initial_step: 1
+          step_multiplier: 2
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -1795,30 +1273,15 @@ metric_definitions:
 #
 # |partition|: The partition allocating the slices.
 ################################################################################
-- id: 3000
-  replacement_metric_id: 3001
-  metric_name: fvm_slice_allocations
-  metric_type: EVENT_COUNT
-  metric_dimensions: &fsa_buckets
-   - dimension: partition
-     event_codes:
-       0: Blobfs
-       1: Minfs
-  reports:
-    - report_name: fvm_slice_allocations
-      id: 3000
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [1, 5, 10, 25, 50, 75, 90, 95, 98, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 3001
   metric_name: fvm_slice_allocations_migrated
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
-  metric_dimensions: *fsa_buckets
+  metric_dimensions:
+   - dimension: partition
+     event_codes:
+       0: Blobfs
+       1: Minfs
   reports:
     - report_name: fvm_slice_allocations
       id: 3000
@@ -1843,34 +1306,13 @@ metric_definitions:
 # This is generally updated on a regular interval via Lapis, which queries
 # filesystem information from fshost.
 ################################################################################
-- id: 4000
-  replacement_metric_id: 4001
-  metric_name: data_bytes_used
-  # Current version of cobalt doesn't support logging an integer sample.
-  # The closest is |MEMORY_USAGE|, which will be mapped to |INTEGER| once
-  # Cobalt 1.1 is released.
-  metric_type: MEMORY_USAGE
-  metric_dimensions: &space_dimensions
-    - *source_dimension
-  reports:
-    - report_name: per_device_daily_max
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 4001
   metric_name: data_bytes_used_migrated
   metric_type: INTEGER
   metric_units: BYTES
   metric_semantics: [USAGE_COUNTING]
-  metric_dimensions: *space_dimensions
+  metric_dimensions: &space_dimensions
+    - *source_dimension
   reports:
     - report_name: per_device_daily_max
       id: 1
@@ -1891,27 +1333,6 @@ metric_definitions:
 # This is generally updated on a regular interval via Lapis, which queries
 # filesystem information from fshost.
 ################################################################################
-- id: 4002
-  replacement_metric_id: 4003
-  metric_name: data_bytes_allocated
-  # Current version of cobalt doesn't support logging an integer sample.
-  # The closest is |MEMORY_USAGE|, which will be mapped to |INTEGER| once
-  # Cobalt 1.1 is released.
-  metric_type: MEMORY_USAGE
-  metric_dimensions: *space_dimensions
-  reports:
-    - report_name: per_device_daily_max
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 4003
   metric_name: data_bytes_allocated_migrated
   metric_type: INTEGER
@@ -1937,28 +1358,6 @@ metric_definitions:
 # This is generally updated on a regular interval via Lapis, which queries
 # filesystem information from fshost.
 ################################################################################
-- id: 4004
-  replacement_metric_id: 4005
-  metric_name: inodes_used
-  # Current version of cobalt doesn't support logging an integer sample.
-  # The closest is |MEMORY_USAGE|, which will be mapped to |INTEGER| once
-  # Cobalt 1.1 is released.
-  metric_type: MEMORY_USAGE
-  metric_dimensions: &space_dimensions
-    - *source_dimension
-  reports:
-    - report_name: per_device_daily_max
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 4005
   metric_name: inodes_used_migrated
   metric_type: INTEGER
@@ -1984,27 +1383,6 @@ metric_definitions:
 # This is generally updated on a regular interval via Lapis, which queries
 # filesystem information from fshost.
 ################################################################################
-- id: 4006
-  replacement_metric_id: 4007
-  metric_name: inodes_allocated
-  # Current version of cobalt doesn't support logging an integer sample.
-  # The closest is |MEMORY_USAGE|, which will be mapped to |INTEGER| once
-  # Cobalt 1.1 is released.
-  metric_type: MEMORY_USAGE
-  metric_dimensions: *space_dimensions
-  reports:
-    - report_name: per_device_daily_max
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      aggregation_type: MAX
-      window_size:
-        - 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
 - id: 4007
   metric_name: inodes_allocated_migrated
   metric_type: INTEGER
@@ -2072,11 +1450,11 @@ metric_definitions:
 # occurs during boot.  Since the overall procedure is intended to be a one-time
 # event, this should only trigger once per device.
 ################################################################################
-- id: 9002
-  replacement_metric_id: 9003
-  metric_name: data_partition_upgrade
-  metric_type: EVENT_COUNT
-  metric_dimensions: &dpu_buckets
+- id: 9003
+  metric_name: data_partition_upgrade_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
    - dimension: stage
      event_codes:
        0: Unknown
@@ -2086,21 +1464,6 @@ metric_definitions:
        4: WriteNewData
        5: Done
      max_event_code: 15
-  reports:
-    - report_name: counts
-      id: 1
-      report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      local_privacy_noise_level: NONE
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/03/01"
-
-- id: 9003
-  metric_name: data_partition_upgrade_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions: *dpu_buckets
   reports:
     - report_name: counts
       id: 1
@@ -2189,4 +1552,4 @@ metric_definitions:
 # Next ID: 9006
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [15,18,19,20,21,22,23,24,25,26,27,51,52,53,54,55,56,57,58,59,60,68,69,9000,9001]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,51,52,53,54,55,56,57,58,59,60,68,69,2000,2001,2002,3000,4000,4002,4004,4006,9000,9001,9002]
