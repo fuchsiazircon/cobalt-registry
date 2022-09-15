@@ -10,11 +10,11 @@ metric_definitions:
 # of Timekeeper. These events are infrequent, with each occurring at most once
 # per instantiation of the Timekeeper component.
 ################################################################################
-- id: 1
-  replacement_metric_id: 11
-  metric_name: timekeeper_lifecycle_events
-  metric_type: EVENT_OCCURRED
-  metric_dimensions: &tle_dimensions
+- id: 11
+  metric_name: timekeeper_lifecycle_events_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, OUTSIDE_ENVIRONMENT]
+  metric_dimensions:
     - dimension: event_type
       event_codes:
         # Timekeeper was initialized before the UTC clock had been started.
@@ -31,29 +31,6 @@ metric_definitions:
         # Timekeeper started the UTC clock using data from the real time clock.
         4: StartedUtcFromRtc
       max_event_code: 31
-  reports:
-    - report_name: counts
-      id: 1
-      report_type: SIMPLE_OCCURRENCE_COUNT
-      local_privacy_noise_level: NONE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: n_day_actives
-      id: 2
-      report_type: UNIQUE_N_DAY_ACTIVES
-      local_privacy_noise_level: NONE
-      window_size:
-           - 1
-           - 7
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
-- id: 11
-  metric_name: timekeeper_lifecycle_events_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING, OUTSIDE_ENVIRONMENT]
-  metric_dimensions: *tle_dimensions
   reports:
     - report_name: counts
       id: 1
@@ -86,11 +63,11 @@ metric_definitions:
 # sources to Timekeeper. Events are generated for each failure of a time source
 # and for each rejection of a sample received from the time source.
 ################################################################################
-- id: 2
-  replacement_metric_id: 12
-  metric_name: timekeeper_time_source_events
-  metric_type: EVENT_COUNT
-  metric_dimensions: &ttse_dimensions
+- id: 12
+  metric_name: timekeeper_time_source_events_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, OUTSIDE_ENVIRONMENT]
+  metric_dimensions:
     - dimension: event_type
       event_codes:
         0: SampleRejectedStatusNotOk
@@ -104,7 +81,7 @@ metric_definitions:
         8: RestartedSampleTimeOut
       max_event_code: 31
     - dimension: role
-      event_codes: &roles
+      event_codes:
         0: Primary
         1: Fallback
         2: Gating
@@ -118,23 +95,6 @@ metric_definitions:
         0: None
         1: A
         2: B
-  reports:
-    - report_name: per_device_stats
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      window_size:
-           - 1
-           - 7
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
-- id: 12
-  metric_name: timekeeper_time_source_events_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING, OUTSIDE_ENVIRONMENT]
-  metric_dimensions: *ttse_dimensions
   reports:
     - report_name: per_device_stats_1day
       id: 1
@@ -158,11 +118,11 @@ metric_definitions:
 # A single read or failure event is generated during Timekeeper initialization,
 # one or more write events may occur after initialization as time is updated.
 ################################################################################
-- id: 3
-  replacement_metric_id: 13
-  metric_name: real_time_clock_events
-  metric_type: EVENT_OCCURRED
-  metric_dimensions: &rtce_dimensions
+- id: 13
+  metric_name: real_time_clock_events_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, OUTSIDE_ENVIRONMENT]
+  metric_dimensions:
     - dimension: event_type
       event_codes:
         # No real time clock devices could be found. No reads or writes will
@@ -187,29 +147,6 @@ metric_definitions:
         # A write to the RTC succeeded.
         7: WriteSucceeded
       max_event_code: 15
-  reports:
-    - report_name: counts
-      id: 1
-      report_type: SIMPLE_OCCURRENCE_COUNT
-      local_privacy_noise_level: NONE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: n_day_actives
-      id: 2
-      report_type: UNIQUE_N_DAY_ACTIVES
-      local_privacy_noise_level: NONE
-      window_size:
-           - 1
-           - 7
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
-- id: 13
-  metric_name: real_time_clock_events_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING, OUTSIDE_ENVIRONMENT]
-  metric_dimensions: *rtce_dimensions
   reports:
     - report_name: counts
       id: 1
@@ -240,30 +177,16 @@ metric_definitions:
 #
 # Round trip times observed while polling a server in microseconds.
 ################################################################################
-- id: 4
-  replacement_metric_id: 14
-  metric_name: httpsdate_poll_latency
-  metric_type: INT_HISTOGRAM
-  int_buckets: &hpl_buckets
-    linear:
-      floor: 0
-      num_buckets: 50 # 1 second
-      step_size: 20000 # 20 ms
-  reports:
-    - report_name: histogram
-      id: 1
-      report_type: INT_RANGE_HISTOGRAM
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
 - id: 14
   metric_name: httpsdate_poll_latency_migrated
   metric_type: INTEGER_HISTOGRAM
   metric_units: MICROSECONDS
   metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
-  int_buckets: *hpl_buckets
+  int_buckets:
+    linear:
+      floor: 0
+      num_buckets: 50 # 1 second
+      step_size: 20000 # 20 ms
   reports:
     - report_name: histogram
       id: 1
@@ -279,41 +202,17 @@ metric_definitions:
 # Size of the final bounds produced for a single sample in microseconds. Serves
 # as a measure of the accuracy achieved by HTTPSDate.
 ################################################################################
-- id: 5
-  replacement_metric_id: 15
-  metric_name: httpsdate_bound_size
-  metric_type: EVENT_COUNT
-  metric_dimensions: &hbs_dimensions
-    - dimension: phase
-      event_codes:
-        0: Initial
-        1: Converge
-        2: Maintain
-  reports:
-    - report_name: percentiles
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [50, 90, 95, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: histogram
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &hbs_h_buckets
-        linear:
-          floor: 0
-          num_buckets: 40 # 2 seconds
-          step_size: 50000 # 50 ms
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
 - id: 15
   metric_name: httpsdate_bound_size_migrated
   metric_type: INTEGER
   metric_units: MICROSECONDS
   metric_semantics: [OUTSIDE_ENVIRONMENT]
-  metric_dimensions: *hbs_dimensions
+  metric_dimensions:
+    - dimension: phase
+      event_codes:
+        0: Initial
+        1: Converge
+        2: Maintain
   reports:
     - report_name: hourly_device_maximum
       id: 1
@@ -324,7 +223,11 @@ metric_definitions:
     - report_name: histogram
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *hbs_h_buckets
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 40 # 2 seconds
+          step_size: 50000 # 50 ms
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -337,11 +240,11 @@ metric_definitions:
 # tracks inside Timekeeper. An event is generated for each estimate update,
 # clock correction decision, and clock update.
 ################################################################################
-- id: 6
-  replacement_metric_id: 16
-  metric_name: timekeeper_track_events
-  metric_type: EVENT_COUNT
-  metric_dimensions: &tte_dimensions
+- id: 16
+  metric_name: timekeeper_track_events_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
     - dimension: event_type
       event_codes:
         0: EstimatedOffsetUpdated
@@ -367,23 +270,6 @@ metric_definitions:
     - dimension: experiment
       event_codes: *experiments
   reports:
-    - report_name: per_device_stats
-      id: 1
-      report_type: PER_DEVICE_NUMERIC_STATS
-      window_size:
-           - 1
-           - 7
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
-- id: 16
-  metric_name: timekeeper_track_events_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions: *tte_dimensions
-  reports:
     - report_name: per_device_stats_1day
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
@@ -408,40 +294,16 @@ metric_definitions:
 # updates, partly since it can be directly determined from the time source
 # output uncertainty.
 ################################################################################
-- id: 7
-  replacement_metric_id: 17
-  metric_name: timekeeper_sqrt_covariance
-  metric_type: EVENT_COUNT
-  metric_dimensions: &tsc_dimensions
-    - dimension: track
-      event_codes: *tracks
-    - dimension: experiment
-      event_codes: *experiments
-  reports:
-    - report_name: percentiles
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [50, 90, 95, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: histogram
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &tsc_h_buckets
-        linear:
-          floor: 0
-          num_buckets: 200 # 1 second
-          step_size: 5000 # 5 ms
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
 - id: 17
   metric_name: timekeeper_sqrt_covariance_migrated
   metric_type: INTEGER
   metric_units: MICROSECONDS
   metric_semantics: [OUTSIDE_ENVIRONMENT]
-  metric_dimensions: *tsc_dimensions
+  metric_dimensions:
+    - dimension: track
+      event_codes: *tracks
+    - dimension: experiment
+      event_codes: *experiments
   reports:
     - report_name: hourly_device_minimum
       id: 1
@@ -458,7 +320,11 @@ metric_definitions:
     - report_name: histogram
       id: 3
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *tsc_h_buckets
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 200 # 1 second
+          step_size: 5000 # 5 ms
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -472,11 +338,12 @@ metric_definitions:
 # Note that these corrections might either be applied by stepping or slewing the
 # clock.
 ################################################################################
-- id: 8
-  replacement_metric_id: 18
-  metric_name: timekeeper_clock_correction
-  metric_type: EVENT_COUNT
-  metric_dimensions: &tcc_dimensions
+- id: 18
+  metric_name: timekeeper_clock_correction_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [OUTSIDE_ENVIRONMENT]
+  metric_dimensions:
     - dimension: direction
       event_codes:
         # Reduce the clock time, i.e. correct a clock that was too fast.
@@ -488,40 +355,6 @@ metric_definitions:
     - dimension: experiment
       event_codes: *experiments
   reports:
-    - report_name: percentiles
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [50, 90, 95, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: fine_histogram
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &tcc_fh_buckets
-        linear:
-          floor: 0
-          num_buckets: 200 # 1 second
-          step_size: 5000 # 5 ms
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: coarse_histogram
-      id: 3
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &tcc_ch_buckets
-        linear:
-          floor: 1000000 # 1 second
-          num_buckets: 59 # 1 minute
-          step_size: 1000000 # 1 second
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
-- id: 18
-  metric_name: timekeeper_clock_correction_migrated
-  metric_type: INTEGER
-  metric_units: MICROSECONDS
-  metric_semantics: [OUTSIDE_ENVIRONMENT]
-  metric_dimensions: *tcc_dimensions
-  reports:
     - report_name: hourly_device_maximum
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
@@ -531,13 +364,21 @@ metric_definitions:
     - report_name: fine_histogram
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *tcc_fh_buckets
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 200 # 1 second
+          step_size: 5000 # 5 ms
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: coarse_histogram
       id: 3
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *tcc_ch_buckets
+      int_buckets:
+        linear:
+          floor: 1000000 # 1 second
+          num_buckets: 59 # 1 minute
+          step_size: 1000000 # 1 second
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -556,10 +397,11 @@ metric_definitions:
 # positive values indicating a higher than 1,000,000ppm tick rate,
 # i.e. compensation for an oscillator that is running slow.
 ################################################################################
-- id: 21
-  replacement_metric_id: 22
-  metric_name: timekeeper_frequency_estimate
-  metric_type: EVENT_COUNT
+- id: 22
+  metric_name: timekeeper_frequency_estimate_migrated
+  metric_type: INTEGER
+  metric_units_other: ppm
+  metric_semantics: [OUTSIDE_ENVIRONMENT]
   metric_dimensions: &tfe_dimensions
     - dimension: iteration
       event_codes:
@@ -576,31 +418,6 @@ metric_definitions:
     - dimension: experiment
       event_codes: *experiments
   reports:
-    - report_name: percentiles
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [50, 90, 95, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: histogram
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &tfe_buckets
-        linear:
-          floor: -200
-          num_buckets: 400
-          step_size: 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
-- id: 22
-  metric_name: timekeeper_frequency_estimate_migrated
-  metric_type: INTEGER
-  metric_units_other: ppm
-  metric_semantics: [OUTSIDE_ENVIRONMENT]
-  metric_dimensions: *tfe_dimensions
-  reports:
     - report_name: hourly_device_average
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
@@ -610,7 +427,11 @@ metric_definitions:
     - report_name: histogram
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *tfe_buckets
+      int_buckets:
+        linear:
+          floor: -200
+          num_buckets: 400
+          step_size: 1
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -627,30 +448,6 @@ metric_definitions:
 # faster than monotonic, i.e. Timekeeper is compensating for an oscillator that
 # is running slow.
 ################################################################################
-- id: 23
-  replacement_metric_id: 24
-  metric_name: timekeeper_frequency_abs_estimate
-  metric_type: EVENT_COUNT
-  metric_dimensions: *tfe_dimensions
-  reports:
-    - report_name: percentiles
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [1, 5, 10, 50, 90, 95, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: histogram
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &tfe_buckets
-        linear:
-          floor: 999800
-          num_buckets: 400
-          step_size: 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
 - id: 24
   metric_name: timekeeper_frequency_abs_estimate_migrated
   metric_type: INTEGER
@@ -667,7 +464,11 @@ metric_definitions:
     - report_name: histogram
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *tfe_buckets
+      int_buckets:
+        linear:
+          floor: 999800
+          num_buckets: 400
+          step_size: 1
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -680,11 +481,12 @@ metric_definitions:
 # magnitude (in microseconds) and direction of the difference between the clock
 # times for these tracks.
 ################################################################################
-- id: 9
-  replacement_metric_id: 19
-  metric_name: timekeeper_monitor_difference
-  metric_type: EVENT_COUNT
-  metric_dimensions: &tmd_dimensions
+- id: 19
+  metric_name: timekeeper_monitor_difference_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [OUTSIDE_ENVIRONMENT]
+  metric_dimensions:
     - dimension: direction
       event_codes:
         # The monitor clock is earlier than the primary clock.
@@ -693,31 +495,6 @@ metric_definitions:
         1: Positive
     - dimension: experiment
       event_codes: *experiments
-  reports:
-    - report_name: percentiles
-      id: 1
-      report_type: NUMERIC_AGGREGATION
-      percentiles: [50, 90, 95, 99]
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: histogram
-      id: 2
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &tmd_h_buckets
-        linear:
-          floor: 0
-          num_buckets: 100 # 2 seconds
-          step_size: 20000 # 20 ms
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
-- id: 19
-  metric_name: timekeeper_monitor_difference_migrated
-  metric_type: INTEGER
-  metric_units: MICROSECONDS
-  metric_semantics: [OUTSIDE_ENVIRONMENT]
-  metric_dimensions: *tmd_dimensions
   reports:
     - report_name: hourly_device_maximum
       id: 1
@@ -728,7 +505,11 @@ metric_definitions:
     - report_name: histogram
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *tmd_h_buckets
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100 # 2 seconds
+          step_size: 20000 # 20 ms
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -741,11 +522,12 @@ metric_definitions:
 # the UTC time on the system clock. Will be used to improve the standard
 # deviation estimate reported by HTTPSDate.
 ################################################################################
-- id: 10
-  replacement_metric_id: 20
-  metric_name: httpsdate_poll_offset
-  metric_type: EVENT_COUNT
-  metric_dimensions: &hpo_dimensions
+- id: 20
+  metric_name: httpsdate_poll_offset_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  metric_dimensions:
     # Round trip time of the poll, bucketed into bins 10000 microseconds wide
     # with a floor of 0 microseconds.
     - dimension: rtt_bucket
@@ -762,30 +544,17 @@ metric_definitions:
   reports:
     - report_name: histogram
       id: 1
-      report_type: INT_RANGE_HISTOGRAM
-      int_buckets: &hpo_h_buckets
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets:
         linear:
           floor: 0
           num_buckets: 100 # 1 second
           step_size: 10000 # 10 ms
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-
-- id: 20
-  metric_name: httpsdate_poll_offset_migrated
-  metric_type: INTEGER
-  metric_units: MICROSECONDS
-  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
-  metric_dimensions: *hpo_dimensions
-  reports:
-    - report_name: histogram
-      id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets: *hpo_h_buckets
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/08/31"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,21,23]
