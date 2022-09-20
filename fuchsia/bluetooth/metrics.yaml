@@ -753,19 +753,24 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions:
     - dimension: "browsing"
+      # if a player supports both unconditionally and when addressed, log `Supported`.
       event_codes:
-        0: unsupported
-        1: supported    # if a player supports both 1 and 2, log 1.
-        2: supported_when_addressed
+        0: Unknown
+        1: Unsupported
+        2: Supported
+        3: SupportedWhenAddressed
     - dimension: "searching"
+      # if a player supports both unconditionally and when addressed, log `Supported`.
       event_codes:
-        0: unsupported
-        1: supported    # if a player supports both 1 and 2, log 1.
-        2: supported_when_addressed
+        0: Unknown
+        1: Unsupported
+        2: Supported
+        3: SupportedWhenAddressed
     - dimension: "now_playing"
       event_codes:
-        0: unsupported
-        1: supported
+        0: Unknown
+        1: Unsupported
+        2: Supported
   reports:
     - report_name: fleetwide_occurences
       id: 1
