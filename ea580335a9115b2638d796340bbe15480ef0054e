@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a848fa65_3bcb95f5",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 759,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-09-22T20:35:43Z",
+      "side": 1,
+      "message": "I think these comments need to be updated. Perhaps use the string names instead of the numbers.",
+      "range": {
+        "startLine": 759,
+        "startChar": 52,
+        "endLine": 759,
+        "endChar": 66
+      },
+      "revId": "ea580335a9115b2638d796340bbe15480ef0054e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
