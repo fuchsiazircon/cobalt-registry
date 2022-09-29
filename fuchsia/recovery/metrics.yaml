@@ -64,7 +64,11 @@ metric_definitions:
     #####################################################################
     - report_name: ota_counts
       id: 1
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      report_type: UNIQUE_DEVICE_COUNTS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      system_profile_selection: SELECT_LAST
+      expedited_sending: true
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
   meta_data:
