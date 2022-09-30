@@ -9,7 +9,7 @@
 metric_definitions:
 
 ################################################################################
-# Next Metric ID: 3
+# Next Metric ID: 3, 12
 ################################################################################
 
 ################################################################################
@@ -70,3 +70,38 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/10"
+
+################################################################################
+# recovery_event
+#
+# Individual events that mark the start of each stage.
+################################################################################
+- id: 11
+  metric_name: recovery_event
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_dimensions:
+  - dimension: result
+    event_codes:
+      0: Unknown
+      1: Entered_Recovery
+      2: WiFi_Connected
+      3: Started_OTA
+      4: Completed_OTA
+  reports:
+    ###########################################################################
+    # recovery_events
+    #
+    # This is a report to show the progress of the recovery. For each day,
+    # we count the total number of occurrences over the fleet of each event
+    # code
+    ###########################################################################
+    - report_name: recovery_events
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/05/10"
+    also_log_locally: true
