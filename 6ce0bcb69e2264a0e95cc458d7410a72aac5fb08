@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c43b9628_38cb9f8e",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 327,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2022-10-05T22:14:29Z",
+      "side": 1,
+      "message": "Name here doesn\u0027t match report name below.",
+      "range": {
+        "startLine": 327,
+        "startChar": 8,
+        "endLine": 327,
+        "endChar": 32
+      },
+      "revId": "6ce0bcb69e2264a0e95cc458d7410a72aac5fb08",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
