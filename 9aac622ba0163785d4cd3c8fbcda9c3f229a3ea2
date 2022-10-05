@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0f9814c_77874093",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-10-05T22:04:26Z",
+      "side": 1,
+      "message": "7",
+      "range": {
+        "startLine": 12,
+        "startChar": 18,
+        "endLine": 12,
+        "endChar": 19
+      },
+      "revId": "9aac622ba0163785d4cd3c8fbcda9c3f229a3ea2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
