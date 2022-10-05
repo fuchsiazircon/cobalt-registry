@@ -33,6 +33,24 @@
       "message": "+ Cameron for Cobalt OWNERS",
       "revId": "d0e92b9fa1823a561de67fe05cd008de0c51cc0f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "86c4e37b_f98db0ce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-10-05T23:22:41Z",
+      "side": 1,
+      "message": "azani is a Cobalt owner as well. Looks like you are ready to submit.",
+      "parentUuid": "22305f41_e29e1680",
+      "revId": "d0e92b9fa1823a561de67fe05cd008de0c51cc0f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
