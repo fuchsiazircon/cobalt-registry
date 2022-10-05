@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88ad4fc8_1ee81687",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2022-10-05T23:05:35Z",
+      "side": 1,
+      "message": "+ Cameron for Cobalt OWNERS",
+      "revId": "d0e92b9fa1823a561de67fe05cd008de0c51cc0f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "22305f41_e29e1680",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44505
+      },
+      "writtenOn": "2022-10-05T23:05:35Z",
+      "side": 1,
+      "message": "+ Cameron for Cobalt OWNERS",
+      "revId": "d0e92b9fa1823a561de67fe05cd008de0c51cc0f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
