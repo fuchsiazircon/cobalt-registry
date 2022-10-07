@@ -702,6 +702,7 @@ metric_definitions:
         9: unavailable_blob
         10: unavailable_repo_metadata
         11: invalid_url
+        12: invalid_context
   reports:
     - report_name: stats
       id: 1
