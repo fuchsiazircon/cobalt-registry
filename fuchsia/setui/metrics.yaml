@@ -254,7 +254,7 @@ metric_definitions:
 #####################################################################
 - id: 6
   metric_name: external_apis
-  metric_type: INTEGER
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   metric_units_other: event_counts
   metric_dimensions:
@@ -285,14 +285,22 @@ metric_definitions:
       #####################################################################
     - report_name: requests_per_protocol
       id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      local_aggregation_procedure: MAX_PROCEDURE
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
       local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          # past 1 + 4 ^ 8  = 65537 responses, it will be in the overflow bucket.
+          num_buckets: 8
+          # The power to which the step increases by.
+          step_multiplier: 4
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/05"
+    expiration_date: "2023/10/11"
 #####################################################################
 # config_load_results
 #
@@ -301,7 +309,7 @@ metric_definitions:
 #####################################################################
 - id: 7
   metric_name: config_load_results
-  metric_type: INTEGER
+  metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   metric_units_other: event_counts
   metric_dimensions:
@@ -331,11 +339,19 @@ metric_definitions:
       #####################################################################
     - report_name: status_counts_per_file
       id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      local_aggregation_procedure: MAX_PROCEDURE
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
       local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          # past 1 + 2 ^ 5  = 33 responses, it will be in the overflow bucket.
+          num_buckets: 5
+          # The power to which the step increases by.
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/05"
+    expiration_date: "2023/10/11"
