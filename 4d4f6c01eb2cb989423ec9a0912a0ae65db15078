@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d18460c3_3bc412d1",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-10-11T23:51:44Z",
+      "side": 1,
+      "message": "Changing metric types will cause failures when it rolls into integration, as the data will still be logged via logInteger but it should now be logged via logOccurrence.\n\nI think the best way forward is to duplicate the metrics/reports, and use the new type with new IDs on the new metrics.\n\nAssuming you\u0027re only logging this with Sampler, you could use the current name for the new OCCURRENCE metrics, and rename the old INTEGER metrics to external_apis_deprecated. That will keep the table name for the data the same.\n\nOnce that is submitted and rolls, you can change Sampler to log using OCCURRENCE to the new metric IDS. And when that change rolls, you can remove the old INTEGER metrics from this file.",
+      "range": {
+        "startLine": 257,
+        "startChar": 15,
+        "endLine": 257,
+        "endChar": 25
+      },
+      "revId": "4d4f6c01eb2cb989423ec9a0912a0ae65db15078",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4aca3a8d_14d471ab",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-10-11T23:51:44Z",
+      "side": 1,
+      "message": "Perhaps these comments on the reports are not quite accurate any more with the new histogram report type. I would perhaps say: \"Histogram of the number of devices each day that saw the number of API calls per protocol and event type for each histogram bucket.\"",
+      "range": {
+        "startLine": 282,
+        "startChar": 8,
+        "endLine": 283,
+        "endChar": 30
+      },
+      "revId": "4d4f6c01eb2cb989423ec9a0912a0ae65db15078",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
