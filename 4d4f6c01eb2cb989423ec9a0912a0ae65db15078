@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7d9fe858_bf2e7018",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-10-12T00:19:57Z",
+      "side": 1,
+      "message": "You are basically going to need 3 CLs either way. Either 2 Cobalt CLs, 1 fuchsia.git CL or 1 Cobalt CL, 2 fuchsia.git CLs. The singleton CL is the one doing the removed old/add new in the same CL. The 2 CLs are to allow that transition to happen in a single CL. Cameron described the 2 Cobalt CLs, 1 fuchsia.git CL. The other alternative is to have a first fuchsia.git CL reverting the Sampler config then a Cobalt CL that removed the old metric and add a new one (with a new type/ID, same for the report) and finally a second fuchsia.git CL landing the updated Sampler config.",
+      "parentUuid": "d18460c3_3bc412d1",
+      "range": {
+        "startLine": 257,
+        "startChar": 15,
+        "endLine": 257,
+        "endChar": 25
+      },
+      "revId": "4d4f6c01eb2cb989423ec9a0912a0ae65db15078",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4aca3a8d_14d471ab",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 3
