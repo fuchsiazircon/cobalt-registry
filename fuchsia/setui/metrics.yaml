@@ -247,103 +247,6 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/05/17"
 #####################################################################
-# external_apis_deprecated
-#
-# Records the calls to and from external apis, and the counts of each
-# type of different external api event.
-#
-# Deprecated in favor of the new histogram report.
-#####################################################################
-- id: 6
-  metric_name: external_apis_deprecated
-  metric_type: INTEGER
-  metric_semantics: [USAGE_COUNTING]
-  metric_units_other: event_counts
-  metric_dimensions:
-    - dimension: protocol
-      event_codes:
-        0: Unknown
-        1: InputReportsReader
-        2: Light
-        3: InputDevice
-        4: AudioCore
-        5: Discovery
-        6: Device
-        7: DeviceListenerRegistry
-    - dimension: external_api_event
-      event_codes:
-        0: Unknown
-        1: ApiCall
-        2: ApiError
-        3: ApiResponse
-        4: Closed
-        5: Created
-  reports:
-      #####################################################################
-      # requests_per_protocol
-      #
-      # Gives the number of API calls seen per protocol and event type
-      # over the daily window.
-      #####################################################################
-    - report_name: requests_per_protocol
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      local_aggregation_procedure: MAX_PROCEDURE
-      local_aggregation_period: WINDOW_1_DAY
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/10/05"
-#####################################################################
-# config_load_results_deprecated
-#
-# Records the number of response types for the load attempts for each
-# config file.
-#
-# Deprecated in favor of the new histogram report.
-#####################################################################
-- id: 7
-  metric_name: config_load_results_deprecated
-  metric_type: INTEGER
-  metric_semantics: [USAGE_COUNTING]
-  metric_units_other: event_counts
-  metric_dimensions:
-    - dimension: file_name
-      event_codes:
-        0: Unknown
-        1: AgentConfiguration
-        2: AudioConfigData
-        3: AudioPolicyConfiguration
-        4: DisplayConfiguration
-        5: InputDeviceConfig
-        6: InterfaceConfiguration
-        7: LightHardwareConfig
-        8: ServiceFlags
-    - dimension: response_type
-      event_codes:
-        0: Unknown
-        1: ParseFailure
-        2: Success
-        3: UsingDefaults
-  reports:
-      #####################################################################
-      # status_counts_per_file
-      #
-      # Gives the number of responses with each status per config file
-      # over the daily window.
-      #####################################################################
-    - report_name: status_counts_per_file
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      local_aggregation_procedure: MAX_PROCEDURE
-      local_aggregation_period: WINDOW_1_DAY
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/10/11"
-#####################################################################
 # external_apis
 #
 # Records the calls to and from external apis, and the counts of each
@@ -450,3 +353,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/10/11"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [6,7]
