@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5053b6a8_bd6e10ef",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 257,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-10-13T16:53:52Z",
+      "side": 1,
+      "message": "Sounds like approvals will be slightly easier with only one sampler config, will follow Cameron\u0027s method. Thanks!",
+      "parentUuid": "7d9fe858_bf2e7018",
+      "range": {
+        "startLine": 257,
+        "startChar": 15,
+        "endLine": 257,
+        "endChar": 25
+      },
+      "revId": "4d4f6c01eb2cb989423ec9a0912a0ae65db15078",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4aca3a8d_14d471ab",
@@ -61,6 +85,30 @@
       "writtenOn": "2022-10-11T23:51:44Z",
       "side": 1,
       "message": "Perhaps these comments on the reports are not quite accurate any more with the new histogram report type. I would perhaps say: \"Histogram of the number of devices each day that saw the number of API calls per protocol and event type for each histogram bucket.\"",
+      "range": {
+        "startLine": 282,
+        "startChar": 8,
+        "endLine": 283,
+        "endChar": 30
+      },
+      "revId": "4d4f6c01eb2cb989423ec9a0912a0ae65db15078",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0e26f60_8f38f566",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 283,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-10-13T16:53:52Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4aca3a8d_14d471ab",
       "range": {
         "startLine": 282,
         "startChar": 8,
