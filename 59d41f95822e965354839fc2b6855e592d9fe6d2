@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c0e3caa8_79c06902",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 250,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-10-14T21:17:22Z",
+      "side": 1,
+      "message": "remove in favor of the one suggested at the bottom",
+      "range": {
+        "startLine": 250,
+        "startChar": 0,
+        "endLine": 250,
+        "endChar": 29
+      },
+      "revId": "59d41f95822e965354839fc2b6855e592d9fe6d2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a560c4a_363022c3",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-10-14T21:17:22Z",
+      "side": 1,
+      "message": "\\# Deleted metric IDs that must not be reused.\ndeleted_metric_ids: [6,7]",
+      "revId": "59d41f95822e965354839fc2b6855e592d9fe6d2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
