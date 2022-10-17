@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48b46b0e_decb1c37",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2628,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-10-17T22:10:11Z",
+      "side": 1,
+      "message": "Nit: I\u0027d just put \"Count\" here (or \"Events\")",
+      "revId": "6a607a9b209518f9a9a6bcc1ecab617f990a68bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
