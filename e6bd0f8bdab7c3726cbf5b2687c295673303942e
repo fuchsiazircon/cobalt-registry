@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "986ea7b3_e7f5053c",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-10-18T21:56:10Z",
+      "side": 1,
+      "message": "Theres one more usage of that bucket config here.  Does this report have less 0-buckets?  Or does it just take up less space because there are less event codes?",
+      "revId": "e6bd0f8bdab7c3726cbf5b2687c295673303942e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
