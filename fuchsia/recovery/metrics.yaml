@@ -70,3 +70,30 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/10"
+
+################################################################################
+# wifi_connects
+#
+# A histogram and logged to Cobalt for every wifi connects, with it's count +1
+# each time the device is connected to wifi.
+################################################################################
+- id: 21
+  metric_name: wifi_connects
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_units: SECONDS
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/05/10"
