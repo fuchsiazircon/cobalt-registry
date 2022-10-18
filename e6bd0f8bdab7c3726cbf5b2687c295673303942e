@@ -16,6 +16,24 @@
       "message": "Theres one more usage of that bucket config here.  Does this report have less 0-buckets?  Or does it just take up less space because there are less event codes?",
       "revId": "e6bd0f8bdab7c3726cbf5b2687c295673303942e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b5c460c_ff873b6d",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 337,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-10-18T22:14:26Z",
+      "side": 1,
+      "message": "This one has 10x fewer rows. Possibly because it has fewer dimension values, or fewer system profile fields. Anyway, it\u0027s not on my radar for using too much space, so I didn\u0027t investigate whether we could use sparse output for it.",
+      "parentUuid": "986ea7b3_e7f5053c",
+      "revId": "e6bd0f8bdab7c3726cbf5b2687c295673303942e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
