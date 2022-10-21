@@ -16,6 +16,114 @@
       "message": "I\u0027d like to see if this metric makes sense for recovery",
       "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "57541064_00085e51",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-10-21T21:30:44Z",
+      "side": 1,
+      "message": "I assume that since this is in recovery, that the count is not persisted (i.e. is reset each recovery session)?  Might be good to mention to set expectations.",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c21a7d14_8d2b625f",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-10-21T21:30:44Z",
+      "side": 1,
+      "message": "Just to make sure its what you wanted, when a device reports a +1 count, it doesn\u0027t erase its previous logged count.  So if a device reports that it connected 2 times, the same device also contributes to the buckets for 1 connect.  So this essentially becomes like a roll-up count, i.e. bucket N represents how many devices had a wifi connect count of _at least_ N, not _exactly_ N.  If this is indeed what you want, should also mention that explicitly here, to prevent future readers/maintainers from confusing that.",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "96de03e8_32cdd20f",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-10-21T21:30:44Z",
+      "side": 1,
+      "message": "I think the connectivity_wlan team already logs a similar metric.  I don\u0027t remember the outcome of previous discussions, does recovery have a unique product name/board name/system version, that can differentiate logged metrics from non-recovery metrics?  If so, this metric might be unnecessary, as you could instead just use the metrics logged by the connectivity_wlan project.\n\nAlso might want to consider how this is being logged.  If its going to be logged from the connectivity_wlan team\u0027s codebase, they may not want to add an additional log call to another team\u0027s metrics, and they may prefer instead do something like add a new dimension to their existing metric that specifies event codes for recovery/non-recovery.",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d0bafcc_9c08b42b",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-10-21T21:30:44Z",
+      "side": 1,
+      "message": "this could probably be specified as `NETWORK_COMMUNICATION` and `USAGE_COUNTING` semantics.  thats what similar metrics in the connectivity_wlan project use.",
+      "range": {
+        "startLine": 83,
+        "startChar": 21,
+        "endLine": 83,
+        "endChar": 49
+      },
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24cef88c_6736a288",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-10-21T21:30:44Z",
+      "side": 1,
+      "message": "nit: I think this should be `METRIC_UNITS_OTHER`, since its referring to counts not time.  We have an open bug to add units for counts: http://fxbug.dev/69217.  When counts units are added, it will be easier to find and update metrics if they specify `METRIC_UNITS_OTHER`.",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f574dce3_bf6e65f7",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-10-21T21:30:44Z",
+      "side": 1,
+      "message": "I think this report should set `sparse_output: true` in the int_buckets definition.  The `sparse_output` flag means that on the server, we do not artificially inject zero-count buckets for any bucket that does not have any devices report counts for that bucket.  Since based on the reporting description above, devices will report for all buckets up to its maximum count, there will be no zero-count buckets in the middle that would create \"gaps\" in any visualization graphs, the only potential zero-count buckets will be at the top of the range.  So visualizations would still look fine with those buckets omitted.",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
