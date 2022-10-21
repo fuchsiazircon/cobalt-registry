@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aef128d5_546f7a73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-21T17:27:23Z",
+      "side": 1,
+      "message": "I\u0027d like to see if this metric makes sense for recovery",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
