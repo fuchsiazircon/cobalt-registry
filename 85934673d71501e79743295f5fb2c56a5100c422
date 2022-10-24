@@ -39,6 +39,30 @@
       },
       "revId": "85934673d71501e79743295f5fb2c56a5100c422",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5cb1f0fd_1a5a5150",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-10-24T23:34:46Z",
+      "side": 1,
+      "message": "I added back the part about adding new components after a privacy review. I left out the part about opting in though, as it seems components do not need to opt in for them to be included.",
+      "parentUuid": "122fe548_fb7cbdd5",
+      "range": {
+        "startLine": 19,
+        "startChar": 59,
+        "endLine": 20,
+        "endChar": 66
+      },
+      "revId": "85934673d71501e79743295f5fb2c56a5100c422",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
