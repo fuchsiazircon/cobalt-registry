@@ -1,0 +1,84 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d3443b21_1173b85c",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-10-24T22:16:48Z",
+      "side": 1,
+      "message": "nit: \"settings API is used\"",
+      "range": {
+        "startLine": 360,
+        "startChar": 43,
+        "endLine": 360,
+        "endChar": 54
+      },
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75d32e47_af26bf3c",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-10-24T22:16:48Z",
+      "side": 1,
+      "message": "`\u0026settings` is just creating a reference to the list of settings the first time, and you can reuse the list by just using `*settings`. See request_responses (id 2) for an example",
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "838e9f17_7e12b2dd",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-10-24T22:16:48Z",
+      "side": 1,
+      "message": "the report name in the comment and the report name here should match",
+      "range": {
+        "startLine": 390,
+        "startChar": 19,
+        "endLine": 390,
+        "endChar": 40
+      },
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a2e0e5b_4faae06b",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-10-24T22:16:48Z",
+      "side": 1,
+      "message": "We can set this up to 1 year in the future. We\u0027ll have to make another CL to update it in about a month with this date, so we probably want to extend this",
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
