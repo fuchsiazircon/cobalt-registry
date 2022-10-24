@@ -16,8 +16,9 @@ metric_definitions:
 # Inspect occurence-count histogram for each component.
 #
 # Every 5 minutes, Sampler sends a delta of the component CPU % occurrence
-# histograms to Cobalt for hourly summation and reporting. This data will be
-# reported only for components that opt into component_metrics collection.
+# histograms to Cobalt for hourly summation and reporting. This data is
+# currently being reported for most 1p components (after a privacy review).
+# New components may be added in the future, after a privacy review.
 #
 # This metric does not distinguish between "big" and "little" cores.
 #####################################################################
