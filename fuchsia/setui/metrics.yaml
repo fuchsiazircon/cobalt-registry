@@ -9,7 +9,7 @@
 metric_definitions:
 
 #####################################################################
-# Next Metric ID: 10
+# Next Metric ID: 11
 #####################################################################
 
 #####################################################################
@@ -353,6 +353,44 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/10/11"
+
+#####################################################################
+# api_usage_counts
+#
+# Records the number of times a particular settings API is used.
+#####################################################################
+- id: 10
+  metric_name: api_usage_counts
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: setting
+      event_codes: *settings
+  reports:
+      #####################################################################
+      # counts_per_protocol
+      #
+      # Histogram of the number of devices that saw each bucket's
+      # associated event type count per protocol over the daily window.
+      #####################################################################
+    - report_name: counts_per_protocol
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          # past 1 + 2 ^ 14  = 16385 responses, it will be in the overflow bucket.
+          num_buckets: 14
+          # The power to which the step increases by.
+          step_multiplier: 2
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/10/24"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [6,7]
