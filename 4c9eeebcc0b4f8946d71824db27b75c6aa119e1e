@@ -85,6 +85,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "6d24b675_36c01324",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-10-24T23:57:18Z",
+      "side": 1,
+      "message": "I think so? I\u0027ll defer to Francois on this, but I think it\u0027s okay as long as we ignore that id in the sampler config later",
+      "parentUuid": "a1508243_2b588b6c",
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "838e9f17_7e12b2dd",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 1
@@ -161,6 +179,24 @@
       "side": 1,
       "message": "Ah, I meant to say 2023/11/30. Updated to 2023/10/24. Do we want to change the `write_failures` expiration date to 2023 as well?",
       "parentUuid": "4a2e0e5b_4faae06b",
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88d799bd_d7b06e22",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 36146
+      },
+      "writtenOn": "2022-10-24T23:57:18Z",
+      "side": 1,
+      "message": "write_failures should be updated soon, but we can do that in a separate CL",
+      "parentUuid": "b4cc3c67_2bf612c5",
       "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
