@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5097960a_c39c8137",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2022-10-24T23:31:23Z",
+      "side": 1,
+      "message": "Cameron is not wrong but I also feel it\u0027s important to clarify that\n1) non-Google components may be added in the future",
+      "revId": "85934673d71501e79743295f5fb2c56a5100c422",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "122fe548_fb7cbdd5",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2022-10-24T23:31:23Z",
+      "side": 1,
+      "message": "This is true. The text it replaces is also true and is important. I\u0027d be happy with adding your text, but not with removing the text that\u0027s there.",
+      "range": {
+        "startLine": 19,
+        "startChar": 59,
+        "endLine": 20,
+        "endChar": 66
+      },
+      "revId": "85934673d71501e79743295f5fb2c56a5100c422",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
