@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbe8d853_e64b1d01",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 360,
+      "author": {
+        "id": 57784
+      },
+      "writtenOn": "2022-10-24T23:36:06Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d3443b21_1173b85c",
+      "range": {
+        "startLine": 360,
+        "startChar": 43,
+        "endLine": 360,
+        "endChar": 54
+      },
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "75d32e47_af26bf3c",
@@ -37,6 +61,24 @@
       "writtenOn": "2022-10-24T22:16:48Z",
       "side": 1,
       "message": "`\u0026settings` is just creating a reference to the list of settings the first time, and you can reuse the list by just using `*settings`. See request_responses (id 2) for an example",
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1508243_2b588b6c",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 57784
+      },
+      "writtenOn": "2022-10-24T23:36:06Z",
+      "side": 1,
+      "message": "Ah, gotcha! We don\u0027t have an Unknown for the api usage counts, can I still use settings, or I should create a new event code?",
+      "parentUuid": "75d32e47_af26bf3c",
       "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -64,6 +106,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8ff210b0_dcc45a7b",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 390,
+      "author": {
+        "id": 57784
+      },
+      "writtenOn": "2022-10-24T23:36:06Z",
+      "side": 1,
+      "message": "Thanks for catching this, missed to update",
+      "parentUuid": "838e9f17_7e12b2dd",
+      "range": {
+        "startLine": 390,
+        "startChar": 19,
+        "endLine": 390,
+        "endChar": 40
+      },
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4a2e0e5b_4faae06b",
@@ -77,6 +143,24 @@
       "writtenOn": "2022-10-24T22:16:48Z",
       "side": 1,
       "message": "We can set this up to 1 year in the future. We\u0027ll have to make another CL to update it in about a month with this date, so we probably want to extend this",
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b4cc3c67_2bf612c5",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 407,
+      "author": {
+        "id": 57784
+      },
+      "writtenOn": "2022-10-24T23:36:06Z",
+      "side": 1,
+      "message": "Ah, I meant to say 2023/11/30. Updated to 2023/10/24. Do we want to change the `write_failures` expiration date to 2023 as well?",
+      "parentUuid": "4a2e0e5b_4faae06b",
       "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
