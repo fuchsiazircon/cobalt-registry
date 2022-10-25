@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "094bb552_e1f6f55a",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-10-25T00:03:21Z",
+      "side": 1,
+      "message": "existing\n\nI am not sure I understand the proposed phrasing. It feels to me that we went with \"all the components we currently have\".",
+      "range": {
+        "startLine": 20,
+        "startChar": 36,
+        "endLine": 20,
+        "endChar": 48
+      },
+      "revId": "e65d72326237eb5d722745cf14737d525c243364",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20f43cab_c19dec77",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-10-25T00:03:21Z",
+      "side": 1,
+      "message": ")\n\nmissing closing parenthesis",
+      "range": {
+        "startLine": 21,
+        "startChar": 8,
+        "endLine": 21,
+        "endChar": 9
+      },
+      "revId": "e65d72326237eb5d722745cf14737d525c243364",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
