@@ -101,6 +101,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a793d481_49e062b6",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 368,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-10-25T00:22:37Z",
+      "side": 1,
+      "message": "Having an unused 0 value is recommended, just like in protos. So if the settings are the same, better re-use the same dimension.",
+      "parentUuid": "6d24b675_36c01324",
+      "revId": "4c9eeebcc0b4f8946d71824db27b75c6aa119e1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "838e9f17_7e12b2dd",
