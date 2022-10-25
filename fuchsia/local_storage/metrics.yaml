@@ -583,12 +583,13 @@ metric_definitions:
     expiration_date: "2023/03/01"
 
 ################################################################################
-# Oldest on-disk version
+# On-disk version
 #
-# The component string field tracks both the format version and the oldest on-disk version in the
-# format `<format>/<oldest-revision>`. A dimension is used to track the real storage sub-component.
-# The enumeration of possible version number combinations is tracked by versions.txt. This metric
-# is incremented upon every mount.
+# The component string field tracks the version in one of two formats:
+#   * `${major}/${oldest_rev}` for Blobfs, Minfs
+#   * `${major}.${minor}` for Fxfs
+# A dimension is used to track the real storage sub-component.  The enumeration of possible version
+# number combinations is tracked by versions.txt. This metric is incremented upon every mount.
 ################################################################################
 - id: 61
   metric_name: version_migrated
