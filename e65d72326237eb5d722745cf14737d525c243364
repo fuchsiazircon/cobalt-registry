@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5340dc2d_3d9fd1c6",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-10-25T00:26:00Z",
+      "side": 1,
+      "message": "Updated to say \"1p\" components instead.\n\nChris, if you have a better idea of what the process was that led to the components being added, and what it will be going forward, let me know what to put here.",
+      "parentUuid": "c7a716e7_8fdf5388",
+      "range": {
+        "startLine": 20,
+        "startChar": 36,
+        "endLine": 20,
+        "endChar": 48
+      },
+      "revId": "e65d72326237eb5d722745cf14737d525c243364",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "20f43cab_c19dec77",
