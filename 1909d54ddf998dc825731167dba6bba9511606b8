@@ -39,6 +39,30 @@
       },
       "revId": "1909d54ddf998dc825731167dba6bba9511606b8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ee09f6c_1e935b00",
+        "filename": "fuchsia/local_storage/versions.txt",
+        "patchSetId": 1
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 8945
+      },
+      "writtenOn": "2022-10-25T21:47:53Z",
+      "side": 1,
+      "message": "Let\u0027s add them as we go.",
+      "parentUuid": "e58cd665_45508fc2",
+      "range": {
+        "startLine": 17,
+        "startChar": 4,
+        "endLine": 21,
+        "endChar": 4
+      },
+      "revId": "1909d54ddf998dc825731167dba6bba9511606b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
