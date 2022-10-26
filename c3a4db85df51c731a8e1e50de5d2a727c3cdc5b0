@@ -16,6 +16,29 @@
       "message": "Addressed Mike\u0027s comments. Add Steve.\n\nIf recovery stage / status metrics make sense, it may already cover the ota_download_status, so we can do a soft transition after removing the reference of the ota_download_status.",
       "revId": "c3a4db85df51c731a8e1e50de5d2a727c3cdc5b0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48037ae1_da26bac0",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-10-26T23:09:33Z",
+      "side": 1,
+      "message": "nit: update to 4. Also, whats the purpose of listing 12 here?",
+      "range": {
+        "startLine": 12,
+        "startChar": 18,
+        "endLine": 12,
+        "endChar": 19
+      },
+      "revId": "c3a4db85df51c731a8e1e50de5d2a727c3cdc5b0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

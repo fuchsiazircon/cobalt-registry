@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "38c4a8ac_b20d0f06",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-10-26T23:09:33Z",
+      "side": 1,
+      "message": "FYI IDs cannot be re-used, as on the server side, we store both data and metadata based on IDs, so re-using a previously used ID will cause conflicts and/or data corruption.  When projects/metrics/reports are deleted, the ID numbers are required to be listed in `deleted_[project|metric|report]_ids` fields to enforce that.\n\nAlso though, we don\u0027t really care too much about the specific ID as long as they\u0027re not re-used, so if it makes it easier for your team to group metrics by purpose, you don\u0027t need to have your ID numbers count up.  See the connectivity_wlan config for instance.",
+      "parentUuid": "21f98bab_b79ef225",
+      "range": {
+        "startLine": 79,
+        "startChar": 6,
+        "endLine": 79,
+        "endChar": 8
+      },
+      "revId": "8f997435330049ad81823351c50a824419cb14e4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a5c4b630_742584ea",
