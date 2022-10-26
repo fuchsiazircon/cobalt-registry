@@ -36,6 +36,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad083caf_0718d7b1",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 57784
+      },
+      "writtenOn": "2022-10-26T22:46:50Z",
+      "side": 1,
+      "message": "Reduced down to those 4 requests.",
+      "parentUuid": "08312c65_9b017415",
+      "revId": "358d6b77c7e52896b937d7d5fe738a7eb4ae9d5a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f245af5c_f462db4d",
@@ -49,6 +67,30 @@
       "writtenOn": "2022-10-26T22:08:37Z",
       "side": 1,
       "message": "has the FIDL/Sampler integration already been done? if so, that\u0027s a breaking change to add an extra dimension.\n\nalso note that this would get us above 40 possible values (13 x 8) so per go/tq-cobalt-privacy-reviews, the Privacy-Approval will be handled by the Privacy team.",
+      "range": {
+        "startLine": 369,
+        "startChar": 4,
+        "endLine": 380,
+        "endChar": 22
+      },
+      "revId": "358d6b77c7e52896b937d7d5fe738a7eb4ae9d5a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9677f208_7829eb15",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 57784
+      },
+      "writtenOn": "2022-10-26T22:46:50Z",
+      "side": 1,
+      "message": "I haven\u0027t add sampler config, it is in this CL: fxr/746823.\n\nThanks for pointing this out. Do I need to add anyone for the Privacy-Approval?",
+      "parentUuid": "f245af5c_f462db4d",
       "range": {
         "startLine": 369,
         "startChar": 4,
