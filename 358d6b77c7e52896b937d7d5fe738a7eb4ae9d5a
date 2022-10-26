@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "08312c65_9b017415",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-10-26T22:33:41Z",
+      "side": 1,
+      "message": "Removal in fxr/747949",
+      "parentUuid": "fe1ee216_f31dba62",
+      "revId": "358d6b77c7e52896b937d7d5fe738a7eb4ae9d5a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f245af5c_f462db4d",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 1
