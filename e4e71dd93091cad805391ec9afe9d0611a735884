@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "abc6e5e7_20d10f8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T23:15:13Z",
+      "side": 1,
+      "message": "Thanks. Will list the deleted IDs next round (after soft transition)",
+      "revId": "e4e71dd93091cad805391ec9afe9d0611a735884",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
