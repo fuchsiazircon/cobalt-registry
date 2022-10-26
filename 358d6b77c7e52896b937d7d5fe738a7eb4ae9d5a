@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fe1ee216_f31dba62",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 379,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-10-26T22:16:46Z",
+      "side": 1,
+      "message": "I don\u0027t think this one is used actually, we can remove from setui_service. I wonder if we should just omit all of the hardware events like OnButton or OnVolume? Not sure we care too much about getting metrics for those.",
+      "revId": "358d6b77c7e52896b937d7d5fe738a7eb4ae9d5a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f245af5c_f462db4d",
         "filename": "fuchsia/setui/metrics.yaml",
         "patchSetId": 1
