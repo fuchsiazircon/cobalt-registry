@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a1aa5d4_7ca9d1d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T03:45:28Z",
+      "side": 1,
+      "message": "Mike,\n\nThis is a draft of the metrics for recovery stages. The first stage could wifi connected (assume success). So I may just remove the Entered Recovery as it will always happen any way. Wipe storage is actually part of the ota so it will not be reported. Let me know if this makes sense.",
+      "revId": "d9038717d8fed653def45e331e44e75edd625592",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
