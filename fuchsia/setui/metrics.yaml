@@ -366,6 +366,18 @@ metric_definitions:
   metric_dimensions:
     - dimension: setting
       event_codes: *settings
+    - dimension: request
+      event_codes: &request
+        0: Unknown
+        1: Get
+        2: Listen
+        3: Set
+        4: Restore
+        5: OnCameraSWState
+        6: OnButton
+        7: OnVolume
+        8: ScheduleClearAccounts
+        9: Rebroadcast
   reports:
       #####################################################################
       # counts_per_protocol
