@@ -99,6 +99,30 @@
       },
       "revId": "358d6b77c7e52896b937d7d5fe738a7eb4ae9d5a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de9a86f0_1b97493d",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-10-26T22:48:19Z",
+      "side": 1,
+      "message": "I think it\u0027s fine now with the reduction.",
+      "parentUuid": "9677f208_7829eb15",
+      "range": {
+        "startLine": 369,
+        "startChar": 4,
+        "endLine": 380,
+        "endChar": 22
+      },
+      "revId": "358d6b77c7e52896b937d7d5fe738a7eb4ae9d5a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
