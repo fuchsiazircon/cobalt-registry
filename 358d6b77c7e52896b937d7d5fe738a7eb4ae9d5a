@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f245af5c_f462db4d",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 380,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2022-10-26T22:08:37Z",
+      "side": 1,
+      "message": "has the FIDL/Sampler integration already been done? if so, that\u0027s a breaking change to add an extra dimension.\n\nalso note that this would get us above 40 possible values (13 x 8) so per go/tq-cobalt-privacy-reviews, the Privacy-Approval will be handled by the Privacy team.",
+      "range": {
+        "startLine": 369,
+        "startChar": 4,
+        "endLine": 380,
+        "endChar": 22
+      },
+      "revId": "358d6b77c7e52896b937d7d5fe738a7eb4ae9d5a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
