@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "21f98bab_b79ef225",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 79,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T19:46:03Z",
+      "side": 1,
+      "message": "Done. If we do remove the ota_download_status, we may change this to 2 but that needs a soft transition.",
+      "parentUuid": "d9d601a7_aa86f5c0",
+      "range": {
+        "startLine": 79,
+        "startChar": 6,
+        "endLine": 79,
+        "endChar": 8
+      },
+      "revId": "8f997435330049ad81823351c50a824419cb14e4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a5c4b630_742584ea",
@@ -47,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "068eb0cd_253ab200",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 89,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T19:46:03Z",
+      "side": 1,
+      "message": "Done. I am thinking to use this only and remove ota_download_status.",
+      "parentUuid": "a5c4b630_742584ea",
+      "range": {
+        "startLine": 89,
+        "startChar": 9,
+        "endLine": 89,
+        "endChar": 22
+      },
+      "revId": "8f997435330049ad81823351c50a824419cb14e4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "296edcef_aba34e57",
@@ -60,6 +108,30 @@
       "writtenOn": "2022-10-26T17:35:13Z",
       "side": 1,
       "message": "nit: maybe drop \"the\"?",
+      "range": {
+        "startLine": 95,
+        "startChar": 47,
+        "endLine": 95,
+        "endChar": 59
+      },
+      "revId": "8f997435330049ad81823351c50a824419cb14e4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dbcb2c46_ac61b8f3",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T19:46:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "296edcef_aba34e57",
       "range": {
         "startLine": 95,
         "startChar": 47,

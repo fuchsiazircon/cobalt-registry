@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba9df230_668ac3c3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T19:46:03Z",
+      "side": 1,
+      "message": "Addressed Mike\u0027s comments. Add Steve.\n\nIf recovery stage / status metrics make sense, it may already cover the ota_download_status, so we can do a soft transition after removing the reference of the ota_download_status.",
+      "revId": "c3a4db85df51c731a8e1e50de5d2a727c3cdc5b0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
