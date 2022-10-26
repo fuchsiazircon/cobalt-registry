@@ -52,6 +52,42 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "25600d4f_1adc73a8",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T00:00:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c21a7d14_8d2b625f",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5dbae087_ebc5fd0f",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T00:00:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "57541064_00085e51",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "96de03e8_32cdd20f",
@@ -92,6 +128,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6d6028b8_b268e250",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T00:00:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5d0bafcc_9c08b42b",
+      "range": {
+        "startLine": 83,
+        "startChar": 21,
+        "endLine": 83,
+        "endChar": 49
+      },
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "24cef88c_6736a288",
@@ -109,6 +169,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e0d91c8c_5c6489ec",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T00:00:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "24cef88c_6736a288",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f574dce3_bf6e65f7",
@@ -122,6 +200,24 @@
       "writtenOn": "2022-10-21T21:30:44Z",
       "side": 1,
       "message": "I think this report should set `sparse_output: true` in the int_buckets definition.  The `sparse_output` flag means that on the server, we do not artificially inject zero-count buckets for any bucket that does not have any devices report counts for that bucket.  Since based on the reporting description above, devices will report for all buckets up to its maximum count, there will be no zero-count buckets in the middle that would create \"gaps\" in any visualization graphs, the only potential zero-count buckets will be at the top of the range.  So visualizations would still look fine with those buckets omitted.",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "43f79788_76c1125d",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T00:00:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f574dce3_bf6e65f7",
       "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }

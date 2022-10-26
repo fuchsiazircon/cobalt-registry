@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7242f854_a0a638c9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-10-26T00:00:03Z",
+      "side": 1,
+      "message": "I am going to put this on hold as the wifi metrics are already reported by connectivity. So we can de-prioritize this effort, and will re-evaluate this if we need extra metrics.",
+      "revId": "a17de638fd8e3e376d029f28b9227481aea43ce9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
