@@ -44,7 +44,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/01"
+    expiration_date: "2023/11/01"
 
 #####################################################################
 # Per-component crashes
@@ -72,4 +72,74 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/01"
+    expiration_date: "2023/11/01"
+
+#####################################################################
+# Per-component Inspect current size
+#
+# Components can self-report how much Inspect data they're currently
+# publishing.
+#
+# Once an hour, Sampler sends this information to Cobalt
+# for components that publish this data and are listed in FIRE.
+#####################################################################
+
+- id: 3
+  metric_name: per_component_inspect_current_size
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [MEMORY_USAGE]
+  metric_dimensions:
+    - dimension: component
+      max_event_code: 100000 # Supports 100 config files, each with up to 1000 components
+  reports:
+    - id: 1
+      report_name: fleetwide_inspect_current_size_hourly
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      event_vector_buffer_max: 500
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
+    - id: 2
+      report_name: fleetwide_inspect_current_size_per_device
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      event_vector_buffer_max: 500
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/11/01"
+
+#####################################################################
+# Per-component Inspect maximum size
+#
+# Components can self-report how much Inspect space is currently
+# reserved for use.
+#
+# Sampler sends this information to Cobalt (uploading once)
+# for components that publish this data and are listed in FIRE.
+# Since this number rarely changes, we only report per-device stats.
+#####################################################################
+
+- id: 4
+  metric_name: per_component_inspect_maximum_size
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [MEMORY_USAGE]
+  metric_dimensions:
+    - dimension: component
+      max_event_code: 100000 # Supports 100 config files, each with up to 1000 components
+  reports:
+    - id: 1
+      report_name: fleetwide_inspect_max_size_per_device
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      event_vector_buffer_max: 500
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/11/01"
