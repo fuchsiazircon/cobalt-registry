@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ab9249f_e4c4c93e",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 97,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2022-11-02T09:27:49Z",
+      "side": 1,
+      "message": "current",
+      "range": {
+        "startLine": 97,
+        "startChar": 37,
+        "endLine": 97,
+        "endChar": 40
+      },
+      "revId": "4bf13d43ddbd3ea3432494f22a7a52e4336d76ef",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ce27aac_29a5014a",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 103,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2022-11-02T09:27:49Z",
+      "side": 1,
+      "message": "current",
+      "range": {
+        "startLine": 103,
+        "startChar": 37,
+        "endLine": 103,
+        "endChar": 40
+      },
+      "revId": "4bf13d43ddbd3ea3432494f22a7a52e4336d76ef",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "090ab0fa_36c86670",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2022-11-02T09:27:49Z",
+      "side": 1,
+      "message": "See my comment in the other CL: https://fuchsia-review.googlesource.com/c/fuchsia/+/751542/comment/40c767dc_431ce2b0/\nI\u0027m not sure we need to publish the maximum size, it\u0027s a constant set in code when initializing the inspector. It\u0027s useful for a triage rule computation, but probably not for a FIRE metric.",
+      "revId": "4bf13d43ddbd3ea3432494f22a7a52e4336d76ef",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
