@@ -128,6 +128,24 @@
       "parentUuid": "090ab0fa_36c86670",
       "revId": "4bf13d43ddbd3ea3432494f22a7a52e4336d76ef",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "295da398_af3bd6ed",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 124,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2022-11-03T08:38:27Z",
+      "side": 1,
+      "message": "yes",
+      "parentUuid": "06d7c259_a6a6c966",
+      "revId": "4bf13d43ddbd3ea3432494f22a7a52e4336d76ef",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
