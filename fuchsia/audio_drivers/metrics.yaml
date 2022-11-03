@@ -49,7 +49,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/06"
+    expiration_date: "2023/11/02"
 
 ################################################################################
 # seconds_until_interrupt
@@ -88,7 +88,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/06"
+    expiration_date: "2023/11/02"
 
 ################################################################################
 # seconds_until_first_error
@@ -127,7 +127,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/06"
+    expiration_date: "2023/11/02"
 
 
 ################################################################################
@@ -166,5 +166,5 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/06"
+    expiration_date: "2023/11/02"
 
