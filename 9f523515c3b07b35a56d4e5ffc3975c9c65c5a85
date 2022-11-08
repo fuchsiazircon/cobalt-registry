@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5c4545f_92c1a79c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2022-11-08T14:32:17Z",
+      "side": 1,
+      "message": "Cherry-picking this change to F9 (see https://fxbug.dev/111662#c15)",
+      "revId": "9f523515c3b07b35a56d4e5ffc3975c9c65c5a85",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
