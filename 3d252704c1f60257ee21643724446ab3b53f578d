@@ -16,6 +16,24 @@
       "message": "There\u0027s some CQ failures to address:\n\nFailed to validate registry:\ncustomer/project `fuchsia/component_metrics`:\n  metric `per_component_inspect_current_size`:\n    report `fleetwide_inspect_current_size_hourly`:\n      field `local_aggregation_procedure`: INTEGER metrics with reports of type HOURLY_VALUE_NUMERIC_STATS must specify a local_aggregation_procedure\n    report `fleetwide_inspect_current_size_per_device`:\n      field `local_aggregation_period`: day based metrics must specify a local_aggregation_period\n      field `local_aggregation_procedure`: INTEGER metrics with reports of type UNIQUE_DEVICE_NUMERIC_STATS must specify a local_aggregation_procedure\n  metric `per_component_inspect_maximum_size`:\n    report `fleetwide_inspect_max_size_per_device`:\n      field `local_aggregation_period`: day based metrics must specify a local_aggregation_period\n      field `local_aggregation_procedure`: INTEGER metrics with reports of type UNIQUE_DEVICE_NUMERIC_STATS must specify a local_aggregation_procedure",
       "revId": "3d252704c1f60257ee21643724446ab3b53f578d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8f60b15c_9cae34bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2022-11-08T23:07:23Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "11a63ded_7f06aa74",
+      "revId": "3d252704c1f60257ee21643724446ab3b53f578d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
