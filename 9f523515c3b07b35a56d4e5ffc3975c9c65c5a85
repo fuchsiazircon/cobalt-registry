@@ -33,6 +33,24 @@
       "message": "Do you expect this histogram to be mostly saturated?  Or is this a rare enough event that on a typical day, only a few buckets will likely have any counts?  If the latter, consider adding `sparse_output: true` to the int_buckets definition, which will prevent cobalt from generating output rows for the 0-count buckets.  Especially with reports with larger numbers of defined buckets, this both helps Cobalt save on storage as well as speeds up any queries of the data.  But has the downside that if your dashboard uses a simple bar chart to graph the data, you won\u0027t get a representative curve to your data since the 0-count buckets won\u0027t have \"bars\".\n\nIf you\u0027re not sure, its fine to submit this as-is.  The sparse_output flag can always be added later in the future if need be.",
       "revId": "9f523515c3b07b35a56d4e5ffc3975c9c65c5a85",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "95a918b5_75708d8b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2644,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2022-11-08T23:26:55Z",
+      "side": 1,
+      "message": "oh, nevermind, didn\u0027t notice this is a cherry-pick to f9",
+      "parentUuid": "77f5273d_7f272bee",
+      "revId": "9f523515c3b07b35a56d4e5ffc3975c9c65c5a85",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
