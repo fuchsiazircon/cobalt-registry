@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7e62777a_61dc03ac",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 295,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-11-16T20:34:00Z",
+      "side": 1,
+      "message": "In your comment for histogram bucketing, 10 corresponds to 0.10% and 10000 corresponds to 100%, so it seems that you should multiplied by 10000, right?",
+      "range": {
+        "startLine": 295,
+        "startChar": 19,
+        "endLine": 295,
+        "endChar": 36
+      },
+      "revId": "31edf2b3a1c908a6fcb2933d09c6b2d95df8f0ee",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "16853da9_7e557f7e",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 310,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-11-16T20:34:00Z",
+      "side": 1,
+      "message": "Based on the comment next to your histogram bucketing, it seems the unit is ten thousandth rather than percent.",
+      "revId": "31edf2b3a1c908a6fcb2933d09c6b2d95df8f0ee",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
