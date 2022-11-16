@@ -287,6 +287,127 @@ metric_definitions:
     expiration_date: "2023/05/06"
 
 ################################################################################
+# Fetch Blob Gzip Bytes Fetched as % of Output Bytes
+#
+# Triggered each time fetch_blob is called with a gzip encoding. This event logs
+# the percentage of the compressed bytes fetched with gzip encoding compared to
+# the overall size of the output. The calculation is gzip fetched bytes /
+# output bytes and multiplied by 100 to get to 2 decimal places.
+# A system update resolves every package in the target system image and so will
+# emit ~1,000 of these events over a period of about a minute. User devices are
+# not expected to system update more than once per day.
+################################################################################
+- id: 125
+  metric_name: fetch_blob_gzip_efficiency
+  metric_type: INTEGER_HISTOGRAM
+# metric_semantics: [LATENCY]
+  metric_dimensions:
+    - dimension: resumed
+      event_codes:
+        0: unset
+        1: "false"
+        2: "true"
+  metric_units_other: "percentage"
+  reports:
+    - report_name: fetch_blob_gzip_efficiency_hist
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 1000 # 0.00% - 100.00%
+          step_size: 10 # 0.10%
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/05/06"
+
+################################################################################
+# Fetch Blob Gzip Bytes Fetched as % of Total Bytes Fetched
+#
+# Triggered each time fetch_blob is called with a gzip encoding and there is at
+# least one resumption. This event logs the percentage of fetched bytes that
+# were fetched with the gzip encoding compared to the overall bytes fetched.
+# Since there was a resumption, there must be at least some bytes fetched with
+# the identity encoding since gzip is not supported by the HTTP protocol when
+# resuming. The calculation is gzip_insize / (gzip_insize + identity_insize)
+# multiplied by 100 to get to 2 decimal places.
+# A system update resolves every package in the target system image and so will
+# emit ~1,000 of these events over a period of about a minute. User devices are
+# not expected to system update more than once per day.
+################################################################################
+- id: 126
+  metric_name: fetch_blob_gzip_identity
+  metric_type: INTEGER_HISTOGRAM
+#  metric_semantics: [LATENCY]
+#  metric_dimensions:
+#    - dimension: resumed
+#      event_codes:
+#        0: unset
+#        1: "false"
+#        2: "true"
+  metric_units_other: "percentage"
+  reports:
+    - report_name: fetch_blob_gzip_identity_hist
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 1000 # 0.00% - 100.00%
+          step_size: 10 # 0.10%
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/05/06"
+
+################################################################################
+# Fetch Blob Decompressed Time as % of Total Time
+#
+# Triggered each time fetch_blob is called with a gzip encoding. This event
+# logs the percentage of time spent decompressing the gzipped data in the blob
+# compared to the overall time spent. The calculation is decompress_time
+# / (decompress_time + fetch_time) and multiplied by 100 to get to 2
+# decimal places.
+# A system update resolves every package in the target system image and so will
+# emit ~1,000 of these events over a period of about a minute. User devices are
+# not expected to system update more than once per day.
+################################################################################
+- id: 127
+  metric_name: fetch_blob_gzip_time
+  metric_type: INTEGER_HISTOGRAM
+  metric_semantics: [LATENCY]
+  metric_dimensions:
+    - dimension: resumed
+      event_codes:
+        0: unset
+        1: "false"
+        2: "true"
+  metric_units_other: "percentage"
+  reports:
+    - report_name: fetch_blob_gzip_time_hist
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 1000 # 0.00% - 100.00%
+          step_size: 10 # 0.10%
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/05/06"
+
+################################################################################
 # Is Font Package Check
 #
 # Triggered each time the font resolver is asked to resolve a package. This
