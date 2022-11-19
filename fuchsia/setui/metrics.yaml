@@ -178,6 +178,12 @@ metric_definitions:
         1: Stash
         2: V_1653667208
         3: V_1653667210
+        4: V_1668816708 # Audio stash migration
+        5: V_1668816715 # Audio stash removal
+        6: V_1668815248 # FDR stash migration
+        7: V_1668815249 # FDR stash removal
+        8: V_1669065681 # Keyboard stash migration
+        9: V_1669065684 # Keyboard stash removal
   reports:
       #####################################################################
       # unique_devices
