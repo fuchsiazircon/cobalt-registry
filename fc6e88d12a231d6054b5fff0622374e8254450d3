@@ -16,6 +16,24 @@
       "message": "Does the removal just another timestamp later than the migration one? Do you mind adding mine together: V_1669065681, and V_1669065684 for the keyboard migration: fxb/113876? Thanks! 😎",
       "revId": "fc6e88d12a231d6054b5fff0622374e8254450d3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "73afcfc7_d0cc8cfb",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 182,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-11-21T21:26:46Z",
+      "side": 1,
+      "message": "Added. Yes, the IDs determine the order in which the migration are run, so the removal should be after the initial migration",
+      "parentUuid": "fe608a38_a67363d5",
+      "revId": "fc6e88d12a231d6054b5fff0622374e8254450d3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
