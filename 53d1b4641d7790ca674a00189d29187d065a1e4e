@@ -16,6 +16,23 @@
       "message": "Any thoughts on the commenting style?",
       "revId": "53d1b4641d7790ca674a00189d29187d065a1e4e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "af231be6_c2fc8626",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-11-21T19:35:22Z",
+      "side": 1,
+      "message": "Hi Cameron, would you be able to review this metrics addition? We may have a few more of these coming within the next week or so as well.\n\nThese additions are part of fxb/91403. The IDs are used to send the success or failure of this given migration.",
+      "revId": "53d1b4641d7790ca674a00189d29187d065a1e4e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
