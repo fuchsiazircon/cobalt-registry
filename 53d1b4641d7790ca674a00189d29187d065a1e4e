@@ -33,6 +33,24 @@
       "message": "Hi Cameron, would you be able to review this metrics addition? We may have a few more of these coming within the next week or so as well.\n\nThese additions are part of fxb/91403. The IDs are used to send the success or failure of this given migration.",
       "revId": "53d1b4641d7790ca674a00189d29187d065a1e4e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "071fb304_0b6b2045",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32400
+      },
+      "writtenOn": "2022-11-22T02:35:32Z",
+      "side": 1,
+      "message": "Thanks for the review!",
+      "parentUuid": "af231be6_c2fc8626",
+      "revId": "53d1b4641d7790ca674a00189d29187d065a1e4e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
