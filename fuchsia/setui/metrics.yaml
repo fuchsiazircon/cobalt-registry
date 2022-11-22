@@ -166,6 +166,9 @@ metric_definitions:
 # Records the final migration number after a device updates its
 # settings service storage. This value is logged at most once per
 # boot.
+#
+# Note: Keep the migration ids in order in the future. Do not reorder
+# any that are currently out of order.
 #####################################################################
 - id: 4
   metric_name: active_migrations
@@ -175,15 +178,17 @@ metric_definitions:
     - dimension: migration_id
       event_codes:
         0: Unknown
-        1: Stash
-        2: V_1653667208
-        3: V_1653667210
+        1: Stash # Unmigrated devices
+        2: V_1653667208 # Light stash migration
+        3: V_1653667210 # Light stash removal
         4: V_1668816708 # Audio stash migration
         5: V_1668816715 # Audio stash removal
         6: V_1668815248 # FDR stash migration
         7: V_1668815249 # FDR stash removal
         8: V_1669065681 # Keyboard stash migration
         9: V_1669065684 # Keyboard stash removal
+        10: V_1669143232 # Display stash migration
+        11: V_1669143270 # Display stash removal
   reports:
       #####################################################################
       # unique_devices
