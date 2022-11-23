@@ -265,7 +265,7 @@ metric_definitions:
           num_buckets: 25
           initial_step: 60000000 # 1 minute
           step_multiplier: 2
-      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/10/01"
