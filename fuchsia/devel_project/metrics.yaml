@@ -25,12 +25,12 @@ metric_definitions:
     id: 1
     report_type: FLEETWIDE_OCCURRENCE_COUNTS
     privacy_level: NO_ADDED_PRIVACY
-    system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   - report_name: error_counts_low_privacy
     id: 2
     report_type: FLEETWIDE_OCCURRENCE_COUNTS
     privacy_level: LOW_PRIVACY
-    system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+    system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     max_value: 20
   meta_data:
     max_release_stage: DEBUG

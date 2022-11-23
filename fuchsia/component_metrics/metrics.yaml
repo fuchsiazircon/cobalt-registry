@@ -41,7 +41,7 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       event_vector_buffer_max: 500
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/11/01"
@@ -69,7 +69,7 @@ metric_definitions:
       report_type: HOURLY_VALUE_NUMERIC_STATS
       event_vector_buffer_max: 500
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/11/01"
@@ -99,7 +99,7 @@ metric_definitions:
       local_aggregation_procedure: MAX_PROCEDURE
       event_vector_buffer_max: 500
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
     - id: 2
       report_name: fleetwide_inspect_current_size_per_device
       local_aggregation_procedure: MAX_PROCEDURE
@@ -107,7 +107,7 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       event_vector_buffer_max: 500
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/11/01"
@@ -139,7 +139,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       event_vector_buffer_max: 500
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL, REALM]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/11/01"
