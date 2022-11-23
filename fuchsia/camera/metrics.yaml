@@ -58,7 +58,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA
@@ -84,7 +84,7 @@ metric_definitions:
           floor: 0
           num_buckets: 50       # Up to 5 seconds
           step_size: 100000     # 100ms
-      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA
@@ -110,7 +110,7 @@ metric_definitions:
           floor: 0
           num_buckets: 20       # Up to 1 hour
           step_size: 300000000  # 5 minutes
-      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA
@@ -156,7 +156,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA
@@ -184,7 +184,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_MEANS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, REALM]
+      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA

@@ -328,7 +328,7 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [PRODUCT_NAME, REALM]
+      system_profile_field: [PRODUCT_NAME]
       local_aggregation_period: WINDOW_1_DAY
     - report_name: stats_per_device_channel
       id: 2
