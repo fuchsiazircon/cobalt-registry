@@ -189,6 +189,8 @@ metric_definitions:
         9: V_1669065684 # Keyboard stash removal
         10: V_1669143232 # Display stash migration
         11: V_1669143270 # Display stash removal
+        12: V_1669222938 # Setup stash migration
+        13: V_1669222939 # Setup stash removal
   reports:
       #####################################################################
       # unique_devices
