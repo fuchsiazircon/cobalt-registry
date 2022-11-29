@@ -19,51 +19,18 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions:
     - dimension: pipeline
-      event_codes:
+      event_codes: &pipelines
         0: All
         1: Feedback
         2: LegacyMetrics
+        3: LoWPAN
     - dimension: data_type
-      event_codes:
+      event_codes: &data_types
         0: Inspect
         1: Logs
         2: Lifecycle
   reports:
     - report_name: batch_iterator_get_next_requests
-      id: 1
-      report_type: HOURLY_VALUE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/07/01"
-################################################################################
-# GetNext Errors
-#
-# The number of times that GetNext requests failed and were closed
-#
-# Every minute we log the number of times that Archivist has returned an error
-# to a client for a GetNext call, along with event codes specifying which pipeline
-# and data type experienced the error.
-#
-################################################################################
-- id: 102
-  metric_name: batch_iterator_get_next_errors_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: pipeline
-      event_codes:
-        0: All
-        1: Feedback
-        2: LegacyMetrics
-    - dimension: data_type
-      event_codes:
-        0: Inspect
-        1: Logs
-        2: Lifecycle
-  reports:
-    - report_name: batch_iterator_get_next_errors
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
@@ -86,15 +53,9 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions:
     - dimension: pipeline
-      event_codes:
-        0: All
-        1: Feedback
-        2: LegacyMetrics
+      event_codes: *pipelines
     - dimension: data_type
-      event_codes:
-        0: Inspect
-        1: Logs
-        2: Lifecycle
+      event_codes: *data_types
   reports:
     - report_name: batch_iterator_get_next_result_count
       id: 1
@@ -119,15 +80,9 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions:
     - dimension: pipeline
-      event_codes:
-        0: All
-        1: Feedback
-        2: LegacyMetrics
+      event_codes: *pipelines
     - dimension: data_type
-      event_codes:
-        0: Inspect
-        1: Logs
-        2: Lifecycle
+      event_codes: *data_types
   reports:
     - report_name: batch_iterator_get_next_result_errors
       id: 1
@@ -153,15 +108,9 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions:
     - dimension: pipeline
-      event_codes:
-        0: All
-        1: Feedback
-        2: LegacyMetrics
+      event_codes: *pipelines
     - dimension: data_type
-      event_codes:
-        0: Inspect
-        1: Logs
-        2: Lifecycle
+      event_codes: *data_types
   reports:
     - report_name: component_timeouts_count
       id: 1
@@ -186,40 +135,9 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions:
     - dimension: pipeline
-      event_codes:
-        0: All
-        1: Feedback
-        2: LegacyMetrics
+      event_codes: *pipelines
   reports:
     - report_name: archive_accessor_connections_opened
-      id: 1
-      report_type: HOURLY_VALUE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/07/01"
-################################################################################
-# Lifecycle Events Observed
-#
-# The number of a class of lifecycle events seen by Archivist.
-#
-# Every minute we log the number of newly observed lifecycle events
-# since the last logging.
-#
-################################################################################
-- id: 107
-  metric_name: lifecycle_events_observed_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: lifecycle_event
-      event_codes:
-        0: ComponentStart
-        1: ComponentStop
-        2: DiagnosticsReady
-  reports:
-    - report_name: lifecycle_events_observed
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
@@ -242,15 +160,9 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING]
   metric_dimensions:
     - dimension: pipeline
-      event_codes:
-        0: All
-        1: Feedback
-        2: LegacyMetrics
+      event_codes: *pipelines
     - dimension: data_type
-      event_codes:
-        0: Inspect
-        1: Logs
-        2: Lifecycle
+      event_codes: *data_types
   reports:
     - report_name: schema_truncation_count
       id: 1
@@ -262,4 +174,4 @@ metric_definitions:
     expiration_date: "2023/07/01"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,102,107]
