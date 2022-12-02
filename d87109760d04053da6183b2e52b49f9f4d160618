@@ -107,6 +107,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "caf7310a_f6569ee8",
+        "filename": "fuchsia/recovery/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 81,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2022-12-02T01:16:13Z",
+      "side": 1,
+      "message": "Thanks Steve. I will put this on hold or abandon this. We will see if the  metrics already exist from testing.\n\nYes, Recovery has a product name with _recovery suffix.",
+      "parentUuid": "96de03e8_32cdd20f",
+      "revId": "d87109760d04053da6183b2e52b49f9f4d160618",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5d0bafcc_9c08b42b",
         "filename": "fuchsia/recovery/metrics.yaml",
         "patchSetId": 1
