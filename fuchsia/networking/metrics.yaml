@@ -474,5 +474,256 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
+- id: 38
+  metric_name: duration_metric_template
+  << &duration_metric_template
+    <<: &duration_metric_template__metric_portion
+    metric_type: INTEGER
+    metric_semantics: [NETWORK_COMMUNICATION]
+    meta_data:
+      max_release_state: GA
+      expiration_date: "2023/05/06"
+    reports:
+      - &duration_metric_template__default_report_1
+      id: 1
+      <<: &fleetwide_daily_mean_report
+        report_name: fleetwide_daily_mean
+        report_type: FLEETWIDE_MEANS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+###############################################################################
+# reachability_none_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the None state, we
+# report the time spent in the None state, in nanoseconds. This applies to the
+# IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the
+# None state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 39
+  metric_name: reachability_none_ipv4_duration
+
+###############################################################################
+# reachability_none_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 40
+  metric_name: reachability_none_ipv6_duration
+
+###############################################################################
+# reachability_removed_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the Removed state,
+# we report the time spent in the Removed state, in nanoseconds. This applies to
+# the IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the
+# Removed state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 41
+  metric_name: reachability_removed_ipv4_duration
+
+###############################################################################
+# reachability_removed_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 42
+  metric_name: reachability_removed_ipv6_duration
+
+###############################################################################
+# reachability_down_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the Down state, we
+# report the time spent in the Down state, in nanoseconds. This applies to the
+# IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the Down
+# state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 43
+  metric_name: reachability_down_ipv4_duration
+
+###############################################################################
+# reachability_down_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 44
+  metric_name: reachability_down_ipv6_duration
+
+###############################################################################
+# reachability_up_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the Up state, we
+# report the time spent in the Up state, in nanoseconds. This applies to the
+# IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the Up
+# state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 45
+  metric_name: reachability_up_ipv4_duration
+
+###############################################################################
+# reachability_up_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 46
+  metric_name: reachability_up_ipv6_duration
+
+###############################################################################
+# reachability_linklayerup_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the LinkLayerUp
+# state, we report the time spent in the LinkLayerUp state, in nanoseconds.
+# This applies to the IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the
+# LinkLayerUp state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 47
+  metric_name: reachability_linklayerup_ipv4_duration
+
+###############################################################################
+# reachability_linklayerup_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 48
+  metric_name: reachability_linklayerup_ipv6_duration
+
+###############################################################################
+# reachability_networklayerup_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the NetworkLayerUp
+# state, we report the time spent in the NetworkLayerUp state, in nanoseconds.
+# This applies to the IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the
+# NetworkLayerUp state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 49
+  metric_name: reachability_networklayerup_ipv4_duration
+
+###############################################################################
+# reachability_networklayerup_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 50
+  metric_name: reachability_networklayerup_ipv6_duration
+
+###############################################################################
+# reachability_local_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the Local state,
+# we report the time spent in the Local state, in nanoseconds. This applies to
+# the IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the Local
+# state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 51
+  metric_name: reachability_local_ipv4_duration
+
+###############################################################################
+# reachability_local_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 52
+  metric_name: reachability_local_ipv6_duration
+
+###############################################################################
+# reachability_gateway_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the Gateway state,
+# we report the time spent in the Gateway state, in nanoseconds. This applies to
+# the IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the
+# Gateway state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 53
+  metric_name: reachability_gateway_ipv4_duration
+
+###############################################################################
+# reachability_gateway_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 54
+  metric_name: reachability_gateway_ipv6_duration
+
+###############################################################################
+# reachability_walledgarden_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the WalledGarden
+# state, we report the time spent in the WalledGarden state, in nanoseconds.
+# This applies to the IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the
+# WalledGarden state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 55
+  metric_name: reachability_walledgarden_ipv4_duration
+
+###############################################################################
+# reachability_walledgarden_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 56
+  metric_name: reachability_walledgarden_ipv6_duration
+
+###############################################################################
+# reachability_internet_ipv4_duration
+#
+# Every time the reachability state is updated after seeing the Internet state,
+# we report the time spent in the Internet state, in nanoseconds. This applies to
+# the IPv4 proto.
+#
+# The resulting report is the fleetwide mean of the duration spent in the
+# Internet state across IPv4.
+###############################################################################
+- << *duration_metric_template
+- id: 57
+  metric_name: reachability_internet_ipv4_duration
+
+###############################################################################
+# reachability_internet_ipv6_duration
+#
+# Same as above, but across IPv6.
+###############################################################################
+- << *duration_metric_template
+- id: 58
+  metric_name: reachability_internet_ipv6_duration
+
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,23,24,25,27]
