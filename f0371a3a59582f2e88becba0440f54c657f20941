@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4a9e00a0_40dfe4ae",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 486,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-12-07T21:22:53Z",
+      "side": 1,
+      "message": "You may want to unindent these one level further",
+      "range": {
+        "startLine": 481,
+        "startChar": 0,
+        "endLine": 486,
+        "endChar": 0
+      },
+      "revId": "f0371a3a59582f2e88becba0440f54c657f20941",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e0ae911_e2b9b03e",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 496,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-12-07T21:22:53Z",
+      "side": 1,
+      "message": "Indent these one level further",
+      "range": {
+        "startLine": 488,
+        "startChar": 0,
+        "endLine": 496,
+        "endChar": 0
+      },
+      "revId": "f0371a3a59582f2e88becba0440f54c657f20941",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b17141bd_f0ee130d",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 508,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-12-07T21:22:53Z",
+      "side": 1,
+      "message": "Remove this dash (the same for other metrics).",
+      "range": {
+        "startLine": 508,
+        "startChar": 0,
+        "endLine": 508,
+        "endChar": 2
+      },
+      "revId": "f0371a3a59582f2e88becba0440f54c657f20941",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
