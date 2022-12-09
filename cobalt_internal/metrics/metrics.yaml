@@ -134,22 +134,16 @@ metric_definitions:
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
-    - report_name: occurrence_counts
-      id: 1
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: per_device_numeric_stats
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/06"
-
-
 
 #####################################################################
 # inaccurate_clock_events_dropped_migrated
@@ -163,17 +157,13 @@ metric_definitions:
   metric_type: OCCURRENCE
   metric_semantics: [USAGE_COUNTING]
   reports:
-    - report_name: occurrence_counts
-      id: 1
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: per_device_numeric_stats
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/06"
