@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7483f22_3e8bf2d7",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 518,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2022-12-09T21:29:46Z",
+      "side": 1,
+      "message": "Does FLEETWIDE_MEANS report type take these two parameters?",
+      "range": {
+        "startLine": 516,
+        "startChar": 0,
+        "endLine": 518,
+        "endChar": 0
+      },
+      "revId": "fc997379d70001d5b5b5ce0ccfb0d30043cab75e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
