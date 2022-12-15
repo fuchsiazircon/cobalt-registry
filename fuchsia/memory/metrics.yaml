@@ -291,7 +291,6 @@ metric_definitions:
       id: 3
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      aggregation_type: MIN
       # Seven days is a bit arbitrary, but for now we can assume the device
       # will hit its maximum memory usage within that amount of time.
       local_aggregation_period: WINDOW_7_DAYS
