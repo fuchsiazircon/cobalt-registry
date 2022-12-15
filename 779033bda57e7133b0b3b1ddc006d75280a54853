@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ac40c9db_6dfeb569",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-12-15T19:12:36Z",
+      "side": 1,
+      "message": "Submit after fxr/775545 has been merged into tree.",
+      "revId": "779033bda57e7133b0b3b1ddc006d75280a54853",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
