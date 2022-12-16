@@ -86,6 +86,7 @@ metric_definitions:
         66: "Code66"
         67: "Code67"
         68: "Fxfs"
+        69: "SceneManager"
   reports:
     - report_name: memory_bucket_bytes_per_hour_max
       id: 1
