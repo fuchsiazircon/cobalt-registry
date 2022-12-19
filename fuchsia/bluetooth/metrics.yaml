@@ -83,7 +83,7 @@ metric_definitions:
 #####################################################################
 # pairing_result
 #
-# Log an event with a success or error result event code everytime a
+# Log an event with a success or error result event code every time a
 # pairing request is completed.
 #####################################################################
 - id: 105
@@ -780,6 +780,151 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/08/09"
+
+#####################################################################
+# fastpair_provider_pairing_status
+#
+# We log this any time a Fast Pair pairing event occurs between the
+# Fuchsia device and a remote peer.
+#
+# This metric is not logged on a per-distinct-peer basis -- so if a
+# user pairs the same device `n` times, the occurrence count will be
+# incremented `n` times.
+#
+# Each pairing event is broken down into either a pairing success or
+# failure event.
+#####################################################################
+- id: 23
+  metric_name: fastpair_provider_pairing_status
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: "result"
+      # Whether the pairing result was successful or failure.
+      event_codes:
+        1: Success
+        2: Failure
+  reports:
+    #####################################################################
+    # daily_device_histograms
+    #
+    # Generate a histogram where the buckets are the raw occurrence counts
+    # of Fast Pair pairings.
+    # The frequency is measured in terms of all unique devices in the fleet.
+    # Divided into buckets 0, 1, 2, 4, 8, ... 1024+
+    #####################################################################
+    - report_name: daily_device_histograms
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 1
+          step_multiplier: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/12"
+
+#####################################################################
+# fastpair_provider_peer_request
+#
+# We log this any time the remote peer makes a Fast Pair request.
+#
+# This metric is not logged on a per-distinct-peer basis -- so if a user
+# makes `n` Fast Pair requests using the same device, the occurrence
+# count will be incremented `n` times.
+#
+# Each request can be classified as:
+# - Retroactive Pairing: The remote peer wants to retroactively do Fast
+#   Pair after traditional has completed.
+# - Personalized Name Write: The remote peer wrote a name to the Fuchsia
+#   device.
+# - Provider Initiates Pairing: The remote peer requested the Fuchsia
+#   device to initiate pairing.
+# - Device Action: The remote peer requested the Fuchsia device to
+#   perform a Device Action.
+#####################################################################
+- id: 24
+  metric_name: fastpair_provider_peer_request
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: "request_type"
+      # The type of peer-initiated Fast Pair request.
+      event_codes:
+        1: RetroactivePairing
+        2: PersonalizedNameWrite
+        3: ProviderInitiatesPairing
+        4: DeviceAction
+  reports:
+    #####################################################################
+    # daily_request_histogram
+    #
+    # Generate a histogram where the buckets are the raw occurrence counts
+    # of Fast Pair requests made by the connected remote peer.
+    # The frequency is measured in terms of all unique devices in the fleet.
+    # Divided into buckets 0, 1, 2, 4, 8, ... 1024+
+    #####################################################################
+    - report_name: daily_request_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 1
+          step_multiplier: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/12"
+
+#####################################################################
+# fastpair_provider_pairing_time_seconds
+#
+# We log the time (in seconds) of a Fast Pair pairing between the Fuchsia
+# device and a remote peer.
+# This metric is not logged on a per-distinct-peer basis -- so if a user
+# uses the same device to pair `n` times, the a pairing time value will
+# be recorded `n` times.
+#####################################################################
+- id: 25
+  metric_name: fastpair_provider_pairing_time_seconds
+  metric_type: INTEGER
+  metric_units: SECONDS
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  reports:
+    #####################################################################
+    # daily_pairing_time_histogram
+    #
+    # Generate a histogram where the buckets are the measured Fast Pair
+    # pairing times (seconds).
+    # We typically expect the average pairing time to be ~12 seconds.
+    #####################################################################
+    - report_name: daily_pairing_time_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_procedure: MEAN
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 20
+          step_size: 1
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/12"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8]
