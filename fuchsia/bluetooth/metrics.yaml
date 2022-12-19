@@ -781,5 +781,220 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/08/09"
 
+#####################################################################
+# fastpair_provider_pairing_success
+#
+# We log this any time a successful Fast Pair pairing event occurs between the Fuchsia device
+# and a remote peer. This metric is not logged on a per-distinct-peer basis -- so if a user pairs
+# their same device `n` times, the count will be incremented `n` times.
+# The histogram groups Fuchsia devices into buckets, with each bucket corresponding to the total
+# number of successful pairings.
+#####################################################################
+- id: 23
+  metric_name: fastpair_provider_pairing_success
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: fastpair_provider_pairing_success_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 20
+          step_size: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/19"
+
+#####################################################################
+# fastpair_provider_pairing_failure
+#
+# We log this any time a failed Fast Pair pairing event occurs between the Fuchsia device
+# and a remote peer. This metric is not logged on a per-distinct-peer basis -- so if a user fails to
+# pair their same device `n` times, the count will be incremented `n` times.
+# The histogram groups Fuchsia devices into buckets, with each bucket corresponding to the total
+# number of failed pairings.
+#####################################################################
+- id: 24
+  metric_name: fastpair_provider_pairing_failure
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: fastpair_provider_pairing_failure_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 20
+          step_size: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/19"
+
+#####################################################################
+# fastpair_provider_retroactive_pairing
+#
+# We log this any time a Retroactive Fast Pair pairing event occurs between the Fuchsia device
+# and a remote peer. This metric is not logged on a per-distinct-peer basis -- so if a user
+# retroactively pairs their same device `n` times, the count will be incremented `n` times.
+# The histogram groups Fuchsia devices into buckets, with each bucket corresponding to the total
+# number of "Retroactive pairings".
+#####################################################################
+- id: 25
+  metric_name: fastpair_provider_retroactive_pairing
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: fastpair_provider_retroactive_pairing_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 20
+          step_size: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/19"
+
+#####################################################################
+# fastpair_provider_personalized_name_write
+#
+# We log this any time a Fast Pair Personalized Name Write occurs between the Fuchsia device
+# and a remote peer. This metric is not logged on a per-distinct-peer basis -- so if a user
+# writes the name using the same device `n` times, the count will be incremented `n` times.
+# The histogram groups Fuchsia devices into buckets, with each bucket corresponding to the total
+# number of "Personalized Name Writes".
+#####################################################################
+- id: 26
+  metric_name: fastpair_provider_personalized_name_write
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: fastpair_provider_personalized_name_write_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 20
+          step_size: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/19"
+
+#####################################################################
+# fastpair_provider_initiates_request
+#
+# The remote peer can request the Fuchsia device to initiate pairing. We log this metric any time
+# such a request occurs between the Fuchsia device and a remote peer.
+# This metric is not logged on a per-distinct-peer basis -- so if a user uses the same device to
+# request this `n` times, the count will be incremented `n` times.
+# The histogram groups Fuchsia devices into buckets, with each bucket corresponding to the total
+# number of "Provider Initiates" requests.
+#####################################################################
+- id: 27
+  metric_name: fastpair_provider_initiates_request
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: fastpair_provider_initiates_request_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/19"
+
+#####################################################################
+# fastpair_provider_device_action_request
+#
+# The remote peer can request the Fuchsia device to perform a Device Action. We log this metric
+# any time such a request occurs between the Fuchsia device and a remote peer.
+# This metric is not logged on a per-distinct-peer basis -- so if a user uses the same device to
+# request this `n` times, the count will be incremented `n` times.
+# The histogram groups Fuchsia devices into buckets, with each bucket corresponding to the total
+# number of "Device Action" requests.
+#####################################################################
+- id: 28
+  metric_name: fastpair_provider_device_action_request
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: fastpair_provider_device_action_request_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 25
+          step_size: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/19"
+
+#####################################################################
+# fastpair_provider_pairing_time_seconds
+#
+# We log the time (in seconds) of a Fast Pair pairing between the Fuchsia device and a remote peer.
+# This metric is not logged on a per-distinct-peer basis -- so if a user uses the same device to
+# pair `n` times, the a pairing time value will be recorded `n` times.
+# The histogram groups Fuchsia devices into buckets, with each bucket corresponding to a time value
+# (in seconds).
+# We typically expect the average pairing time to be ~12 seconds.
+#####################################################################
+- id: 29
+  metric_name: fastpair_provider_pairing_time_seconds
+  metric_type: INTEGER
+  metric_units: SECONDS
+  metric_semantics: [LATENCY, NETWORK_COMMUNICATION]
+  reports:
+    - report_name: fastpair_provider_pairing_time_seconds_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_procedure: SUM_PROCEDURE
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 20
+          step_size: 1
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/19"
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8]
