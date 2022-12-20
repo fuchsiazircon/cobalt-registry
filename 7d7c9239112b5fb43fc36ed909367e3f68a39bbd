@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "850d310b_10f5e80b",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-12-20T20:07:53Z",
+      "side": 0,
+      "message": "This is also being removed, but I couldn\u0027t find where this is being used in Cobalt Core or Fuchsia, but I see that data from Plx. I assume the tables and dashboards are generated.",
+      "range": {
+        "startLine": 317,
+        "startChar": 19,
+        "endLine": 317,
+        "endChar": 41
+      },
+      "revId": "7d7c9239112b5fb43fc36ed909367e3f68a39bbd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
