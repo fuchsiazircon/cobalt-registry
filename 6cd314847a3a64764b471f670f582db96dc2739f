@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63b5c2a8_3bab48e8",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-12-20T01:57:34Z",
+      "side": 0,
+      "message": "I think this is still used.",
+      "range": {
+        "startLine": 316,
+        "startChar": 17,
+        "endLine": 316,
+        "endChar": 26
+      },
+      "revId": "6cd314847a3a64764b471f670f582db96dc2739f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
