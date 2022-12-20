@@ -46,6 +46,30 @@
       },
       "revId": "6cd314847a3a64764b471f670f582db96dc2739f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dfa5283e_470e2e56",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 61804
+      },
+      "writtenOn": "2022-12-20T17:24:05Z",
+      "side": 0,
+      "message": "Nice catch, I will make that change first.",
+      "parentUuid": "02cc340a_e2264ded",
+      "range": {
+        "startLine": 316,
+        "startChar": 17,
+        "endLine": 316,
+        "endChar": 26
+      },
+      "revId": "6cd314847a3a64764b471f670f582db96dc2739f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
