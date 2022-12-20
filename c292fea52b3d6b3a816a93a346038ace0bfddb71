@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b00461b1_e3346e2d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2022-12-20T16:53:39Z",
+      "side": 1,
+      "message": "Might need some tweaking as I have not researched all the potential fields for each report type yet, but feel free to take a look and leave comments.",
+      "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
