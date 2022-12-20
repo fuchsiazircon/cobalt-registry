@@ -22,6 +22,30 @@
       },
       "revId": "6cd314847a3a64764b471f670f582db96dc2739f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "02cc340a_e2264ded",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 316,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-12-20T02:10:46Z",
+      "side": 0,
+      "message": "Forgot to add the link:\n\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/logger/internal_metrics_test.cc#177",
+      "parentUuid": "63b5c2a8_3bab48e8",
+      "range": {
+        "startLine": 316,
+        "startChar": 17,
+        "endLine": 316,
+        "endChar": 26
+      },
+      "revId": "6cd314847a3a64764b471f670f582db96dc2739f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
