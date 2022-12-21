@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ba1ad88_007ee7e5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2022-12-21T18:01:54Z",
+      "side": 1,
+      "message": "Hey Andrew, did you forget the privacy approval, or am I missing some part of the process?\n\nThanks",
+      "revId": "af4e3b0eca42a7a8908f7ae77cfd135aabf3efc4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
