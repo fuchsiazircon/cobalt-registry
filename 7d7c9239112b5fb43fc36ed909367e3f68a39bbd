@@ -22,6 +22,30 @@
       },
       "revId": "7d7c9239112b5fb43fc36ed909367e3f68a39bbd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ddedfd7_0ba5bca0",
+        "filename": "cobalt_internal/metrics/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-12-21T00:55:00Z",
+      "side": 0,
+      "message": "Reports aren\u0027t needed in the code to log metrics, like metric dimensions are. The reports in the compiled registry are used by Cobalt Core when creating observations.",
+      "parentUuid": "850d310b_10f5e80b",
+      "range": {
+        "startLine": 317,
+        "startChar": 19,
+        "endLine": 317,
+        "endChar": 41
+      },
+      "revId": "7d7c9239112b5fb43fc36ed909367e3f68a39bbd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
