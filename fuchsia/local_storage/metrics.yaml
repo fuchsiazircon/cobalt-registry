@@ -1440,6 +1440,128 @@ metric_definitions:
 
 ################################################################################
 
+# Fxfs Metrics
+# Reserved Range: [8000, 9000)
+
+################################################################################
+
+################################################################################
+# Bytes Reserved
+#
+# Number of bytes which are internally reserved by Fxfs.  See Fxfs'
+# object_manager.rs for details.
+#
+# Updated via Sampler which (at the time of writing) polls every 5 minutes.
+################################################################################
+- id: 8000
+  metric_name: fxfs_bytes_reserved
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [DATA_SIZE]
+  reports:
+    - report_name: per_device_daily_max
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/27"
+
+# Same as above, but as a percentage of the total disk size (integer, 0-100)
+- id: 8001
+  metric_name: fxfs_bytes_reserved_percentage
+  metric_type: INTEGER
+  metric_units_other: "percent"
+  metric_semantics: [DATA_SIZE]
+  reports:
+    - report_name: per_device_daily_max
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/27"
+
+################################################################################
+# Bytes Borrowed
+#
+# Percentage of reserved bytes which are used for borrows.  The inverse of this
+# percentage gives the percentage which is used for metadata.  See Fxfs'
+# object_manager.rs for details.
+#
+# Updated via Sampler which (at the time of writing) polls every 5 minutes.
+################################################################################
+- id: 8002
+  metric_name: fxfs_bytes_borrowed_to_reserved_percentage
+  metric_type: INTEGER
+  metric_units_other: "percent"
+  metric_semantics: [DATA_SIZE]
+  reports:
+    - report_name: per_device_daily_max
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/27"
+
+################################################################################
+# Journal Size
+#
+# Current size of the journal in bytes.  (The journal may be slightly larger in
+# practice, but the extra bytes are discardable at any time and will usually be
+# trimmed on the next transaction).  See Fxfs' journal.rs for details.
+#
+# Updated via Sampler which (at the time of writing) polls every 5 minutes.
+################################################################################
+- id: 8003
+  metric_name: fxfs_journal_size
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [DATA_SIZE]
+  reports:
+    - report_name: per_device_daily_max
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/27"
+
+# Same as above, but as a percentage of the total disk size (integer, 0-100).
+- id: 8004
+  metric_name: fxfs_journal_size_percentage
+  metric_type: INTEGER
+  metric_units_other: "percent"
+  metric_semantics: [DATA_SIZE]
+  reports:
+    - report_name: per_device_daily_max
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/12/27"
+
+# Next ID: 8005
+
+################################################################################
+
 # Temporary Metrics
 # Reserved Range: [9000, 10000)
 
