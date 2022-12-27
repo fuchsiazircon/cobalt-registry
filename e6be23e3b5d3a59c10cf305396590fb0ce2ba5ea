@@ -34,6 +34,75 @@
       "parentUuid": "6a147544_0f455057",
       "revId": "e6be23e3b5d3a59c10cf305396590fb0ce2ba5ea",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb6316ec_49062068",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1449,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-12-27T22:38:18Z",
+      "side": 1,
+      "message": "Include information about how and how frequently this is logged. Same for other metrics.",
+      "range": {
+        "startLine": 1449,
+        "startChar": 2,
+        "endLine": 1449,
+        "endChar": 16
+      },
+      "revId": "e6be23e3b5d3a59c10cf305396590fb0ce2ba5ea",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa82b0ed_db76cc2c",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1451,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-12-27T22:38:18Z",
+      "side": 1,
+      "message": "Please keep to an 80-char limit for these comments.",
+      "range": {
+        "startLine": 1451,
+        "startChar": 90,
+        "endLine": 1451,
+        "endChar": 97
+      },
+      "revId": "e6be23e3b5d3a59c10cf305396590fb0ce2ba5ea",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b908f515_131ca758",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1474,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2022-12-27T22:38:18Z",
+      "side": 1,
+      "message": "Just to confirm that you will be only logging integers from 0 to 100. Some Cobalt customers prefer to get more precision by logging additional data points (e.g. from 0 to 1000), which should be indicated here.",
+      "range": {
+        "startLine": 1474,
+        "startChar": 23,
+        "endLine": 1474,
+        "endChar": 30
+      },
+      "revId": "e6be23e3b5d3a59c10cf305396590fb0ce2ba5ea",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
