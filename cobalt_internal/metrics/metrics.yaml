@@ -34,6 +34,7 @@ metric_definitions:
           floor: 0
           step_size: 100000  # 100KB
           num_buckets: 1000  # max: 100MB
+        sparse_output: true
       local_aggregation_period: 1
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -113,6 +114,7 @@ metric_definitions:
           floor: 0
           step_size: 1000000 # 1MB
           num_buckets: 100  # max: 100MB
+        sparse_output: true
       local_aggregation_procedure: SUM_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -367,6 +369,7 @@ metric_definitions:
           num_buckets: 23
           initial_step: 2
           step_multiplier: 2
+        sparse_output: true
       privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
@@ -405,6 +408,7 @@ metric_definitions:
           floor: 0
           num_buckets: 1000
           step_size: 1
+        sparse_output: true
       privacy_level: NO_ADDED_PRIVACY
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
