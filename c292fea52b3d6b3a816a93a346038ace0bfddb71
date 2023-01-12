@@ -16,6 +16,75 @@
       "message": "Might need some tweaking as I have not researched all the potential fields for each report type yet, but feel free to take a look and leave comments.",
       "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7245d4ca_b85cf891",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2023-01-12T19:11:31Z",
+      "side": 1,
+      "message": "You can consider merging this into 1 metric `fastpair_provider_pairing_status`\nwith dimension `pairing_result` with Success and Failure codes.",
+      "range": {
+        "startLine": 784,
+        "startChar": 0,
+        "endLine": 842,
+        "endChar": 33
+      },
+      "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "12003ba6_84598637",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 965,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2023-01-12T19:11:31Z",
+      "side": 1,
+      "message": "Similar to above comment, can have a metric with name `fastpair_provider_peer_request` with dimension `request_type` with event codes, `personalized_name_write`, `pairing_init`, and `device_action`.",
+      "range": {
+        "startLine": 874,
+        "startChar": 0,
+        "endLine": 965,
+        "endChar": 0
+      },
+      "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f81af41a_b7e39dbe",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2023-01-12T19:11:31Z",
+      "side": 1,
+      "message": "I wonder if exponential bucket makes more sense here",
+      "range": {
+        "startLine": 988,
+        "startChar": 8,
+        "endLine": 988,
+        "endChar": 15
+      },
+      "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
