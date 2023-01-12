@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b29596c9_1e12f052",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-12T21:52:03Z",
+      "side": 1,
+      "message": "How does the report as a result of this? Ideally, we\u0027d have one report for each case (e.g. a histogram of buckets illustrating # of successful parings and another for unsuccessful). Is this achievable if both are combined into a single metric with multiple dimensions? I don\u0027t see a way to specify that in the report.",
+      "parentUuid": "7245d4ca_b85cf891",
+      "range": {
+        "startLine": 784,
+        "startChar": 0,
+        "endLine": 842,
+        "endChar": 33
+      },
+      "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "12003ba6_84598637",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 2
