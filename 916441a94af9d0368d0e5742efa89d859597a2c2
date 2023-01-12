@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7818536e_c919effe",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 813,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-12T23:35:17Z",
+      "side": 1,
+      "message": "Maybe this should be exponential since this can potentially be quite large.",
+      "range": {
+        "startLine": 813,
+        "startChar": 8,
+        "endLine": 813,
+        "endChar": 14
+      },
+      "revId": "916441a94af9d0368d0e5742efa89d859597a2c2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

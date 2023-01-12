@@ -65,6 +65,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c14dad6_4317bb39",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 842,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-12T23:35:17Z",
+      "side": 1,
+      "message": "Discussed offline but the histogram can be filtered based on metric_dimensions. With this, we can define one metric with multiple dimensions and simply look for \"successful\" or \"failed\" pairing counts if needed.",
+      "parentUuid": "b29596c9_1e12f052",
+      "range": {
+        "startLine": 784,
+        "startChar": 0,
+        "endLine": 842,
+        "endChar": 33
+      },
+      "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "12003ba6_84598637",
@@ -88,6 +112,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3afa483_561a75a2",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 965,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-12T23:35:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "12003ba6_84598637",
+      "range": {
+        "startLine": 874,
+        "startChar": 0,
+        "endLine": 965,
+        "endChar": 0
+      },
+      "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f81af41a_b7e39dbe",
@@ -101,6 +149,30 @@
       "writtenOn": "2023-01-12T19:11:31Z",
       "side": 1,
       "message": "I wonder if exponential bucket makes more sense here",
+      "range": {
+        "startLine": 988,
+        "startChar": 8,
+        "endLine": 988,
+        "endChar": 15
+      },
+      "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ffdc2db4_d962d1cd",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-12T23:35:17Z",
+      "side": 1,
+      "message": "I expect the range of pairing times to be between ~8 and 20 seconds. With that in mind, using exponential seems a bit heavy handed since the expected range is fairly tight. WDYT? I\u0027m not sure if there\u0027s a big advantage here. And we want the granularity in the ~8-13 second range to be 1 second to get a better understanding of pairing speed.",
+      "parentUuid": "f81af41a_b7e39dbe",
       "range": {
         "startLine": 988,
         "startChar": 8,
