@@ -181,6 +181,30 @@
       },
       "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "994cd1d1_cc5a6e00",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 988,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2023-01-12T23:36:46Z",
+      "side": 1,
+      "message": "Sounds good. I guess 1 second step size would be more helpful here because of the tight range.",
+      "parentUuid": "ffdc2db4_d962d1cd",
+      "range": {
+        "startLine": 988,
+        "startChar": 8,
+        "endLine": 988,
+        "endChar": 15
+      },
+      "revId": "c292fea52b3d6b3a816a93a346038ace0bfddb71",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
