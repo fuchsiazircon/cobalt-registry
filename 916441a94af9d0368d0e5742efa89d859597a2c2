@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0040e8ef_38673f1f",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 808,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2023-01-13T21:50:25Z",
+      "side": 1,
+      "message": "Now that the metric name has changed, consider changing to `fastpair_provider_pairing_status_histogram`.",
+      "range": {
+        "startLine": 808,
+        "startChar": 19,
+        "endLine": 808,
+        "endChar": 62
+      },
+      "revId": "916441a94af9d0368d0e5742efa89d859597a2c2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7818536e_c919effe",
         "filename": "fuchsia/bluetooth/metrics.yaml",
         "patchSetId": 3
@@ -14,6 +37,30 @@
       "writtenOn": "2023-01-12T23:35:17Z",
       "side": 1,
       "message": "Maybe this should be exponential since this can potentially be quite large.",
+      "range": {
+        "startLine": 813,
+        "startChar": 8,
+        "endLine": 813,
+        "endChar": 14
+      },
+      "revId": "916441a94af9d0368d0e5742efa89d859597a2c2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "738475f4_0db3419f",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 813,
+      "author": {
+        "id": 62444
+      },
+      "writtenOn": "2023-01-13T21:50:25Z",
+      "side": 1,
+      "message": "I\u0027ll leave this up to you. Linear and exponential both sound good to me.",
+      "parentUuid": "7818536e_c919effe",
       "range": {
         "startLine": 813,
         "startChar": 8,
