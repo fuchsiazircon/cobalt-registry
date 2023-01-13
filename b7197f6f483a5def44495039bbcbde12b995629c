@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a05760f6_424d2441",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-13T22:51:50Z",
+      "side": 1,
+      "message": "Thanks Dayeong!",
+      "revId": "b7197f6f483a5def44495039bbcbde12b995629c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

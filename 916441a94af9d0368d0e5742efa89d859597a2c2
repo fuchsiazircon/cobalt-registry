@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa42a11b_4e9e50c8",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 808,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-13T22:51:50Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0040e8ef_38673f1f",
+      "range": {
+        "startLine": 808,
+        "startChar": 19,
+        "endLine": 808,
+        "endChar": 62
+      },
+      "revId": "916441a94af9d0368d0e5742efa89d859597a2c2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7818536e_c919effe",
@@ -61,6 +85,30 @@
       "side": 1,
       "message": "I\u0027ll leave this up to you. Linear and exponential both sound good to me.",
       "parentUuid": "7818536e_c919effe",
+      "range": {
+        "startLine": 813,
+        "startChar": 8,
+        "endLine": 813,
+        "endChar": 14
+      },
+      "revId": "916441a94af9d0368d0e5742efa89d859597a2c2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40521f8a_157637ca",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 813,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-13T22:51:50Z",
+      "side": 1,
+      "message": "Swapped them to exponential so that devices in noisy environments will be more easily grouped together.",
+      "parentUuid": "738475f4_0db3419f",
       "range": {
         "startLine": 813,
         "startChar": 8,
