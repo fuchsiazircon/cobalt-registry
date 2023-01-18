@@ -2643,6 +2643,70 @@ metric_definitions:
           num_buckets: 101
           step_size: 1
 
+################################################################################
+# Scan request fulfillment time (successful scans only)
+#
+# Some scan requests are more important than others, and we may fulfill them
+# out of order to prioritize more important ones. Scans may also have different
+# parameters that impact scan time.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4053
+  metric_name: successful_scan_request_fulfillment_time
+  metric_dimensions:
+    - dimension: scan_fulfillment_time
+      event_codes:
+        0: Unknown
+        1: LessThanOneSecond
+        2: LessThanTwoSeconds
+        3: LessThanThreeSeconds
+        4: LessThanFiveSeconds
+        5: LessThanEightSeconds
+        6: LessThanThirteenSeconds
+        7: LessThanTwentyOneSeconds
+        8: LessThanThirtyFourSeconds
+        9: LessThanFiftyFiveSeconds
+        10: MoreThanFiftyFiveSeconds
+    - dimension: scan_reason
+      event_codes:
+        0: Unknown
+        1: ClientRequest
+        2: NetworkSelection
+        3: BssSelection
+        4: BssSelectionAugmentation
+
+################################################################################
+# Scan queue statistics after a completed scan
+#
+# When a scan completes (either in success or failure), record how many requests
+# were fulfilled by it, as well as the remaining count of requests in the queue.
+################################################################################
+- <<: *detailed_occurrence_metric_template
+  id: 4054
+  metric_name: scan_queue_statistics_after_completed_scan
+  metric_dimensions:
+    - dimension: scan_requests_fulfilled
+      event_codes:
+        0: Unknown
+        1: Zero
+        2: One
+        3: Two
+        4: Three
+        5: Four
+        6: FiveToNine
+        7: TenOrMore
+    - dimension: scan_requests_remaining
+      event_codes:
+        0: Unknown
+        1: Zero
+        2: One
+        3: Two
+        4: Three
+        5: Four
+        6: FiveToNine
+        7: TenToFourteen
+        8: FifteenOrMore
+
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
 ##################################################
