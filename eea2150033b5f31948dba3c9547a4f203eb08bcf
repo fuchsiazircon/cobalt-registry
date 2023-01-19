@@ -16,6 +16,24 @@
       "message": "will reduce granularity",
       "revId": "eea2150033b5f31948dba3c9547a4f203eb08bcf",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ac89c43_94056bc1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2023-01-19T16:53:39Z",
+      "side": 1,
+      "message": "thought about it further, and decided the current granularity is desired",
+      "parentUuid": "e2b90821_bcea51cf",
+      "revId": "eea2150033b5f31948dba3c9547a4f203eb08bcf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
