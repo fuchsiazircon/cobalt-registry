@@ -34,6 +34,23 @@
       "parentUuid": "e2b90821_bcea51cf",
       "revId": "eea2150033b5f31948dba3c9547a4f203eb08bcf",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5123d032_76eaef7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-01-19T17:55:15Z",
+      "side": 1,
+      "message": "Per go/tq-cobalt-privacy-reviews#check-for-the-approved-scenarios, given that there are more than 10 possible event vectors, sending to TQ Privacy for Privacy-Approval.",
+      "revId": "eea2150033b5f31948dba3c9547a4f203eb08bcf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
