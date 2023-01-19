@@ -18,6 +18,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d2e06da0_042c4f0d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-19T22:32:00Z",
+      "side": 1,
+      "message": "+Cobalt team for review",
+      "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0b533bff_2118aef4",
@@ -31,6 +48,30 @@
       "writtenOn": "2023-01-18T20:51:03Z",
       "side": 1,
       "message": "do we get separate histograms with each of these classifications? I guess I\u0027m unclear on what this metric looks like when it\u0027s populated.",
+      "range": {
+        "startLine": 839,
+        "startChar": 1,
+        "endLine": 844,
+        "endChar": 0
+      },
+      "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d196451d_0c84a949",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 844,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-19T22:32:00Z",
+      "side": 1,
+      "message": "From a conversation with Dayeong, I believe we can filter the generated histogram by dimension type. If filtering by dimension is not possible, then we\u0027ll want to define separate metrics for each dimension (basically how it was previously in PS3).\n\nI found go/tq-cobalt-best-practices#separate-metrics-vs-one-metric-with-multiple-event-codes\n\nIt looks like a single metric with multiple event codes can be filtered by the event code. It\u0027ll be a dropdown menu in which we can pick which event code to display on the histogram. I think it should be good as is.\n\nI\u0027m leaving this comment open so that someone from the Cobalt team can corroborate.",
+      "parentUuid": "0b533bff_2118aef4",
       "range": {
         "startLine": 839,
         "startChar": 1,
