@@ -58,6 +58,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d4c530c_5ff821ca",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 787,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-23T19:39:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fb002bc4_6c13562e",
+      "range": {
+        "startLine": 787,
+        "startChar": 89,
+        "endLine": 787,
+        "endChar": 95
+      },
+      "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "258fd612_a220209c",
@@ -71,6 +95,30 @@
       "writtenOn": "2023-01-20T02:10:51Z",
       "side": 1,
       "message": "Report names are scoped to a metric, so it\u0027s better to name this something appropriate for just this report. Perhaps \"daily_device_histograms\".",
+      "range": {
+        "startLine": 813,
+        "startChar": 19,
+        "endLine": 813,
+        "endChar": 61
+      },
+      "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19bc2e89_fe8374e4",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 813,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-23T19:39:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "258fd612_a220209c",
       "range": {
         "startLine": 813,
         "startChar": 19,
@@ -175,6 +223,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e25873bd_278da8fe",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 900,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-23T19:39:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bc428d99_9dab09d8",
+      "range": {
+        "startLine": 900,
+        "startChar": 6,
+        "endLine": 900,
+        "endChar": 76
+      },
+      "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0ebcbd0f_346f3fcc",
@@ -188,6 +260,30 @@
       "writtenOn": "2023-01-20T02:10:51Z",
       "side": 1,
       "message": "What are you trying to find out from this report? Are you sure you want SUM for this?\n\nOn a device where there are 10 Fast Pair pairings in a day between the Fuchsia device and a remote peer, and each pairing takes 1 second, you would log an integer 1 10 times that day. SUM means that device will contribute a count of 1 to the 10th bucket in your histogram (the 10 second bucket). If there had instead been only a single pairing in a day that took one second, the device would instead contribute a count of 1 to the the 1st bucket.",
+      "range": {
+        "startLine": 906,
+        "startChar": 35,
+        "endLine": 906,
+        "endChar": 48
+      },
+      "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7b5da205_55ef415f",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-23T19:39:17Z",
+      "side": 1,
+      "message": "Ah, I want to capture the average pairing time per device, SUM definitely doesn\u0027t make sense, thanks for catching that. \nI\u0027ve updated the aggregation method to be the MEAN instead, so that we have an average pairing time per device in the report. Alternatively, I could use the Median to avoid skew from outliers, but I expect the time reported be bounded fairly tightly (~8-13 seconds). Would it hurt to collect both the MEAN and MEDIAN? Might be unnecessary.",
+      "parentUuid": "0ebcbd0f_346f3fcc",
       "range": {
         "startLine": 906,
         "startChar": 35,
