@@ -53,6 +53,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4b5ce6e7_063319a1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 60009
+      },
+      "writtenOn": "2023-01-23T22:33:28Z",
+      "side": 1,
+      "message": "Privacy LGTM - See privacy discussion and reasoning in the other comment thread.",
+      "revId": "eea2150033b5f31948dba3c9547a4f203eb08bcf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "be6f10d7_7040c6cc",
@@ -90,6 +107,30 @@
       "side": 1,
       "message": "If I had to ballpark, 99% of these measurements would be in the range of 1-24 seconds, with 95% of them being in the range of 1-16s. \n\nThat\u0027s because typically, a scan takes ~8 seconds, though other types of scans can take ~1 second or ~6 seconds. And typically, our queue has 1-2 scans, though 3 is also common (hence 1-16s or 1-24s).\n\nAs we make improvements to our scanning routines, we _may_ be able to improve these times by a couple of seconds. \n\nThese buckets are already so coarse that I think we\u0027ll have a hard time seeing the impacts of our changes :-/ so I\u0027m hesitant to make them more coarse.\n\nWould the concern be any different if I used a histogram here? Or would the same concern exist?",
       "parentUuid": "be6f10d7_7040c6cc",
+      "range": {
+        "startLine": 2657,
+        "startChar": 17,
+        "endLine": 2657,
+        "endChar": 38
+      },
+      "revId": "eea2150033b5f31948dba3c9547a4f203eb08bcf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65869e25_def7f435",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2657,
+      "author": {
+        "id": 60009
+      },
+      "writtenOn": "2023-01-23T22:33:28Z",
+      "side": 1,
+      "message": "Got it. I think this is okay because wlan has enough environmental factors and is noisy enough that even if there is a device or small number of devices that appear unique based on the scanning results it would be difficult to fingerprint or assume it is the same device. Always happy to work with you to reevaluate the bucket sizes as we get more data.",
+      "parentUuid": "7bf0b212_bd42c3c2",
       "range": {
         "startLine": 2657,
         "startChar": 17,
