@@ -292,6 +292,30 @@
       },
       "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e609e1b_5f0e5f5e",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-01-23T22:15:40Z",
+      "side": 1,
+      "message": "MEDIAN is more expensive than MEAN, as we have to store all values logged during the aggregation period (day). But it could be ok to collect both if needed, especially if the number of log events per day on a device is expected to be low.",
+      "parentUuid": "7b5da205_55ef415f",
+      "range": {
+        "startLine": 906,
+        "startChar": 35,
+        "endLine": 906,
+        "endChar": 48
+      },
+      "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
