@@ -51,6 +51,29 @@
       "message": "Per go/tq-cobalt-privacy-reviews#check-for-the-approved-scenarios, given that there are more than 10 possible event vectors, sending to TQ Privacy for Privacy-Approval.",
       "revId": "eea2150033b5f31948dba3c9547a4f203eb08bcf",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be6f10d7_7040c6cc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2657,
+      "author": {
+        "id": 60009
+      },
+      "writtenOn": "2023-01-23T19:07:11Z",
+      "side": 1,
+      "message": "@mnck@google.com -- If possible, I\u0027d prefer if we can have more aggregate groupings than the 10 here. Is there meaningful difference with some of the intermediate groupings (e.g., less than eight seconds \u0026 less than thirteen seconds) that would require having more groupings?",
+      "range": {
+        "startLine": 2657,
+        "startChar": 17,
+        "endLine": 2657,
+        "endChar": 38
+      },
+      "revId": "eea2150033b5f31948dba3c9547a4f203eb08bcf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
