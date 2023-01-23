@@ -316,6 +316,30 @@
       },
       "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1daa0a11_7d8407b1",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 906,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-01-23T23:26:15Z",
+      "side": 1,
+      "message": "I don\u0027t think there is a large need to collect both. I\u0027ll keep just the mean for now. If we find a bunch of bugreports with unusual pairing numbers, I will add an additional report for the median.",
+      "parentUuid": "6e609e1b_5f0e5f5e",
+      "range": {
+        "startLine": 906,
+        "startChar": 35,
+        "endLine": 906,
+        "endChar": 48
+      },
+      "revId": "eef3833e2a0e60725898475bd34fda899eab32a3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
