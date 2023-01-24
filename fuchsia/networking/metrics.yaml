@@ -474,5 +474,71 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
+###############################################################################
+# reachability_snapshot_duration
+#
+# Periodically log the elapsed duration of current reachability state snapshot.
+# Additionally, when the reachability state is updated, report the time spent
+# in the existing state, in nanoseconds.
+###############################################################################
+- id: 38
+  metric_name: reachability_snapshot_duration
+  metric_type: INTEGER
+  metric_units: NANOSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_state: GA
+    expiration_date: "2024/01/25"
+  metric_dimensions:
+    - dimension: proto
+      event_codes:
+        1: ipv4
+        2: ipv6
+    - dimension: internet_available
+      event_codes: &yes_no_event_codes
+        1: "Yes"
+        2: "No"
+    - dimension: gateway_reachable
+      event_codes: *yes_no_event_codes
+    - dimension: dns_active
+      event_codes: *yes_no_event_codes
+  reports:
+    - report_name: fleetwide_hourly_local_sum
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: SUM_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+- id: 39
+  metric_name: reachability_unhealthy_occurrences
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  meta_data:
+    max_release_state: GA
+    expiration_date: "2024/01/25"
+  reports:
+    - report_name: device_daily_sum
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SUM_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_daily_sum_histograms
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SUM_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 1
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,23,24,25,27]
