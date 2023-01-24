@@ -1,0 +1,285 @@
+# Copyright 2023 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+metric_definitions:
+
+########################
+### Template definitions
+########################
+
+###############################################################################
+# device_counts_metric_template
+#
+# Setup for metrics that count the number of devices where an event has
+# occurred or a feature has been used at least once, or the device itself
+# belongs to some category.
+#
+# Daily and weekly reports are generated.
+###############################################################################
+- id: 1
+  metric_name: device_counts_metric_template
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  <<: &device_counts_metric_template__metric_portion
+    metric_type: OCCURRENCE
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  reports:
+    - &device_counts_metric_template__default_report_1
+      id: 1
+      report_name: device_daily_counts_at_least_once
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - &device_counts_metric_template__default_report_2
+      report_name: device_weekly_counts_at_least_once
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+###############################################################################
+# duration_metric_template
+#
+# Setup for metrics that logs the duration of individual events.
+###############################################################################
+- id: 2
+  metric_name: duration_metric_template
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  <<: &duration_metric_template__metric_portion
+    metric_type: INTEGER
+    metric_units: MICROSECONDS
+    metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: fleetwide_means
+      id: 100
+      <<: &duration_metric_template__report_fleetwide_means
+        report_type: FLEETWIDE_MEANS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+###############################################################################
+# occurrence_metric_template
+#
+# Setup for metrics that count occurrences, as well as the anchors for
+# compatible reports. No default report is included.
+###############################################################################
+- id: 3
+  metric_name: occurrence_metric_template
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  <<: &occurrence_metric_template__metric_portion
+    metric_type: OCCURRENCE
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  reports:
+    - report_name: device_daily_sum_numeric_stats
+      id: 100
+      <<: &occurrence_metric_template__report_device_daily_sum_numeric_stats
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_daily_sum_histograms
+      id: 101
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 1
+        sparse_output: true
+      <<: &occurrence_metric_template__report_device_daily_sum_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+
+##################
+### Actual metrics
+##################
+
+###############################################################################
+# reachability_global_snapshot_duration
+#
+# Periodically log the elapsed duration of current reachability state snapshot.
+# Additionally, when the reachability state is updated, report the time spent
+# in the existing state.
+###############################################################################
+- id: 100
+  metric_name: reachability_global_snapshot_duration
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  metric_dimensions:
+    - &route_config_dim
+      dimension: route_config
+      event_codes:
+        1: Ipv4Only
+        2: Ipv6Only
+        3: Ipv4Ipv6
+    - dimension: internet_available
+      event_codes: &yes_no_event_codes
+        1: "Yes"
+        2: "No"
+    - dimension: gateway_reachable
+      event_codes: *yes_no_event_codes
+    - dimension: dns_active
+      event_codes: *yes_no_event_codes
+  <<: *duration_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_means
+      id: 100
+      <<: *duration_metric_template__report_fleetwide_means
+
+###############################################################################
+# reachability_state_up_or_above_duration
+#
+# Periodically log the elapsed duration when an interface's state is Up or
+# above.
+###############################################################################
+- id: 101
+  metric_name: reachability_state_up_or_above_duration
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  <<: *duration_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_means
+      id: 100
+      <<: *duration_metric_template__report_fleetwide_means
+
+###############################################################################
+# reachability_global_default_route_duration
+#
+# Periodically log the elapsed duration, with dimension based on which default
+# routes the system currently has. Only logged when an interface has a default
+# route.
+###############################################################################
+- id: 102
+  metric_name: reachability_global_default_route_duration
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  metric_dimensions:
+    - &default_route_dim
+      dimension: default_route
+      event_codes:
+        1: Ipv4Only
+        2: Ipv6Only
+        3: Ipv4Ipv6
+  <<: *duration_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_means
+      id: 100
+      <<: *duration_metric_template__report_fleetwide_means
+
+###############################################################################
+# reachability_global_default_route_occurrence
+#
+# When a device has a default route, log an occurrence along with what version
+# of default route it has.
+#
+# Outside the initial occurrence, this is also logged at least once per day
+# so that we have the count of all devices that have each version of default
+# route.
+###############################################################################
+- id: 103
+  metric_name: reachability_global_default_route_occurrence
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  metric_dimensions:
+    - *default_route_dim
+  <<: *device_counts_metric_template__metric_portion
+  reports:
+    - *device_counts_metric_template__default_report_1
+    - *device_counts_metric_template__default_report_2
+
+###############################################################################
+# reachability_lost
+#
+# Log whenever reachability is lost. The criteria for whether reachability is
+# lost may change over time.
+###############################################################################
+- id: 104
+  metric_name: reachability_lost
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  metric_dimensions:
+    - *route_config_dim
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_sum_numeric_stats
+      id: 100
+      <<: *occurrence_metric_template__report_device_daily_sum_numeric_stats
+    - report_name: device_daily_sum_histograms
+      id: 101
+      <<: *occurrence_metric_template__report_device_daily_sum_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 1
+
+###############################################################################
+# internet_available_gateway_lost
+#
+# Log whenever Internet is available, but the gateway neither responds to ping
+# nor discoverable via ARP/ND.
+#
+# We do not expect to ever see this situation. Thus, if the count is high for
+# this metric, it indicates the likelihood of a bug.
+###############################################################################
+- id: 105
+  metric_name: internet_available_gateway_lost
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  <<: *device_counts_metric_template__metric_portion
+  reports:
+    - *device_counts_metric_template__default_report_1
+    - *device_counts_metric_template__default_report_2
+
+###############################################################################
+# internet_available_gateway_not_pingable
+#
+# Log whenever Internet is available, but the gateway does not respond to ping
+# while discoverable via ARP/ND.
+###############################################################################
+- id: 106
+  metric_name: internet_available_gateway_not_pingable
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  <<: *device_counts_metric_template__metric_portion
+  reports:
+    - *device_counts_metric_template__default_report_1
+    - *device_counts_metric_template__default_report_2
+
+###############################################################################
+# internet_available_gateway_not_discoverable
+#
+# Log whenever Internet is available, but the gateway responds to ping while
+# not discoverable via ARP/ND.
+###############################################################################
+- id: 107
+  metric_name: internet_available_gateway_not_discoverable
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  <<: *device_counts_metric_template__metric_portion
+  reports:
+    - *device_counts_metric_template__default_report_1
+    - *device_counts_metric_template__default_report_2
