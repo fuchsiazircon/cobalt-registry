@@ -474,5 +474,45 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
+###############################################################################
+# reachability_state_duration
+#
+# Every time the reachability state is updated, we report the time spent in the
+# previous state, in nanoseconds. This state and IPv4/IPv6 is reported in the
+# dimensions.
+#
+# The resulting report is the fleetwide mean of the reachability durations,
+# separated by state and IPv4/IPv6.
+###############################################################################
+- id: 38
+  metric_name: reachability_snapshot_duration
+  metric_type: INTEGER
+  metric_units: NANOSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_state: GA
+    expiration_date: "2023/05/06"
+  metric_dimensions:
+    - dimension: proto
+      event_codes:
+        1: ipv4
+        2: ipv6
+    - dimension: internet_available
+      event_codes: &yes_no_event_codes
+        1: "Yes"
+        2: "No"
+    - dimension: gateway_reachable
+      event_codes: *yes_no_event_codes
+    - dimension: dns_active
+      event_codes: *yes_no_event_codes
+  reports:
+    - report_name: fleetwide_hourly_local_sum
+      id: 1
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: SUM_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,23,24,25,27]
