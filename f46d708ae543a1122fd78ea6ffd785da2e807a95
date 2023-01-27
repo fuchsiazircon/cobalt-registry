@@ -69,6 +69,29 @@
       "parentUuid": "e110d087_941ab6f4",
       "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ef9729dc_517d1023",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-01-27T22:45:22Z",
+      "side": 1,
+      "message": "I want to make sure we are on the same page about the meaning of this metric.\n\nSay a device only has IPv4 default route for a period of time (no matter how short it is), and then has both IPv4 and IPv6 default routes, then the device would be counted toward both the \"ipv4only\" and \"ipv4+ipv6\" dimensions.\n\nShould this be the expected behavior? Or do we want something like: if the \"ipv4only\" state lasted for a while, then have the device be counted for both dimensions; otherwise, have the device counted for just the \"ipv4+ipv6\" dimension?",
+      "range": {
+        "startLine": 652,
+        "startChar": 0,
+        "endLine": 654,
+        "endChar": 0
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
