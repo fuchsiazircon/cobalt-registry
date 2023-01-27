@@ -51,6 +51,24 @@
       "parentUuid": "bb468b0d_7a0a2f7c",
       "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1cd5246_3ef23532",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 63704
+      },
+      "writtenOn": "2023-01-27T22:31:22Z",
+      "side": 1,
+      "message": "I think let\u0027s wait for Devon to give his thoughts when he comes back next week since this is the first set of metrics we\u0027re creating.",
+      "parentUuid": "e110d087_941ab6f4",
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
