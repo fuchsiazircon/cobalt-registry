@@ -16,6 +16,23 @@
       "message": "Thanks so much for working on this! This will help out a lot having the templates available and all these metrics",
       "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb468b0d_7a0a2f7c",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2023-01-27T18:18:14Z",
+      "side": 1,
+      "message": "We could consider putting this in its own file, e.g. `networking_policy/metrics.yaml`, since it\u0027s a separate team",
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
