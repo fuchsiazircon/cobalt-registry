@@ -73,6 +73,47 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d6d1db26_d4fae015",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-01-30T16:18:26Z",
+      "side": 1,
+      "message": "Let\u0027s put these in a networkpolicy directory. I think it\u0027s probable that we\u0027ll eventually have some complementary metrics and maintaining them in separate areas will help avoid confusion.",
+      "parentUuid": "c1cd5246_3ef23532",
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d0cb48c_8fdea51c",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 585,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-01-30T16:18:26Z",
+      "side": 1,
+      "message": "Let me see if I understand this in different words:\n\nWe record the time spent in the current reachability state, in nanoseconds, either at a regular interval or when the state changes.\n\nIs that correct?",
+      "range": {
+        "startLine": 583,
+        "startChar": 0,
+        "endLine": 585,
+        "endChar": 40
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ef9729dc_517d1023",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 6
@@ -89,6 +130,76 @@
         "startChar": 0,
         "endLine": 654,
         "endChar": 0
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d80d03b0_4f1c919b",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-01-30T16:18:26Z",
+      "side": 1,
+      "message": "Metric behavior ought to be considered in terms of what question we want the metric to answer. In my mind, I think we\u0027re trying to get at, \"When devices are configured to reach the internet, what internet protocols can they use?\"\n\nFor now, I think the way to solve this is to log the occurrence after analyzed all routes on an interface rather than when a router is discovered. In cases where v4 and v6 routes are available on different interfaces, this would give us a v4only and a v6only dimension, and devices with both routes on multiple interfaces would log multiple v4+v6. This doesn\u0027t seem wrong when applied to the above question. Similarly, we\u0027d \"duplicate\" reporting when interfaces cycle, but that might not be a bad thing. This might happen for example when someone turns on / off IPv6 functionality on their router and the router goes through a reboot cycle -- so that\u0027s actually an ideal time to re-report.\n\nMaybe we ought to put the question(s) we intend for these metrics to answer in the comments above them.",
+      "parentUuid": "ef9729dc_517d1023",
+      "range": {
+        "startLine": 652,
+        "startChar": 0,
+        "endLine": 654,
+        "endChar": 0
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "620acd07_fce6c66c",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-01-30T16:18:26Z",
+      "side": 1,
+      "message": "Does this mean `internet_available` and `dns_active` were both true and either/both become false? I.e. we will never log this in a transition where one was already false and the other becomes false as well?",
+      "range": {
+        "startLine": 671,
+        "startChar": 13,
+        "endLine": 671,
+        "endChar": 27
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e35354d0_cbeea27f",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 696,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-01-30T16:18:26Z",
+      "side": 1,
+      "message": "Perhaps it\u0027s worth noting that we do not expect this to ever show a signal, and that if we do see this signal high, it\u0027s indicating a bug?",
+      "range": {
+        "startLine": 695,
+        "startChar": 0,
+        "endLine": 696,
+        "endChar": 29
       },
       "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
