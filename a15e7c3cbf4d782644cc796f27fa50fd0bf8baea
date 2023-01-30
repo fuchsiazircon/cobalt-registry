@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3b24b294_5dd77df9",
+        "filename": "fuchsia/network_policy/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-01-30T21:36:00Z",
+      "side": 1,
+      "message": "Added comment in latest patchset that we also log this regularly so that we don\u0027t miss the count on days a device\u0027s default route state doesn\u0027t change.",
+      "range": {
+        "startLine": 187,
+        "startChar": 0,
+        "endLine": 190,
+        "endChar": 0
+      },
+      "revId": "a15e7c3cbf4d782644cc796f27fa50fd0bf8baea",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

@@ -112,6 +112,53 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1b94ed0f_8586e97e",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 585,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-01-30T21:36:00Z",
+      "side": 1,
+      "message": "Yes, that\u0027s correct.",
+      "parentUuid": "9d0cb48c_8fdea51c",
+      "range": {
+        "startLine": 583,
+        "startChar": 0,
+        "endLine": 585,
+        "endChar": 40
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1313c7bd_8d2ca1ce",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-01-30T21:36:00Z",
+      "side": 1,
+      "message": "I want to make sure we are on the same page about how this dimension is going to be logged.\n\nSince this `reachability_snapshot_duration` is about the system as a whole, I\u0027m thinking that if one interface has just IPv4 route and another interface has just IPv6 route, I\u0027d still log the \"ipv4+ipv6\" event code here. Otherwise, it\u0027d be difficult to implement this metric.\n\nI brought this up because in the `reachability_default_route_occurrence` metric, you mentioned in this case, an \"ipv4only\" and \"ipv6only\" occurrences would both be logged. But that metric could be interpreted to be about each route, whereas this metric is about the summary of overall connectivity.\n\nThere\u0027s also the option of adding a dimension to distinguish between dual-stack connectivity on different interfaces vs. dual-stack connectivity on the same interface, if that\u0027s useful.",
+      "range": {
+        "startLine": 593,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 0
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ef9729dc_517d1023",
@@ -161,6 +208,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "174f89ee_8feb8741",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-01-30T21:36:00Z",
+      "side": 1,
+      "message": "When does network policy \"analyze all routes on an interface\"?",
+      "parentUuid": "d80d03b0_4f1c919b",
+      "range": {
+        "startLine": 652,
+        "startChar": 0,
+        "endLine": 654,
+        "endChar": 0
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "620acd07_fce6c66c",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 6
@@ -184,6 +255,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "671fc73b_13c66738",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-01-30T21:36:00Z",
+      "side": 1,
+      "message": "Yes to both.",
+      "parentUuid": "620acd07_fce6c66c",
+      "range": {
+        "startLine": 671,
+        "startChar": 13,
+        "endLine": 671,
+        "endChar": 27
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e35354d0_cbeea27f",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 6
@@ -195,6 +290,30 @@
       "writtenOn": "2023-01-30T16:18:26Z",
       "side": 1,
       "message": "Perhaps it\u0027s worth noting that we do not expect this to ever show a signal, and that if we do see this signal high, it\u0027s indicating a bug?",
+      "range": {
+        "startLine": 695,
+        "startChar": 0,
+        "endLine": 696,
+        "endChar": 29
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "12f9cf43_af6890e1",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 696,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-01-30T21:36:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e35354d0_cbeea27f",
       "range": {
         "startLine": 695,
         "startChar": 0,
