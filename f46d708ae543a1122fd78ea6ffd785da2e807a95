@@ -161,6 +161,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "15c23a22_b69bc3c5",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-01-31T01:59:53Z",
+      "side": 1,
+      "message": "In this context of \"global\" network service availability, we\u0027d boil this down in software and log the maximum.",
+      "parentUuid": "1313c7bd_8d2ca1ce",
+      "range": {
+        "startLine": 593,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 0
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ef9729dc_517d1023",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 6
@@ -232,6 +256,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e2c5d7a3_12e9be21",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-01-31T01:59:53Z",
+      "side": 1,
+      "message": "In the context of the reachability component, default routes on an interface are selected here: \n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/reachability/core/src/lib.rs;l\u003d621-625;drc\u003d1f7aa99a26ec8419b9dd4f2ce1338cdfa94d3279",
+      "parentUuid": "174f89ee_8feb8741",
+      "range": {
+        "startLine": 652,
+        "startChar": 0,
+        "endLine": 654,
+        "endChar": 0
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "620acd07_fce6c66c",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 6
@@ -267,6 +315,30 @@
       "side": 1,
       "message": "Yes to both.",
       "parentUuid": "620acd07_fce6c66c",
+      "range": {
+        "startLine": 671,
+        "startChar": 13,
+        "endLine": 671,
+        "endChar": 27
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e8e9ddb7_b34678da",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-01-31T01:59:53Z",
+      "side": 1,
+      "message": "Recommend reword to \"if both were previously true\" to make that clearer",
+      "parentUuid": "671fc73b_13c66738",
       "range": {
         "startLine": 671,
         "startChar": 13,
