@@ -87,6 +87,24 @@
       "parentUuid": "f5889c46_3e2dae7a",
       "revId": "78213fb9b196956a1e342f2eb1392ed217d98f74",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9f77ed0_763adc81",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-01-31T18:51:01Z",
+      "side": 1,
+      "message": "I don\u0027t have permission: https://screenshot.googleplex.com/3PqjXADR96X8NPv",
+      "parentUuid": "1233617a_87e94080",
+      "revId": "78213fb9b196956a1e342f2eb1392ed217d98f74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
