@@ -16,6 +16,24 @@
       "message": "Are you sure this won\u0027t trigger the synchronization automation to update this file in a loop again?",
       "revId": "78213fb9b196956a1e342f2eb1392ed217d98f74",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ac284c2_abd3d597",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63144
+      },
+      "writtenOn": "2023-01-31T01:44:52Z",
+      "side": 1,
+      "message": "Fortunately in this instance I am very sure.\n\n1. The system only listens to changes with METADATA.textproto in it, which this does not.\n\n2. The system is currently totally drained.\n\n3. I’m going to purge the messages that are waiting in the pub/sub queue before I undrain, so we will start from a clean slate again. Even if the system would have picked it up for some terrible reason it won’t happen as the trigger message will be deleted. balance/cflewis",
+      "tag": "mailMessageId\u003d\u003cCAAfRv6Gwrv7xKRNoVq+NwB9SNULmRcAUcPZrbG\u003dL9GZnMC5+Hg@mail.gmail.com\u003e",
+      "revId": "78213fb9b196956a1e342f2eb1392ed217d98f74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
