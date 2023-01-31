@@ -52,6 +52,23 @@
       "parentUuid": "691342f5_61a191d8",
       "revId": "78213fb9b196956a1e342f2eb1392ed217d98f74",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5889c46_3e2dae7a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-01-31T18:11:57Z",
+      "side": 1,
+      "message": "I don\u0027t have permission to vote on this change. I\u0027m not sure if that is new today, or if I just didn\u0027t notice it yesterday.",
+      "revId": "78213fb9b196956a1e342f2eb1392ed217d98f74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
