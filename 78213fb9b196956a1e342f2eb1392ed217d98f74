@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "691342f5_61a191d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-01-31T01:28:56Z",
+      "side": 1,
+      "message": "Are you sure this won\u0027t trigger the synchronization automation to update this file in a loop again?",
+      "revId": "78213fb9b196956a1e342f2eb1392ed217d98f74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
