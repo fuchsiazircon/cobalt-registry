@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3808209a_aa14c673",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2023-02-01T19:15:13Z",
+      "side": 1,
+      "message": "LGTM % one question",
+      "revId": "b21119c9ae368b59d90eda76f188b18e9ec00d14",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ea0df9d_a8f63a30",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 17275
+      },
+      "writtenOn": "2023-02-01T19:15:13Z",
+      "side": 1,
+      "message": "This looks duplicated with a2dp_codec_availability_migrated, although that one is split by board_name and product_name and this one isn\u0027t.  Can we remove one?  I don\u0027t think we are actually using both.",
+      "revId": "b21119c9ae368b59d90eda76f188b18e9ec00d14",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
