@@ -39,7 +39,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 #####################################################################
@@ -75,7 +75,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 
@@ -121,7 +121,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 #####################################################################
@@ -152,39 +152,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
-
-
-#####################################################################
-# a2dp_remote_codec_availability
-#
-# Log an event with a given codec event code if that codec is available
-# on the remote peer when an A2DP connection is initiated.
-#####################################################################
-- id: 107
-  metric_name: a2dp_remote_codec_availability_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: "codec"
-      event_codes: *a2dp_codec_dimension
-      max_event_code: 8
-  reports:
-    #####################################################################
-    # a2dp_remote_codec_availability
-    #
-    # Generate a histogram where the buckets are bluetooth codecs and
-    # the frequency is measured in terms of availability on the remote
-    # peer when an A2DP connection is initiated
-    #####################################################################
-    - report_name: a2dp_remote_codec_availability
-      id: 1
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/12/29"
-
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # a2dp_stream_duration_in_seconds
@@ -246,7 +214,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # bt_host_adapter_event
@@ -314,7 +282,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # bt_host_peer_bonding_event
@@ -359,7 +327,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # bt_host_peer_connection_event
@@ -411,7 +379,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 #####################################################################
@@ -432,7 +400,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avrcp_connections
@@ -472,7 +440,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avrcp_errors
@@ -497,7 +465,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avrcp_remote_peer_capabilities
@@ -526,7 +494,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avrcp_distinct_remote_peer_capabilities
@@ -548,7 +516,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # paired_devices_total
@@ -927,4 +895,4 @@ metric_definitions:
     expiration_date: "2024/01/12"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,107]
