@@ -39,7 +39,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 #####################################################################
@@ -75,7 +75,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 
@@ -121,7 +121,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 #####################################################################
@@ -152,7 +152,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 #####################################################################
@@ -183,7 +183,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 #####################################################################
@@ -246,7 +246,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # bt_host_adapter_event
@@ -314,7 +314,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # bt_host_peer_bonding_event
@@ -359,7 +359,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # bt_host_peer_connection_event
@@ -411,7 +411,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 
 #####################################################################
@@ -432,7 +432,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avrcp_connections
@@ -472,7 +472,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avrcp_errors
@@ -497,7 +497,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avrcp_remote_peer_capabilities
@@ -526,7 +526,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avrcp_distinct_remote_peer_capabilities
@@ -548,7 +548,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/12/29"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # paired_devices_total
