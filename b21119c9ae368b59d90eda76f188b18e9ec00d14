@@ -33,6 +33,24 @@
       "message": "This looks duplicated with a2dp_codec_availability_migrated, although that one is split by board_name and product_name and this one isn\u0027t.  Can we remove one?  I don\u0027t think we are actually using both.",
       "revId": "b21119c9ae368b59d90eda76f188b18e9ec00d14",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9fdd0f0_72ece219",
+        "filename": "fuchsia/bluetooth/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 29349
+      },
+      "writtenOn": "2023-02-03T18:14:54Z",
+      "side": 1,
+      "message": "SGTM. It looks like only a2dp_codec_availability is used in the codebase. I\u0027ve removed this one.",
+      "parentUuid": "7ea0df9d_a8f63a30",
+      "revId": "b21119c9ae368b59d90eda76f188b18e9ec00d14",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
