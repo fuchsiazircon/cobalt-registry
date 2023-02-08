@@ -89,6 +89,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "93397319_3eb941ec",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-02-08T20:42:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d6d1db26_d4fae015",
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9d0cb48c_8fdea51c",
@@ -173,6 +191,30 @@
       "side": 1,
       "message": "In this context of \"global\" network service availability, we\u0027d boil this down in software and log the maximum.",
       "parentUuid": "1313c7bd_8d2ca1ce",
+      "range": {
+        "startLine": 593,
+        "startChar": 0,
+        "endLine": 599,
+        "endChar": 0
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa589cc7_e46a6ea2",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 599,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-02-08T20:42:12Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "15c23a22_b69bc3c5",
       "range": {
         "startLine": 593,
         "startChar": 0,
@@ -278,6 +320,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "61754fa6_4a55d3aa",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 654,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-02-08T20:42:12Z",
+      "side": 1,
+      "message": "As discussed in chat, this metric will also log global state. Metric name is changed to included the word \"global\"",
+      "parentUuid": "e2c5d7a3_12e9be21",
+      "range": {
+        "startLine": 652,
+        "startChar": 0,
+        "endLine": 654,
+        "endChar": 0
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "620acd07_fce6c66c",
@@ -339,6 +405,30 @@
       "side": 1,
       "message": "Recommend reword to \"if both were previously true\" to make that clearer",
       "parentUuid": "671fc73b_13c66738",
+      "range": {
+        "startLine": 671,
+        "startChar": 13,
+        "endLine": 671,
+        "endChar": 27
+      },
+      "revId": "f46d708ae543a1122fd78ea6ffd785da2e807a95",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a27dde5f_e35eab6c",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 671,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-02-08T20:42:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e8e9ddb7_b34678da",
       "range": {
         "startLine": 671,
         "startChar": 13,
