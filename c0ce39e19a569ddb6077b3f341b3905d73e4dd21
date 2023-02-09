@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4a85811a_79bee65e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 15
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63704
+      },
+      "writtenOn": "2023-02-09T22:38:45Z",
+      "side": 1,
+      "message": "Thank you for working on this Kiet!",
+      "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
