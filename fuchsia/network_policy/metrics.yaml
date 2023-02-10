@@ -66,6 +66,39 @@ metric_definitions:
         report_type: FLEETWIDE_MEANS
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: fleetwide_histograms_minutely_buckets
+      id: 101
+      <<: &duration_metric_template__report_fleetwide_histograms_minutely_buckets
+        <<: &duration_metric_template__report_fleetwide_histograms
+          report_type: FLEETWIDE_HISTOGRAMS
+          privacy_level: NO_ADDED_PRIVACY
+          system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 60  # total of 1 hour
+            step_size: 60_000_000  # 1 minute
+          sparse_output: true
+    - report_name: fleetwide_histograms_15_minutely_buckets
+      id: 102
+      <<: &duration_metric_template__report_fleetwide_histograms_15_minutely_buckets
+        <<: *duration_metric_template__report_fleetwide_histograms
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 24  # total of 6 hours
+            step_size: 900_000_000  # 15 minutes
+          sparse_output: true
+    - report_name: fleetwide_histograms_hourly_buckets
+      id: 103
+      <<: &duration_metric_template__report_fleetwide_histograms_hourly_buckets
+        <<: *duration_metric_template__report_fleetwide_histograms
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 96  # total of 4 days
+            step_size: 3600_000_000  # 1 hour
+          sparse_output: true
 
 ###############################################################################
 # occurrence_metric_template
@@ -283,3 +316,31 @@ metric_definitions:
   reports:
     - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
+
+###############################################################################
+# reachability_lost_duration
+#
+# Log the duration from when reachability is lost until when reachability is
+# healthy. This metric is logged when reachability is recovered.
+###############################################################################
+- id: 108
+  metric_name: reachability_lost_duration
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/01/25"
+  metric_dimensions:
+    - *route_config_dim
+  <<: *duration_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_means
+      id: 100
+      <<: *duration_metric_template__report_fleetwide_means
+    - report_name: fleetwide_histograms_minutely_buckets
+      id: 101
+      <<: *duration_metric_template__report_fleetwide_histograms_minutely_buckets
+    - report_name: fleetwide_histograms_15_minutely_buckets
+      id: 102
+      <<: *duration_metric_template__report_fleetwide_histograms_15_minutely_buckets
+    - report_name: fleetwide_histograms_hourly_buckets
+      id: 103
+      <<: *duration_metric_template__report_fleetwide_histograms_hourly_buckets
