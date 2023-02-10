@@ -37,6 +37,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d8fc8310_04deaf31",
+        "filename": "fuchsia/network_policy/metrics.yaml",
+        "patchSetId": 15
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-02-10T23:00:13Z",
+      "side": 1,
+      "message": "At which # of buckets would Cobalt want someone to use `sparse_output` if possible? 100?\n\nI\u0027m gonna put the `sparse_output` flag here and just include the missing buckets back later in SQL. But it\u0027d be a bit easier if Cobalt were to generate a metadata table with the available buckets.",
+      "parentUuid": "84fbe4e3_955eb0f9",
+      "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a71fc9fd_366d5d6e",
         "filename": "fuchsia/network_policy/metrics.yaml",
         "patchSetId": 15
@@ -48,6 +66,24 @@
       "writtenOn": "2023-02-10T21:34:31Z",
       "side": 1,
       "message": "optional: same here with `sparse_output` flag",
+      "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3dd5ff96_6be4d461",
+        "filename": "fuchsia/network_policy/metrics.yaml",
+        "patchSetId": 15
+      },
+      "lineNbr": 234,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-02-10T23:00:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a71fc9fd_366d5d6e",
       "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -71,6 +107,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "90ac562a_f3e9c112",
+        "filename": "fuchsia/network_policy/metrics.yaml",
+        "patchSetId": 15
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-02-10T23:00:13Z",
+      "side": 1,
+      "message": "Changed names. Are they short enough now?",
+      "parentUuid": "56a0b8fe_24a688ab",
+      "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "f5db2601_72b92a86",
         "filename": "projects.yaml",
         "patchSetId": 15
@@ -82,6 +136,24 @@
       "writtenOn": "2023-02-10T21:34:31Z",
       "side": 1,
       "message": "update this to 19",
+      "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a017a0d5_bb76b0d9",
+        "filename": "projects.yaml",
+        "patchSetId": 15
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-02-10T23:00:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f5db2601_72b92a86",
       "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -99,6 +171,24 @@
       "writtenOn": "2023-02-10T21:34:31Z",
       "side": 1,
       "message": "before submitting this, you\u0027ll first need to add the project to the cobalt metadata file: http://go/cobalt-getting-started#create-or-choose-a-project",
+      "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0db3a4f3_e0b5af84",
+        "filename": "projects.yaml",
+        "patchSetId": 15
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-02-10T23:00:13Z",
+      "side": 1,
+      "message": "cl/508761374",
+      "parentUuid": "a32e5019_a747b259",
       "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
