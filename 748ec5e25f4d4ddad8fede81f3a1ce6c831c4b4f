@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "657630cc_2c7fa9c2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 18
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2023-02-10T23:39:32Z",
+      "side": 1,
+      "message": "+glamrock@ for privacy review",
+      "revId": "748ec5e25f4d4ddad8fede81f3a1ce6c831c4b4f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "93aabab6_e6116357",

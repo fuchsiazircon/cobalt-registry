@@ -53,6 +53,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5a115af7_94c063fb",
+        "filename": "fuchsia/network_policy/metrics.yaml",
+        "patchSetId": 15
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2023-02-10T23:39:32Z",
+      "side": 1,
+      "message": "We don\u0027t have a specific number for when its required, but typically we make an optional suggestion whenever the bucket count is 100 or more, and definitely require it if the number of buckets is in the 1000s or if there are a large number of dimension combinations.  The flag is also safe to flip at any time, so for some reports we\u0027ve left it off initially and turned it on later when we saw a large percentage of storage use corresponding to 0-count bucket rows.",
+      "parentUuid": "d8fc8310_04deaf31",
+      "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a71fc9fd_366d5d6e",
@@ -123,6 +141,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "45283254_7d11be67",
+        "filename": "fuchsia/network_policy/metrics.yaml",
+        "patchSetId": 15
+      },
+      "lineNbr": 246,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2023-02-10T23:39:32Z",
+      "side": 1,
+      "message": "I believe so, thanks!",
+      "parentUuid": "90ac562a_f3e9c112",
+      "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f5db2601_72b92a86",
@@ -189,6 +225,24 @@
       "side": 1,
       "message": "cl/508761374",
       "parentUuid": "a32e5019_a747b259",
+      "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad6ae692_db1672d5",
+        "filename": "projects.yaml",
+        "patchSetId": 15
+      },
+      "lineNbr": 131,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2023-02-10T23:39:32Z",
+      "side": 1,
+      "message": "lgtm\u0027d.  It will need to get submitted before this CL does, as it will block this CL\u0027s roll to our infra.",
+      "parentUuid": "0db3a4f3_e0b5af84",
       "revId": "c0ce39e19a569ddb6077b3f341b3905d73e4dd21",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
