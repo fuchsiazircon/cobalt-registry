@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1e7a7489_4abb1e84",
+        "filename": "fuchsia/network_policy/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 325,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-02-13T14:09:58Z",
+      "side": 1,
+      "message": "I think we ought to not specify what the criteria are for this. As we get better signals, we\u0027ll likely incorporate them so the meaning of this metric may change over time. Since this description is far from the source, I worry it may get outdated.\n\nI think it would make more sense in this case to have the description of the metric meaning closer to where the metric is produced.",
+      "range": {
+        "startLine": 323,
+        "startChar": 50,
+        "endLine": 325,
+        "endChar": 49
+      },
+      "revId": "6f24a9261227ec8b3fde2953acf4b1d753ac93a0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
