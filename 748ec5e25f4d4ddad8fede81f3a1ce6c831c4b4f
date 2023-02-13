@@ -33,6 +33,24 @@
       "message": "@antoniolinhart@google.com\n@dhobsd@google.com\n\nI have changed the unit of duration metrics from NANOSECONDS to MICROSECONDS. In fxr/801747, we\u0027ll define some histogram buckets where the `step_size` is uint32_t. If we were to stick with nanoseconds, we cannot even define 1-minute bucket size.",
       "revId": "748ec5e25f4d4ddad8fede81f3a1ce6c831c4b4f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab2e8e00_7a55bb72",
+        "filename": "fuchsia/network_policy/metrics.yaml",
+        "patchSetId": 18
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 30867
+      },
+      "writtenOn": "2023-02-13T14:11:28Z",
+      "side": 1,
+      "message": "SGTM, thanks. We don\u0027t need ultra-fine granularity for these things; we\u0027re unlikely to ever have anything we can observe at better than one second anyway.",
+      "parentUuid": "93aabab6_e6116357",
+      "revId": "748ec5e25f4d4ddad8fede81f3a1ce6c831c4b4f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
