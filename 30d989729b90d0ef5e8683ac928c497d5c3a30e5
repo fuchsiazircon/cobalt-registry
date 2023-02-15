@@ -16,6 +16,23 @@
       "message": "LGTM for privacy per the approval in https://b/issues/262433437#comment11",
       "revId": "30d989729b90d0ef5e8683ac928c497d5c3a30e5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ed86e0c_7143527e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63270
+      },
+      "writtenOn": "2023-02-15T21:09:47Z",
+      "side": 1,
+      "message": "Fixing approval.",
+      "revId": "30d989729b90d0ef5e8683ac928c497d5c3a30e5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
