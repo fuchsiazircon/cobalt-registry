@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd86e704_6789fc87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63270
+      },
+      "writtenOn": "2023-02-15T20:09:10Z",
+      "side": 1,
+      "message": "LGTM for privacy per the approval in https://b/issues/262433437#comment11",
+      "revId": "30d989729b90d0ef5e8683ac928c497d5c3a30e5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
