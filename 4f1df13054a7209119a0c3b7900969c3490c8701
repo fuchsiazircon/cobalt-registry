@@ -68,6 +68,23 @@
       "message": "LGTM for privacy.  The scope of the data is not concerning given the previous review at https://b/issues/262433437#comment11\n\nOf note, the configuration doesn\u0027t use additional privacy measures such as adding noise or computing aggregated values.  This is reasonable given the innocuous nature of the type of data.",
       "revId": "4f1df13054a7209119a0c3b7900969c3490c8701",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcc495bf_70b89ad8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 19
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63270
+      },
+      "writtenOn": "2023-02-15T21:13:00Z",
+      "side": 1,
+      "message": "Fixing approval.",
+      "revId": "4f1df13054a7209119a0c3b7900969c3490c8701",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
