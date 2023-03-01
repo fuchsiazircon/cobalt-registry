@@ -545,7 +545,7 @@ metric_definitions:
           step_size: 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/02/01"
 
 ###################################################################
 # bt_host_le_peer_disconnection_event
@@ -589,7 +589,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/02/01"
 
 ########################################################################
 # bt_host_bredr_peer_disconnection_event
@@ -634,7 +634,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/02/01"
 
 ########################################################################
 # a2dp_remote_peer_capabilities
@@ -664,7 +664,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/04/08"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avdtp_delay_report_in_nanoseconds
@@ -706,7 +706,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/04/08"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # avrcp_target_distinct_peer_player_capabilities
@@ -747,7 +747,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/09"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # fastpair_provider_pairing_status
@@ -796,7 +796,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/12"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # fastpair_provider_peer_request
@@ -853,7 +853,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/12"
+    expiration_date: "2024/02/01"
 
 #####################################################################
 # fastpair_provider_pairing_time_seconds
@@ -892,7 +892,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/12"
+    expiration_date: "2024/02/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,107]
