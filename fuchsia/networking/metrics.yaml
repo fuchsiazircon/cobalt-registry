@@ -22,7 +22,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: socket_count_max
       id: 1
@@ -61,7 +61,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: sockets_created
       id: 1
@@ -99,7 +99,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: sockets_destroyed
       id: 1
@@ -137,7 +137,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: packets_sent
       id: 1
@@ -164,7 +164,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: packets_received
       id: 1
@@ -191,7 +191,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: bytes_sent
       id: 1
@@ -218,7 +218,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: bytes_received
       id: 1
@@ -258,7 +258,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: tcp_connections_established_total
       id: 1
@@ -298,7 +298,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: tcp_connections_closed
       id: 1
@@ -337,7 +337,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: tcp_connections_reset
       id: 1
@@ -376,7 +376,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   reports:
     - report_name: tcp_connections_timed_out
       id: 1
@@ -415,7 +415,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   metric_dimensions:
     - dimension: configuration_from_ndpra
       event_codes:
@@ -452,7 +452,7 @@ metric_definitions:
   metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/01"
+    expiration_date: "2024/03/01"
   metric_dimensions:
     - dimension: dynamic_ipv6_address_source
       event_codes:
