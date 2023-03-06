@@ -18,6 +18,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e02f831d_65385be0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25261
+      },
+      "writtenOn": "2023-03-06T22:36:28Z",
+      "side": 1,
+      "message": "After this, I think we\u0027ll also need something like https://fuchsia-review.googlesource.com/c/fuchsia/+/814455",
+      "revId": "615a4c66409128d20ddfa2e9769c87383a58188a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "812ab5e7_a6a7ae75",
