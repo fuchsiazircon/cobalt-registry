@@ -57,7 +57,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/11"
+    expiration_date: "2024/03/05"
 
 ################################################################################
 # audio_overflow_duration
@@ -95,7 +95,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/11"
+    expiration_date: "2024/03/05"
 
 ################################################################################
 # audio_underflow_duration
@@ -125,7 +125,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/11"
+    expiration_date: "2024/03/05"
 
 ################################################################################
 # audio_time_since_last_overflow_or_session_start
@@ -160,7 +160,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/11"
+    expiration_date: "2024/03/05"
 
 ################################################################################
 # audio_time_since_last_underflow_or_session_start
@@ -195,7 +195,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/11"
+    expiration_date: "2024/03/05"
 
 ################################################################################
 # audio_objects_created
@@ -242,7 +242,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/10/11"
+    expiration_date: "2024/03/05"
 
 ################################################################################
 # stream_processor_events_2
@@ -414,7 +414,7 @@ metric_definitions:
     #   system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/08/18"
+    expiration_date: "2024/03/05"
 
 ################################################################################
 # audio_thermal_state_duration
@@ -435,6 +435,7 @@ metric_definitions:
         0: normal
         1: state_1
         2: state_2
+        3: state_3
   reports:
     - report_name: audio_thermal_state_duration_stats
       id: 1
@@ -444,7 +445,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/08"
+    expiration_date: "2024/03/05"
 
 ################################################################################
 # audio_thermal_state_transitions
@@ -475,7 +476,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/12/08"
+    expiration_date: "2024/03/05"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12]
