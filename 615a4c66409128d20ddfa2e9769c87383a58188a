@@ -104,6 +104,24 @@
       "parentUuid": "207c151c_053af4d5",
       "revId": "615a4c66409128d20ddfa2e9769c87383a58188a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "146c8220_b6f62fa3",
+        "filename": "fuchsia/media/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 448,
+      "author": {
+        "id": 24204
+      },
+      "writtenOn": "2023-03-06T23:03:44Z",
+      "side": 1,
+      "message": "LG",
+      "parentUuid": "f5191bbb_f6778ab7",
+      "revId": "615a4c66409128d20ddfa2e9769c87383a58188a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
