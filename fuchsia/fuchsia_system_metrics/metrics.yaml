@@ -56,22 +56,6 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       privacy_level: NO_ADDED_PRIVACY
       #####################################################################
-      # DEPRECATED: fuchsia_unique_device_counts_expedited
-      #
-      # Since fuchsia_unique_device_counts was made expedited, this report
-      # is identical to it. It can be removed once there is no need for the
-      # data in it any more.
-      #####################################################################
-    - report_name: fuchsia_unique_device_up_counts_expedited
-      id: 6
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_FIRST
-      local_aggregation_procedure: AT_LEAST_ONCE
-      local_aggregation_period: WINDOW_1_DAY
-      expedited_sending: true
-      system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
-      #####################################################################
       # fuchsia_up_ping
       #
       # We count the number of pings without the on-device aggregation.
@@ -141,6 +125,8 @@ metric_definitions:
       local_aggregation_period: WINDOW_30_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       privacy_level: NO_ADDED_PRIVACY
+  # Deleted report IDs that must not be reused.
+  deleted_report_ids: [6]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/04"
