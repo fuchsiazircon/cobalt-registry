@@ -455,6 +455,55 @@ metric_definitions:
       max_release_stage: GA
       expiration_date: "2023/08/01"
 
+- id: 341
+  metric_name: active_scan_requested_for_policy_api
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: active_scan_ssids_requested
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTen
+        4: ElevenToTwenty
+        5: TwentyOneToFifty
+        6: FiftyOneToOneHundred
+        7: OneHundredAndOneOrMore
+      max_event_code: 7
+  reports:
+    ############################################################################
+    # We report the number of unique devices which attempted an active scan
+    # to find a saved network during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: active_scan_ssids_requested_for_policy_api_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: active_scan_ssids_requested_for_policy_api_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # We report the total number of active scan attempts to find a saved network.
+    ############################################################################
+    - report_name: active_scan_ssids_requested_for_policy_api_counts
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2023/08/01"
+
 ##############################
 ### 9XX - Template definitions
 ##############################
