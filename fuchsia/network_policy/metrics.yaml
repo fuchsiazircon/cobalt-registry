@@ -272,8 +272,8 @@ metric_definitions:
 # Log whenever Internet is available, but the gateway neither responds to ping
 # nor discoverable via ARP/ND.
 #
-# We do not expect to ever see this situation. Thus, if the count is high for
-# this metric, it indicates the likelihood of a bug.
+# This metric effectively measures how often reachability actively discovers
+# network recovery.
 ###############################################################################
 - id: 105
   metric_name: internet_available_gateway_lost
