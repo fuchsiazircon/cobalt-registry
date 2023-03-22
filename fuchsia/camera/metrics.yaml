@@ -224,6 +224,7 @@ metric_definitions:
         1: Config0
         2: Config1
         3: Config2
+        4: Config3
     - dimension: StreamIndex
       event_codes:
         0: NotApplicable
