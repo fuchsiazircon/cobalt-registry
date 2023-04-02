@@ -88,6 +88,8 @@ metric_definitions:
         68: "Fxfs"
         69: "SceneManager"
         70: "Gazelle"
+        71: "Netsvc"
+        72: "Storage"
   reports:
     - report_name: memory_bucket_bytes_per_hour_max
       id: 1
