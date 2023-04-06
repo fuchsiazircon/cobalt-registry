@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "881786e7_00a66e18",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-04-06T23:44:32Z",
+      "side": 1,
+      "message": "Looks like there are validation errors on these new string-based poisson privacy reports.\n\nhttps://logs.chromium.org/logs/fuchsia/buildbucket/cr-buildbucket/8784522252402623329/+/u/check_config/stdout\n\nI\u0027m not sure how to set the string_sketch_params. Maybe they were set automatically for the old non-Poisson privacy enabled reports? If not, then consult with Alex about how to set them.",
+      "range": {
+        "startLine": 99,
+        "startChar": 6,
+        "endLine": 99,
+        "endChar": 39
+      },
+      "revId": "c6cbd27cdf7838b1c87fa56e5c3b1546ec799691",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
