@@ -22,6 +22,30 @@
       },
       "revId": "c6cbd27cdf7838b1c87fa56e5c3b1546ec799691",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "374d3fd5_5da4e305",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2023-04-07T00:00:45Z",
+      "side": 1,
+      "message": "I think they are set automatically set for non-Poisson privacy reports. The plx query shows for the string based reports the string_sketch_params value are \n```\n{\n  num_hashes: 5,\n  num_cells_per_hash: 10\n}\n```\n\nI will consult with Alex to confirm it.",
+      "parentUuid": "881786e7_00a66e18",
+      "range": {
+        "startLine": 99,
+        "startChar": 6,
+        "endLine": 99,
+        "endChar": 39
+      },
+      "revId": "c6cbd27cdf7838b1c87fa56e5c3b1546ec799691",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
