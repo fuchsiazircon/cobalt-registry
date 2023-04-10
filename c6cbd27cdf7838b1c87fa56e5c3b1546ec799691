@@ -46,6 +46,30 @@
       },
       "revId": "c6cbd27cdf7838b1c87fa56e5c3b1546ec799691",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "376d6caa_26af1e4d",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2023-04-10T20:02:05Z",
+      "side": 1,
+      "message": "According to https://chat.google.com/room/AAAAzdo9qhA/9_lC4PKYAeY, since it is for testing, keep the value as it was auto-set for non-Poisson privacy is fine.",
+      "parentUuid": "374d3fd5_5da4e305",
+      "range": {
+        "startLine": 99,
+        "startChar": 6,
+        "endLine": 99,
+        "endChar": 39
+      },
+      "revId": "c6cbd27cdf7838b1c87fa56e5c3b1546ec799691",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
