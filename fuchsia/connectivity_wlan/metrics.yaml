@@ -328,6 +328,22 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    ############################################################################
+    # Unique device histogram of connect reasons per day
+    ############################################################################
+    - report_name: device_daily_occurrence_histogram
+      id: 4
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          step_multiplier: 2
+          num_buckets: 10
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/08/01"
@@ -1022,6 +1038,122 @@ metric_definitions:
   <<: *device_string_counts_metric_template__metric_portion
   reports:
     - *device_string_counts_metric_template__default_report_1
+
+###############################################################################
+# occurrence_metric_template
+#
+# Setup for metrics that count occurrences, as well as the anchors for
+# compatible reports. No default report is included.
+###############################################################################
+- id: 918
+  metric_name: occurrence_metric_template
+  <<: &occurrence_metric_template__metric_portion
+    metric_type: OCCURRENCE
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    <<: *ga_release_metadata
+  reports:
+    - report_name: fleetwide_occurrence_counts
+      id: 100
+      <<: &occurrence_metric_template__report_fleetwide_occurrence_counts
+        report_type: FLEETWIDE_OCCURRENCE_COUNTS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_daily_occurrence_histograms
+      id: 101
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      <<: &occurrence_metric_template__report_device_daily_occurrence_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+###############################################################################
+# integer_metric_template
+#
+# Setup for metrics that count occurrences, as well as the anchors for
+# compatible reports. No default report is included.
+###############################################################################
+- id: 919
+  metric_name: integer_metric_template
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "example_units"
+  <<: &integer_metric_template__metric_portion
+    metric_type: INTEGER
+    metric_semantics: [NETWORK_COMMUNICATION]
+    <<: *ga_release_metadata
+  reports:
+    - report_name: fleetwide_histogram
+      id: 100
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      <<: &integer_metric_template__report_fleetwide_histograms
+        report_type: FLEETWIDE_HISTOGRAMS
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_daily_median_histogram
+      id: 101
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      <<: &integer_metric_template__report_device_daily_median_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_procedure: MEDIAN
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_daily_mean_histogram
+      id: 102
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      <<: &integer_metric_template__report_device_daily_mean_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_procedure: MEAN
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_daily_max_histogram
+      id: 103
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      <<: &integer_metric_template__report_device_daily_max_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_procedure: MAX_PROCEDURE
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: device_daily_min_histogram
+      id: 104
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      <<: &integer_metric_template__report_device_daily_min_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_procedure: MIN_PROCEDURE
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
 ##########################
 ### 1XXX - Quality metrics
@@ -2880,6 +3012,519 @@ metric_definitions:
   metric_name: device_connected_to_ap_oui_2
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
   <<: *device_string_counts_metric_template
+
+##############################
+### 6XXX - Connection Selection Metrics
+##############################
+
+################################################################################
+# Unique device histogram of connect request count per day - dimensionless
+#
+# * Bucketed exponentially, starting at 0, then (1 + 2^n) from 0-10, up to 1025+
+# * Logged when a non-retry connection attempt is made (i.e. manual FIDL
+# request, new saved network, or idle interface auto-connect)
+################################################################################
+- id: 6000
+  metric_name: policy_connection_attempts
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histogram
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        &exponential_base2plus1_0_to_1025_int_buckets
+          exponential:
+            floor: 0
+            initial_step: 1
+            step_multiplier: 2
+            num_buckets: 10
+
+################################################################################
+# Unique device histogram of manual FIDL connect requests that occur shortly
+# after establishing a different connection - breakdown by reason code for
+# previous connection and dimensionless
+#
+# * Logged in client state machine connected_state when a new connect request is
+# received with reason FidlConnectRequest when the duration of current connection
+# is short
+################################################################################
+- id: 6001
+  metric_name: policy_fidl_connection_attempts_during_short_connection_detailed
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - &connect_reason_dim
+        dimension: connect_reason
+        event_codes:
+          1: RetryAfterDisconnectDetected
+          2: RetryAfterFailedConnectAttempt
+          3: FidlConnectRequest
+          4: ProactiveNetworkSwitch
+          5: RegulatoryChangeReconnect
+          6: IdleInterfaceAutoconnect
+          7: NewSavedNetworkAutoconnect
+        max_event_code: 7
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histogram
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        &fidl_connect_attempt_short_duration_int_buckets
+          linear:
+            floor: 0
+            num_buckets: 30
+            step_size: 1
+
+- id: 6002
+  metric_name: policy_fidl_connection_attempts_during_short_connection
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histogram
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        *fidl_connect_attempt_short_duration_int_buckets
+
+################################################################################
+# Unique device histogram of network selection count per day - dimensionless
+# and
+# Fleetwide occurrence count of networks selections per day - dimensionless
+#
+# * Bucketed exponentially, starting at 0, then (1 + 2^n) from 0-10, up to 1025+
+# * Logged when a network selection is queued
+################################################################################
+
+- id: 6100
+  metric_name: network_selection_count
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histogram
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
+    - id: 2
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+
+################################################################################
+# Fleetwide histogram of number of networks selected - dimensionless
+# and
+# Unique device histogram for [median|mean] number of networks selected -
+# dimensionless
+#
+# * Logged when a network selection result is returned
+################################################################################
+
+- id: 6101
+  metric_name: num_networks_selected
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "networks"
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        &networks_selected_int_buckets
+          linear:
+            floor: 0
+            num_buckets: 11
+            step_size: 1
+    - id: 2
+      report_name: device_daily_mean_histogram
+      <<: *integer_metric_template__report_device_daily_mean_histograms
+      int_buckets:
+        *networks_selected_int_buckets
+    - id: 3
+      report_name: device_daily_median_histogram
+      <<: *integer_metric_template__report_device_daily_median_histograms
+      int_buckets:
+        *networks_selected_int_buckets
+################################################################################
+# Unique device histogram of count of BSS selections per day - breakdown by reason
+# code and dimensionless
+# and
+# Fleetwide occurrence count of BSS selections per day - breakdown by reason code
+#
+# * Bucketed exponentially, starting at 0, then (1 + 2^n) from 0-10, up to 1025+
+# * Logged when a BSS selection is queued
+################################################################################
+
+- id: 6200
+  metric_name: bss_selection_count_detailed
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histogram
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
+    - id: 2
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+
+- id: 6201
+  metric_name: bss_selection_count
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histogram
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
+
+################################################################################
+# Fleetwide histogram of number of BSSs considered in each BSS selection per day
+# - breakdown by reason code
+#
+# * Logged during a BSS selection after candidates are collected
+################################################################################
+
+- id: 6202
+  metric_name: num_bss_considered_in_selection_detailed
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "BSSs"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - *connect_reason_dim
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        &bss_considered_int_buckets
+          linear:
+            floor: 0
+            num_buckets: 21
+            step_size: 1
+
+################################################################################
+# Unique device histogram of [median|mean|max] number of BSSs considered in BSS
+# selection per day - dimensionless
+#
+# * Logged during a BSS selection after candidates are collected
+################################################################################
+
+- id: 6203
+  metric_name: num_bss_considered_in_selection
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "BSSs"
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_mean_histogram
+      <<: *integer_metric_template__report_device_daily_mean_histograms
+      int_buckets:
+        *bss_considered_int_buckets
+    - id: 2
+      report_name: device_daily_median_histogram
+      <<: *integer_metric_template__report_device_daily_median_histograms
+      int_buckets:
+        *bss_considered_int_buckets
+    - id: 3
+      report_name: device_daily_max_histogram
+      <<: *integer_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        *bss_considered_int_buckets
+################################################################################
+# Fleetwide occurrence count of which GHz bands are present for the BSSs being
+# considered for selection.
+#
+# * Logged during BSS selection.
+################################################################################
+
+- id: 6204
+  metric_name: ghz_bands_available_in_bss_selection
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: bands
+      event_codes:
+        1: Band2Dot4GHz
+        2: Band5GHz
+        3: MultiBand
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+
+################################################################################
+# Fleetwide histogram of number of networks represented in BSS selection per day
+# - breakdown by reason code
+# and
+# Unique device histogram of [mean|median|max] number of networks represented in
+# BSS selection per day - breakdown by reason code
+#
+# * Logged at the start of BSS selection
+################################################################################
+
+- id: 6205
+  metric_name: num_networks_represented_in_bss_selection
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "networks"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - *connect_reason_dim
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        *networks_selected_int_buckets
+    - id: 2
+      report_name: device_daily_mean_histogram
+      <<: *integer_metric_template__report_device_daily_mean_histograms
+      int_buckets:
+        *networks_selected_int_buckets
+    - id: 3
+      report_name: device_daily_median_histogram
+      <<: *integer_metric_template__report_device_daily_median_histograms
+      int_buckets:
+        *networks_selected_int_buckets
+    - id: 4
+      report_name: device_daily_max_histogram
+      <<: *integer_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 30
+          step_size: 1
+
+################################################################################
+# Fleetwide histogram of average score for connection - breakdown by short/long
+# duration
+# and
+# Unique device histogram of [mean|median] score for connection - breakdown by
+# short/long duration
+#
+# * Logged at either disconnect time (with ShortDuration event code) or the long
+# duration threshold time (with LongDuration event code), whichever comes first
+################################################################################
+
+- id: 6300
+  metric_name: connection_score_average
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "score"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: duration
+      event_codes:
+        1: ShortDuration
+        2: LongDuration
+      max_event_code: 2
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        &connection_score_int_buckets
+          linear:
+            floor: 0
+            num_buckets: 101
+            step_size: 1
+    - id: 2
+      report_name: device_daily_mean_histogram
+      <<: *integer_metric_template__report_device_daily_mean_histograms
+      int_buckets:
+        *connection_score_int_buckets
+    - id: 3
+      report_name: device_daily_median_histogram
+      <<: *integer_metric_template__report_device_daily_median_histograms
+      int_buckets:
+        *connection_score_int_buckets
+
+################################################################################
+# Fleetwide histogram of score for all scored candidates - breakdown by reason
+# code
+# and
+# Unique device histogram of [median|mean] score for all scored candidates -
+# breakdown by reason code.
+#
+# * Logged at the end of BSS selection
+################################################################################
+
+- id: 6301
+  metric_name: bss_candidate_score
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "score"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - *connect_reason_dim
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        *connection_score_int_buckets
+    - id: 2
+      report_name: device_daily_mean_histogram
+      <<: *integer_metric_template__report_device_daily_mean_histograms
+      int_buckets:
+        *connection_score_int_buckets
+    - id: 3
+      report_name: device_daily_median_histogram
+      <<: *integer_metric_template__report_device_daily_median_histograms
+      int_buckets:
+        *connection_score_int_buckets
+
+################################################################################
+# Fleetwide histogram of score for all selected candidates - breakdown by reason
+# code
+# and
+# Unique device histogram of [median|mean] score for all selected candidates -
+# breakdown by reason code.
+#
+# * Logged at the end of BSS selection
+################################################################################
+
+- id: 6302
+  metric_name: selected_bss_score
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "score"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - *connect_reason_dim
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        *connection_score_int_buckets
+    - id: 2
+      report_name: device_daily_mean_histogram
+      <<: *integer_metric_template__report_device_daily_mean_histograms
+      int_buckets:
+        *connection_score_int_buckets
+    - id: 3
+      report_name: device_daily_median_histogram
+      <<: *integer_metric_template__report_device_daily_median_histograms
+      int_buckets:
+        *connection_score_int_buckets
+
+################################################################################
+# Fleetwide histogram of delta between selected candidate and next highest
+# candidate - dimensionless
+# and
+# Unique device histogram of [median|mean] delta between selected candidate and
+# next highest candidate - dimensionless
+#
+# * Logged at end of BSS selection, iff at least two candidates
+################################################################################
+
+- id: 6303
+  metric_name: runner_up_candidate_score_delta
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "score_delta"
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        &connection_score_delta_int_buckets
+          linear:
+            floor: -100
+            num_buckets: 101
+            step_size: 2
+    - id: 2
+      report_name: device_daily_mean_histogram
+      <<: *integer_metric_template__report_device_daily_mean_histograms
+      int_buckets:
+        *connection_score_delta_int_buckets
+    - id: 3
+      report_name: device_daily_median_histogram
+      <<: *integer_metric_template__report_device_daily_median_histograms
+      int_buckets:
+        *connection_score_delta_int_buckets
+
+################################################################################
+# Fleetwide histogram of delta between highest 5GHz and highest 2.4GHz
+# candidate - breakdown by reason code
+#
+# * Logged at end of BSS selection, iff there is at least one 5GHz candidate and
+# one 2.4GHz candidate
+################################################################################
+- id: 6304
+  metric_name: best_candidates_ghz_score_delta
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "score_delta"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - *connect_reason_dim
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        *connection_score_delta_int_buckets
+
+################################################################################
+# Fleetwide histogram of average score delta after connection - breakdown by
+# initial score AND time
+#
+# * Logged at connect_time + 30 seconds, iff connection duration reaches 30s
+################################################################################
+- id: 6305
+  metric_name: average_score_delta_after_connection_by_initial_score
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "score_delta"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: initial_score
+      event_codes:
+        1: 0To20
+        2: 21To40
+        3: 41To60
+        4: 61To80
+        5: 81To100
+      max_event_code: 5
+    - dimension: time_since_connect
+      event_codes:
+        1: OneSecond
+        2: FiveSeconds
+        3: TenSeconds
+        4: ThirtySeconds
+      max_event_code: 4
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        *connection_score_delta_int_buckets
+
+
+################################################################################
+# Fleetwide histogram of average score delta before disconnect - breakdown by
+# final score AND time
+#
+# * Logged at disconnect time, iff connection duration was at least 30s
+################################################################################
+- id: 6306
+  metric_name: average_score_delta_before_disconnect_by_final_score
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "score_delta"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: final_score
+      event_codes:
+        1: 0To20
+        2: 21To40
+        3: 41To60
+        4: 61To80
+        5: 81To100
+      max_event_code: 5
+    - dimension: time_until_disconnect
+      event_codes:
+        1: OneSecond
+        2: FiveSeconds
+        3: TenSeconds
+        4: ThirtySeconds
+      max_event_code: 4
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        *connection_score_delta_int_buckets
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,100,101,102,103,110,111,112,113,114,116,117,120,121,130,131,132,134,140,141,142,143,144,150,151,160,161,170,171,172,173,174,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,230,231,232,233,240,241,242,243,244,245,250,251,260,261,262,263,300,301,302,303,304,305,306,307,308,310,311,312,313,314,315,316,317,318,319,320,400,401,4016,4017]
