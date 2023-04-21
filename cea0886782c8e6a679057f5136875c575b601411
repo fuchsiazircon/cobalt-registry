@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75173141_380cffb3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-21T19:53:51Z",
+      "side": 1,
+      "message": "Thanks for reviewing! Feel free to TAL now, or wait until I\u0027ve put in the implementations in the next CL",
+      "revId": "cea0886782c8e6a679057f5136875c575b601411",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
