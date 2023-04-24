@@ -45,7 +45,6 @@ metric_definitions:
       id: 4
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Max is 1 error per second.
       min_value: 0
       max_value: 3600
@@ -96,7 +95,6 @@ metric_definitions:
       id: 5
       report_type: STRING_COUNTS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       string_sketch_params: {num_hashes: 5, num_cells_per_hash: 10}
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
@@ -117,7 +115,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_STRING_COUNTS
       system_profile_selection: SELECT_LAST
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       string_sketch_params: {num_hashes: 5, num_cells_per_hash: 10}
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
@@ -168,7 +165,6 @@ metric_definitions:
       id: 7
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -200,7 +196,6 @@ metric_definitions:
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -227,7 +222,6 @@ metric_definitions:
       id: 9
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -282,7 +276,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_COUNTS
       system_profile_selection: SELECT_LAST
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -336,7 +329,6 @@ metric_definitions:
       id: 7
       report_type: FLEETWIDE_MEANS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -375,7 +367,6 @@ metric_definitions:
       local_aggregation_procedure: MEAN
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -445,7 +436,6 @@ metric_definitions:
       id: 7
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -482,7 +472,6 @@ metric_definitions:
       id: 8
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -511,7 +500,6 @@ metric_definitions:
       id: 9
       report_type: FLEETWIDE_MEANS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -580,7 +568,6 @@ metric_definitions:
       id: 7
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -617,7 +604,6 @@ metric_definitions:
       id: 8
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -646,7 +632,6 @@ metric_definitions:
       id: 9
       report_type: FLEETWIDE_MEANS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -704,7 +689,6 @@ metric_definitions:
       id: 3
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -760,7 +744,6 @@ metric_definitions:
       id: 3
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -813,7 +796,6 @@ metric_definitions:
       id: 3
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
@@ -871,7 +853,6 @@ metric_definitions:
       id: 3
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: LOW_PRIVACY
-      use_poisson_mechanism_for_privacy: true
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
       num_index_points: 10
