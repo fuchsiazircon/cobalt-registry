@@ -16,6 +16,23 @@
       "message": "Added frousseau@ for owners review. Francois, feel free to fwd to another owner if you\u0027d prefer! Thanks!",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e4a4a539_35c39d08",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-25T21:30:28Z",
+      "side": 1,
+      "message": "Also, adding Kiet, our wifi metrics expert 😊. The design doc can be found at go/fuchsia-wlan:connection-selection-metrics-proposal, if you\u0027d rather leave comments there. Thanks, Kiet!",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
