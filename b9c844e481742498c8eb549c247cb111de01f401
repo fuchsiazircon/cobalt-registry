@@ -52,6 +52,29 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1650bcfd_6417e530",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2919,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-04-26T17:59:39Z",
+      "side": 1,
+      "message": "fwiw I think we could have used total_occurrence_counts_template__report_device_daily_occurrence_histograms if it wasn\u0027t for the missing PRODUCT_NAME in the system profile field of that template\n\nFiled fxb/126161",
+      "range": {
+        "startLine": 2919,
+        "startChar": 11,
+        "endLine": 2919,
+        "endChar": 61
+      },
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0f4d6f63_d0220a09",
