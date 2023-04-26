@@ -52,6 +52,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f058502_4898513f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T18:13:22Z",
+      "side": 1,
+      "message": "Correction: for the 1st report, do `fleetwide_occurrence_counts` instead of `device_daily_sum_numeric_stats`",
+      "parentUuid": "7f8e5800_696550ef",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": false,
       "key": {
         "uuid": "1650bcfd_6417e530",
@@ -65,6 +83,30 @@
       "writtenOn": "2023-04-26T17:59:39Z",
       "side": 1,
       "message": "fwiw I think we could have used total_occurrence_counts_template__report_device_daily_occurrence_histograms if it wasn\u0027t for the missing PRODUCT_NAME in the system profile field of that template\n\nFiled fxb/126161",
+      "range": {
+        "startLine": 2919,
+        "startChar": 11,
+        "endLine": 2919,
+        "endChar": 61
+      },
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc2f1958_572a1cb3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2919,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T18:13:22Z",
+      "side": 1,
+      "message": "On Cobalt side, it\u0027s okay to add new system profile field to an existing report, right?\n\nThe scripts we use to consume the data should still work fine with PRODUCT_NAME included. And even if they don\u0027t, we can update them.\n\nSo if the answer to the above question is yes, then @haydennix, you can definitely reuse `total_occurrence_counts_template` instead of defining `occurrence_metric_template` like suggested in the other comment, unless you want to limit the blast radius of this CL.\n\nI plan to do a pass to clean up the existing templates and fix fxb/126161 later on.",
+      "parentUuid": "1650bcfd_6417e530",
       "range": {
         "startLine": 2919,
         "startChar": 11,
