@@ -33,6 +33,222 @@
       "message": "Also, adding Kiet, our wifi metrics expert 😊. The design doc can be found at go/fuchsia-wlan:connection-selection-metrics-proposal, if you\u0027d rather leave comments there. Thanks, Kiet!",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f8e5800_696550ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "YAML anchors should be managed differently. Cobalt team had given us feedbacks in the past that too many anchors make it hard for them to do review. So for the most part we have followed the convention of defining template anchors `template__metric_portion` and `template__report_*`. This allows reviewers to first review the template and then just check that metric definitions use anchors from the same template. It\u0027s okay to have other anchors, but try to limit them and follow the existing convention as much as possible.\n\nI would define these two templates in the 9XX section:\n\n```\n###############################################################################\n# occurrence_metric_template\n#\n# Setup for metrics that count occurrences, as well as the anchors for\n# compatible reports. No default report is included.\n###############################################################################\n- id: 918\n  metric_name: occurrence_metric_template\n  \u003c\u003c: \u0026occurrence_metric_template__metric_portion\n    metric_type: OCCURRENCE\n    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]\n    \u003c\u003c: *ga_release_metadata\n  reports:\n    - report_name: device_daily_sum_numeric_stats\n      id: 100\n      \u003c\u003c: \u0026occurrence_metric_template__report_device_daily_sum_numeric_stats\n        report_type: UNIQUE_DEVICE_NUMERIC_STATS\n        local_aggregation_period: WINDOW_1_DAY\n        privacy_level: NO_ADDED_PRIVACY\n        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]\n    - report_name: device_daily_sum_histograms\n      id: 101\n      int_buckets:\n        linear:\n          floor: 0\n          num_buckets: 10\n          step_size: 1\n      \u003c\u003c: \u0026occurrence_metric_template__report_device_daily_sum_histograms\n        report_type: UNIQUE_DEVICE_HISTOGRAMS\n        system_profile_selection: SELECT_LAST\n        local_aggregation_period: WINDOW_1_DAY\n        privacy_level: NO_ADDED_PRIVACY\n        system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]\n    - (do the same for other histogram types)\n\n###############################################################################\n# integer_metric_template\n#\n# Setup for metrics that count occurrences, as well as the anchors for\n# compatible reports. No default report is included.\n###############################################################################\n- id: 919\n  metric_name: integer_metric_template\n  \u003c\u003c: \u0026integer_metric_template__metric_portion\n    metric_type: INTEGER\n    metric_semantics: [NETWORK_COMMUNICATION]\n    \u003c\u003c: *ga_release_metadata\n  reports:\n    - (follow example above to define your median/mean/min/max histograms)\n```\n\nOther than the above, you just need anchors for the dimensions (follow example from `disconnect_sources_dim`) and the buckets for the score/score delta buckets.",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f4d6f63_d0220a09",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2929,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "Is this step size not a bit too large?",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "584d05e6_aa943c08",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2948,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "Start event code at 1 instead of 0",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9672aa40_62e8b233",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3011,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "This is logged when there\u0027s network selection result, right?",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "532570e5_e54f37e9",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3014,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "6101",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be9676bf_270e06eb",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3015,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "What does it mean for there to be more than \u003e1 networks selected?",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ed8683f_869d0be0",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3060,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "The bucketing here differs from what you define in your metrics",
+      "range": {
+        "startLine": 3058,
+        "startChar": 0,
+        "endLine": 3060,
+        "endChar": 0
+      },
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "597814be_8537f554",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3064,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "What does `bss_selection` mean here, and how does it differ from `bss_considered_in_selection`?",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a57fe6bb_7ef5dc2d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3226,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "If a network disconnects before the long duration threshold is reached, then it\u0027s logged with the ShortDuration event code?",
+      "range": {
+        "startLine": 3224,
+        "startChar": 0,
+        "endLine": 3226,
+        "endChar": 0
+      },
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a48aaae0_5b947fba",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3237,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "Start event code at 1 instead of 0.",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8b70a3fb_34a9e605",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3366,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "Do we have another metric for how often we even have a choice between 5GHz vs 2.4GHz candidates (vs when we don\u0027t?)",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e80a491a_f99c8a31",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3392,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-26T17:55:19Z",
+      "side": 1,
+      "message": "Have you thought about how you\u0027ll visualize this data? Metric with multiple dimensions can be hard to make use of.",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
