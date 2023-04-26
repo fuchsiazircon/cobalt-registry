@@ -119,6 +119,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d0361b88_bfbc691d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2919,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-04-26T22:29:34Z",
+      "side": 1,
+      "message": "Because of how Fuchsia is built today, a board and a channel will uniquely identify a Fuchsia product (except for the one lone device on dogfood-release with a user build). That\u0027s why it\u0027s safe to do IMO.\n\nFrom a Cobalt output table point of view, the rows will be different between old and new versions (defined as when the registry change happens), as the system profile will have 3 or 4 fields. Depending on how aggregation is done, some changes could be needed. If for instance it\u0027s already `GROUP BY BOARD, CHANNEL, VERSION` then it\u0027s all good.",
+      "parentUuid": "fc2f1958_572a1cb3",
+      "range": {
+        "startLine": 2919,
+        "startChar": 11,
+        "endLine": 2919,
+        "endChar": 61
+      },
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "0f4d6f63_d0220a09",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 3
