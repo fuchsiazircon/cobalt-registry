@@ -72,6 +72,24 @@
     {
       "unresolved": false,
       "key": {
+        "uuid": "6f23606f_af26e731",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "Thanks so much, this did make it a lot cleaner and easier to read.",
+      "parentUuid": "7f058502_4898513f",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
         "uuid": "1650bcfd_6417e530",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 3
@@ -141,6 +159,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "15122023_03ca10b3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2919,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "Whoops, should have read this before defining and using the `occurrence_metric_template` from the other comment. I\u0027ll leave it as is for now, since it should be an easy find/replace when fixing fxb/126161. Thanks both!",
+      "parentUuid": "d0361b88_bfbc691d",
+      "range": {
+        "startLine": 2919,
+        "startChar": 11,
+        "endLine": 2919,
+        "endChar": 61
+      },
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "0f4d6f63_d0220a09",
@@ -154,6 +196,24 @@
       "writtenOn": "2023-04-26T17:55:19Z",
       "side": 1,
       "message": "Is this step size not a bit too large?",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a874653_b81da5f2",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2929,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "Re-cap of chatting offline: I agree, the step_size is a bit large. I originally had 501 buckets with step_size 1, but wanted to reduce the number of buckets. Kiet recommending looking into exponential buckets, which I think work well for a number of these metrics. Updated.",
+      "parentUuid": "0f4d6f63_d0220a09",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -175,6 +235,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a38a0360_52dc7ca7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2948,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "584d05e6_aa943c08",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9672aa40_62e8b233",
@@ -188,6 +266,24 @@
       "writtenOn": "2023-04-26T17:55:19Z",
       "side": 1,
       "message": "This is logged when there\u0027s network selection result, right?",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f542631a_23b2aa3d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3011,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "Whoops, copy-pasta. Thanks!",
+      "parentUuid": "9672aa40_62e8b233",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -209,6 +305,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "85a16687_a5b7346e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3014,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "532570e5_e54f37e9",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "be9676bf_270e06eb",
@@ -222,6 +336,24 @@
       "writtenOn": "2023-04-26T17:55:19Z",
       "side": 1,
       "message": "What does it mean for there to be more than \u003e1 networks selected?",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fbf229ca_6abeec6e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3015,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "In our new connection selection scheme, network selection determines which networks we allow connection too, and then BSS selection can choose from the BSSs in all the selected networks.\n\nSo for example, if there are networks a, b, and c available, network selection may select a and b. That is essentially saying we have network-level reasons not to connect to network c, but no preference between a and b.",
+      "parentUuid": "be9676bf_270e06eb",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -249,6 +381,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e2f47d4d_5d39bf87",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3060,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "Thanks, meant to change these when I reduced the number of buckets for all the metrics. Updated. See prior reply about guidance on num_buckets.",
+      "parentUuid": "1ed8683f_869d0be0",
+      "range": {
+        "startLine": 3058,
+        "startChar": 0,
+        "endLine": 3060,
+        "endChar": 0
+      },
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "597814be_8537f554",
@@ -262,6 +418,24 @@
       "writtenOn": "2023-04-26T17:55:19Z",
       "side": 1,
       "message": "What does `bss_selection` mean here, and how does it differ from `bss_considered_in_selection`?",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c630c61b_3aaa3f48",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3064,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "`bss_selection` here if referring to the process, so \"how many BSS selections occur per day\".\n\n`bss_considered_in_selection` is the number of BSSs being decided between in each BSS selection. Tried to clarify the comments for each, lmk if you think it could use more!",
+      "parentUuid": "597814be_8537f554",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -289,6 +463,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "219f89f8_12c6fd47",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3226,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "Exactly. Clarified the doc comment.",
+      "parentUuid": "a57fe6bb_7ef5dc2d",
+      "range": {
+        "startLine": 3224,
+        "startChar": 0,
+        "endLine": 3226,
+        "endChar": 0
+      },
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a48aaae0_5b947fba",
@@ -302,6 +500,24 @@
       "writtenOn": "2023-04-26T17:55:19Z",
       "side": 1,
       "message": "Start event code at 1 instead of 0.",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0d633680_03860d87",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3237,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a48aaae0_5b947fba",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -323,6 +539,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7b2d5242_ee2dd3e0",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3366,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "We don\u0027t, great idea! I add a percentage one (the percentage of BSS selections that contain a 2.4GHz candidate, a 5GHz candidate, MulitBSS)",
+      "parentUuid": "8b70a3fb_34a9e605",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e80a491a_f99c8a31",
@@ -336,6 +570,24 @@
       "writtenOn": "2023-04-26T17:55:19Z",
       "side": 1,
       "message": "Have you thought about how you\u0027ll visualize this data? Metric with multiple dimensions can be hard to make use of.",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70a619d1_c3004bb3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3392,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-27T17:56:01Z",
+      "side": 1,
+      "message": "My thought was to have separate plots for for each `inital_score` dimension, then plot the score delta v. devices distribution for each of the `time_since_connect` dimensions. \n\nI agree, they\u0027re a little tedious, but I think we will want to be able to see the differences between connections with high initial scores and low initial scores.\n\nI also add a metric without the `initial score` dimension, which I think will be useful to view in a dashboard, and then save these multi-dimension ones for exploring deeper. LMK if you have any thoughts to make this more useful!",
+      "parentUuid": "e80a491a_f99c8a31",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
