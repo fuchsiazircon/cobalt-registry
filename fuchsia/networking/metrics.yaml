@@ -7,15 +7,18 @@ metric_definitions:
 ###############################################################################
 # fuchsia networking
 #
+# All metrics are logged every 10 minutes as a result of Sampler forwarding
+# Netstack's Inspect data.
 ###############################################################################
 
 ###############################################################################
 # socket_count_max
 #
-# Every minute we log the maximum number of open sockets observed on the system
-# during the previous minute-long period.
+# The number of open sockets on the system.
 ###############################################################################
 - id: 15
+  # NB: The max in the name is slightly misleading, as the fleetwide report
+  # does not perform a max aggregation.
   metric_name: socket_count_max
   metric_type: INTEGER
   metric_units_other: "sockets"
@@ -24,6 +27,7 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2024/03/01"
   reports:
+    # NB: The max in the name is a misnomer.
     - report_name: socket_count_max
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
@@ -53,7 +57,7 @@ metric_definitions:
 ###############################################################################
 # sockets_created
 #
-# Every minute we log the number of sockets created in the last minute.
+# The number of sockets created since boot.
 ###############################################################################
 - id: 28
   metric_name: sockets_created
@@ -68,12 +72,6 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
-        exponential:
-          floor: 0
-          num_buckets: 8
-          initial_step: 25
-          step_multiplier: 2
     - report_name: sockets_created_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -91,7 +89,7 @@ metric_definitions:
 ################################################################################
 # sockets_destroyed
 #
-# Every minute we log the number of sockets destroyed in the last minute.
+# The number of sockets destroyed since boot.
 ################################################################################
 - id: 29
   metric_name: sockets_destroyed
@@ -106,12 +104,6 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
-        exponential:
-          floor: 0
-          num_buckets: 8
-          initial_step: 25
-          step_multiplier: 2
     - report_name: sockets_destroyed_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -129,7 +121,7 @@ metric_definitions:
 ################################################################################
 # packets_sent
 #
-# Every minute we log the number of packets sent in the last minute.
+# The number of packets sent since boot.
 ################################################################################
 - id: 30
   metric_name: packets_sent
@@ -156,7 +148,7 @@ metric_definitions:
 ################################################################################
 # packets_received
 #
-# Every minute we log the number of packets received in the last period.
+# The number of packets received since boot.
 ################################################################################
 - id: 31
   metric_name: packets_received
@@ -183,7 +175,7 @@ metric_definitions:
 ################################################################################
 # bytes_sent
 #
-# Every minute we log the number of bytes sent in the last period.
+# The number of bytes sent since boot.
 ################################################################################
 - id: 32
   metric_name: bytes_sent
@@ -210,7 +202,7 @@ metric_definitions:
 ################################################################################
 # bytes_received
 #
-# Every minute we log the number of bytes received in the last period.
+# The number of bytes received since boot.
 ################################################################################
 - id: 33
   metric_name: bytes_received
@@ -237,8 +229,7 @@ metric_definitions:
 ################################################################################
 # tcp_connections_established_total
 #
-# Every minute we log the number of TCP connections established at the end of
-# the last period.
+# The number of TCP connections established.
 #
 # Such a metric, when viewed over time, would help us understand the number of
 # TCP connections that are building up in the system. A build-up can occur
@@ -247,7 +238,7 @@ metric_definitions:
 # application to initiate a close and on active close, waiting for certain
 # timeouts to trigger.
 #
-# This is different from the socket_count metric above as the socket close
+# This is different from the socket_count_max metric above as the socket close
 # and destruction triggered by the application is independent of the time TCP
 # connections actually linger in the stack.
 ################################################################################
@@ -289,8 +280,8 @@ metric_definitions:
 ################################################################################
 # tcp_connections_closed
 #
-# Every minute we log the number of established TCP connections that got closed
-# because of passive or active TCP close by applications in the last minute.
+# The number of established TCP connections that got closed because of passive
+# or active TCP close by applications since boot.
 ################################################################################
 - id: 34
   metric_name: tcp_connections_closed
@@ -305,12 +296,6 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
-        exponential:
-          floor: 0
-          num_buckets: 8
-          initial_step: 25
-          step_multiplier: 2
     - report_name: tcp_connections_closed_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -328,8 +313,8 @@ metric_definitions:
 ################################################################################
 # tcp_connections_reset
 #
-# Every minute we log the number of established TCP connections that got aborted
-# whenever a TCP RST was sent/received by the stack in the last period.
+# The number of established TCP connections that got aborted
+# whenever a TCP RST was sent/received by the stack since boot.
 ################################################################################
 - id: 35
   metric_name: tcp_connections_reset
@@ -344,12 +329,6 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
-        exponential:
-          floor: 0
-          num_buckets: 8
-          initial_step: 25
-          step_multiplier: 2
     - report_name: tcp_connections_reset_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -367,8 +346,8 @@ metric_definitions:
 ################################################################################
 # tcp_connections_timed_out
 #
-# Every minute we log the number of established TCP connections that got closed
-# because of TCP keepalive timeout expiry in the last period.
+# The number of established TCP connections that got closed
+# because of TCP keepalive timeout expiry since boot.
 ################################################################################
 - id: 36
   metric_name: tcp_connections_timed_out
@@ -383,12 +362,6 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      int_buckets:
-        exponential:
-          floor: 0
-          num_buckets: 8
-          initial_step: 25
-          step_multiplier: 2
     - report_name: tcp_connections_timed_out_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -406,8 +379,7 @@ metric_definitions:
 ###############################################################################
 # dhcp_v6_configuration
 #
-# Every minute, we log the DHCPv6 configurations we've observed in the last
-# minute.
+# The DHCPv6 configuration observed.
 ###############################################################################
 - id: 26
   metric_name: dhcp_v6_configuration
@@ -444,7 +416,7 @@ metric_definitions:
 ###############################################################################
 # available_dynamic_ipv6_address_config
 #
-# Every hour, logs whether IPv6 addresses are available via DHCPv6 and SLAAC.
+# Whether IPv6 addresses are available via DHCPv6 and SLAAC.
 ###############################################################################
 - id: 37
   metric_name: available_dynamic_ipv6_address_config
