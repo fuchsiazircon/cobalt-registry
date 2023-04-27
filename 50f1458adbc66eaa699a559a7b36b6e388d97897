@@ -1,0 +1,124 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac0ef6c9_026f64ce",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-27T21:00:56Z",
+      "side": 1,
+      "message": "The metrics here provide heuristics to help refine network selection. That said, have you all talked about what numbers we can use for the purpose of monitoring? It doesn\u0027t have to be part of this CL or even be done right now, but I\u0027d still like some simple quantities we can use for the Quality \u0026 Monitoring dashboard.",
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8991383a_c4f636fd",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3065,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-27T21:00:56Z",
+      "side": 1,
+      "message": "Nit: indent at the same level as the anchor",
+      "range": {
+        "startLine": 3055,
+        "startChar": 0,
+        "endLine": 3065,
+        "endChar": 0
+      },
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8350f772_5b5f1f01",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3074,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-27T21:00:56Z",
+      "side": 1,
+      "message": "Nit: You can definitely DRY some of the buckets here like you did with connection score and score delta buckets. Up to you, though.",
+      "range": {
+        "startLine": 3070,
+        "startChar": 0,
+        "endLine": 3074,
+        "endChar": 0
+      },
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "03386eb5_c97e04ba",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3271,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-27T21:00:56Z",
+      "side": 1,
+      "message": "Could you provide an example to illustrate what value you are going to log, given a BSS selection result?\n\nThis template could be a wrong one to use as it\u0027s intended for metrics that are logged once a day.",
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d326f977_1fd0e7e7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3275,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-27T21:00:56Z",
+      "side": 1,
+      "message": "Hmm, I would like to disambiguate this from 24GHz, even if there isn\u0027t 24GHz band for WiFi. Could you change this to `Band2_4GHz`? Alternatively, you can include quote and just do `\"2.4GHz\"`",
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8bf7a3ec_59e670f5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3305,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-27T21:00:56Z",
+      "side": 1,
+      "message": "Nit: to make it easier to read, put these two lines above the anchor, like you did in the template. Do the same for the other metrics like this one.",
+      "range": {
+        "startLine": 3303,
+        "startChar": 0,
+        "endLine": 3305,
+        "endChar": 0
+      },
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

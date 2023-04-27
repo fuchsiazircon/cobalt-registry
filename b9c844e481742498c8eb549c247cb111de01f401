@@ -590,6 +590,24 @@
       "parentUuid": "e80a491a_f99c8a31",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e59b9977_5de30017",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3392,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-04-27T21:00:56Z",
+      "side": 1,
+      "message": "I think it\u0027d be easier to manage if we just define a single fleetwide histogram rather than the three histograms you have, unless there are certain details you can\u0027t get otherwise. Then you can just define a single metric each with both dimensions, like what you had previously.\n\nWhen you are digging down to this level of detail, using report types with double-layered aggregations is tedious because we can generate too many combinations, that we risk getting lost in the noise.",
+      "parentUuid": "70a619d1_c3004bb3",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
