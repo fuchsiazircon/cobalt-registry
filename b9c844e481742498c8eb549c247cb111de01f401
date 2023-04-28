@@ -608,6 +608,24 @@
       "parentUuid": "70a619d1_c3004bb3",
       "revId": "b9c844e481742498c8eb549c247cb111de01f401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "465241dd_72293c59",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3392,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-28T18:58:38Z",
+      "side": 1,
+      "message": "That does make sense, I agree its getting a little tedious. My main concern with using the fleetwide histograms is that badly behaving devices (e.g. one that disconnects and reconnects every minute) will contribute to the metric significantly more than good devices. However, I think maybe in this case that its okay because we\u0027re only concerned with the 30 seconds after a connection and before a disconnect. I\u0027ll change it to fleetwide histogram, thanks!",
+      "parentUuid": "e59b9977_5de30017",
+      "revId": "b9c844e481742498c8eb549c247cb111de01f401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

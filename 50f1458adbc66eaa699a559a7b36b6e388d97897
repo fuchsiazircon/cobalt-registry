@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a76e1f5_307af512",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-28T18:58:38Z",
+      "side": 1,
+      "message": "Good point. I\u0027ll add this to my to-do list and create a section in go/fuchsia-wlan:connection-selection-metrics-proposal for some thresholds/monitoring quantities.\n\nFor some of these, we won\u0027t really have strong expectations for yet, the intention being to gather data on how things are acting now, and ensure that future changes don\u0027t have a negative impact.\n\nBut a few should have a reasonable threshold to watch for in Quality and Monitoring.",
+      "parentUuid": "ac0ef6c9_026f64ce",
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8991383a_c4f636fd",
@@ -31,6 +49,30 @@
       "writtenOn": "2023-04-27T21:00:56Z",
       "side": 1,
       "message": "Nit: indent at the same level as the anchor",
+      "range": {
+        "startLine": 3055,
+        "startChar": 0,
+        "endLine": 3065,
+        "endChar": 0
+      },
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "117da103_f3bbe770",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3065,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-28T18:58:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8991383a_c4f636fd",
       "range": {
         "startLine": 3055,
         "startChar": 0,
@@ -64,6 +106,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "43a890f6_3dee990b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3074,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-28T18:58:38Z",
+      "side": 1,
+      "message": "Okay great, done. Wasn\u0027t sure if 3 usages was too few to be worth the readability change, but I think it is.",
+      "parentUuid": "8350f772_5b5f1f01",
+      "range": {
+        "startLine": 3070,
+        "startChar": 0,
+        "endLine": 3074,
+        "endChar": 0
+      },
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "03386eb5_c97e04ba",
@@ -77,6 +143,24 @@
       "writtenOn": "2023-04-27T21:00:56Z",
       "side": 1,
       "message": "Could you provide an example to illustrate what value you are going to log, given a BSS selection result?\n\nThis template could be a wrong one to use as it\u0027s intended for metrics that are logged once a day.",
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "80e73427_7db959e2",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3271,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-28T18:58:38Z",
+      "side": 1,
+      "message": "Sure, I was thinking we could log something like TelemetryEvent::BssSelectionBands, that contains a set of the bands included in the BSS selection. Then, still on device, calculate what percentage of the day\u0027s BSS selections contain 2.4GHz, 5GHZ, multiband, etc. and report that percentage once per day. LMK if you think there is a better way to go about this.\n\nWe could also just do an occurrence metric, but I think knowing the percentage of times we see each band would be interesting.",
+      "parentUuid": "03386eb5_c97e04ba",
       "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -98,6 +182,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d79a01d_31c558f9",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3275,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-28T18:58:38Z",
+      "side": 1,
+      "message": "Sure, I ended up going with `Band2Dot4GHz`, since thats used in another metric too.",
+      "parentUuid": "d326f977_1fd0e7e7",
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8bf7a3ec_59e670f5",
@@ -111,6 +213,30 @@
       "writtenOn": "2023-04-27T21:00:56Z",
       "side": 1,
       "message": "Nit: to make it easier to read, put these two lines above the anchor, like you did in the template. Do the same for the other metrics like this one.",
+      "range": {
+        "startLine": 3303,
+        "startChar": 0,
+        "endLine": 3305,
+        "endChar": 0
+      },
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "be7e801f_d438d53a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3305,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-04-28T18:58:38Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8bf7a3ec_59e670f5",
       "range": {
         "startLine": 3303,
         "startChar": 0,
