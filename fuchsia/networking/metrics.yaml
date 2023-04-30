@@ -444,5 +444,90 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
+
+###############################################################################
+# socket_option_operations_max
+#
+# The maximum number of times each socket option was get/set on a single socket
+# since boot.
+###############################################################################
+- id: 38
+  metric_name: socket_option_operation_max
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/03/01"
+  metric_dimensions:
+    - dimension: operation
+      event_codes:
+        0: get
+        1: set
+    - dimension: socket_option
+      event_codes:
+        0: accept_conn
+        1: add_ip_membership
+        2: add_ipv6membership
+        3: bind_to_device
+        4: broadcast
+        5: drop_ip_membership
+        6: drop_ipv6membership
+        7: error
+        8: ip_multicast_interface
+        9: ip_multicast_loopback
+        10: ip_multicast_ttl
+        11: ip_packet_info
+        12: ip_receive_ttl
+        13: ip_receive_type_of_service
+        14: ip_ttl
+        15: ip_type_of_service
+        16: ipv6multicast_hops
+        17: ipv6multicast_interface
+        18: ipv6multicast_loopback
+        19: ipv6only
+        20: ipv6receive_hop_limit
+        21: ipv6receive_packet_info
+        22: ipv6receive_traffic_class
+        23: ipv6traffic_class
+        24: ipv6unicast_hops
+        25: keep_alive
+        26: linger
+        27: no_check
+        28: out_of_band_inline
+        29: receive_buffer
+        30: reuse_address
+        31: reuse_port
+        32: send_buffer
+        33: tcp_congestion
+        34: tcp_cork
+        35: tcp_defer_accept
+        36: tcp_info
+        37: tcp_keep_alive_count
+        38: tcp_keep_alive_idle
+        39: tcp_keep_alive_interval
+        40: tcp_linger
+        41: tcp_max_segment
+        42: tcp_no_delay
+        43: tcp_quick_ack
+        44: tcp_syn_count
+        45: tcp_user_timeout
+        46: tcp_window_clamp
+        47: timestamp
+  reports:
+    - report_name: socket_option_operations_max_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 8
+          initial_step: 4
+          step_multiplier: 2
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,23,24,25,27]
