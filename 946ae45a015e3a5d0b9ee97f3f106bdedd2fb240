@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "76581ff4_7fb3ae2c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-05-01T23:22:51Z",
+      "side": 1,
+      "message": "I think you mean on FLEETWIDE_OCCURRENCE_COUNTS reports.",
+      "range": {
+        "startLine": 16,
+        "startChar": 0,
+        "endLine": 16,
+        "endChar": 66
+      },
+      "revId": "946ae45a015e3a5d0b9ee97f3f106bdedd2fb240",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3a0f178_b6e698b3",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-05-01T23:22:51Z",
+      "side": 1,
+      "message": "Is the old description of what triggers logging, and the aggregation that was done by the caller of the logging, no longer accurate? Can you include details like this in the new comment that are accurate? We usually ask customers to describe what is being logged and what triggers the logging in comments like these.\n\nAlso for the other metric comments below.",
+      "range": {
+        "startLine": 15,
+        "startChar": 2,
+        "endLine": 15,
+        "endChar": 43
+      },
+      "revId": "946ae45a015e3a5d0b9ee97f3f106bdedd2fb240",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
