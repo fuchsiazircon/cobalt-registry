@@ -183,6 +183,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "507d3322_a078de09",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3271,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-05-01T21:53:29Z",
+      "side": 1,
+      "message": "Oh, right, I hadn\u0027t considered using multiple metrics together. I agree that is much simpler. Changed this to a simple fleetwide occurrence count, thank you!",
+      "parentUuid": "415dde3e_db11fa70",
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d326f977_1fd0e7e7",
