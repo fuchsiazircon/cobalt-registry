@@ -167,6 +167,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "415dde3e_db11fa70",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 3271,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-05-01T20:23:48Z",
+      "side": 1,
+      "message": "You can calculate fleetwide percentage with occurrence metric, as you have the `bss_selection_count` metric to use as the denominator.\n\nWhat you currently have is less simple to implement and aggregates differently from your other metrics (and hence less straightforward to use together with those). If you think you can make use of it this way, then it\u0027s fine, in which case I\u0027d update the comment that it\u0027s logged once per day, and have the word `daily` somewhere in the metric name.",
+      "parentUuid": "80e73427_7db959e2",
+      "revId": "50f1458adbc66eaa699a559a7b36b6e388d97897",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d326f977_1fd0e7e7",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 5

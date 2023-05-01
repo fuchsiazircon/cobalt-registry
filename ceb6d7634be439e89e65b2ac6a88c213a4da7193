@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b82b38be_e0c2faf4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3119,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-05-01T20:23:48Z",
+      "side": 1,
+      "message": "Nit: `num_networks_selected`?",
+      "range": {
+        "startLine": 3119,
+        "startChar": 15,
+        "endLine": 3119,
+        "endChar": 38
+      },
+      "revId": "ceb6d7634be439e89e65b2ac6a88c213a4da7193",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "865aaac3_15fdf993",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 3209,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-05-01T20:23:48Z",
+      "side": 1,
+      "message": "Nit: I\u0027d flip the naming of metric with/without dimension a little bit. Remove the `_total` suffix for this one and instead put a `_detailed` suffix for the other one.\n\nPerhaps name this `num_bss_considered_in_selection`.",
+      "range": {
+        "startLine": 3209,
+        "startChar": 15,
+        "endLine": 3209,
+        "endChar": 48
+      },
+      "revId": "ceb6d7634be439e89e65b2ac6a88c213a4da7193",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
