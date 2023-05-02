@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "74e46360_267d73f3",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 44071
+      },
+      "writtenOn": "2023-05-02T22:02:09Z",
+      "side": 1,
+      "message": "Will add it here depending on comment on parent CL as to whether we say this on every metric or it suffices to say so at the top of the file.",
+      "parentUuid": "9a24b6ba_5d79d482",
+      "range": {
+        "startLine": 451,
+        "startChar": 2,
+        "endLine": 452,
+        "endChar": 13
+      },
+      "revId": "eaec07fa5c824e016afb580ac7aeb13fe36c9150",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5e80243f_93311291",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 1
@@ -37,6 +61,30 @@
       "writtenOn": "2023-05-01T23:29:41Z",
       "side": 1,
       "message": "Using 0 for a meaningful value is not recommended for dimensions as zero could also mean that the client didn\u0027t specify the value. Usually it is best to include a \"0: unset\" or unknown value:\n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt/src/registry/metric_definition.proto;drc\u003d3b1ae15363052e2f11a943a054e437184a4a5798;l\u003d117",
+      "range": {
+        "startLine": 464,
+        "startChar": 8,
+        "endLine": 464,
+        "endChar": 9
+      },
+      "revId": "eaec07fa5c824e016afb580ac7aeb13fe36c9150",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d53d47d5_d5cdc9dd",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 464,
+      "author": {
+        "id": 44071
+      },
+      "writtenOn": "2023-05-02T22:02:09Z",
+      "side": 1,
+      "message": "Good to know, thanks!",
+      "parentUuid": "5e80243f_93311291",
       "range": {
         "startLine": 464,
         "startChar": 8,
@@ -60,6 +108,30 @@
       "writtenOn": "2023-05-01T23:29:41Z",
       "side": 1,
       "message": "Report names are scoped under metric names, so duplicating the metric name in the report name just leads to excessively long combined names. For example, right now your table name might be \"cobalt_table.fuchsia.networking.socket_option_operation_max.socket_option_operations_max_per_device\".\n\nI recommend a name like \"per_device_max\" for this report.",
+      "range": {
+        "startLine": 517,
+        "startChar": 19,
+        "endLine": 517,
+        "endChar": 58
+      },
+      "revId": "eaec07fa5c824e016afb580ac7aeb13fe36c9150",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c6d4edb_9c574e23",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 517,
+      "author": {
+        "id": 44071
+      },
+      "writtenOn": "2023-05-02T22:02:09Z",
+      "side": 1,
+      "message": "Ah okay, I was just following the existing style. I\u0027ve shortened the report name.",
+      "parentUuid": "db479c58_6ed6e271",
       "range": {
         "startLine": 517,
         "startChar": 19,
