@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0ad0d38f_86cf431b",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-05-04T19:46:23Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "74e46360_267d73f3",
+      "range": {
+        "startLine": 451,
+        "startChar": 2,
+        "endLine": 452,
+        "endChar": 13
+      },
+      "revId": "eaec07fa5c824e016afb580ac7aeb13fe36c9150",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5e80243f_93311291",
