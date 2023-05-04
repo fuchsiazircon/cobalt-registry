@@ -93,6 +93,30 @@
       },
       "revId": "946ae45a015e3a5d0b9ee97f3f106bdedd2fb240",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6340059f_dde65205",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-05-04T19:45:02Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "137fb9ab_077ed114",
+      "range": {
+        "startLine": 15,
+        "startChar": 2,
+        "endLine": 15,
+        "endChar": 43
+      },
+      "revId": "946ae45a015e3a5d0b9ee97f3f106bdedd2fb240",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
