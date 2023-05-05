@@ -476,7 +476,7 @@ metric_definitions:
         4: bind_to_device
         5: broadcast
         6: drop_ip_membership
-        7: drop_ipv6membership
+        7: drop_ipv6_membership
         8: error
         9: ip_multicast_interface
         10: ip_multicast_loopback
@@ -486,15 +486,15 @@ metric_definitions:
         14: ip_receive_type_of_service
         15: ip_ttl
         16: ip_type_of_service
-        17: ipv6multicast_hops
-        18: ipv6multicast_interface
-        19: ipv6multicast_loopback
-        20: ipv6only
-        21: ipv6receive_hop_limit
-        22: ipv6receive_packet_info
-        23: ipv6receive_traffic_class
-        24: ipv6traffic_class
-        25: ipv6unicast_hops
+        17: ipv6_multicast_hops
+        18: ipv6_multicast_interface
+        19: ipv6_multicast_loopback
+        20: ipv6_only
+        21: ipv6_receive_hop_limit
+        22: ipv6_receive_packet_info
+        23: ipv6_receive_traffic_class
+        24: ipv6_traffic_class
+        25: ipv6_unicast_hops
         26: keep_alive
         27: linger
         28: no_check
