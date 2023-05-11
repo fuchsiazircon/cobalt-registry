@@ -118,6 +118,7 @@ metric_definitions:
         3: error_storage_out_of_space
         4: error_networking
         5: error_untrusted_tuf_repo
+        6: canceled
   metric_semantics: [USAGE_COUNTING]
   reports:
     - report_name: ota_result_attempts_stats
