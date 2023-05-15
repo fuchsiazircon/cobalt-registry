@@ -629,9 +629,6 @@ metric_definitions:
 # ratio before the end of the day. Only daily reports can be generated
 # (no weekly or monthly reports) because those ratios are only computed
 # for the days.
-#
-# Due to historical reason, the same reports are generated, but the report
-# without `_system_ver` suffix used to not have a system version
 - id: 904
   metric_name: device_local_ratio_monitoring_metric_template
   <<: &device_log_local_ratio_once_daily_monitoring_metric_template
@@ -640,15 +637,8 @@ metric_definitions:
       metric_units_other: "TenThousandth"
       metric_semantics: [NETWORK_COMMUNICATION]
       <<: *ga_release_metadata
+    deleted_report_ids: [1]
     reports:
-      - &device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
-        report_name: device_daily_local_avg_stats
-        id: 1
-        report_type: UNIQUE_DEVICE_NUMERIC_STATS
-        local_aggregation_period: WINDOW_1_DAY
-        local_aggregation_procedure: MEAN
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: *default_system_profile_field
       - &device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
         report_name: device_daily_local_avg_stats_system_ver
         id: 2
@@ -664,8 +654,8 @@ metric_definitions:
 - id: 905
   metric_name: device_local_ratio_monitoring_metric_template__custom
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - id: 100
       report_name: device_daily_max_histograms
       int_buckets:
@@ -680,15 +670,6 @@ metric_definitions:
         local_aggregation_procedure: MAX_PROCEDURE
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: *default_system_profile_field
-    - id: 101
-      report_name: device_daily_local_avg_stats__exp
-      experiment_id: [12345678, 87654321]
-      <<: &device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-        report_type: UNIQUE_DEVICE_NUMERIC_STATS
-        local_aggregation_period: WINDOW_1_DAY
-        local_aggregation_procedure: MEAN
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: *default_system_profile_field_with_exp
     - id: 102
       report_name: device_daily_local_avg_stats_system_ver__exp
       experiment_id: [12345678, 87654321]
@@ -703,15 +684,7 @@ metric_definitions:
 # occurred or a feature has been used at least once, or the device itself
 # belongs to some category.
 #
-# Daily and weekly reports are generated. Additionally, for each aggregation
-# period, reports with and without system version were generated historically.
-# We did this because we previously thought that we would get duplicate count if
-# we aggregate on system version and thus would need a separate report if we
-# want device count without system version. This turns out to be untrue
-# since Cobalt only generates one count per day, for the last system version.
-#
-# Now, all reports are generated with the same system profiles, so the ones
-# with and without `_system_ver` are the same.
+# Daily and weekly reports are generated.
 - id: 906
   metric_name: device_counts_metric_template
   <<: &device_counts_metric_template
@@ -719,32 +692,14 @@ metric_definitions:
       metric_type: OCCURRENCE
       metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
       <<: *ga_release_metadata
+    deleted_report_ids: [1, 3]
     reports:
-      - &device_counts_metric_template__default_report_1
-        id: 1
-        <<: &device_daily_counts_at_least_once_report
-          report_name: device_daily_counts_at_least_once
-          report_type: UNIQUE_DEVICE_COUNTS
-          system_profile_selection: SELECT_LAST
-          local_aggregation_period: WINDOW_1_DAY
-          local_aggregation_procedure: AT_LEAST_ONCE
-          privacy_level: NO_ADDED_PRIVACY
-          system_profile_field: *default_system_profile_field
       - &device_counts_metric_template__default_report_2
         id: 2
         report_name: device_daily_counts_at_least_once_system_ver
         report_type: UNIQUE_DEVICE_COUNTS
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
-        local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: *default_system_profile_field
-      - &device_counts_metric_template__default_report_3
-        id: 3
-        report_name: device_weekly_counts_at_least_once
-        report_type: UNIQUE_DEVICE_COUNTS
-        system_profile_selection: SELECT_LAST
-        local_aggregation_period: WINDOW_7_DAYS
         local_aggregation_procedure: AT_LEAST_ONCE
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: *default_system_profile_field
@@ -764,8 +719,8 @@ metric_definitions:
 - id: 907
   metric_name: device_counts_metric_template__custom
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1]
   reports:
-    - *device_counts_metric_template__default_report_1
     - id: 102
       report_name: device_daily_counts_at_least_once_system_ver__exp
       experiment_id: [12345678, 87654321]
@@ -792,9 +747,6 @@ metric_definitions:
 # be generated (no weekly or monthly reports) because those ratios are
 # only computed for the day.
 #
-# Historically, reports with and without SYSTEM_VERSION were generated,
-# but now they use identical system profile.
-#
 # This template may be used with metric dimensions.
 - id: 908
   metric_name: device_one_daily_occurrence_metric_template
@@ -803,13 +755,8 @@ metric_definitions:
       metric_type: OCCURRENCE
       metric_semantics: [NETWORK_COMMUNICATION]
       <<: *ga_release_metadata
+    deleted_report_ids: [1]
     reports:
-      - &device_one_daily_occurrence_metric_template__default_report_1
-        report_name: device_daily_occurrence
-        id: 1
-        report_type: FLEETWIDE_OCCURRENCE_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: *default_system_profile_field
       - &device_one_daily_occurrence_metric_template__default_report_2
         report_name: device_daily_occurrence_system_ver
         id: 2
@@ -823,17 +770,15 @@ metric_definitions:
 - id: 909
   metric_name: device_one_daily_occurrence_metric_template__custom
   <<: *device_one_daily_occurrence_metric_template__metric_portion
+  deleted_report_ids: [1]
   reports:
-    - *device_one_daily_occurrence_metric_template__default_report_1
+    - *device_one_daily_occurrence_metric_template__default_report_2
 
 # Setup for occurrence metrics with one or more dimensions, that produce not
 # just FLEETWISE_OCCURRENCE_COUNTS report but also various device counts
 # reports. Device counts reports are generated with the permutation of:
 # - aggregration period: daily and weekly
 # - local aggregration procedure: AT_LEAST_ONCE and SELECT_MOST_COMMON
-#
-# Historically, there was also a permutation on system profile, but not
-# anymore.
 #
 # This template may be used with metric dimensions.
 - id: 910
@@ -843,20 +788,12 @@ metric_definitions:
       metric_type: OCCURRENCE
       metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
       <<: *ga_release_metadata
+    deleted_report_ids: [10, 12, 20, 22]
     reports:
       - &detailed_occurrence_metric_template__default_report_1
         id: 1
         report_name: fleetwide_occurrence_counts
         report_type: FLEETWIDE_OCCURRENCE_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: *default_system_profile_field
-      - &detailed_occurrence_metric_template__default_report_10
-        id: 10
-        report_name: device_daily_counts_at_least_once
-        report_type: UNIQUE_DEVICE_COUNTS
-        system_profile_selection: SELECT_LAST
-        local_aggregation_period: WINDOW_1_DAY
-        local_aggregation_procedure: AT_LEAST_ONCE
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: *default_system_profile_field
       - &detailed_occurrence_metric_template__default_report_11
@@ -868,15 +805,6 @@ metric_definitions:
         local_aggregation_procedure: AT_LEAST_ONCE
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: *default_system_profile_field
-      - &detailed_occurrence_metric_template__default_report_12
-        id: 12
-        report_name: device_daily_counts_most_common
-        report_type: UNIQUE_DEVICE_COUNTS
-        system_profile_selection: SELECT_LAST
-        local_aggregation_period: WINDOW_1_DAY
-        local_aggregation_procedure: SELECT_MOST_COMMON
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: *default_system_profile_field
       - &detailed_occurrence_metric_template__default_report_13
         id: 13
         report_name: device_daily_counts_most_common_system_ver
@@ -886,15 +814,6 @@ metric_definitions:
         local_aggregation_procedure: SELECT_MOST_COMMON
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: *default_system_profile_field
-      - &detailed_occurrence_metric_template__default_report_20
-        id: 20
-        report_name: device_weekly_counts_at_least_once
-        report_type: UNIQUE_DEVICE_COUNTS
-        system_profile_selection: SELECT_LAST
-        local_aggregation_period: WINDOW_7_DAYS
-        local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: *default_system_profile_field
       - &detailed_occurrence_metric_template__default_report_21
         id: 21
         report_name: device_weekly_counts_at_least_once_system_ver
@@ -902,15 +821,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_7_DAYS
         local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_level: NO_ADDED_PRIVACY
-        system_profile_field: *default_system_profile_field
-      - &detailed_occurrence_metric_template__default_report_22
-        id: 22
-        report_name: device_weekly_counts_most_common
-        report_type: UNIQUE_DEVICE_COUNTS
-        system_profile_selection: SELECT_LAST
-        local_aggregation_period: WINDOW_7_DAYS
-        local_aggregation_procedure: SELECT_MOST_COMMON
         privacy_level: NO_ADDED_PRIVACY
         system_profile_field: *default_system_profile_field
       - &detailed_occurrence_metric_template__default_report_23
@@ -977,14 +887,8 @@ metric_definitions:
       metric_type: STRING
       metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
       <<: *ga_release_metadata
+    deleted_report_ids: [1]
     reports:
-      - &log_once_per_string_daily_string_counts_metric_template__default_report_1
-        report_name: device_daily_string_counts
-        id: 1
-        report_type: STRING_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
-        string_buffer_max: 20
-        system_profile_field: *default_system_profile_field
       - &log_once_per_string_daily_string_counts_metric_template__default_report_2
         report_name: device_daily_string_counts_system_ver
         id: 2
@@ -1003,13 +907,12 @@ metric_definitions:
   metric_name: log_string_once_metric_template__custom
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
   <<: *log_once_per_string_daily_string_counts_metric_template__metric_portion
+  deleted_report_ids: [1]
   reports:
-    - *log_once_per_string_daily_string_counts_metric_template__default_report_1
+    - *log_once_per_string_daily_string_counts_metric_template__default_report_2
 
 # Setup for string metrics that uses UNIQUE_DEVICE_STRING_COUNTS to count
-# strings only once per device per day. As such, two reports are
-# generated, one with system version and one without, because device count
-# metrics are not aggregatable across system version.
+# strings only once per device per day.
 - id: 916
   metric_name: device_string_counts_metric_template
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
@@ -1018,16 +921,8 @@ metric_definitions:
       metric_type: STRING
       metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
       <<: *ga_release_metadata
+    deleted_report_ids: [1]
     reports:
-      - &device_string_counts_metric_template__default_report_1
-        report_name: device_daily_string_counts
-        id: 1
-        report_type: UNIQUE_DEVICE_STRING_COUNTS
-        system_profile_selection: SELECT_LAST
-        privacy_level: NO_ADDED_PRIVACY
-        string_buffer_max: 20
-        local_aggregation_period: WINDOW_1_DAY
-        system_profile_field: *default_system_profile_field
       - &device_string_counts_metric_template__default_report_2
         report_name: device_daily_string_counts_system_ver
         id: 2
@@ -1045,8 +940,9 @@ metric_definitions:
   metric_name: device_string_counts_metric_template__custom
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
   <<: *device_string_counts_metric_template__metric_portion
+  deleted_report_ids: [1]
   reports:
-    - *device_string_counts_metric_template__default_report_1
+    - *device_string_counts_metric_template__default_report_2
 
 ###############################################################################
 # occurrence_metric_template
@@ -1358,13 +1254,9 @@ metric_definitions:
 - id: 2000
   metric_name: connected_uptime_ratio
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1379,8 +1271,8 @@ metric_definitions:
 - id: 2001
   metric_name: disconnect_per_day_connected
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
       id: 100
@@ -1390,10 +1282,6 @@ metric_definitions:
           floor: 0
           num_buckets: 150
           step_size: 1000  # Each bucket is 0.1 ratio
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1408,13 +1296,9 @@ metric_definitions:
 - id: 2002
   metric_name: time_ratio_with_high_rx_packet_drop
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1429,13 +1313,9 @@ metric_definitions:
 - id: 2003
   metric_name: time_ratio_with_high_tx_packet_drop
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1450,13 +1330,9 @@ metric_definitions:
 - id: 2004
   metric_name: time_ratio_with_no_rx
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1470,8 +1346,8 @@ metric_definitions:
 - id: 2005
   metric_name: connection_success_rate
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
       id: 100
@@ -1481,10 +1357,6 @@ metric_definitions:
           floor: 0
           num_buckets: 101
           step_size: 100  # Each bucket is 1%
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1500,13 +1372,9 @@ metric_definitions:
 - id: 2006
   metric_name: time_ratio_with_very_high_rx_packet_drop
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1522,13 +1390,9 @@ metric_definitions:
 - id: 2007
   metric_name: time_ratio_with_very_high_tx_packet_drop
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1545,13 +1409,9 @@ metric_definitions:
 - id: 2008
   metric_name: roaming_disconnect_per_day_connected
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1569,13 +1429,9 @@ metric_definitions:
 - id: 2009
   metric_name: non_roaming_disconnect_per_day_connected
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1590,8 +1446,8 @@ metric_definitions:
 - id: 2010
   metric_name: disconnect_per_day_connected_7d
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1, 101]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
       id: 100
@@ -1601,10 +1457,6 @@ metric_definitions:
           floor: 0
           num_buckets: 150
           step_size: 1000  # Each bucket is 0.1 ratio
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_1_with_exp
-      id: 101
-      report_name: device_daily_local_avg_stats__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1622,10 +1474,9 @@ metric_definitions:
 - id: 3000
   metric_name: device_with_low_uptime
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1644,10 +1495,9 @@ metric_definitions:
 - id: 3001
   metric_name: device_with_high_disconnect_rate
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1666,10 +1516,9 @@ metric_definitions:
 - id: 3002
   metric_name: device_with_high_avg_time_to_connect
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1688,10 +1537,9 @@ metric_definitions:
 - id: 3003
   metric_name: device_with_frequent_high_rx_packet_drop
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1710,10 +1558,9 @@ metric_definitions:
 - id: 3004
   metric_name: device_with_frequent_high_tx_packet_drop
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1732,10 +1579,9 @@ metric_definitions:
 - id: 3005
   metric_name: device_with_frequent_no_rx
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1754,10 +1600,9 @@ metric_definitions:
 - id: 3006
   metric_name: device_with_low_connection_success_rate
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1776,10 +1621,9 @@ metric_definitions:
 - id: 3007
   metric_name: device_with_frequent_very_high_rx_packet_drop
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1798,10 +1642,9 @@ metric_definitions:
 - id: 3008
   metric_name: device_with_frequent_very_high_tx_packet_drop
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1820,10 +1663,9 @@ metric_definitions:
 - id: 3009
   metric_name: device_with_high_roaming_disconnect_rate
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -1844,10 +1686,9 @@ metric_definitions:
 - id: 3010
   metric_name: device_with_high_non_roaming_disconnect_rate
   <<: *device_counts_metric_template__metric_portion
+  deleted_report_ids: [1, 3]
   reports:
-    - *device_counts_metric_template__default_report_1
     - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_3
     - *device_counts_metric_template__default_report_4
     - <<: *device_counts_metric_template__report_2_with_exp
       id: 102
@@ -2574,8 +2415,8 @@ metric_definitions:
 - id: 4042
   metric_name: percent_good_roams
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - id: 101
       report_name: device_daily_max_histograms
       <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
@@ -2595,8 +2436,8 @@ metric_definitions:
 - id: 4043
   metric_name: percent_good_roams_at_least_five_roams
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  deleted_report_ids: [1]
   reports:
-    - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_1
     - id: 101
       report_name: device_daily_max_histograms
       <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
