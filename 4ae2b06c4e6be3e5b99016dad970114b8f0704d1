@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "44bf8dd7_e3a62ea2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-05-15T23:33:10Z",
+      "side": 1,
+      "message": "It might require some changes in dashboards/scripts as discussed last time.",
+      "revId": "4ae2b06c4e6be3e5b99016dad970114b8f0704d1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
