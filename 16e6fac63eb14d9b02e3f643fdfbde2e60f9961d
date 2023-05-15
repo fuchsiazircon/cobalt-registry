@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3581c1a4_835750b7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 641,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-05-15T23:34:19Z",
+      "side": 1,
+      "message": "deleted_report_ids: [1]\n\nit\u0027s at the same level as \"reports\" and \"meta_data\"\n\nhere and everywhere else below",
+      "range": {
+        "startLine": 641,
+        "startChar": 6,
+        "endLine": 641,
+        "endChar": 31
+      },
+      "revId": "16e6fac63eb14d9b02e3f643fdfbde2e60f9961d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
