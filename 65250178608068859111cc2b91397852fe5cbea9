@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8004a13c_f7cfac63",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 564,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-05-15T22:28:39Z",
+      "side": 1,
+      "message": "default_system_profile_field_with_exp",
+      "range": {
+        "startLine": 564,
+        "startChar": 31,
+        "endLine": 564,
+        "endChar": 54
+      },
+      "revId": "65250178608068859111cc2b91397852fe5cbea9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40f03d17_0e86847a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 659,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-05-15T22:28:39Z",
+      "side": 1,
+      "message": "can\u0027t we delete it then? it\u0027s the same as the previous now.\n\nhere and everywhere below",
+      "range": {
+        "startLine": 652,
+        "startChar": 0,
+        "endLine": 659,
+        "endChar": 59
+      },
+      "revId": "65250178608068859111cc2b91397852fe5cbea9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
