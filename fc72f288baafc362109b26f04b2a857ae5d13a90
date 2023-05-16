@@ -16,6 +16,24 @@
       "message": "This will be checked in after fxr/857288",
       "revId": "fc72f288baafc362109b26f04b2a857ae5d13a90",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "afc4c759_7fda647c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-05-16T20:51:14Z",
+      "side": 1,
+      "message": "fxr/857288 submitted and rolled.",
+      "parentUuid": "8cb9e83f_73315702",
+      "revId": "fc72f288baafc362109b26f04b2a857ae5d13a90",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
