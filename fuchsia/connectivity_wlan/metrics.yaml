@@ -872,45 +872,6 @@ metric_definitions:
   reports:
     - *fleetwide_string_counts_metric_template__default_report_1
 
-# Setup that imitates UNIQUE_DEVICE_COUNTS local aggregation for string
-# metric, by logging only once. As such, two reports are generated, one
-# with system version and one without, because device count metrics are
-# not aggregatable across system version.
-# TODO(fxbug.dev/98997): remove this metric with report type
-# STRING_COUNTS, once the metric using UNIQUE_DEVICE_STRING_COUNTS
-# reports is verified.
-- id: 914
-  metric_name: log_string_once_metric_template
-  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  <<: &log_once_per_string_daily_string_counts_metric_template
-    <<: &log_once_per_string_daily_string_counts_metric_template__metric_portion
-      metric_type: STRING
-      metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-      <<: *ga_release_metadata
-    deleted_report_ids: [1]
-    reports:
-      - &log_once_per_string_daily_string_counts_metric_template__default_report_2
-        report_name: device_daily_string_counts_system_ver
-        id: 2
-        report_type: STRING_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
-        string_buffer_max: 20
-        system_profile_field: *default_system_profile_field
-
-# Example of how to use above metric's smaller anchors together.
-# This is also a placeholder where additional compatible reports can be defined
-# and reused.
-# TODO(fxbug.dev/98997): remove this metric with report type
-# STRING_COUNTS, once the metric using UNIQUE_DEVICE_STRING_COUNTS
-# reports is verified.
-- id: 915
-  metric_name: log_string_once_metric_template__custom
-  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  <<: *log_once_per_string_daily_string_counts_metric_template__metric_portion
-  deleted_report_ids: [1]
-  reports:
-    - *log_once_per_string_daily_string_counts_metric_template__default_report_2
-
 # Setup for string metrics that uses UNIQUE_DEVICE_STRING_COUNTS to count
 # strings only once per device per day.
 - id: 916
@@ -2844,19 +2805,6 @@ metric_definitions:
 #
 # Once a day, log the OUIs of all the APs that the client has connected to
 # or is connected to that day.
-#
-# TODO(fxbug.dev/98997): remove this metric once metric 5011 has been verified.
-################################################################################
-- id: 5010
-  metric_name: device_connected_to_ap_oui
-  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  <<: *log_once_per_string_daily_string_counts_metric_template
-
-################################################################################
-# Device connected to AP with some OUI
-#
-# Once a day, log the OUIs of all the APs that the client has connected to
-# or is connected to that day.
 ################################################################################
 - id: 5011
   metric_name: device_connected_to_ap_oui_2
@@ -3377,4 +3325,4 @@ metric_definitions:
         *connection_score_delta_int_buckets
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,100,101,102,103,110,111,112,113,114,116,117,120,121,130,131,132,134,140,141,142,143,144,150,151,160,161,170,171,172,173,174,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,230,231,232,233,240,241,242,243,244,245,250,251,260,261,262,263,300,301,302,303,304,305,306,307,308,310,311,312,313,314,315,316,317,318,319,320,400,401,4016,4017]
+deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,100,101,102,103,110,111,112,113,114,116,117,120,121,130,131,132,134,140,141,142,143,144,150,151,160,161,170,171,172,173,174,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,230,231,232,233,240,241,242,243,244,245,250,251,260,261,262,263,300,301,302,303,304,305,306,307,308,310,311,312,313,314,315,316,317,318,319,320,400,401,914,915,4016,4017,5010]
