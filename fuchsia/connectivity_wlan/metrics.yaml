@@ -1187,6 +1187,22 @@ metric_definitions:
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
       experiment_id: *ps_exp_ids
+    - id: 103
+      report_name: device_daily_max_histograms
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 200  # Each bucket is 2%
+    - id: 104
+      report_name: device_daily_max_histograms_upper_range
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 9000
+          num_buckets: 41
+          step_size: 25  # Each bucket is 0.25%
 
 ################################################################################
 # Disconnect per day connected
@@ -1229,6 +1245,22 @@ metric_definitions:
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
       experiment_id: *ps_exp_ids
+    - id: 103
+      report_name: device_daily_max_histograms
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 200  # Each bucket is 2%
+    - id: 104
+      report_name: device_daily_max_histograms_lower_range
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 40
+          step_size: 25  # Each bucket is 0.25%
 
 ################################################################################
 # Time ratio with high TX packet drop
@@ -1246,6 +1278,22 @@ metric_definitions:
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
       experiment_id: *ps_exp_ids
+    - id: 103
+      report_name: device_daily_max_histograms
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 200  # Each bucket is 2%
+    - id: 104
+      report_name: device_daily_max_histograms_lower_range
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 40
+          step_size: 25  # Each bucket is 0.25%
 
 ################################################################################
 # Time ratio with no RX
@@ -1259,6 +1307,15 @@ metric_definitions:
   deleted_report_ids: [1, 101]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
+    - id: 100
+      report_name: device_daily_max_histograms
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1  # 0.01%
+          step_multiplier: 2
+          num_buckets: 15  # Last bucket: [2^13*0.01%, 2^14*0.01%) = [81.92%, 163.84%)
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1305,6 +1362,22 @@ metric_definitions:
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
       experiment_id: *ps_exp_ids
+    - id: 103
+      report_name: device_daily_max_histograms
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 200  # Each bucket is 2%
+    - id: 104
+      report_name: device_daily_max_histograms_lower_range
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 40
+          step_size: 25  # Each bucket is 0.25%
 
 ################################################################################
 # Time ratio with very high TX packet drop
@@ -1323,6 +1396,22 @@ metric_definitions:
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
       experiment_id: *ps_exp_ids
+    - id: 103
+      report_name: device_daily_max_histograms
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 200  # Each bucket is 2%
+    - id: 104
+      report_name: device_daily_max_histograms_lower_range
+      <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 40
+          step_size: 25  # Each bucket is 0.25%
 
 ################################################################################
 # Roaming disconnect per day connected
@@ -1338,6 +1427,14 @@ metric_definitions:
   deleted_report_ids: [1, 101]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
+    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      id: 100
+      report_name: device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 150
+          step_size: 1000  # Each bucket is 0.1 ratio
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1358,6 +1455,14 @@ metric_definitions:
   deleted_report_ids: [1, 101]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
+    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
+      id: 100
+      report_name: device_daily_max_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 150
+          step_size: 1000  # Each bucket is 0.1 ratio
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
       id: 102
       report_name: device_daily_local_avg_stats_system_ver__ps_exp
@@ -1391,6 +1496,8 @@ metric_definitions:
 #############################################
 ### 3XXX - Monitoring metrics (device counts)
 #############################################
+
+# TODO(fxbug.dev/127465) - Remove all 3XXX metrics
 
 ################################################################################
 # Count of devices with low uptime
