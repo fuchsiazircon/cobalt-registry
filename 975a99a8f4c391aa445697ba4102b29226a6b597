@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8a99ac97_003ac517",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-05-22T18:53:39Z",
+      "side": 1,
+      "message": "Most of the users are expected to fall into a small number of buckets, but it\u0027s harder to say whether the histograms are expected to be sparse. There are enough prod users that it wouldn\u0027t be strange for almost all buckets to be populated.\n\nHow many buckets is \"a lot\"? Is it the two reports with 150 buckets?\n\nAbout `sparse_output`, I request that Cobalt also generates a metadata table that lists out all the buckets used by a report. Certain types of graphs don\u0027t display well without all the buckets. In that case, a metadata table makes `sparse_output` less tedious to use.",
+      "parentUuid": "6dbd4732_a9187b3a",
+      "revId": "975a99a8f4c391aa445697ba4102b29226a6b597",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c75030cd_52f55d0e",
@@ -31,6 +49,30 @@
       "writtenOn": "2023-05-22T13:39:43Z",
       "side": 1,
       "message": "nice, splitting this up into two histograms gives us a lot of flexibility!",
+      "range": {
+        "startLine": 1199,
+        "startChar": 46,
+        "endLine": 1199,
+        "endChar": 58
+      },
+      "revId": "975a99a8f4c391aa445697ba4102b29226a6b597",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ad2e99e0_08db2e0a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1199,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-05-22T18:53:39Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "c75030cd_52f55d0e",
       "range": {
         "startLine": 1199,
         "startChar": 46,
