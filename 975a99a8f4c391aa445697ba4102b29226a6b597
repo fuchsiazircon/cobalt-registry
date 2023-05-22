@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6dbd4732_a9187b3a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-05-22T17:27:04Z",
+      "side": 1,
+      "message": "that\u0027s a lot of buckets :-)\n\nare the histograms expected to be sparse? if so, adding `sparse_output` will help with storage.",
+      "revId": "975a99a8f4c391aa445697ba4102b29226a6b597",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c75030cd_52f55d0e",
