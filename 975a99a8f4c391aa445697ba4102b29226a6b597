@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c75030cd_52f55d0e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1199,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2023-05-22T13:39:43Z",
+      "side": 1,
+      "message": "nice, splitting this up into two histograms gives us a lot of flexibility!",
+      "range": {
+        "startLine": 1199,
+        "startChar": 46,
+        "endLine": 1199,
+        "endChar": 58
+      },
+      "revId": "975a99a8f4c391aa445697ba4102b29226a6b597",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
