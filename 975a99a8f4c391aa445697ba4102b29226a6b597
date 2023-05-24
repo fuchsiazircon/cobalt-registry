@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "75ddb13e_cdd02df0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-05-24T01:26:20Z",
+      "side": 1,
+      "message": "re: data throughput – probably a longer discussion so I won\u0027t block the CL on that. it\u0027s just that it\u0027s starting to be a lot of data and I am just wondering if we really need all that granularity.\n\nre: metadata – could we use the registry table for that?",
+      "parentUuid": "8a99ac97_003ac517",
+      "revId": "975a99a8f4c391aa445697ba4102b29226a6b597",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c75030cd_52f55d0e",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
