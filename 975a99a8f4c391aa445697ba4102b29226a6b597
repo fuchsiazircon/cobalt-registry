@@ -56,6 +56,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "88a34f95_7156cc7c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-05-24T19:48:25Z",
+      "side": 1,
+      "message": "\u003e it\u0027s just that it\u0027s starting to be a lot of data and I am just wondering if we really need all that granularity.\n\nWe need varying level of granularities at each threshold. For example, the histograms for `connected_uptime_ratio` needs fine granularity \u003e99%, slightly less for \u003e90%, and very coarse granularity below that. We used to do this in code (see metric 4000), but the downside of that approach is we have to log an additional metric, and if we want to change the bucketing later, that\u0027s yet another metric.\n\nNeither linear nor exponential histograms are flexible enough for the bucketing we want. The only option is to define multiple histogram reports. To tighten up the bucketings, I\u0027m thinking of updating the CL to define 3-4 histograms.\n\nIs Cobalt running into some sort of storage budget limit?\n\n\u003e could we use the registry table for that?\n\nHmm, I\u0027m not sure what the registry table looks like. Please give me a link. Someone sent me one in the past but I don\u0027t have it anymore.",
+      "parentUuid": "75ddb13e_cdd02df0",
+      "revId": "975a99a8f4c391aa445697ba4102b29226a6b597",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c75030cd_52f55d0e",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
