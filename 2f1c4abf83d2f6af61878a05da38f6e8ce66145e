@@ -16,6 +16,24 @@
       "message": "@Marc: Could you take another pass to see if the new bucketings look good?",
       "revId": "2f1c4abf83d2f6af61878a05da38f6e8ce66145e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c1c73c67_54567314",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2023-05-25T15:22:42Z",
+      "side": 1,
+      "message": "I think these new buckets are an awesome workaround for Cobalt data storage concerns, and still a large improvement for us",
+      "parentUuid": "23667893_5c2d1051",
+      "revId": "2f1c4abf83d2f6af61878a05da38f6e8ce66145e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
