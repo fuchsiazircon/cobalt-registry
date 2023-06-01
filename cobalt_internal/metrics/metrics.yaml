@@ -39,7 +39,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/11/01"
+    expiration_date: "2024/06/01"
 
 ####################################################################
 # per_project_bytes_stored_migrated
@@ -122,7 +122,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/02"
+    expiration_date: "2024/06/01"
 
 #####################################################################
 # inaccurate_clock_events_cached_migrated
@@ -145,7 +145,7 @@ metric_definitions:
   deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/01"
 
 #####################################################################
 # inaccurate_clock_events_dropped_migrated
@@ -168,7 +168,7 @@ metric_definitions:
   deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/01"
 
 #####################################################################
 # per_project_bytes_uploaded_migrated
@@ -225,7 +225,7 @@ metric_definitions:
       system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/02"
+    expiration_date: "2024/06/01"
 
 #####################################################################
 # logger_calls_made_migrated
@@ -282,7 +282,7 @@ metric_definitions:
       system_profile_field: [OS]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/01"
 
 #####################################################################
 # set_software_distribution_info_called_migrated
@@ -330,7 +330,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/01"
 
 ############################################################################
 # store_usage
@@ -376,7 +376,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/09"
+    expiration_date: "2024/06/01"
 
 ############################################################################
 # store_fullness
@@ -415,7 +415,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/03/09"
+    expiration_date: "2024/06/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,16,18,111]
