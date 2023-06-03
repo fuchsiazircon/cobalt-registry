@@ -64,7 +64,7 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # update_check_interval_migrated
@@ -141,7 +141,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # update_duration_migrated
@@ -215,7 +215,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # update_duration_from_first_seen_migrated
@@ -265,7 +265,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # update_check_failure_migrated
@@ -312,7 +312,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # requests_per_check_migrated
@@ -404,7 +404,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # attempts_to_successful_check_migrated
@@ -440,7 +440,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # waited_for_reboot_duration_migrated
@@ -478,7 +478,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # failed_boot_attempts_migrated
@@ -515,7 +515,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # update_check_failure_count_migrated
@@ -576,7 +576,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # update_check_performed_migrated
@@ -632,7 +632,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # omaha_event_lost_migrated
@@ -685,7 +685,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # attempts_per_device_day_migrated
@@ -724,7 +724,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # attempts_to_reach_success_migrated
@@ -763,7 +763,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 #####################################################################
 # update_check_opt_out_preference_migrated
@@ -810,7 +810,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/02"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
