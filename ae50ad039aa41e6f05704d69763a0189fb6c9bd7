@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e724f4f0_74efd230",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-06-05T23:23:53Z",
+      "side": 1,
+      "message": "When renewing the expiration date, it\u0027s important to consider whether the metrics/reports are still needed. I used this dashboard to identify a few that seem unnecessary:\n\nhttp://go/tq-cobalt-table-usage?fb\u003dproject:in:fuchsia%2Fmanaged_os\u0026fb\u003dweek:gte:1672531200000000\n\nPerhaps you could also look at the others and see if they are still useful for this project?",
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6457a568_a0f24e4a",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-06-05T23:23:53Z",
+      "side": 1,
+      "message": "Is this data needed? I don\u0027t see any queries of this data in the last 2 years: http://go/tq-cobalt-table-usage?fb\u003dproject:in:fuchsia%2Fmanaged_os\u0026fb\u003dmetric_name:in:omaha_event_lost_migrated,attempts_to_successful_check_migrated,omaha_event_lost,attempts_to_successful_check",
+      "range": {
+        "startLine": 410,
+        "startChar": 2,
+        "endLine": 410,
+        "endChar": 39
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8c2f242_48860bda",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-06-05T23:23:53Z",
+      "side": 1,
+      "message": "This metric looks like it\u0027s never been logged or queried: http://go/tq-cobalt-table-usage?fb\u003dproject:in:fuchsia%2Fmanaged_os\u0026fb\u003dmetric_name:in:failed_boot_attempts_migrated,update_check_performed_migrated,failed_boot_attempts,update_check_performed",
+      "range": {
+        "startLine": 484,
+        "startChar": 2,
+        "endLine": 484,
+        "endChar": 31
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d051d5c2_ce2e76fd",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-06-05T23:23:53Z",
+      "side": 1,
+      "message": "This metric as well has never been logged or queried: http://go/tq-cobalt-table-usage?fb\u003dproject:in:fuchsia%2Fmanaged_os\u0026fb\u003dmetric_name:in:failed_boot_attempts_migrated,update_check_performed_migrated,failed_boot_attempts,update_check_performed",
+      "range": {
+        "startLine": 582,
+        "startChar": 2,
+        "endLine": 582,
+        "endChar": 33
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a472026_7266fdb3",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-06-05T23:23:53Z",
+      "side": 1,
+      "message": "Is this data needed? I don\u0027t see any queries of this data in the last 2 years: http://go/tq-cobalt-table-usage?fb\u003dproject:in:fuchsia%2Fmanaged_os\u0026fb\u003dmetric_name:in:omaha_event_lost_migrated,attempts_to_successful_check_migrated,omaha_event_lost,attempts_to_successful_check",
+      "range": {
+        "startLine": 638,
+        "startChar": 2,
+        "endLine": 638,
+        "endChar": 27
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
