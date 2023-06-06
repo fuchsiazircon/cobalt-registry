@@ -259,6 +259,7 @@ metric_definitions:
         41: invalid_content_range_header
         42: exceeded_resumption_attempt_limit
         43: content_length_content_range_mismatch
+        44: blob_written
     - dimension: resumed
       event_codes:
         0: unset
