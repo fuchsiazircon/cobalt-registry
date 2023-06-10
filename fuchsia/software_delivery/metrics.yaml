@@ -42,7 +42,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # OTA Start
@@ -83,7 +83,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # OTA Result Attempts
@@ -141,7 +141,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 
 ################################################################################
@@ -195,7 +195,7 @@ metric_definitions:
   deleted_report_ids: [2]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 
 ################################################################################
@@ -286,7 +286,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Is Font Package Check
@@ -327,7 +327,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Font Manager Load Static Registry
@@ -368,7 +368,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Package Resolver Startup Duration
@@ -400,7 +400,7 @@ metric_definitions:
   deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 
 ################################################################################
@@ -441,7 +441,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Repository Manager Load Repository for Channel
@@ -480,7 +480,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Create TUF Client
@@ -552,7 +552,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Update TUF Client
@@ -588,7 +588,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Resolve
@@ -677,7 +677,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Resolve status
@@ -726,7 +726,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Resolve Duration
@@ -775,7 +775,7 @@ metric_definitions:
   deleted_report_ids: [2]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Package Cache Open
@@ -814,7 +814,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # Merkle For Url
@@ -861,7 +861,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # update_channel_control_set_target_migrated
@@ -898,7 +898,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # update_manager_connection_migrated
@@ -935,7 +935,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # update_manager_check_now
@@ -976,7 +976,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 #####################################################################
 # OTA Verification Duration
@@ -1027,7 +1027,7 @@ metric_definitions:
   deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 #####################################################################
 # OTA Verification Failure
@@ -1076,7 +1076,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 
 ################################################################################
@@ -1113,7 +1113,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/05/06"
+    expiration_date: "2024/06/09"
 
 ################################################################################
 # fuchsia.pkg.Cup.Write
