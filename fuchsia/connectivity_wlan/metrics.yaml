@@ -3196,6 +3196,8 @@ metric_definitions:
 - id: 6200
   metric_name: bss_selection_count_detailed
   <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *connect_reason_dim
   reports:
     - id: 1
       report_name: device_daily_occurrence_histogram
