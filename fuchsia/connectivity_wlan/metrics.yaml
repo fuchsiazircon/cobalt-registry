@@ -3056,6 +3056,16 @@ metric_definitions:
   string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
   <<: *device_string_counts_metric_template
 
+################################################################################
+# Device connected to network with very high (95%+) hidden probability.
+#
+# Logged at least once per day while connected to a likely hidden network, and
+# when a connection to a likely hidden network is established.
+################################################################################
+- <<: *device_counts_metric_template
+  id: 5012
+  metric_name: connect_to_likely_hidden_network
+
 ##############################
 ### 6XXX - Connection Selection Metrics
 ##############################
