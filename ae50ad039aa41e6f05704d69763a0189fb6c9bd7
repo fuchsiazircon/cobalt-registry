@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "a9c93836_4993408c",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 410,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2023-06-15T00:20:38Z",
+      "side": 1,
+      "message": "Oh good catch, not sure why it was missing from our dashboard, I just updated the dashboard to include it",
+      "parentUuid": "6457a568_a0f24e4a",
+      "range": {
+        "startLine": 410,
+        "startChar": 2,
+        "endLine": 410,
+        "endChar": 39
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a8c2f242_48860bda",
@@ -54,6 +78,30 @@
       "writtenOn": "2023-06-05T23:23:53Z",
       "side": 1,
       "message": "This metric looks like it\u0027s never been logged or queried: http://go/tq-cobalt-table-usage?fb\u003dproject:in:fuchsia%2Fmanaged_os\u0026fb\u003dmetric_name:in:failed_boot_attempts_migrated,update_check_performed_migrated,failed_boot_attempts,update_check_performed",
+      "range": {
+        "startLine": 484,
+        "startChar": 2,
+        "endLine": 484,
+        "endChar": 31
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0402395b_9dd09d46",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2023-06-15T00:20:38Z",
+      "side": 1,
+      "message": "This is a metric that we would like to have, but the implementation fxbug.dev/21654 was blocked, can I leave it here, or should I remove it now and then add it back when we actually implement this?",
+      "parentUuid": "a8c2f242_48860bda",
       "range": {
         "startLine": 484,
         "startChar": 2,
@@ -87,6 +135,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "32b1fcd5_028f3f8d",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2023-06-15T00:20:38Z",
+      "side": 1,
+      "message": "this is a metric that\u0027s proposed in https://docs.google.com/document/d/1gkHM14x0avocpfGjtLI9wUeJqur-INdg8nxnGZ4CuNo/edit\nbut we never ended up implementing it fxbug.dev/60592, I think this would still be useful, but just not a priority right now",
+      "parentUuid": "d051d5c2_ce2e76fd",
+      "range": {
+        "startLine": 582,
+        "startChar": 2,
+        "endLine": 582,
+        "endChar": 33
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2a472026_7266fdb3",
@@ -100,6 +172,30 @@
       "writtenOn": "2023-06-05T23:23:53Z",
       "side": 1,
       "message": "Is this data needed? I don\u0027t see any queries of this data in the last 2 years: http://go/tq-cobalt-table-usage?fb\u003dproject:in:fuchsia%2Fmanaged_os\u0026fb\u003dmetric_name:in:omaha_event_lost_migrated,attempts_to_successful_check_migrated,omaha_event_lost,attempts_to_successful_check",
+      "range": {
+        "startLine": 638,
+        "startChar": 2,
+        "endLine": 638,
+        "endChar": 27
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3a5c2432_8981a201",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 638,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2023-06-15T00:20:38Z",
+      "side": 1,
+      "message": "Also just added this to the dashboard",
+      "parentUuid": "2a472026_7266fdb3",
       "range": {
         "startLine": 638,
         "startChar": 2,
