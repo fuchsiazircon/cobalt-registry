@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e2f7975_dce83753",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-06-16T01:16:52Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "e724f4f0_74efd230",
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "6457a568_a0f24e4a",
@@ -102,6 +120,30 @@
       "side": 1,
       "message": "This is a metric that we would like to have, but the implementation fxbug.dev/21654 was blocked, can I leave it here, or should I remove it now and then add it back when we actually implement this?",
       "parentUuid": "a8c2f242_48860bda",
+      "range": {
+        "startLine": 484,
+        "startChar": 2,
+        "endLine": 484,
+        "endChar": 31
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5d787c9_ebd9d0df",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-06-16T01:16:52Z",
+      "side": 1,
+      "message": "Ideally it would get removed at some point, especially given the age of the bugs. But if you still think they could be needed, it\u0027s fine to keep them.",
+      "parentUuid": "0402395b_9dd09d46",
       "range": {
         "startLine": 484,
         "startChar": 2,
