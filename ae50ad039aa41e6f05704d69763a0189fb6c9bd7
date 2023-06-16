@@ -154,6 +154,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c2be4533_c1ca94e4",
+        "filename": "fuchsia/managed_os/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 484,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2023-06-16T01:25:37Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "e5d787c9_ebd9d0df",
+      "range": {
+        "startLine": 484,
+        "startChar": 2,
+        "endLine": 484,
+        "endChar": 31
+      },
+      "revId": "ae50ad039aa41e6f05704d69763a0189fb6c9bd7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d051d5c2_ce2e76fd",
