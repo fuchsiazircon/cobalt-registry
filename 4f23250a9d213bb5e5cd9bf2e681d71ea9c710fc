@@ -16,6 +16,86 @@
       "message": "@quiche@google.com could you please give me some early feedback for this?",
       "revId": "4f23250a9d213bb5e5cd9bf2e681d71ea9c710fc",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e739397c_6f720eb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 28944
+      },
+      "writtenOn": "2023-06-21T23:36:42Z",
+      "side": 1,
+      "message": "Thanks for tackling this!\n\nI left a few comments inline. LMK if you have any questions. 😊",
+      "revId": "4f23250a9d213bb5e5cd9bf2e681d71ea9c710fc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbaf6542_a30bf8b8",
+        "filename": "fuchsia/input_pipeline/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 28944
+      },
+      "writtenOn": "2023-06-21T23:36:42Z",
+      "side": 1,
+      "message": "I think we might want a `UNIQUE_DEVICE_COUNTS` report as well.\n\nThe `FLEETWIDE_OCCURRENCE_COUNTS` report could be skewed by a single device malfunctioning frequently. Knowing how many devices are affected will help rule out that case.",
+      "range": {
+        "startLine": 29,
+        "startChar": 2,
+        "endLine": 29,
+        "endChar": 9
+      },
+      "revId": "4f23250a9d213bb5e5cd9bf2e681d71ea9c710fc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bff599c7_14eaabfb",
+        "filename": "fuchsia/input_pipeline/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 36,
+      "author": {
+        "id": 28944
+      },
+      "writtenOn": "2023-06-21T23:36:42Z",
+      "side": 1,
+      "message": "Maybe `GA` here?\n\nI think we want to get error counts from production devices, and `DEBUG` wouldn\u0027t do that.",
+      "range": {
+        "startLine": 36,
+        "startChar": 23,
+        "endLine": 36,
+        "endChar": 28
+      },
+      "revId": "4f23250a9d213bb5e5cd9bf2e681d71ea9c710fc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4c6ccfaf_2419f5c2",
+        "filename": "fuchsia/input_pipeline/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 28944
+      },
+      "writtenOn": "2023-06-21T23:36:42Z",
+      "side": 1,
+      "message": "We probably need to remove this.\n\nPer the Cobalt docs, \"This feature is intended for use on a development machine only, and should not be committed to the Cobalt Registry.\"",
+      "revId": "4f23250a9d213bb5e5cd9bf2e681d71ea9c710fc",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
