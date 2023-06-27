@@ -118,7 +118,7 @@ metric_definitions:
       string_sketch_params: {num_hashes: 5, num_cells_per_hash: 10}
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
-      num_index_points: 10
+      num_index_points: 1
       string_buffer_max: 30
       local_aggregation_period: WINDOW_7_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
@@ -198,7 +198,7 @@ metric_definitions:
       privacy_level: LOW_PRIVACY
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
-      num_index_points: 10
+      num_index_points: 1
       int_buckets:
         exponential:
           floor: 0
@@ -278,7 +278,7 @@ metric_definitions:
       privacy_level: LOW_PRIVACY
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
-      num_index_points: 10
+      num_index_points: 1
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
@@ -369,7 +369,7 @@ metric_definitions:
       privacy_level: LOW_PRIVACY
       # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
       poisson_mean: 0.00160138
-      num_index_points: 10
+      num_index_points: 1
       int_buckets:
         exponential:
           floor: 0
