@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0168d3ad_b462d81b",
+        "filename": "fuchsia/input_pipeline/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-07-05T23:18:05Z",
+      "side": 1,
+      "message": "Please describe a bit more about: a) what triggers this logging, and b) how frequent is the expected logging. Keep in mind that I don\u0027t know what the \"input pipeline\" is.",
+      "range": {
+        "startLine": 18,
+        "startChar": 2,
+        "endLine": 18,
+        "endChar": 42
+      },
+      "revId": "86aed1e1aa3aaeffa3f8d0bf77dd44f50102a332",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1897d3d4_71b11043",
+        "filename": "fuchsia/input_pipeline/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-07-05T23:18:05Z",
+      "side": 1,
+      "message": "See this comment in the [proto definition](https://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt/src/registry/metric_definition.proto;l\u003d105) for event codes:\n\n    // If an event code for a dimension is not passed to the Cobalt logger for\n    // an event that occurred, the value zero will be used. Therefore, it is\n    // not recommended to associate the zero event code with a meaningful\n    // label. Instead, omit the zero event code and your reports will contain\n    // event code labels of `\u003ccode 0\u003e` when the event code was not specified,\n    // or specify an explict zero value with a label of `Unknown` or `Unset`.",
+      "range": {
+        "startLine": 27,
+        "startChar": 8,
+        "endLine": 27,
+        "endChar": 38
+      },
+      "revId": "86aed1e1aa3aaeffa3f8d0bf77dd44f50102a332",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "efe75f2e_36aa3cb8",
+        "filename": "projects.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-07-05T23:18:05Z",
+      "side": 1,
+      "message": "Have you done this step already?",
+      "range": {
+        "startLine": 27,
+        "startChar": 4,
+        "endLine": 28,
+        "endChar": 57
+      },
+      "revId": "86aed1e1aa3aaeffa3f8d0bf77dd44f50102a332",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3765c059_e688a25b",
+        "filename": "projects.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 29,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-07-05T23:18:05Z",
+      "side": 1,
+      "message": "Update this comment.",
+      "range": {
+        "startLine": 29,
+        "startChar": 2,
+        "endLine": 29,
+        "endChar": 24
+      },
+      "revId": "86aed1e1aa3aaeffa3f8d0bf77dd44f50102a332",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
