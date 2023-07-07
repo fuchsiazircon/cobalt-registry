@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "437fb9a4_b8d73f57",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-07-07T20:36:39Z",
+      "side": 1,
+      "message": "Are all these metrics still relevant? In particular, I noticed that this metric and report are not being queried by anybody (and have never been).",
+      "range": {
+        "startLine": 158,
+        "startChar": 15,
+        "endLine": 158,
+        "endChar": 47
+      },
+      "revId": "f900aea2ee02e17cf3d20835364b25e12565fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
