@@ -37,7 +37,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/07/01"
+    expiration_date: "2024/07/01"
 ################################################################################
 # GetNext Result Count
 #
@@ -64,7 +64,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/07/01"
+    expiration_date: "2024/07/01"
 ################################################################################
 # GetNext Result Errors
 #
@@ -91,7 +91,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/07/01"
+    expiration_date: "2024/07/01"
 ################################################################################
 # Component timeouts count
 #
@@ -119,7 +119,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/07/01"
+    expiration_date: "2024/07/01"
 ################################################################################
 # Archive Accessor Connections
 #
@@ -144,34 +144,6 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/07/01"
-################################################################################
-# Schema Truncation Count
-#
-# The number of schemas the diagnostics platform truncated to avoid exceeding
-# size budget.
-#
-# Every minute we log a uint counter that increments each time a schema is truncated.
-#
-################################################################################
-- id: 108
-  metric_name: schema_truncation_count_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: pipeline
-      event_codes: *pipelines
-    - dimension: data_type
-      event_codes: *data_types
-  reports:
-    - report_name: schema_truncation_count
-      id: 1
-      report_type: HOURLY_VALUE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/07/01"
+    expiration_date: "2024/07/01"
 
-# Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8,102,107]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,102,107,108]
