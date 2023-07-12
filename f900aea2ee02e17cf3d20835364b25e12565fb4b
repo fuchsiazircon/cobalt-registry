@@ -46,6 +46,30 @@
       },
       "revId": "f900aea2ee02e17cf3d20835364b25e12565fb4b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2d39754e_73bc2423",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-07-12T17:35:52Z",
+      "side": 1,
+      "message": "Are you going to remove the logging to this metric? I think it is here:\n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/config/sampler/archivist.json;drc\u003deb2ba281d897cb2755e2db6d9efa5caf957cf6f8;l\u003d328\n\nOtherwise I\u0027m afraid we\u0027ll get some log spam when this is logged.",
+      "parentUuid": "2deccb47_baf8503c",
+      "range": {
+        "startLine": 158,
+        "startChar": 15,
+        "endLine": 158,
+        "endChar": 47
+      },
+      "revId": "f900aea2ee02e17cf3d20835364b25e12565fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
