@@ -31,6 +31,47 @@ metric_definitions:
         0: Unset
         1: AutorepeatCouldNotFireTimer
         2: AutorepeatCouldNotRunAutorepeat
+        3: ConsumerControlsSendEventFailed
+        4: FactoryResetFailedToReset
+        5: FactoryResetNotAllowedReset
+        6: FactoryResetFailedToSendCountdown
+        7: FocusChainListenerRequestError
+        8: ImeFailedToDispatchKeyToIme
+        9: InputDeviceCreateInputReportProxyFailed
+        10: InputDeviceGetInputReportsReaderError
+        11: InputPipelineCouldNotForwardEvent
+        12: InputPipelineDisplayOwnershipIsNotSupposedToTerminate
+        13: InputPipelineAutorepeatRunningError
+        14: InputPipelineUnableToWatchForNewInputDevices
+        15: InputPipelineCouldNotForwardEventFromDriver
+        16: InputPipelineStopHandlingEvents
+        17: InputPipelineNoDeviceDescriptor
+        18: InputPipelineFailedToBind
+        19: KeyboardEmptyDeviceInfo
+        20: KeyboardFailedToParse
+        21: KeyboardFailedToSendKeyboardEvent
+        22: MediaButtonErrorWhilePushingTask
+        23: MouseDescriptionNotMouse
+        24: MouseFailedToSendEvent
+        25: MouseInjectorUpdateCursorRendererFailed
+        26: MouseInjectorEnsureInjectorRegisteredFailed
+        27: MouseInjectorSendEventToScenicFailed
+        28: MouseInjectorMissingIsPrecisionScroll
+        29: MouseInjectorErrorWhileReadingViewportUpdate
+        30: MouseInjectorViewportUpdateStreamTerminatedUnexpectedly
+        31: PointerDisplayScaleNoPhysicalPixel
+        32: PointerSensorScaleHandlerScaledMotionInvalid
+        33: PointerSensorScaleHandlerScaledScrollInvalid
+        34: TextSettingsHandlerExit
+        35: TextSettingsHandlerCantRun
+        36: TouchFailedToSendTouchScreenEvent
+        37: TouchFailedToSendTouchpadEvent
+        38: TouchInjectorEnsureInjectorRegisteredFailed
+        39: TouchInjectorSendEventToScenicFailed
+        40: TouchInjectorErrorWhileReadingViewportUpdate
+        41: TouchInjectorViewportUpdateStreamTerminatedUnexpectedly
+        42: LightEmptyDeviceInfo
+        43: LightFailedToSendEvent
   reports:
     - report_name: error_counts
       id: 1
@@ -48,4 +89,3 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/06/14"
-
