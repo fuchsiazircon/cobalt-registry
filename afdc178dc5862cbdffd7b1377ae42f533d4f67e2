@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fde495f7_de9b02f3",
+        "filename": "fuchsia/input_pipeline/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 62164
+      },
+      "writtenOn": "2023-07-18T14:34:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f98d982_ed88ecec",
+      "range": {
+        "startLine": 39,
+        "startChar": 11,
+        "endLine": 39,
+        "endChar": 37
+      },
+      "revId": "afdc178dc5862cbdffd7b1377ae42f533d4f67e2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "99202c82_fcdc0e3e",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-07-18T00:07:58Z",
       "side": 1,
       "message": "Should \"Creat\" be \"Create\"?",
+      "range": {
+        "startLine": 40,
+        "startChar": 11,
+        "endLine": 40,
+        "endChar": 49
+      },
+      "revId": "afdc178dc5862cbdffd7b1377ae42f533d4f67e2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "27707dc5_a40f6c83",
+        "filename": "fuchsia/input_pipeline/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 62164
+      },
+      "writtenOn": "2023-07-18T14:34:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99202c82_fcdc0e3e",
       "range": {
         "startLine": 40,
         "startChar": 11,
