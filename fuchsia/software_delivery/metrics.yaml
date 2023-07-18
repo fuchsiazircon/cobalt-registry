@@ -9,42 +9,6 @@
 metric_definitions:
 
 ################################################################################
-# System Up To Date
-#
-# Used to log the fact that an update check was performed, but the system is
-# already running the latest version.
-################################################################################
-- id: 101
-  metric_name: system_up_to_date_migrated
-  # The count will always be one.
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-      # What initiated the update check?
-    - dimension: initiator
-      event_codes:
-        0: AutomaticUpdateCheck
-        1: UserInitiatedCheck
-      # When did the update check occur?
-    - dimension: hour_of_day
-      max_event_code: 23
-  reports:
-    - report_name: system_up_to_date_counts
-      id: 1
-      report_type: HOURLY_VALUE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: system_up_to_date_per_device_count
-      id: 2
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
-      local_aggregation_period: WINDOW_1_DAY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/05/06"
-
-################################################################################
 # OTA Start
 #
 # Used to log the fact that an update is available and is being applied.
@@ -289,88 +253,6 @@ metric_definitions:
     expiration_date: "2023/05/06"
 
 ################################################################################
-# Is Font Package Check
-#
-# Triggered each time the font resolver is asked to resolve a package. This
-# event logs a 1 and whether the package was a font package or not. We expect
-# this to happen rarely, only a few times after certain applications start.
-# Perhaps once per hour at most. We expect that only font packages should be
-# requested from the font resolver so we should never log a not_font result.
-################################################################################
-- id: 107
-  metric_name: is_font_package_check_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: result
-      event_codes:
-        0: font
-        1: not_font
-  reports:
-    - report_name: is_font_package_check_stats
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: is_font_package_check_hist
-      id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 50
-          step_size: 1
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/05/06"
-
-################################################################################
-# Font Manager Load Static Registry
-#
-# Occurs when the FontPackageManager tries to load a static registry. Logs a 1
-# along with the load result. This would only occur once per boot, so about once
-# per month.
-################################################################################
-- id: 108
-  metric_name: font_manager_load_static_registry_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: result
-      event_codes:
-        0: success
-        1: io
-        2: parse
-        3: pkg_url
-  reports:
-    - report_name: font_manager_load_static_registry_stats
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: font_manager_load_static_registry_hist
-      id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 20
-          step_size: 1
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/05/06"
-
-################################################################################
 # Package Resolver Startup Duration
 #
 # Tracks the time it takes the package resolver to startup. Events occur
@@ -428,45 +310,6 @@ metric_definitions:
       privacy_level: NO_ADDED_PRIVACY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: repository_manager_load_static_configs_hist
-      id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 30
-          step_size: 1
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/05/06"
-
-################################################################################
-# Repository Manager Load Repository for Channel
-#
-# Occurs when RepositoryManager tries to find a repo config for a channel. Logs
-# a 1 and whether loading the repository was successful or not. Occurs once per
-# boot.
-################################################################################
-- id: 111
-  metric_name: repository_manager_load_repository_for_channel_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: result
-      event_codes:
-        0: success
-        1: failure
-  reports:
-    - report_name: repository_manager_load_repository_for_channel_stats
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: repository_manager_load_repository_for_channel_hist
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: REPORT_ALL
@@ -582,95 +425,6 @@ metric_definitions:
         linear:
           floor: 0
           num_buckets: 50
-          step_size: 1
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/05/06"
-
-################################################################################
-# Resolve
-#
-# Triggers when resolving a package. Logs a 1 and the status of the resolve.
-# Result event codes are positive versions of the exclusively negative error
-# codes used in Zircon. On user builds (with ephemeral off), this happens once
-# for each package in the system image per system update.
-################################################################################
-- id: 114
-  metric_name: resolve_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: result
-      event_codes:
-        0: zx_ok
-        1: zx_err_internal
-        2: zx_err_not_supported
-        3: zx_err_no_resources
-        4: zx_err_no_memory
-        6: zx_err_internal_intr_retry
-        10: zx_err_invalid_args
-        11: zx_err_bad_handle
-        12: zx_err_wrong_type
-        13: zx_err_bad_syscall
-        14: zx_err_out_of_range
-        15: zx_err_buffer_too_small
-        20: zx_err_bad_state
-        21: zx_err_timed_out
-        22: zx_err_should_wait
-        23: zx_err_canceled
-        24: zx_err_peer_closed
-        25: zx_err_not_found
-        26: zx_err_already_exists
-        27: zx_err_already_bound
-        28: zx_err_unavailable
-        30: zx_err_access_denied
-        40: zx_err_io
-        41: zx_err_io_refused
-        42: zx_err_io_data_integrity
-        43: zx_err_io_data_loss
-        44: zx_err_io_not_present
-        45: zx_err_io_overrun
-        46: zx_err_io_missed_deadline
-        47: zx_err_io_invalid
-        50: zx_err_bad_path
-        51: zx_err_not_dir
-        52: zx_err_not_file
-        53: zx_err_file_big
-        54: zx_err_no_space
-        55: zx_err_not_empty
-        60: zx_err_stop
-        61: zx_err_next
-        62: zx_err_async
-        70: zx_err_protocol_not_supported
-        71: zx_err_address_unreachable
-        72: zx_err_address_in_use
-        73: zx_err_not_connected
-        74: zx_err_connection_refused
-        75: zx_err_connection_reset
-        76: zx_err_connection_aborted
-        32767: unexpected_zx_status_value
-    - dimension: resolver_type
-      event_codes:
-        0: regular
-        1: font
-  reports:
-    - report_name: resolve_stats
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: resolve_hist
-      id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 1000
           step_size: 1
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -1077,44 +831,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/05/06"
-
-
-################################################################################
-# Package Cache Unexpected Pkgfs Needs
-#
-# Occurs whenever the package cache finishes staging the blobs for a package,
-# triggers pkgfs to start serving the package directory, and pkgfs determines
-# some content blobs are still needed. Logs an event per occurence. Expected to
-# never happen.
-################################################################################
-- id: 124
-  metric_name: pkg_cache_unexpected_pkgfs_needs_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-  reports:
-    - report_name: stats
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: hist
-      id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 50
-          step_size: 1
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/05/06"
-
 ################################################################################
 # fuchsia.pkg.Cup.Write
 #
@@ -1246,4 +962,4 @@ metric_definitions:
     expiration_date: "2023/07/28"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,101,107,108,111,114,124]
