@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "eef7f790_79383769",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-07-19T17:41:06Z",
+      "side": 1,
+      "message": "positive",
+      "range": {
+        "startLine": 10,
+        "startChar": 17,
+        "endLine": 10,
+        "endChar": 24
+      },
+      "revId": "ce6d3ec3b9167fa4331584cf8258452d223ca125",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "2e6606cc_6dd31104",
         "filename": "/COMMIT_MSG",
         "patchSetId": 2
@@ -37,6 +60,29 @@
       "writtenOn": "2023-07-19T17:38:58Z",
       "side": 1,
       "message": "Nit: typo",
+      "range": {
+        "startLine": 17,
+        "startChar": 9,
+        "endLine": 17,
+        "endChar": 17
+      },
+      "revId": "ce6d3ec3b9167fa4331584cf8258452d223ca125",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27cab572_46237d5b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-07-19T17:41:06Z",
+      "side": 1,
+      "message": "previous",
       "range": {
         "startLine": 17,
         "startChar": 9,
