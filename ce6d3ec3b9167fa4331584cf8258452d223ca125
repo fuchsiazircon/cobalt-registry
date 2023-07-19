@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ecdf3f3c_63d5b274",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-07-19T18:15:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eef7f790_79383769",
+      "range": {
+        "startLine": 10,
+        "startChar": 17,
+        "endLine": 10,
+        "endChar": 24
+      },
+      "revId": "ce6d3ec3b9167fa4331584cf8258452d223ca125",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "2e6606cc_6dd31104",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-07-19T17:38:58Z",
       "side": 1,
       "message": "The RSSI-based ones are primarily negative values, but can still have positive values, correct?\n\nWhich metrics fall in this category? At a glance it\u0027s not obvious to me which metric uses which type of scoring.",
+      "range": {
+        "startLine": 12,
+        "startChar": 11,
+        "endLine": 12,
+        "endChar": 69
+      },
+      "revId": "ce6d3ec3b9167fa4331584cf8258452d223ca125",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d16e9d51_96f1bf95",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 12,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-07-19T18:15:08Z",
+      "side": 1,
+      "message": "Yes, they can occasionally be positive, especially since we boost/penalize scores for different things.\n\nThe metrics that use that (primarily negative) scoring are the BSS candidate scores, BSS candidate deltas, and selected BSS score metrics.\n\nThe connection score average and post-connect/pre-disconnect score deltas use the strictly positive scoring.\n\nIf it would be useful, I can label these metrics with in the doc string.",
+      "parentUuid": "2e6606cc_6dd31104",
       "range": {
         "startLine": 12,
         "startChar": 11,
@@ -83,6 +131,54 @@
       "writtenOn": "2023-07-19T17:41:06Z",
       "side": 1,
       "message": "previous",
+      "range": {
+        "startLine": 17,
+        "startChar": 9,
+        "endLine": 17,
+        "endChar": 17
+      },
+      "revId": "ce6d3ec3b9167fa4331584cf8258452d223ca125",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "10835c80_81fc97a5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-07-19T18:15:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0aaaf2d2_36f626f5",
+      "range": {
+        "startLine": 17,
+        "startChar": 9,
+        "endLine": 17,
+        "endChar": 17
+      },
+      "revId": "ce6d3ec3b9167fa4331584cf8258452d223ca125",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "845024e0_402473e1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-07-19T18:15:08Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "27cab572_46237d5b",
       "range": {
         "startLine": 17,
         "startChar": 9,
