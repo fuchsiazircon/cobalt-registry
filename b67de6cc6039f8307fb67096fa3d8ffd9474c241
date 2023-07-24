@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e219ba03_80613ed0",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 44071
+      },
+      "writtenOn": "2023-07-24T21:19:17Z",
+      "side": 1,
+      "message": "Some questions:\n\n1. The docs mention that changing linear histogram buckets causes some issues. Do the same apply to exponential buckets?\n2. It\u0027s not clear to me when this change will be reflected. I\u0027m using Sampler to forward inspect stats to Cobalt, and its configuration AFAICT doesn\u0027t need to change at all. Depending on who is responsible for the aggregation (the point where the exact value gets put into a bucket), this change is either effective immediately or we need to wait till the next release?",
+      "range": {
+        "startLine": 532,
+        "startChar": 5,
+        "endLine": 532,
+        "endChar": 7
+      },
+      "revId": "b67de6cc6039f8307fb67096fa3d8ffd9474c241",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
