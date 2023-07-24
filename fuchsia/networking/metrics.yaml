@@ -529,10 +529,10 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
         exponential:
-          floor: 0
+          floor: 1
           num_buckets: 8
           initial_step: 4
-          step_multiplier: 2
+          step_multiplier: 4
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,23,24,25,27]
