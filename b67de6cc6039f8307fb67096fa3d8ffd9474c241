@@ -70,6 +70,30 @@
       },
       "revId": "b67de6cc6039f8307fb67096fa3d8ffd9474c241",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c0c948a_dd075fef",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-07-26T23:42:30Z",
+      "side": 1,
+      "message": "Changing the report ID will result in cleaner reports, eventually. But that will require a client change before the devices start sending the new report ID. So you would have to wait for the next release before you would see data with the new buckets.\n\nFrom the Cobalt perspective, I don\u0027t think it matters which option you choose, the effect is only on your output report data. I suspect filtering the data/dashboards and not having to wait several months for the release is probably better for you.",
+      "parentUuid": "d128a864_0b819631",
+      "range": {
+        "startLine": 532,
+        "startChar": 5,
+        "endLine": 532,
+        "endChar": 7
+      },
+      "revId": "b67de6cc6039f8307fb67096fa3d8ffd9474c241",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
