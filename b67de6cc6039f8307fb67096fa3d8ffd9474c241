@@ -22,6 +22,30 @@
       },
       "revId": "b67de6cc6039f8307fb67096fa3d8ffd9474c241",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0d239346_8b881f0f",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-07-26T00:05:29Z",
+      "side": 1,
+      "message": "1. I\u0027m not sure what docs you\u0027re looking at. All the docs I see apply to both linear and exponential histograms. For example, go/tq-cobalt-registry-changes#modifying-histogram-buckets.\n\n2. For this metric and report type, the histogram definition is only used in our server processing pipeline. Devices send an integer value, and our server allocates counts to the defined buckets for all the integers it receives. So changing this will take effect as soon as the registry change gets promoted to prod, which will take several days from when this change is submitted. Once it is promoted to prod, the next run of our serving pipeline will overwrite the last 4-5 days of output report data using the new histogram definitions. At that point, you will have some issues with inconsistent data in your reports, where older days of report data contain the old histogram buckets, and newer days contain the new buckets. This can cause issues in your dashboards/scripts that read this data, but you may be able to deal with that.",
+      "parentUuid": "e219ba03_80613ed0",
+      "range": {
+        "startLine": 532,
+        "startChar": 5,
+        "endLine": 532,
+        "endChar": 7
+      },
+      "revId": "b67de6cc6039f8307fb67096fa3d8ffd9474c241",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
