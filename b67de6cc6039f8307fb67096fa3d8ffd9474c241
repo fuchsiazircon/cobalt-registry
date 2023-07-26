@@ -46,6 +46,30 @@
       },
       "revId": "b67de6cc6039f8307fb67096fa3d8ffd9474c241",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d128a864_0b819631",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 44071
+      },
+      "writtenOn": "2023-07-26T16:34:16Z",
+      "side": 1,
+      "message": "1. The documentation you linked is the one I was looking at, I was just bad at reading and conflated `int_buckets` with linear for some reason. Sorry about that.\n\n2. Good to know that this will basically take effect immediately. I guess the alternative is changing the report ID from 1 to 2, effectively removing the existing report and adding a new one. I see that approach as better since with changing the buckets, I will probably change our custom dashboard to filter out data from before the change, so it would require some dashboard fiddling from me anyway? I\u0027m not sure if there are implications for Cobalt team, I think we\u0027re okay with just changing the int buckets. Guidance on if going one way or the other would be more convenient for you would be great here.",
+      "parentUuid": "0d239346_8b881f0f",
+      "range": {
+        "startLine": 532,
+        "startChar": 5,
+        "endLine": 532,
+        "endChar": 7
+      },
+      "revId": "b67de6cc6039f8307fb67096fa3d8ffd9474c241",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
