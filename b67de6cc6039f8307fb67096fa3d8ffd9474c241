@@ -94,6 +94,30 @@
       },
       "revId": "b67de6cc6039f8307fb67096fa3d8ffd9474c241",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "aced2b00_cfc263b5",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 532,
+      "author": {
+        "id": 44071
+      },
+      "writtenOn": "2023-07-27T16:49:00Z",
+      "side": 1,
+      "message": "Ah okay, in that case we would prefer to filter the data via the dashboard rather than waiting for the next release. \n\nResolving this thread, please +2 when you get a chance.",
+      "parentUuid": "5c0c948a_dd075fef",
+      "range": {
+        "startLine": 532,
+        "startChar": 5,
+        "endLine": 532,
+        "endChar": 7
+      },
+      "revId": "b67de6cc6039f8307fb67096fa3d8ffd9474c241",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
