@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "69173fd3_1e1bd41e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2023-08-02T20:56:26Z",
+      "side": 1,
+      "message": "It also requires a privacy-approval +1, should I add someone else to the reviewer list?",
+      "revId": "40c24d9e9a4e7d23ee26db81f87ef965b6360035",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
