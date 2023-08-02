@@ -45,7 +45,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 322
   metric_name: saved_network_in_scan_result_migrated
@@ -85,7 +85,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 323
   metric_name: saved_networks_migrated
@@ -124,7 +124,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 324
   metric_name: saved_configurations_for_saved_network_migrated
@@ -164,7 +164,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 325
   metric_name: last_scan_age_when_scan_requested_migrated
@@ -184,7 +184,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 326
   metric_name: active_scan_requested_for_network_selection_migrated
@@ -233,7 +233,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 327
   metric_name: saved_network_in_scan_result_with_active_scan_migrated
@@ -283,7 +283,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 329
   metric_name: policy_connection_attempt_migrated
@@ -346,7 +346,7 @@ metric_definitions:
           num_buckets: 10
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 330
   metric_name: policy_disconnection_migrated
@@ -396,7 +396,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 331
   metric_name: client_connections_enabled_duration_migrated
@@ -420,7 +420,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 - id: 332
   metric_name: access_point_enabled_duration_migrated
@@ -444,7 +444,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 ################################################################################
 # Firmware recovery occurrence in brcmfmac driver..
@@ -469,7 +469,7 @@ metric_definitions:
   <<: &ga_release_metadata
     meta_data:
       max_release_stage: GA
-      expiration_date: "2023/08/01"
+      expiration_date: "2024/08/04"
 
 - id: 341
   metric_name: active_scan_requested_for_policy_api
@@ -518,7 +518,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/08/01"
+    expiration_date: "2024/08/04"
 
 ##############################
 ### 9XX - Template definitions
@@ -1666,308 +1666,13 @@ metric_definitions:
 
 #############################################
 ### 3XXX - Monitoring metrics (device counts)
+###
+### This category is no longer used.
 #############################################
-
-# TODO(fxbug.dev/127465) - Remove all 3XXX metrics
-
-################################################################################
-# Count of devices with low uptime
-#
-# Every day, log a count if a device has low uptime on that day.
-################################################################################
-- id: 3000
-  metric_name: device_with_low_uptime
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with high disconnect rate
-#
-# Every day, log a count if a device has high disconnect rate on that day.
-################################################################################
-- id: 3001
-  metric_name: device_with_high_disconnect_rate
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with high avg time to connect
-#
-# Every day, log a count if a device has high avg time to connect.
-################################################################################
-- id: 3002
-  metric_name: device_with_high_avg_time_to_connect
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with frequent high RX packet drop
-#
-# Every day, log a count if a device has frequent high RX packet drop.
-################################################################################
-- id: 3003
-  metric_name: device_with_frequent_high_rx_packet_drop
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with frequent high TX packet drop
-#
-# Every day, log a count if a device has frequent high TX packet drop.
-################################################################################
-- id: 3004
-  metric_name: device_with_frequent_high_tx_packet_drop
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with frequent no RX
-#
-# Every day, log a count if a device frequently has no RX.
-################################################################################
-- id: 3005
-  metric_name: device_with_frequent_no_rx
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with low connection success rate
-#
-# Every day, log a count if the device has low connection success rate.
-################################################################################
-- id: 3006
-  metric_name: device_with_low_connection_success_rate
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with frequent very high RX packet drop
-#
-# Every day, log a count if a device has frequent very high RX packet drop.
-################################################################################
-- id: 3007
-  metric_name: device_with_frequent_very_high_rx_packet_drop
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with frequent very high TX packet drop
-#
-# Every day, log a count if a device has frequent very high TX packet drop.
-################################################################################
-- id: 3008
-  metric_name: device_with_frequent_very_high_tx_packet_drop
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with high roaming disconnect rate
-#
-# Every day, log a count if a device has high roam disconnect rate on that day.
-################################################################################
-- id: 3009
-  metric_name: device_with_high_roaming_disconnect_rate
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-
-################################################################################
-# Count of devices with high disconnect rate
-#
-# Every day, log a count if a device has high disconnect rate from non-roaming
-# disconnects on that day. This does not include disconnects that happen from
-# manual user interactions such as stopping all client connections.
-################################################################################
-- id: 3010
-  metric_name: device_with_high_non_roaming_disconnect_rate
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1, 3]
-  reports:
-    - *device_counts_metric_template__default_report_2
-    - *device_counts_metric_template__default_report_4
-    - <<: *device_counts_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
-    - <<: *device_counts_metric_template__report_4_with_exp
-      id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
 
 #############################################
 ### 4XXX - Statistics metrics (WLAN area)
 #############################################
-
-################################################################################
-# Device connected uptime ratio breakdown
-#
-# Every day, before the end of the day UTC time, compute the connected uptime
-# ratio for that day (time connected / WLAN uptime near saved network), and log
-# an occurrence with the appropriate dimension.
-################################################################################
-- id: 4000
-  metric_name: device_connected_uptime_ratio_breakdown
-  metric_dimensions:
-    - dimension: UptimeRatio
-      event_codes:
-        1: LessThan75Percent
-        2: 75ToLessThan90Percent
-        3: 90ToLessThan95Percent
-        4: 95ToLessThan98Percent
-        5: 98ToLessThan99Percent
-        6: 99ToLessThan99.5Percent
-        7: 99.5To100Percent
-  <<: *device_one_daily_occurrence_metric_template
-
-################################################################################
-# Device disconnects per day connected breakdown
-#
-# Every day, before the end of the day UTC time, compute the disconnect per day
-# connected ratio for that day (# of disconnects / time connected in day), and
-# log an occurrence with the appropriate dimension.
-################################################################################
-- <<: *device_one_daily_occurrence_metric_template
-  id: 4001
-  metric_name: device_disconnect_per_day_connected_breakdown
-  metric_dimensions:
-    - dimension: DpdcRatio
-      event_codes:
-        1: "0"
-        2: UpTo1.5
-        3: UpTo3
-        4: UpTo5
-        5: UpTo10
-        6: MoreThan10
-
-################################################################################
-# Device disconnects per day connected breakdown weekly
-#
-# Every day, before the end of the day UTC time, compute the disconnect per day
-# connected ratio for up to the last 7 days, and log an occurrence with the
-# appropriate dimension.
-################################################################################
-- <<: *device_one_daily_occurrence_metric_template
-  id: 4002
-  metric_name: device_disconnect_per_day_connected_breakdown_7d
-  metric_dimensions:
-    - dimension: DpdcRatio
-      event_codes:
-        1: "0"
-        2: UpTo0.2
-        3: UpTo0.35
-        4: UpTo0.5
-        5: UpTo1
-        6: UpTo5
-        7: MoreThan5
 
 ################################################################################
 # Disconnect breakdown by device uptime
@@ -3578,4 +3283,18 @@ metric_definitions:
         *score_int_buckets
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,100,101,102,103,110,111,112,113,114,116,117,120,121,130,131,132,134,140,141,142,143,144,150,151,160,161,170,171,172,173,174,200,201,202,203,204,205,206,207,208,209,210,211,212,213,214,215,216,217,218,219,220,221,222,223,230,231,232,233,240,241,242,243,244,245,250,251,260,261,262,263,300,301,302,303,304,305,306,307,308,310,311,312,313,314,315,316,317,318,319,320,400,401,902,903,914,915,4016,4017,5010]
+deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,
+                     100,101,102,103,110,111,112,113,114,116,117,
+                     120,121,130,131,132,134,140,141,142,143,144,
+                     150,151,160,161,170,171,172,173,174,
+                     200,201,202,203,204,205,206,207,208,209,
+                     210,211,212,213,214,215,216,217,218,219,
+                     220,221,222,223,230,231,232,233,
+                     240,241,242,243,244,245,
+                     250,251,260,261,262,263,
+                     300,301,302,303,304,305,306,307,308,
+                     310,311,312,313,314,315,316,317,318,319,320,
+                     400,401,
+                     902,903,914,915,
+                     3000,3001,3002,3003,3004,3005,3006,3007,3008,3009,3010,
+                     4000,4001,4002,4016,4017,5010]
