@@ -70,6 +70,30 @@
       },
       "revId": "f900aea2ee02e17cf3d20835364b25e12565fb4b",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb4f50f3_10b1b582",
+        "filename": "fuchsia/component_diagnostics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 158,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2023-08-03T12:09:43Z",
+      "side": 1,
+      "message": "Done in fxrev.dev/891273",
+      "parentUuid": "2d39754e_73bc2423",
+      "range": {
+        "startLine": 158,
+        "startChar": 15,
+        "endLine": 158,
+        "endChar": 47
+      },
+      "revId": "f900aea2ee02e17cf3d20835364b25e12565fb4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
