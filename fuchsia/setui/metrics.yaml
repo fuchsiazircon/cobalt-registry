@@ -66,7 +66,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/31"
+    expiration_date: "2024/08/11"
 
 #####################################################################
 # request_responses
@@ -212,7 +212,7 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/05/17"
 #####################################################################
-# active_migrations
+# migration_errors
 #
 # Records the final migration error after a device fails to updates
 # its settings service storage. This value is logged at most once per
