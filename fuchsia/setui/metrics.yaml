@@ -313,59 +313,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/08/16"
-#####################################################################
-# config_load_results
-#
-# Records the number of response types for the load attempts for each
-# config file.
-#####################################################################
-- id: 9
-  metric_name: config_load_results
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: file_name
-      event_codes:
-        0: Unknown
-        1: AgentConfiguration
-        2: AudioConfigData
-        3: AudioPolicyConfiguration
-        4: DisplayConfiguration
-        5: InputDeviceConfig
-        6: InterfaceConfiguration
-        7: LightHardwareConfig
-        8: ServiceFlags
-    - dimension: response_type
-      event_codes:
-        0: Unknown
-        1: ParseFailure
-        2: Success
-        3: UsingDefaults
-  reports:
-      #####################################################################
-      # status_counts_per_file
-      #
-      # Histogram of the number of devices that saw each bucket's
-      # associated load result count per config file over the daily window.
-      #####################################################################
-    - report_name: status_counts_per_file
-      id: 1
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      int_buckets:
-        exponential:
-          floor: 0
-          initial_step: 1
-          # past 1 + 2 ^ 5  = 33 responses, it will be in the overflow bucket.
-          num_buckets: 5
-          # The power to which the step increases by.
-          step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/10/11"
 
 #####################################################################
 # api_usage_counts
@@ -413,4 +360,4 @@ metric_definitions:
     expiration_date: "2023/10/24"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [6,7]
+deleted_metric_ids: [6,7,9]
