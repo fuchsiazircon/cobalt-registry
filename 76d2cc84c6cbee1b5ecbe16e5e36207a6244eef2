@@ -16,6 +16,24 @@
       "message": "From conversation in go/fuchsia-settings-metrics, we\u0027re going to remove this metric instead of refreshing.",
       "revId": "76d2cc84c6cbee1b5ecbe16e5e36207a6244eef2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1a4d2c4d_fb9577f7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2023-08-23T17:46:56Z",
+      "side": 1,
+      "message": "In that case shouldn\u0027t this be updated to delete the entry?",
+      "parentUuid": "6f425fe9_46a17400",
+      "revId": "76d2cc84c6cbee1b5ecbe16e5e36207a6244eef2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
