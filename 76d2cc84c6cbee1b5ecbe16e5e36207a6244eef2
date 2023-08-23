@@ -52,6 +52,24 @@
       "parentUuid": "1a4d2c4d_fb9577f7",
       "revId": "76d2cc84c6cbee1b5ecbe16e5e36207a6244eef2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "258ff569_34c5950d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2023-08-23T20:04:53Z",
+      "side": 1,
+      "message": "No additional changes needed in the repos.",
+      "parentUuid": "012d5c0b_c11db77c",
+      "revId": "76d2cc84c6cbee1b5ecbe16e5e36207a6244eef2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
