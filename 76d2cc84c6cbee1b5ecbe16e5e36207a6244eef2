@@ -34,6 +34,24 @@
       "parentUuid": "6f425fe9_46a17400",
       "revId": "76d2cc84c6cbee1b5ecbe16e5e36207a6244eef2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "012d5c0b_c11db77c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48540
+      },
+      "writtenOn": "2023-08-23T17:56:00Z",
+      "side": 1,
+      "message": "Done: Updated CL to remove the metric.\n\nHeads up: I didn\u0027t see any \"additional dependencies\" on this other metrics-removal CL:\n\nhttps://fuchsia-review.git.corp.google.com/c/cobalt-registry/+/740462\n\nbut please let me know if there is any other cleanup actions I need to take before submitting this.",
+      "parentUuid": "1a4d2c4d_fb9577f7",
+      "revId": "76d2cc84c6cbee1b5ecbe16e5e36207a6244eef2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
