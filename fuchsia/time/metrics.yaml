@@ -146,6 +146,9 @@ metric_definitions:
         6: WriteFailed
         # A write to the RTC succeeded.
         7: WriteSucceeded
+        # The UTC clock is started from backstop time. This supports continuous
+        # UTC operation.
+        8: StartedFromBackstop
       max_event_code: 15
   reports:
     - report_name: counts
