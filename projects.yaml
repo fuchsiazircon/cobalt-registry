@@ -5,6 +5,7 @@
 ## positive integers chosen successively.
 ##
 
+customers:
 - customer_name:       cobalt_internal
   # Customer ID MaxInt32 is reserved for cobalt-internal metrics
   customer_id:         2147483647
