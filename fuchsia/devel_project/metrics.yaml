@@ -25,6 +25,7 @@ metric_definitions:
     id: 1
     report_type: FLEETWIDE_OCCURRENCE_COUNTS
     privacy_level: NO_ADDED_PRIVACY
+    privacy_mechanism: DE_IDENTIFICATION
     system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   - report_name: error_counts_low_privacy
     id: 3
@@ -32,6 +33,14 @@ metric_definitions:
     privacy_level: LOW_PRIVACY
     # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
     poisson_mean: 0.00160138
+    privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
+    shuffled_dp:
+      epsilon: 10
+      delta: 1e-6
+      # setting it to 1 to all tests and demo reports to always bypass Shuffler
+      # thresholding.
+      reporting_threshold: 1
+      poisson_mean: 0.00160138
     num_index_points: 10
     system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     max_value: 20

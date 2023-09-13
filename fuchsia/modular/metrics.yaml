@@ -58,6 +58,7 @@ metric_definitions:
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       # Don't add any noise to observations. Report exact counts.
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -93,6 +94,7 @@ metric_definitions:
       local_aggregation_procedure: MEAN
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
