@@ -29,6 +29,7 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       system_profile_selection: REPORT_ALL
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         linear:
           floor: 0
@@ -66,6 +67,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -100,6 +102,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
