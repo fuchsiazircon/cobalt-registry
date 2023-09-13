@@ -29,6 +29,7 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         linear:
           floor: 0
@@ -118,6 +119,7 @@ metric_definitions:
       local_aggregation_procedure: SUM_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: REPORT_ALL
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -140,6 +142,7 @@ metric_definitions:
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   deleted_report_ids: [1]
@@ -163,6 +166,7 @@ metric_definitions:
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   deleted_report_ids: [1]
@@ -208,6 +212,7 @@ metric_definitions:
       local_aggregation_procedure: SUM_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: REPORT_ALL
       system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
     - report_name: "unique_device_histogram_500KB_buckets"
@@ -221,6 +226,7 @@ metric_definitions:
       local_aggregation_procedure: SUM_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: REPORT_ALL
       system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
   meta_data:
@@ -265,6 +271,7 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         linear:
           floor: 0
@@ -279,6 +286,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [OS]
   meta_data:
     max_release_stage: GA
@@ -310,6 +318,7 @@ metric_definitions:
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [PRODUCT_NAME, CHANNEL]
       local_aggregation_period: WINDOW_1_DAY
     - report_name: histogram
@@ -317,6 +326,7 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         linear:
           floor: 0
@@ -357,6 +367,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - id: 2
       report_name: per_device_histogram
@@ -371,6 +382,7 @@ metric_definitions:
           step_multiplier: 2
         sparse_output: true
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
@@ -398,6 +410,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - id: 2
       report_name: per_device_histogram
@@ -410,6 +423,7 @@ metric_definitions:
           step_size: 1
         sparse_output: true
       privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
