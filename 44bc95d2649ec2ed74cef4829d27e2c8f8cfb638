@@ -16,6 +16,24 @@
       "message": "I know this isn\u0027t part of your change, but could you fix this to match migration_errors instead of active_migrations?",
       "revId": "44bc95d2649ec2ed74cef4829d27e2c8f8cfb638",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5e3ffb09_61c194c5",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 48329
+      },
+      "writtenOn": "2023-09-14T16:18:08Z",
+      "side": 0,
+      "message": "Actually, if you\u0027re going to update that section, could you also remove the migration_errors metric below? Add 130891 as fixed? If not I can do it as a follow-up.",
+      "parentUuid": "5d1292a9_24ce6341",
+      "revId": "44bc95d2649ec2ed74cef4829d27e2c8f8cfb638",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
