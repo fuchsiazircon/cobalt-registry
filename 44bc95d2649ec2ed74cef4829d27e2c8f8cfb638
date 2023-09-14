@@ -52,6 +52,24 @@
       "parentUuid": "5e3ffb09_61c194c5",
       "revId": "44bc95d2649ec2ed74cef4829d27e2c8f8cfb638",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06d97c7b_4561927a",
+        "filename": "fuchsia/setui/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 215,
+      "author": {
+        "id": 57784
+      },
+      "writtenOn": "2023-09-14T17:17:04Z",
+      "side": 0,
+      "message": "Done",
+      "parentUuid": "1875ed55_376d9371",
+      "revId": "44bc95d2649ec2ed74cef4829d27e2c8f8cfb638",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
