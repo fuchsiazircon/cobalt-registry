@@ -118,6 +118,30 @@
       },
       "revId": "3db301687aac2172e1f524ed5e6adb8dfa6b7e19",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7e0e7c6e_76888922",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2023-09-14T22:15:03Z",
+      "side": 1,
+      "message": "I don\u0027t think we\u0027ve ever followed any standards for our yaml files.  But it looks like if we were to apply yamllint, the yamllint rules specify that for block sequences the dashes serve as the indentation: http://shortn/_X5vZtNvGE7.  I\u0027ve reverted the added indents in the latest patchset.",
+      "parentUuid": "21c24127_6991ae19",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 2
+      },
+      "revId": "3db301687aac2172e1f524ed5e6adb8dfa6b7e19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
