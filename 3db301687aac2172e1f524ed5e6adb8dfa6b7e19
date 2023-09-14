@@ -70,6 +70,30 @@
       },
       "revId": "3db301687aac2172e1f524ed5e6adb8dfa6b7e19",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ba31272_0469134d",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-09-14T21:02:22Z",
+      "side": 1,
+      "message": "I thought that was made clear by the lack of a dash prefix on the field. Similar to how it works in the metrics.yaml files: https://fuchsia.googlesource.com/cobalt-registry/+/refs/heads/main/fuchsia/devel_project/metrics.yaml#44",
+      "parentUuid": "d8e731f2_e1b178c9",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 2
+      },
+      "revId": "3db301687aac2172e1f524ed5e6adb8dfa6b7e19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
