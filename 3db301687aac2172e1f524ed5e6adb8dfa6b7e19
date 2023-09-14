@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2f14ce96_f9ff7406",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-09-14T20:34:11Z",
+      "side": 1,
+      "message": "Is this indentation necessary? (At least some of) the metrics.yaml files don\u0027t indent after \"metric_definitions:\". Not indenting would make this change cleaner, and not affect blame so much.",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 2
+      },
+      "revId": "3db301687aac2172e1f524ed5e6adb8dfa6b7e19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
