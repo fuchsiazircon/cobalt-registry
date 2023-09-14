@@ -94,6 +94,30 @@
       },
       "revId": "3db301687aac2172e1f524ed5e6adb8dfa6b7e19",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "21c24127_6991ae19",
+        "filename": "projects.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-09-14T21:06:24Z",
+      "side": 1,
+      "message": "It looks like our YAML is a bit inconsistent in this regard. Sometimes (like with \"projects:\" in this file), we indent the dashes on the following lines. But in other cases we don\u0027t, like some \"reports:\" have indented dashes on the next line and some don\u0027t. Is there a YAML standard or guideline for this that we should be following?",
+      "parentUuid": "4ba31272_0469134d",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 9,
+        "endChar": 2
+      },
+      "revId": "3db301687aac2172e1f524ed5e6adb8dfa6b7e19",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
