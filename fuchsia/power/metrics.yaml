@@ -95,5 +95,172 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/10/05"
 
+################################################################################
+# min_power_consumption
+#
+# The minimum power consumption measured over the previous minute is logged
+# alongside the device idle status and identifiers for any onboard power sensors.
+################################################################################
+- id: 1000
+  metric_name: min_power_consumption
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_units_other: "milliwatts"
+  metric_dimensions:
+    - dimension: sensor_target
+      event_codes:
+        0: Unknown
+        1: Mlb
+        2: Audio
+    - dimension: idleness
+      event_codes:
+        0: Unknown
+        1: Idle
+        2: Active
+  reports:
+    - report_name: histograms
+      id: 1
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100 # 0-5W, 50mW bucket
+          step_size: 50
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/08/23"
+################################################################################
+# max_power_consumption
+#
+# The maximum power consumption measured over the previous minute is logged
+# alongside the device idle status and identifiers for any onboard power sensors.
+################################################################################
+- id: 1001
+  metric_name: max_power_consumption
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_units_other: "milliwatts"
+  metric_dimensions:
+    - dimension: sensor_target
+      event_codes:
+        0: Unknown
+        1: Mlb
+        2: Audio
+    - dimension: idleness
+      event_codes:
+        0: Unknown
+        1: Idle
+        2: Active
+  reports:
+    - report_name: histograms
+      id: 1
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100 # 0-5W, 50mW bucket
+          step_size: 50
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+    - report_name: per_device_histograms
+      id: 2
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100 # 0-5W, 50mW bucket
+          step_size: 50
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/08/23"
+################################################################################
+# avg_power_consumption
+#
+# The average power consumption measured over the previous minute is logged
+# alongside the device idle status and identifiers for any onboard power sensors.
+################################################################################
+- id: 1002
+  metric_name: avg_power_consumption
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_units_other: "milliwatts"
+  metric_dimensions:
+    - dimension: sensor_target
+      event_codes:
+        0: Unknown
+        1: Mlb
+        2: Audio
+    - dimension: idleness
+      event_codes:
+        0: Unknown
+        1: Idle
+        2: Active
+  reports:
+    - report_name: histograms
+      id: 1
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100 # 0-5W, 50mW bucket
+          step_size: 50
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/08/23"
+################################################################################
+# median_power_consumption
+#
+# The median power consumption measured over the previous minute is logged
+# alongside the device idle status and identifiers for any onboard power sensors.
+################################################################################
+- id: 1003
+  metric_name: median_power_consumption
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_units_other: "milliwatts"
+  metric_dimensions:
+    - dimension: sensor_target
+      event_codes:
+        0: Unknown
+        1: Mlb
+        2: Audio
+    - dimension: idleness
+      event_codes:
+        0: Unknown
+        1: Idle
+        2: Active
+  reports:
+    - report_name: histograms
+      id: 1
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100 # 0-5W, 50mW bucket
+          step_size: 50
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/08/23"
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,101]
