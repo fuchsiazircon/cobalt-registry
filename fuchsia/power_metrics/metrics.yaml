@@ -1,0 +1,172 @@
+# Copyright 2023 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+metric_definitions:
+
+################################################################################
+# Power Metrics (Minimum Power Measured)
+#
+# The minimum power consumption measured over the previous minute is logged
+# alongside the device idle status and identifiers for any onboard power sensors.
+################################################################################
+- id: 1
+  metric_name: min_power_consumption
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_dimensions:
+    - dimension: sensor_target
+      event_codes:
+        0: Unknown
+        1: Mlb
+        2: Audio
+    - dimension: idleness
+      event_codes:
+        0: Unknown
+        1: Idle
+        2: Active
+  metric_units_other: "milliwatts"
+  reports:
+    - report_name: min_power_consumption_fleetwide
+      id: 1
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 300
+          step_size: 50
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/08/23"
+################################################################################
+# Power Metrics (Maximum Power Measured)
+#
+# The maximum power consumption measured over the previous minute is logged
+# alongside the device idle status and identifiers for any onboard power sensors.
+################################################################################
+- id: 2
+  metric_name: max_power_consumption
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_dimensions:
+    - dimension: sensor_target
+      event_codes:
+        0: Unknown
+        1: Mlb
+        2: Audio
+    - dimension: idleness
+      event_codes:
+        0: Unknown
+        1: Idle
+        2: Active
+  metric_units_other: "milliwatts"
+  reports:
+    - report_name: max_power_consumption_fleetwide
+      id: 1
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 300
+          step_size: 50
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+    - report_name: max_power_consumption_unique
+      id: 2
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 300
+          step_size: 50
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/08/23"
+################################################################################
+# Power Metrics (Average Power Measured)
+#
+# The average power consumption measured over the previous minute is logged
+# alongside the device idle status and identifiers for any onboard power sensors.
+################################################################################
+- id: 3
+  metric_name: avg_power_consumption
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_dimensions:
+    - dimension: sensor_target
+      event_codes:
+        0: Unknown
+        1: Mlb
+        2: Audio
+    - dimension: idleness
+      event_codes:
+        0: Unknown
+        1: Idle
+        2: Active
+  metric_units_other: "milliwatts"
+  reports:
+    - report_name: avg_power_consumption_fleetwide
+      id: 1
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 300
+          step_size: 50
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/08/23"
+################################################################################
+# Power Metrics (Median Power Measured)
+#
+# The median power consumption measured over the previous minute is logged
+# alongside the device idle status and identifiers for any onboard power sensors.
+################################################################################
+- id: 4
+  metric_name: median_power_consumption
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_dimensions:
+    - dimension: sensor_target
+      event_codes:
+        0: Unknown
+        1: Mlb
+        2: Audio
+    - dimension: idleness
+      event_codes:
+        0: Unknown
+        1: Idle
+        2: Active
+  metric_units_other: "milliwatts"
+  reports:
+    - report_name: median_power_consumption_fleetwide
+      id: 1
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 300
+          step_size: 50
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      system_profile_selection: REPORT_ALL
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/08/23"
