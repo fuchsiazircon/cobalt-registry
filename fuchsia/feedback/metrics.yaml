@@ -38,7 +38,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/01"
+    expiration_date: "2024/10/01"
 
 #####################################################################
 # crash_upload_attempts
@@ -90,7 +90,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/01"
+    expiration_date: "2024/10/01"
 
 #####################################################################
 # feedback_data_collection_timeout
@@ -130,7 +130,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/01"
+    expiration_date: "2024/10/01"
 
 #####################################################################
 # snapshot_generation_duration_usecs
@@ -175,48 +175,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/01"
-
-#######################################################################
-# reboot_reason_persist_duration_usecs
-#
-# Whenever last_reboot.cmx receives a notification that the system is
-# going to shutdown we log the elapsed time in microseconds that it
-# takes to persist the reboot reason to disk. This metric is collected
-# once each time a device shuts down.
-#######################################################################
-- id: 107
-  metric_name: reboot_reason_persist_duration_usecs_migrated
-  metric_type: INTEGER
-  metric_units: MICROSECONDS
-  metric_semantics: [LATENCY]
-  metric_dimensions:
-    - dimension: write_result
-      event_codes:
-        0: Success
-        1: Failure
-  reports:
-      #####################################################################
-      # histogram
-      #
-      # Determine the distribution of how long it takes to persist the
-      # reboot reason between 0 and 5 seconds, using 0.1 second wide
-      # bucket.
-      #####################################################################
-    - report_name: histogram
-      id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
-      privacy_mechanism: DE_IDENTIFICATION
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 50
-          step_size: 100000 # .1 second
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/10/01"
+    expiration_date: "2024/10/01"
 
 #####################################################################
 # last_reboot_uptime
@@ -274,7 +233,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/01"
+    expiration_date: "2024/10/01"
 
 #####################################################################
 # previous_boot_log_compression_ratio
@@ -338,7 +297,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/01"
+    expiration_date: "2024/10/01"
 
 
 #####################################################################
@@ -402,7 +361,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/01"
+    expiration_date: "2024/10/01"
 
 #####################################################################
 # max_input_inspect_budget
@@ -434,7 +393,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/01"
+    expiration_date: "2024/10/01"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,107]
