@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aecf67d1_a66993e3",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-10-02T20:48:34Z",
+      "side": 1,
+      "message": "All the other metrics seem to be used, except for this one: https://dashboards.corp.google.com/camrdale.dashboard.e20d09c3_5b6e_404f_bb51_7074ecd6a8c6?fb\u003dproject:in:fuchsia%2Ffeedback\u0026fb\u003dmetric_name:ct:reboot_reason_persist_duration_usecs\n\nPerhaps this one should be included in a dashboard, or removed?",
+      "range": {
+        "startLine": 189,
+        "startChar": 15,
+        "endLine": 189,
+        "endChar": 60
+      },
+      "revId": "dc156e62d4363c4f737dc4b4445db454f73cc5b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
