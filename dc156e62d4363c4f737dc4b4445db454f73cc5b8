@@ -22,6 +22,30 @@
       },
       "revId": "dc156e62d4363c4f737dc4b4445db454f73cc5b8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e044a4c_ce17a56e",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2023-10-03T17:19:30Z",
+      "side": 1,
+      "message": "Thanks for pointing it out! After discussion in https://chat.google.com/room/AAAA8bNWeJM/Q1oSa0CaqLQ, this metric will be removed.",
+      "parentUuid": "aecf67d1_a66993e3",
+      "range": {
+        "startLine": 189,
+        "startChar": 15,
+        "endLine": 189,
+        "endChar": 60
+      },
+      "revId": "dc156e62d4363c4f737dc4b4445db454f73cc5b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
