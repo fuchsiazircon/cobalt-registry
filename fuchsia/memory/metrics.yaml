@@ -107,6 +107,7 @@ metric_definitions:
           floor: 0
           num_buckets: 100
           step_size: 10485760 # 10 MiB
+        sparse_output: true
       privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
