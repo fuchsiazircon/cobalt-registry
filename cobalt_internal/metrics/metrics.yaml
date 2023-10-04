@@ -209,6 +209,7 @@ metric_definitions:
           floor: 0
           step_size: 5000000 # 5MB
           num_buckets: 20  # max: 100MB
+        sparse_output: true
       local_aggregation_procedure: SUM_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
@@ -223,6 +224,7 @@ metric_definitions:
           floor: 0
           step_size: 500000 # 500KB
           num_buckets: 20  # max: 10MB
+        sparse_output: true
       local_aggregation_procedure: SUM_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_level: NO_ADDED_PRIVACY
