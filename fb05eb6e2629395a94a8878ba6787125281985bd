@@ -22,6 +22,30 @@
       },
       "revId": "fb05eb6e2629395a94a8878ba6787125281985bd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ac5536d_450f0f56",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-10-05T22:54:51Z",
+      "side": 1,
+      "message": "Oh, I hadn\u0027t realized the tables contain labels. So I guess this will affect the past metric data. Is there a preferred way to fix this?",
+      "parentUuid": "9006ec65_b4404343",
+      "range": {
+        "startLine": 16,
+        "startChar": 31,
+        "endLine": 18,
+        "endChar": 0
+      },
+      "revId": "fb05eb6e2629395a94a8878ba6787125281985bd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
