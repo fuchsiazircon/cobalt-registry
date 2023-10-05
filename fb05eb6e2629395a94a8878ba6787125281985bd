@@ -70,6 +70,30 @@
       },
       "revId": "fb05eb6e2629395a94a8878ba6787125281985bd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b986882a_3d7b0751",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-10-05T23:04:54Z",
+      "side": 1,
+      "message": "Got it, thanks! I will do that. Rewrote commit message.",
+      "parentUuid": "a105247f_266fe430",
+      "range": {
+        "startLine": 16,
+        "startChar": 31,
+        "endLine": 18,
+        "endChar": 0
+      },
+      "revId": "fb05eb6e2629395a94a8878ba6787125281985bd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
