@@ -46,6 +46,30 @@
       },
       "revId": "dc156e62d4363c4f737dc4b4445db454f73cc5b8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82e23d02_e8ce24ea",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 189,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-10-05T17:28:54Z",
+      "side": 1,
+      "message": "You\u0027ll have to remove the use of the metric from Fuchsia first, before it can be removed here, or else this change won\u0027t roll.",
+      "parentUuid": "5e044a4c_ce17a56e",
+      "range": {
+        "startLine": 189,
+        "startChar": 15,
+        "endLine": 189,
+        "endChar": 60
+      },
+      "revId": "dc156e62d4363c4f737dc4b4445db454f73cc5b8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
