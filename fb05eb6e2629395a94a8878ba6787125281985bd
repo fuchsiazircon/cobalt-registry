@@ -46,6 +46,30 @@
       },
       "revId": "fb05eb6e2629395a94a8878ba6787125281985bd",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a105247f_266fe430",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-10-05T22:59:44Z",
+      "side": 1,
+      "message": "in the consuming script(s) you could always remap based on the Fuchsia version. I was just calling out that there is technically a change in the event_labels column in the table.",
+      "parentUuid": "4ac5536d_450f0f56",
+      "range": {
+        "startLine": 16,
+        "startChar": 31,
+        "endLine": 18,
+        "endChar": 0
+      },
+      "revId": "fb05eb6e2629395a94a8878ba6787125281985bd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
