@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9006ec65_b4404343",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 18,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-10-05T21:37:28Z",
+      "side": 1,
+      "message": "but the mapping from IDs to labels is changing and the tables contain labels, not IDs. so isn\u0027t the current data mislabeled?",
+      "range": {
+        "startLine": 16,
+        "startChar": 31,
+        "endLine": 18,
+        "endChar": 0
+      },
+      "revId": "fb05eb6e2629395a94a8878ba6787125281985bd",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
