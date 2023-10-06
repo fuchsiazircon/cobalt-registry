@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36ddc8af_47498dd5",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-10-06T01:19:37Z",
+      "side": 1,
+      "message": "the output table only really have the labels though, not the actual IDs so you would still have to support both in a script if you wanted to look at multiple versions",
+      "range": {
+        "startLine": 16,
+        "startChar": 31,
+        "endLine": 17,
+        "endChar": 59
+      },
+      "revId": "33347429b89bb5ac5e83b554e76c1758b8f16bd6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
