@@ -2709,6 +2709,150 @@ metric_definitions:
         7: TenToFourteen
         8: FifteenOrMore
 
+################################################################################
+# Count of the number of times that a recovery intervention was taken.
+#
+# There are several reasons that a recovery action might be taken.  This metric
+# tallies the number of times recovery actions were taken across the fleet and
+# breaks down the recovery events by cause.
+################################################################################
+- id: 4055
+  metric_name: recovery_occurrence
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: reason
+      event_codes:
+        1. interface_creation_failure
+        2. interface_destruction_failure
+        3. client_connection_failure
+        4. ap_start_failure
+        5. scan_failure
+        6. scan_cancellation
+        7. scan_results_empty
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+
+################################################################################
+# Accounts for the outcomes of recovery interventions when interface creation is
+# not working.
+#
+# When interface creation is not working, the system will attempt to get it
+# working again.  This metric logs the method used to try to get it working and
+# whether or not the recovery intervention was successful.
+################################################################################
+- id: 4056
+  metric_name: interface_creation_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    <<: &recovery_results
+    - dimension: result
+      event_codes:
+        1. success
+        2. failure
+    <<: &phy_recovery_mechanisms
+    - dimension: recovery_mechanism
+      event_codes:
+        1. phy_reset
+
+################################################################################
+# Accounts for the recovery outcomes when interface destruction is not working.
+#
+# When interface destruction is not working, the system will attempt to ensure
+# that the WLAN PHY can destroy interfaces.  This metric logs whether or not
+# interface destruction works post-recovery along with the recovery mechanism
+# that was used.
+################################################################################
+- id: 4057
+  metric_name: interface_destruction_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    <<: *recovery_results
+    <<: *phy_recovery_mechanisms
+
+################################################################################
+# Accounts for the outcomes of recovery on a device's ability to connect to
+# networks.
+#
+# When a device is repeatedly unable to connect to a network for reasons other
+# than a credential mismatch, the system will attempt to recover the stack to a
+# state where it is able to connect.  This metric will log the recovery
+# mechanism employed and whether or not it worked.
+################################################################################
+- id: 4058
+  metric_name: connect_failure_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    <<: *recovery_results
+    <<: &client_interface_recovery_mechanisms
+    - dimension: recovery_mechanism
+      event_codes:
+        1. disconnect
+        2. destroy_iface
+        3. phy_reset
+
+################################################################################
+# Accounts for the outcomes of recovery in situations where scanning fails.
+#
+# In situations where a device is repeatedly unable to scan, the system will
+# employ various recovery mechanisms in an attempt to scan successfully.  This
+# metric logs the mechanism used and whether or not it worked.
+################################################################################
+- id: 4059
+  metric_name: scan_failure_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    <<: *recovery_results
+    <<: *client_interface_recovery_mechanisms
+
+################################################################################
+# Accounts for the outcomes of recovery in situations where scans are cancelled.
+#
+# In situations where a device's scan requests are repeated cancelled, the
+# system will employ various recovery mechanisms in an attempt to restore the
+# ability to scan.  This metric logs the mechanism used and whether or not it
+# worked.
+################################################################################
+- id: 4060
+  metric_name: scan_cancellation_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    <<: *recovery_results
+    <<: *client_interface_recovery_mechanisms
+
+################################################################################
+# Accounts for the outcomes of recovery when scan results are empty.
+#
+# The system will attempt to recover to a working state if it detects that it
+# is able to scan, but the results are consistently empty.  This metric logs
+# the recovery mechanism employed and whether or not it was successful.
+################################################################################
+- id: 4061
+  metric_name: empty_scan_results_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    <<: *recovery_results
+    <<: *client_interface_recovery_mechanisms
+
+################################################################################
+# Accounts for the outcomes of recovery on the ability to start an access point.
+#
+# If a device cannot start an access point interface, it will attemp some
+# recovery measures to try to make the operation possible.  This metric logs
+# what recovery mechanism was used and whether or not it was successful.
+################################################################################
+- id: 4062
+  metric_name: start_access_point_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    <<: *recovery_results
+    - dimension: recovery_mechanism
+      event_codes:
+        1. stop_ap
+        2. destroy_iface
+        3. reset_phy
+
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
 ##################################################
