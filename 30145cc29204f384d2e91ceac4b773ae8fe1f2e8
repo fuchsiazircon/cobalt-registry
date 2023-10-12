@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d53e998_72f2cc97",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2023-10-12T16:42:58Z",
+      "side": 1,
+      "message": "```\npanic: for customer named \u0027fuchsia\u0027: for project named \u0027connectivity_wlan\u0027: for metric named \u0027num_networks_represented_in_bss_selection\u0027: for dimension index \u00270\u0027: removing an event code is not allowed: 7: NewSavedNetworkAutoconnect\n```\n\nLooks like we can\u0027t remove 7. We will need to rename it to something else.",
+      "revId": "30145cc29204f384d2e91ceac4b773ae8fe1f2e8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
