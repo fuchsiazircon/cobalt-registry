@@ -947,6 +947,20 @@ metric_definitions:
         privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
+    - report_name: device_weekly_occurrence_histograms
+      id: 103
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 100
+          step_size: 1
+      <<: &occurrence_metric_template__report_device_weekly_occurrence_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_7_DAYS
+        privacy_level: NO_ADDED_PRIVACY
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
 
 ###############################################################################
 # integer_metric_template
@@ -2708,6 +2722,229 @@ metric_definitions:
         6: FiveToNine
         7: TenToFourteen
         8: FifteenOrMore
+
+################################################################################
+# Count of the number of times that a recovery intervention was taken.
+#
+# There are several reasons that a recovery action might be taken.  This metric
+# tallies the number of times recovery actions were taken across the fleet and
+# breaks down the recovery events by cause.
+#
+# Additional reports provide insight into the frequency with which devices are
+# initiating recovery and whether it is the same set of devices repeatedly
+# recovering throughout the week, or a large population occasionally utilizing
+# recovery.
+################################################################################
+- id: 4055
+  metric_name: recovery_occurrence
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: reason
+      event_codes:
+        1: InterfaceCreationFailure
+        2: InterfaceDestructionFailure
+        3: ClientConnectionFailure
+        4: ApStartFailure
+        5: ScanFailure
+        6: ScanCancellation
+        7: ScanResultsEmpty
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: &recovery_daily_occurrence_histograms
+        report_name: device_daily_occurrence_histograms
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 101
+            step_size: 1
+        <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+    - id: 3
+      <<: &recovery_weekly_occurrence_histograms
+        report_name: device_weekly_occurrence_histograms
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 101
+            step_size: 1
+        <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+
+################################################################################
+# Accounts for the outcomes of recovery interventions when interface creation is
+# not working.
+#
+# When interface creation is not working, the system will attempt to get it
+# working again.  This metric logs the method used to try to get it working and
+# whether or not the recovery intervention was successful.
+################################################################################
+- id: 4056
+  metric_name: interface_creation_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - &recovery_results
+      dimension: result
+      event_codes:
+        1: Success
+        2: Failure
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: *recovery_daily_occurrence_histograms
+    - id: 3
+      <<: *recovery_weekly_occurrence_histograms
+
+################################################################################
+# Accounts for the recovery outcomes when interface destruction is not working.
+#
+# When interface destruction is not working, the system will attempt to ensure
+# that the WLAN PHY can destroy interfaces.  This metric logs whether or not
+# interface destruction works post-recovery along with the recovery mechanism
+# that was used.
+################################################################################
+- id: 4057
+  metric_name: interface_destruction_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *recovery_results
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: *recovery_daily_occurrence_histograms
+    - id: 3
+      <<: *recovery_weekly_occurrence_histograms
+
+################################################################################
+# Accounts for the outcomes of recovery on a device's ability to connect to
+# networks.
+#
+# When a device is repeatedly unable to connect to a network for reasons other
+# than a credential mismatch, the system will attempt to recover the stack to a
+# state where it is able to connect.  This metric will log the recovery
+# mechanism employed and whether or not it worked.
+################################################################################
+- id: 4058
+  metric_name: connect_failure_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *recovery_results
+    # The following is a superset of recovery mechanisms that may be applied to
+    # client interfaces.  While disconnect will not be employed to assist in
+    # recovering an interface that is in a state where it cannot connect, it is
+    # provided in this list so that it can be used in the various scan recovery
+    # scenarios.
+    - &client_interface_recovery_mechanisms
+      dimension: client_recovery_mechanism
+      event_codes:
+        1: Disconnect
+        2: DestroyIface
+        3: PhyReset
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: *recovery_daily_occurrence_histograms
+    - id: 3
+      <<: *recovery_weekly_occurrence_histograms
+
+################################################################################
+# Accounts for the outcomes of recovery in situations where scanning fails.
+#
+# In situations where a device is repeatedly unable to scan, the system will
+# employ various recovery mechanisms in an attempt to scan successfully.  This
+# metric logs the mechanism used and whether or not it worked.
+################################################################################
+- id: 4059
+  metric_name: scan_failure_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *recovery_results
+    - *client_interface_recovery_mechanisms
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: *recovery_daily_occurrence_histograms
+    - id: 3
+      <<: *recovery_weekly_occurrence_histograms
+
+################################################################################
+# Accounts for the outcomes of recovery in situations where scans are cancelled.
+#
+# In situations where a device's scan requests are repeated cancelled, the
+# system will employ various recovery mechanisms in an attempt to restore the
+# ability to scan.  This metric logs the mechanism used and whether or not it
+# worked.
+################################################################################
+- id: 4060
+  metric_name: scan_cancellation_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *recovery_results
+    - *client_interface_recovery_mechanisms
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: *recovery_daily_occurrence_histograms
+    - id: 3
+      <<: *recovery_weekly_occurrence_histograms
+
+################################################################################
+# Accounts for the outcomes of recovery when scan results are empty.
+#
+# The system will attempt to recover to a working state if it detects that it
+# is able to scan, but the results are consistently empty.  This metric logs
+# the recovery mechanism employed and whether or not it was successful.
+################################################################################
+- id: 4061
+  metric_name: empty_scan_results_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *recovery_results
+    - *client_interface_recovery_mechanisms
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: *recovery_daily_occurrence_histograms
+    - id: 3
+      <<: *recovery_weekly_occurrence_histograms
+
+################################################################################
+# Accounts for the outcomes of recovery on the ability to start an access point.
+#
+# If a device cannot start an access point interface, it will attemp some
+# recovery measures to try to make the operation possible.  This metric logs
+# what recovery mechanism was used and whether or not it was successful.
+################################################################################
+- id: 4062
+  metric_name: start_access_point_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *recovery_results
+    - dimension: ap_recovery_mechanism
+      event_codes:
+        1: StopAp
+        2: DestroyIface
+        3: ResetPhy
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: *recovery_daily_occurrence_histograms
+    - id: 3
+      <<: *recovery_weekly_occurrence_histograms
 
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
