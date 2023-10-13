@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "18b4ce99_66acd533",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2732,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-13T18:10:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "71d591c0_e3d65c15",
+      "range": {
+        "startLine": 2732,
+        "startChar": 1,
+        "endLine": 2732,
+        "endChar": 10
+      },
+      "revId": "6c4ccad65d5137aa1d2498f3dd9e9e7d83b9c642",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fa1b6f0f_14f24563",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-10-13T10:27:20Z",
       "side": 1,
       "message": "it seems like this metric and all below are lacking reports?",
+      "range": {
+        "startLine": 2745,
+        "startChar": 0,
+        "endLine": 2745,
+        "endChar": 10
+      },
+      "revId": "6c4ccad65d5137aa1d2498f3dd9e9e7d83b9c642",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c46e294a_dc952d04",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2745,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-13T18:10:53Z",
+      "side": 1,
+      "message": "Riiiggghhhtttt...  It would probably be useful to have one of those, wouldn\u0027t it?  Thanks for catching that.\n\nI *think* what we want is probably just a count of the number of devices doing recovery each day and their outcomes broken down by the type of recovery performed.  I\u0027m not sure that unique device histograms would be useful for this.  What do you think?",
+      "parentUuid": "fa1b6f0f_14f24563",
       "range": {
         "startLine": 2745,
         "startChar": 0,
