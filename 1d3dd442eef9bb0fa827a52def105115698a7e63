@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "de67dc07_5ce43e5f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-10-13T00:39:07Z",
+      "side": 1,
+      "message": "This needs to be reverted because it won\u0027t roll. The code in Fuchsia has switch statements that are not exhaustive when the new dimension event code is added:\n\nhttps://ci.chromium.org/ui/p/turquoise/builders/global.try/ctf-artifacts/b8767400837317678561/overview\n\n[64906/80569](32) RUST obj/src/connectivity/wlan/wlancfg/libwlancfg_lib.rlib\nFAILED: obj/src/connectivity/wlan/wlancfg/libwlancfg_lib.rlib\n../../prebuilt/third_party/python3/linux-x64/bin/python3 -S ../../build/tracer/restat_cacher.py --outputs obj/src/connectivity/wlan/wlancfg/libwlancfg_lib.rlib obj/src/connectivity/wlan/wlancfg/libwlancfg_lib.rlib.d --  RUST_BACKTRACE\u003d1 ../../prebuilt/third_party/rust/linux-x64/bin/rustc --color\u003dalways --crate-name wlancfg_lib ../../src/connectivity/wlan/wlancfg/src/lib.rs --crate-type rlib --e...\nerror[E0004]: non-exhaustive patterns: `\u0026BestCandidatesGhzScoreDeltaMetricDimensionReason::DoNotUseRemovedEventCode` not covered\n   --\u003e ../../src/connectivity/wlan/wlancfg/src/client/state_machine.rs:878:11\n    |\n878 |     match reason {\n    |           ^^^^^^ pattern `\u0026BestCandidatesGhzScoreDeltaMetricDimensionReason::DoNotUseRemovedEventCode` not covered\n    |\nnote: `BestCandidatesGhzScoreDeltaMetricDimensionReason` defined here\n   --\u003e ./gen/src/connectivity/wlan/wlancfg/wlan_metrics_registry.rs:881:1\n   ::: ./gen/src/connectivity/wlan/wlancfg/wlan_metrics_registry.rs:889:3\n    |\n    \u003d note: not covered\n    \u003d note: the matched value is of type `\u0026BestCandidatesGhzScoreDeltaMetricDimensionReason`\nhelp: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern or an explicit pattern as shown\n    |\n887 ~         | types::ConnectReason::NewSavedNetworkAutoconnect \u003d\u003e Err(()),\n888 ~         \u0026BestCandidatesGhzScoreDeltaMetricDimensionReason::DoNotUseRemovedEventCode \u003d\u003e todo!(),\n    |\n\nerror[E0004]: non-exhaustive patterns: `BestCandidatesGhzScoreDeltaMetricDimensionReason::DoNotUseRemovedEventCode` not covered\n    --\u003e ../../src/connectivity/wlan/wlancfg/src/telemetry/mod.rs:2458:19\n     |\n2458 |             match policy_connect_reason {\n     |                   ^^^^^^^^^^^^^^^^^^^^^ pattern `BestCandidatesGhzScoreDeltaMetricDimensionReason::DoNotUseRemovedEventCode` not covered\n     |\nnote: `BestCandidatesGhzScoreDeltaMetricDimensionReason` defined here\n    --\u003e ./gen/src/connectivity/wlan/wlancfg/wlan_metrics_registry.rs:881:1\n    ::: ./gen/src/connectivity/wlan/wlancfg/wlan_metrics_registry.rs:889:3\n     |\n     \u003d note: not covered\n     \u003d note: the matched value is of type `BestCandidatesGhzScoreDeltaMetricDimensionReason`\nhelp: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern or an explicit pattern as shown\n     |\n2471 ~                 | metrics::PolicyConnectionAttemptMigratedMetricDimensionReason::RegulatoryChangeReconnect \u003d\u003e (),\n2472 ~                 BestCandidatesGhzScoreDeltaMetricDimensionReason::DoNotUseRemovedEventCode \u003d\u003e todo!(),\n     |\n\nerror: aborting due to 2 previous errors",
+      "revId": "1d3dd442eef9bb0fa827a52def105115698a7e63",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
