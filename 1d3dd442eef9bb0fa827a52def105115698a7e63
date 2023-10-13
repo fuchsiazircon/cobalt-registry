@@ -34,6 +34,24 @@
       "parentUuid": "de67dc07_5ce43e5f",
       "revId": "1d3dd442eef9bb0fa827a52def105115698a7e63",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e00f88e_3e38f4b9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-10-13T04:32:04Z",
+      "side": 1,
+      "message": "Shoot, sorry about that! Thanks for reverting. I\u0027ll either add a default to the Fuchsia code and test it out or weigh the option of adding this fix as a new metric.",
+      "parentUuid": "521eb385_ad7a6fd2",
+      "revId": "1d3dd442eef9bb0fa827a52def105115698a7e63",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
