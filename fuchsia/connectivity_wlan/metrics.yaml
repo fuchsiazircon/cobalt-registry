@@ -305,19 +305,16 @@ metric_definitions:
   metric_type: OCCURRENCE
   metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
   metric_dimensions:
-    - &connect_reason_dim
-        dimension: reason
-        event_codes:
-          0: RetryAfterDisconnectDetected
-          1: RetryAfterFailedConnectAttempt
-          2: FidlConnectRequest
-          3: ProactiveNetworkSwitch
-          4: RegulatoryChangeReconnect
-          5: IdleInterfaceAutoconnect
-          6: NewSavedNetworkAutoconnect
-          # This event code is obsolete after a bug fix, but cannot be removed. Do not use.
-          7: DoNotUseRemovedEventCode
-        max_event_code: 7
+    - dimension: reason
+      event_codes:
+        0: RetryAfterDisconnectDetected
+        1: RetryAfterFailedConnectAttempt
+        2: FidlConnectRequest
+        3: ProactiveNetworkSwitch
+        4: RegulatoryChangeReconnect
+        5: IdleInterfaceAutoconnect
+        6: NewSavedNetworkAutoconnect
+      max_event_code: 6
   reports:
     ############################################################################
     # We report the number of unique devices which had each connection reason
@@ -2873,7 +2870,17 @@ metric_definitions:
   metric_name: policy_fidl_connection_attempts_during_short_connection_detailed
   <<: *occurrence_metric_template__metric_portion
   metric_dimensions:
-    - *connect_reason_dim
+    - &connect_reason_dim
+        dimension: connect_reason
+        event_codes:
+          1: RetryAfterDisconnectDetected
+          2: RetryAfterFailedConnectAttempt
+          3: FidlConnectRequest
+          4: ProactiveNetworkSwitch
+          5: RegulatoryChangeReconnect
+          6: IdleInterfaceAutoconnect
+          7: NewSavedNetworkAutoconnect
+        max_event_code: 7
   reports:
     - id: 1
       report_name: device_daily_occurrence_histogram
