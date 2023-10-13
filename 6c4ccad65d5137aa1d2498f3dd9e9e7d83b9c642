@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "71d591c0_e3d65c15",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2732,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2023-10-13T10:27:20Z",
+      "side": 1,
+      "message": "consider adding a report with `occurrence_metric_template__report_device_daily_occurrence_histograms`  (or maybe replacing the current report, though I favor having both).\n\nToday, I think recovery can only occur once per day for each reason? But if we ever change that, it would be really useful to have the histogram, so we can see how many devices have \u003e1 per day.\n\nWe could also consider creating a `occurrence_metric_template__report_device_weekly_occurrence_histograms` (note `weekly` instead of `daily`). This would let us see when devices encounter a particular type of recovery more than once in a week! (i.e. is it the same devices that are recovering day after day, or do devices just have one recovery and then proceed on merrily with their lives with no further issue)",
+      "range": {
+        "startLine": 2732,
+        "startChar": 1,
+        "endLine": 2732,
+        "endChar": 10
+      },
+      "revId": "6c4ccad65d5137aa1d2498f3dd9e9e7d83b9c642",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa1b6f0f_14f24563",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2745,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2023-10-13T10:27:20Z",
+      "side": 1,
+      "message": "it seems like this metric and all below are lacking reports?",
+      "range": {
+        "startLine": 2745,
+        "startChar": 0,
+        "endLine": 2745,
+        "endChar": 10
+      },
+      "revId": "6c4ccad65d5137aa1d2498f3dd9e9e7d83b9c642",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
