@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "df33a81f_38c9cf11",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2023-10-16T17:12:59Z",
+      "side": 1,
+      "message": "LGTM though I favor adding weekly histograms for all the reports",
+      "revId": "173c740b3028b37c12e42ba0d7301b373d346ba3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
