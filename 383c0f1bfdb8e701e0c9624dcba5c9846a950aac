@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2a7460e0_642fcd0f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2023-10-16T21:31:02Z",
+      "side": 1,
+      "message": "Sorry for the trouble, this is the same change as fxr/927793, but doesn\u0027t break fuchsia builds with non-exhaustive switch statements, since it doesn\u0027t touch the dimension that generates the enum we actually use in Fuchsia code (which is on line 308).",
+      "revId": "383c0f1bfdb8e701e0c9624dcba5c9846a950aac",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
