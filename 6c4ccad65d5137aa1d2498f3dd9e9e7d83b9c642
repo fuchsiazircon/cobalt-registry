@@ -117,6 +117,30 @@
       },
       "revId": "6c4ccad65d5137aa1d2498f3dd9e9e7d83b9c642",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "36110567_d12c1225",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2745,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-16T18:27:07Z",
+      "side": 1,
+      "message": "That makes sense.  I\u0027ve added them in.",
+      "parentUuid": "a5947bfc_6ba3e872",
+      "range": {
+        "startLine": 2745,
+        "startChar": 0,
+        "endLine": 2745,
+        "endChar": 10
+      },
+      "revId": "6c4ccad65d5137aa1d2498f3dd9e9e7d83b9c642",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
