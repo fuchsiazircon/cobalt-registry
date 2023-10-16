@@ -15,7 +15,7 @@ in order to make them better.
 In order to use Cobalt, a developer must register a *project*. Within
 the project a developer must register one or more *metrics*. Within
 a metric a developer must register one or more *reports*. These registrations
-all involve entries into `.yaml` files in this repository.
+all involve entries into .yaml files in this repository.
 
 ## Instructions
 You will need a project, one or more metrics, and one or more reports.
