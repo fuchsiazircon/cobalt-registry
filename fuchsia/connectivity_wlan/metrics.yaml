@@ -2873,13 +2873,15 @@ metric_definitions:
     - &connect_reason_dim
         dimension: connect_reason
         event_codes:
-          1: RetryAfterDisconnectDetected
-          2: RetryAfterFailedConnectAttempt
-          3: FidlConnectRequest
-          4: ProactiveNetworkSwitch
-          5: RegulatoryChangeReconnect
-          6: IdleInterfaceAutoconnect
-          7: NewSavedNetworkAutoconnect
+          0: RetryAfterDisconnectDetected
+          1: RetryAfterFailedConnectAttempt
+          2: FidlConnectRequest
+          3: ProactiveNetworkSwitch
+          4: RegulatoryChangeReconnect
+          5: IdleInterfaceAutoconnect
+          6: NewSavedNetworkAutoconnect
+          # This event code is obsolete after a bug fix, but cannot be removed. Do not use.
+          7: DoNotUseRemovedEventCode
         max_event_code: 7
   reports:
     - id: 1
