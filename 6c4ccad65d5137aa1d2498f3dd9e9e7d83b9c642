@@ -93,6 +93,30 @@
       },
       "revId": "6c4ccad65d5137aa1d2498f3dd9e9e7d83b9c642",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a5947bfc_6ba3e872",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2745,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2023-10-16T17:12:33Z",
+      "side": 1,
+      "message": "IMO this statement from my other comment in favor of weekly histograms would be applicable here too:\n\n\u003e This would let us see when devices encounter a particular type of recovery more than once in a week! (i.e. is it the same devices that are recovering day after day, or do devices just have one recovery and then proceed on merrily with their lives with no further issue)\n\nWe could consider daily histograms as well, though they don\u0027t have any value until we allow for more-than-once-a-day recovery. Maybe easier to just put them in now though",
+      "parentUuid": "c46e294a_dc952d04",
+      "range": {
+        "startLine": 2745,
+        "startChar": 0,
+        "endLine": 2745,
+        "endChar": 10
+      },
+      "revId": "6c4ccad65d5137aa1d2498f3dd9e9e7d83b9c642",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
