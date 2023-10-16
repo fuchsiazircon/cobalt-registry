@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bae27b41_7e5f8f96",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-16T20:59:08Z",
+      "side": 1,
+      "message": "Hey Kiet.  I modified one of the example metrics definitions and added some new metrics.  Could you please make sure the modified example metric looks ok and the new metrics are in the right category?  Happy to hear any other commentary you have as well!",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
