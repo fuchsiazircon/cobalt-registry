@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "edd7d24f_4632414d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T23:30:27Z",
+      "side": 1,
+      "message": "Hi Steve.  Could you please take a look for privacy and owners\u0027 approval?",
+      "revId": "10afde2c811c733d4950f9bfdfe93628b81d9516",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
