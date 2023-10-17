@@ -143,6 +143,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "283efcc6_2ecdcc6d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2780,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:39:03Z",
+      "side": 1,
+      "message": "My plan is to log the result of the first attempt following the recovery intervention.  So if we can\u0027t create interfaces, do a PHY recovery, and then the next attempt to create an interface fails, we\u0027d immediately log that the recovery attempt failed.",
+      "parentUuid": "e09dcdc2_ad8962ae",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a0e39169_d09bcbdc",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 4
@@ -225,6 +243,24 @@
       "side": 1,
       "message": "I\u0027d prefer not including this dimension. I *think* we\u0027ll be able to add another dimension if we need to do so in the future. Check with the Cobalt folks on this, though.",
       "parentUuid": "62feaa27_5d759d54",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "084d21ae_e310d793",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2794,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:39:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1dbd6ffa_a79051b3",
       "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -313,6 +349,24 @@
       "side": 1,
       "message": "I think having a superset like this sounds good. Please add a comment, though.",
       "parentUuid": "8d719e86_9c87bbb4",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c6a76e4_15dbf999",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2844,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:39:03Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "aa49be39_30f2446b",
       "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
