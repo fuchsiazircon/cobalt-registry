@@ -16,6 +16,142 @@
       "message": "Hey Kiet.  I modified one of the example metrics definitions and added some new metrics.  Could you please make sure the modified example metric looks ok and the new metrics are in the right category?  Happy to hear any other commentary you have as well!",
       "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "317dc7d4_ceca5216",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 943,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-10-17T21:07:55Z",
+      "side": 1,
+      "message": "report_id 102 used to be the fleetwide histogram but now has changed to the weekly histogram\n\nWe should make the weekly histogram 103 instead.",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6aa61f5_d3aa4112",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2742,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-10-17T21:07:55Z",
+      "side": 1,
+      "message": "Nit: let\u0027s do lower snake case for dimension name to be consistent with other metrics",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3232e3a8_6526ef32",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2780,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-10-17T21:07:55Z",
+      "side": 1,
+      "message": "Out of curiosity, at which point do we determine whether a recovery intervention is successful? And is it the same for all these metrics?",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0e39169_d09bcbdc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2792,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-10-17T21:07:55Z",
+      "side": 1,
+      "message": "RecoveryMechanism -\u003e phy_recovery_mechanism",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5ebe3702_bbcf4b05",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2794,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-10-17T21:07:55Z",
+      "side": 1,
+      "message": "Do we anticipate using other mechanisms in the future?",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1b40acad_491fc2a2",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2842,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-10-17T21:07:55Z",
+      "side": 1,
+      "message": "RecoveryMechanism -\u003e client_recovery_mechanism/client_iface_recovery_mechanism/client_interface_recovery_mechanism",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b8ffb2b0_7dcb9f0f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2844,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-10-17T21:07:55Z",
+      "side": 1,
+      "message": "When is this event code logged? Don\u0027t we already disconnect every time before attempting a connect request?",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5d16e3aa_d630bda0",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2935,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2023-10-17T21:07:55Z",
+      "side": 1,
+      "message": "RecoveryMechanism -\u003e ap_recovery_mechanism/ap_iface_recovery_mechanism/ap_interface_recovery_mechanism",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
