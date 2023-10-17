@@ -35,6 +35,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4fd14aa6_24d921cc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 943,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:06:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "317dc7d4_ceca5216",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e6aa61f5_d3aa4112",
@@ -48,6 +66,24 @@
       "writtenOn": "2023-10-17T21:07:55Z",
       "side": 1,
       "message": "Nit: let\u0027s do lower snake case for dimension name to be consistent with other metrics",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "04671145_ffdfa0e7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2742,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:06:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e6aa61f5_d3aa4112",
       "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -71,6 +107,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "535eaa47_e2babc6c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2780,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:06:16Z",
+      "side": 1,
+      "message": "My thought is that we would log one of the metrics defined above ^\n\n```\n- id: 4055\n  metric_name: recovery_occurrence\n```\n\nTelemetry could then log the occurrence and hold a record of the last recovery intervention that was attempted (eg: interface was destroyed because we were seeing zero scan results).  Since we already log metrics for pretty much all of these things anyway, the next time a success or failure for another metric is logged, we\u0027ll have the information needed to judge whether the recovery mechanism that we tried worked or not and can log one of these new occurrence metrics.",
+      "parentUuid": "3232e3a8_6526ef32",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a0e39169_d09bcbdc",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 4
@@ -82,6 +136,24 @@
       "writtenOn": "2023-10-17T21:07:55Z",
       "side": 1,
       "message": "RecoveryMechanism -\u003e phy_recovery_mechanism",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8399b14_24b6e589",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2792,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:06:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a0e39169_d09bcbdc",
       "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -105,6 +177,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "62feaa27_5d759d54",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2794,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:06:16Z",
+      "side": 1,
+      "message": "I don\u0027t anticipate anything else at the moment.  Should I define this one without the dimensions?",
+      "parentUuid": "5ebe3702_bbcf4b05",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "1b40acad_491fc2a2",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 4
@@ -116,6 +206,24 @@
       "writtenOn": "2023-10-17T21:07:55Z",
       "side": 1,
       "message": "RecoveryMechanism -\u003e client_recovery_mechanism/client_iface_recovery_mechanism/client_interface_recovery_mechanism",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "238faa3a_6bd19744",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2842,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:06:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "1b40acad_491fc2a2",
       "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -139,6 +247,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8d719e86_9c87bbb4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2844,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:06:16Z",
+      "side": 1,
+      "message": "I wanted to have a stock list of dimensions that I could use as aliases for all of the other client recovery metrics.  I don\u0027t anticipate that we would log this one for connection issues, but possibly for scan issues.  Should I make the event codes specific to each metric?",
+      "parentUuid": "b8ffb2b0_7dcb9f0f",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "5d16e3aa_d630bda0",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 4
@@ -150,6 +276,24 @@
       "writtenOn": "2023-10-17T21:07:55Z",
       "side": 1,
       "message": "RecoveryMechanism -\u003e ap_recovery_mechanism/ap_iface_recovery_mechanism/ap_interface_recovery_mechanism",
+      "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "37c8290e_79e7d88d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2935,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2023-10-17T22:06:16Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5d16e3aa_d630bda0",
       "revId": "570744451ff017a1f298dd2e46e7ea9a3505e5da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
