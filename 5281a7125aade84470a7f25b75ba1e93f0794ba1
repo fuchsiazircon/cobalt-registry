@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "809231cd_c4a095a4",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-10-24T17:02:29Z",
+      "side": 1,
+      "message": "while not technically required, folks tend to associate a Cobalt project with a Fuchsia component. All the existing metrics in this file are typically logged by the cobalt_system_metrics component.\n\nwhich component is going to monitor and log power?",
+      "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
