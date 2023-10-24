@@ -3,6 +3,23 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8e7a36e5_d36164cf",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 4
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-10-24T20:53:42Z",
+      "side": 1,
+      "message": "Bug: b/298058521",
+      "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "809231cd_c4a095a4",
         "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
         "patchSetId": 4
@@ -32,6 +49,24 @@
       "side": 1,
       "message": "The current plan is to extend the existing test-only metrics logger (src/testing/metrics-logger) to also log power sensor data. The new power metric definitions can be moved to a new Cobalt project but I don\u0027t know if we\u0027ve finalized the structure of the metrics logger enough.",
       "parentUuid": "809231cd_c4a095a4",
+      "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73fe6600_1962373c",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-10-24T20:53:42Z",
+      "side": 1,
+      "message": "is //src/testing/metrics-logger a library or a component? if the former, which component would actually be using it to log to Cobalt?\n\nI am actually curious about the purpose of //src/testing/metrics-logger but maybe we can have that discussion in the \"Fuchsia Power Metrics\" doc rather than this CL.",
+      "parentUuid": "3f70283e_b7c9f78a",
       "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
