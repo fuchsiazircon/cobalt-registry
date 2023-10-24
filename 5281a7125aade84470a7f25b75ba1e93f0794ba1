@@ -16,6 +16,23 @@
       "message": "while not technically required, folks tend to associate a Cobalt project with a Fuchsia component. All the existing metrics in this file are typically logged by the cobalt_system_metrics component.\n\nwhich component is going to monitor and log power?",
       "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "31724128_12255215",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 31699
+      },
+      "writtenOn": "2023-10-24T18:56:36Z",
+      "side": 1,
+      "message": "I think idleness values should match fuchsia.ui.activity.State at least.\n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/state.fidl?q\u003dsdk%2Ffidl%2Ffuchsia.ui.activity%2Fstate.fidl",
+      "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
