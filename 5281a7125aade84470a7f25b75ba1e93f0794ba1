@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3f70283e_b7c9f78a",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-10-24T20:46:39Z",
+      "side": 1,
+      "message": "The current plan is to extend the existing test-only metrics logger (src/testing/metrics-logger) to also log power sensor data. The new power metric definitions can be moved to a new Cobalt project but I don\u0027t know if we\u0027ve finalized the structure of the metrics logger enough.",
+      "parentUuid": "809231cd_c4a095a4",
+      "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31724128_12255215",
         "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
         "patchSetId": 4
@@ -31,6 +49,24 @@
       "writtenOn": "2023-10-24T18:56:36Z",
       "side": 1,
       "message": "I think idleness values should match fuchsia.ui.activity.State at least.\n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.ui.activity/state.fidl?q\u003dsdk%2Ffidl%2Ffuchsia.ui.activity%2Fstate.fidl",
+      "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "81438359_f03ba1a8",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 364,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-10-24T20:46:39Z",
+      "side": 1,
+      "message": "Got it. The previous idleness values were taken from the other CL where the only idleness value is Unknown.",
+      "parentUuid": "31724128_12255215",
       "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
