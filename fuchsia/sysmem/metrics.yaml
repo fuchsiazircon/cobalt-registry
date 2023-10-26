@@ -89,7 +89,149 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/10/14"
+    expiration_date: "2024/10/23"
+
+################################################################################
+# weak_vmo_events
+#
+# Events relevant to weak VMO handling.
+################################################################################
+- id: 3
+  metric_name: weak_vmo_events
+  metric_type: OCCURRENCE
+  metric_semantics: [LATENCY]
+  metric_dimensions:
+    - dimension: event
+      event_codes:
+        # This counts occurrences of close_weak_asap signal not being heeded
+        # within 5 seconds. We should see very few occurrences of this. In
+        # contrast to the similar histogram below, we count the occurrence as
+        # soon as 5 seconds have elapsed since close_weak_asap was signaled if
+        # ZX_VMO_ZERO_CHILDREN hasn't yet been observed by sysmem. In some
+        # situations involving a reboot, we may see instances of this occurrence
+        # without any corresponding non-zero hisogram bucket, since the
+        # histogram bucket has to wait until the handles have actually closed,
+        # which may never occur if things are that broken.
+        1: CloseWeakAsapExceeded5Seconds
+  reports:
+    - report_name: device_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 48
+          initial_step: 1
+          step_multiplier: 2
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: device_stats
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: fleet_histogram
+      id: 3
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 63
+          initial_step: 1
+          step_multiplier: 2
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: fleet_stats
+      id: 4
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/10/23"
+    also_log_locally: true
+
+################################################################################
+# weak_vmo_slow_client_digest
+#
+# This gives us a way to determine which sysmem client_code_id(s) are failing to
+# handle close_weak_asap quickly. Currently the threshold for "quickly" is 5s
+# but that threshold is subject to change.
+################################################################################
+
+- id: 4
+  metric_name: weak_vmo_slow_client_digest
+  metric_type: STRING
+  # We don't list USAGE_COUNTING here because this will only be reported when a
+  # sysmem client is failing to handle close_weak_asap within a threshold
+  # duration that should exclude all well-behaved sysmem clients, making the
+  # reported data effectively useless for USAGE_COUNTING.
+  metric_semantics: [LATENCY]
+  string_candidate_file: fuchsia/sysmem/client_code_id_digests.txt
+  reports:
+    - report_name: string_counts
+      id: 1
+      report_type: STRING_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      string_buffer_max: 30
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+    - report_name: unique_device_string_counts
+      id: 2
+      report_type: UNIQUE_DEVICE_STRING_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_period: WINDOW_1_DAY
+      string_buffer_max: 30
+      system_profile_selection: SELECT_LAST
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/10/23"
+    also_log_locally: true
+
+################################################################################
+# weak_vmo_histograms
+#
+# Histograms relevant to weak VMO handling.
+################################################################################
+- id: 5
+  metric_name: weak_vmo_histograms
+  metric_type: INTEGER_HISTOGRAM
+  metric_units: MILLISECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions:
+    - dimension: operation
+      event_codes:
+        # The latency from when close_weak_asap was signalled for a buffer_index
+        # until sysmem detects all weak VMO handles closed via
+        # ZX_VMO_ZERO_CHILDREN.
+        1: CloseWeakAsapComplete
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 28
+      initial_step: 1
+      step_multiplier: 2
+  reports:
+    - report_name: fleet_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/10/23"
+    also_log_locally: true
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1]
