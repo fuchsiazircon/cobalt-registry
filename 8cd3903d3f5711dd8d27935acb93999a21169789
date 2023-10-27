@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bc42bcc8_77b6d5cd",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 177,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2023-10-27T22:35:15Z",
+      "side": 1,
+      "message": "Currently this is a list of 2 digit hex strings, one for each possible byte value. If it\u0027d be ok to make this 12 bits or 16 bits, that would reduce the chance of collisions. I didn\u0027t want to overdo the bits per string, since I\u0027m not sure if having more strings has any impact on-device, or whether there would be any other concern with more bits per string.",
+      "range": {
+        "startLine": 177,
+        "startChar": 40,
+        "endLine": 177,
+        "endChar": 62
+      },
+      "revId": "8cd3903d3f5711dd8d27935acb93999a21169789",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
