@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "34a16b42_157c305a",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 376,
+      "author": {
+        "id": 31699
+      },
+      "writtenOn": "2023-10-27T20:13:59Z",
+      "side": 1,
+      "message": "I think we wanted two reports: one for unique devices and another with just the raw count. We should be able to use that to differentiate between many devices with  power spikes and only a few with continuous power spikes.",
+      "range": {
+        "startLine": 376,
+        "startChar": 19,
+        "endLine": 376,
+        "endChar": 43
+      },
+      "revId": "307afd1ca5e3e5c2f668d9ece9043646803b577e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

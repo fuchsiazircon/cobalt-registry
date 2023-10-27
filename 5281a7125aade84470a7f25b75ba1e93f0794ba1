@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "458eae6c_d82f747c",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31699
+      },
+      "writtenOn": "2023-10-27T20:13:59Z",
+      "side": 1,
+      "message": "It\u0027s a component.\n\nmetrics-logger was originally used for end-to-end tests. It serves the `fuchsia.metricslogger.test.MetricsLogger` protocol which is used by ffx to grab various system metrics.",
+      "parentUuid": "73fe6600_1962373c",
+      "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31724128_12255215",
         "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
         "patchSetId": 4
