@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28683e8e_d4db94d7",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 31699
+      },
+      "writtenOn": "2023-10-30T22:06:38Z",
+      "side": 1,
+      "message": "Temp is not necessary at the moment. It conflicts with the metric name and metric units below as well.\n\nI think we can add more metrics later for temp and other sensor types if required.",
+      "revId": "23da2f9dcec546bfdb950f55e803d5abf51248d8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
