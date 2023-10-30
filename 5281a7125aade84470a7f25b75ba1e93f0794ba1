@@ -109,6 +109,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4e6b32f2_099508eb",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-10-30T21:45:50Z",
+      "side": 1,
+      "message": "With that in mind, it sounds like this should be in its own (new) project as opposed to extending the fuchsia_system_metrics project.",
+      "parentUuid": "458eae6c_d82f747c",
+      "revId": "5281a7125aade84470a7f25b75ba1e93f0794ba1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "31724128_12255215",
         "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
         "patchSetId": 4
