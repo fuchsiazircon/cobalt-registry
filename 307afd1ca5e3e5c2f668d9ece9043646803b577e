@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d9158b1b_bfdf0037",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 376,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-10-30T21:45:00Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "34a16b42_157c305a",
+      "range": {
+        "startLine": 376,
+        "startChar": 19,
+        "endLine": 376,
+        "endChar": 43
+      },
+      "revId": "307afd1ca5e3e5c2f668d9ece9043646803b577e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ef0025f2_2f988f1f",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-10-27T21:37:32Z",
       "side": 1,
       "message": "A `UNIQUE_DEVICE_HISTOGRAM` with a local aggregation procedure `SUM_PROCEDURE` will result in a histogram that tells you the number of devices that had a sum of logged values in that bucket. For example, the 0-49 bucket in the output for `min_power_consumption` will be \"the number of devices with min power consumption values during a day that summed to a value between 0 and 49 milliwatts\".\n\nWanted to clarify if this is what y\u0027all had expect / want?",
+      "range": {
+        "startLine": 376,
+        "startChar": 1,
+        "endLine": 378,
+        "endChar": 48
+      },
+      "revId": "307afd1ca5e3e5c2f668d9ece9043646803b577e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fb71555b_cdf836eb",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-10-30T21:45:00Z",
+      "side": 1,
+      "message": "Based on the meeting last week and the comment above, we\u0027ll want this *and* the raw count from all devices (I believe that would fall under an additional \"FLEETWIDE_HISTOGRAM\" report for each metric).",
+      "parentUuid": "ef0025f2_2f988f1f",
       "range": {
         "startLine": 376,
         "startChar": 1,
