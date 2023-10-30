@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1e0852a3_2173b427",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-10-30T22:22:30Z",
+      "side": 1,
+      "message": "What is a client_code_id? It sounds like a device identifier.",
+      "range": {
+        "startLine": 164,
+        "startChar": 48,
+        "endLine": 164,
+        "endChar": 62
+      },
+      "revId": "8cd3903d3f5711dd8d27935acb93999a21169789",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bc42bcc8_77b6d5cd",
         "filename": "fuchsia/sysmem/metrics.yaml",
         "patchSetId": 2
