@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9b2f228d_94748479",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2023-10-30T23:50:32Z",
+      "side": 1,
+      "message": "It\u0027s for being able to tell which sysmem client code is the code that\u0027s failing to close VMOs in a timely manner when it\u0027s supposed to. It\u0027s not intended to be a device identifier.\n\nThere\u0027s a CL at fxr/938440 that includes how the client_code_id would be computed from a string provided by the sysmem client code (the SetDebugClientInfo() \"client_code_id\", falling back to the SetDebugClientInfo() \"name\" if client_code_id is not provided).\n\nThe intent of using a 1 byte digest is to be able to \"reverse\" the 1 byte value back to a client_code_id with reasonably-useful probability of being correct (at least, per specific channel, build, etc), but only if we already have local examples of that client_code_id. If we get a digest byte that doesn\u0027t correspond to any locally-known client_code_id, we\u0027d be able to treat it as an unknown badly-behaving client_code_id digest bucket, but we wouldn\u0027t know which specific client code is responsible unless we can find a client_code_id or name string in the tree that digests to that byte value and is plausible despite somehow not being seen when running locally.\n\nIf we assume hostile sysmem client code that\u0027s manipulating client_code_id / name strings intentionally to try to exfiltrate data or ID a specific device, with knowledge of the set of digest values that are missing, such code could light up a set of byte values that could potentially ID a specific device satisfying a condition given a low-ish number of aggregation windows and access to the cobalt data. However, to my knowledge there are no plans for 3rd party sysmem client code, so I believe this scenario should not be a current concern. But please let me know if it sounds like I\u0027m not understanding the cobalt threat model / policies.\n\nAlternate suggestions welcome for better way(s) of achieving the same ability to identify badly-behaving sysmem client code (and that would mitigate any remaining concerns from cobalt perspective).",
+      "parentUuid": "1e0852a3_2173b427",
+      "range": {
+        "startLine": 164,
+        "startChar": 48,
+        "endLine": 164,
+        "endChar": 62
+      },
+      "revId": "8cd3903d3f5711dd8d27935acb93999a21169789",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bc42bcc8_77b6d5cd",
         "filename": "fuchsia/sysmem/metrics.yaml",
         "patchSetId": 2
