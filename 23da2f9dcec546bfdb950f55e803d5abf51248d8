@@ -34,6 +34,24 @@
       "parentUuid": "28683e8e_d4db94d7",
       "revId": "23da2f9dcec546bfdb950f55e803d5abf51248d8",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46ce6cc8_79e10bba",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 31699
+      },
+      "writtenOn": "2023-10-31T19:06:32Z",
+      "side": 1,
+      "message": "I think you can completely remove sensor_type as well. power consumption will always be detected by power sensors (at least, it\u0027s all we\u0027re working with currently).",
+      "parentUuid": "0ff0838a_69c1796c",
+      "revId": "23da2f9dcec546bfdb950f55e803d5abf51248d8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
