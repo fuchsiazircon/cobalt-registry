@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d483e0a4_819a2a18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2023-10-31T22:56:04Z",
+      "side": 1,
+      "message": "done removing the string metric",
+      "revId": "62a253270d1846939a24a9a15bc9f20527281e35",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
