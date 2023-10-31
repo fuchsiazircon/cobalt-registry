@@ -16,6 +16,98 @@
       "message": "done removing the string metric",
       "revId": "62a253270d1846939a24a9a15bc9f20527281e35",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b643d759_c33c740d",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-10-31T23:29:01Z",
+      "side": 1,
+      "message": "For this report, you get will have histogram buckets of 0-1, 1-3, 3-7, 7-15, ... up to the last bucket of 140737488355327 - 281474976710655. And each bucket will have a count of the number of devices that saw that number of occurrences of the signal over that one day. For example, if the close_weak_asap signal occurred 10 times in a day on one device, that device would contribute a count of 1 to the 7-15 bucket in the final report (and that device would contribute nothing to any other buckets). Is this what you want? If so, and the comment above about this signal being rare, perhaps the buckets should be reconsidered.",
+      "range": {
+        "startLine": 121,
+        "startChar": 6,
+        "endLine": 126,
+        "endChar": 28
+      },
+      "revId": "62a253270d1846939a24a9a15bc9f20527281e35",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "268f0f15_2758f9e7",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 130,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-10-31T23:29:01Z",
+      "side": 1,
+      "message": "Most customers, especially on Fuchsia, find \"BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL\" to be the right system profile fields to include (as is used in the other reports of this file). Is there a reason you think ARCH and OS will be useful for breaking down data? OS will probably never change for you, and ARCH is usually derivable from BOARD_NAME or PRODUCT_NAME.",
+      "range": {
+        "startLine": 130,
+        "startChar": 29,
+        "endLine": 130,
+        "endChar": 88
+      },
+      "revId": "62a253270d1846939a24a9a15bc9f20527281e35",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63256ece_f807f532",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 147,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-10-31T23:29:01Z",
+      "side": 1,
+      "message": "Same comment as above for the device_histogram report.",
+      "range": {
+        "startLine": 141,
+        "startChar": 43,
+        "endLine": 147,
+        "endChar": 28
+      },
+      "revId": "62a253270d1846939a24a9a15bc9f20527281e35",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c4a89539_e64af2ef",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-10-31T23:29:01Z",
+      "side": 1,
+      "message": "Can you describe more about how this will be logged (in the comment), and also say what it is you\u0027re trying to capture with the data? I\u0027m not sure why this is an INTEGER_HISTOGRAM metric. Are you going to accumulate latencies from multiple VMO events into the histogram and then log it to Cobalt after some time? Perhaps you want an INTEGER metric with a FLEETWIDE_HISTOGRAMS report, and you can log a single integer for each latency as they occur, then Cobalt will take care of bucketing it into the histogram for you.",
+      "range": {
+        "startLine": 164,
+        "startChar": 2,
+        "endLine": 164,
+        "endChar": 43
+      },
+      "revId": "62a253270d1846939a24a9a15bc9f20527281e35",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
