@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7ba5cef3_91256375",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 164,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2023-10-31T03:15:55Z",
+      "side": 1,
+      "message": "Updated comment to clarify where client_code_id is specified.",
+      "parentUuid": "9b2f228d_94748479",
+      "range": {
+        "startLine": 164,
+        "startChar": 48,
+        "endLine": 164,
+        "endChar": 62
+      },
+      "revId": "8cd3903d3f5711dd8d27935acb93999a21169789",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bc42bcc8_77b6d5cd",
