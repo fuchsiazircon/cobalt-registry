@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bbd9c24e_bc9bd9a4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20530
+      },
+      "writtenOn": "2023-10-31T22:47:20Z",
+      "side": 1,
+      "message": "I\u0027m removing the string metric; maybe we can think of a way to enable that kind of thing in a more general way later, but for now we can get the other two merged hopefully.",
+      "revId": "08ea1847ed37eee79b9d6a62dc0632b58c148791",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
