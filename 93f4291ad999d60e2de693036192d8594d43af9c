@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b35d899_487b8adc",
+        "filename": "fuchsia/sysmem/metrics.yaml",
+        "patchSetId": 7
+      },
+      "lineNbr": 145,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-11-01T18:07:05Z",
+      "side": 1,
+      "message": "The largest bucket here is now 549,755,813,887 - 1,099,511,627,775. Do you really expect a trillion events to occur?\n\nIf you do think that\u0027s possible, please add sparse_output to the int_buckets so that our server doesn\u0027t have to output all the empty rows of data for the empty buckets:\nhttps://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/report_definition.proto#870",
+      "range": {
+        "startLine": 145,
+        "startChar": 23,
+        "endLine": 145,
+        "endChar": 25
+      },
+      "revId": "93f4291ad999d60e2de693036192d8594d43af9c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
