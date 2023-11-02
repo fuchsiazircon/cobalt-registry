@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0609cca3_8c90d21c",
+        "filename": "fuchsia/power_metrics/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2023-11-02T20:28:59Z",
+      "side": 1,
+      "message": "Formatting suggestion: put `metric_units_other` next to `metric_semantics` to better communicate what\u0027s being collected when semantics are unspecified",
+      "revId": "7c96f3c8a6f4576a228c0507caa5a96f568f2bfe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ba0d362_bb8dee3b",
+        "filename": "fuchsia/power_metrics/metrics.yaml",
+        "patchSetId": 10
+      },
+      "lineNbr": 30,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2023-11-02T20:28:59Z",
+      "side": 1,
+      "message": "A `_histogram` suffix, like `fleetwide_histogram` is preferred (here and everywhere else), otherwise it reads like you\u0027re measuring the minimum power consumption across the whole fleet!",
+      "range": {
+        "startLine": 30,
+        "startChar": 40,
+        "endLine": 30,
+        "endChar": 50
+      },
+      "revId": "7c96f3c8a6f4576a228c0507caa5a96f568f2bfe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
