@@ -63,6 +63,30 @@
       },
       "revId": "4af5177c2527c89be4b92aa2aa9c2bb699992a35",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "941bfa48_7001d3cd",
+        "filename": "projects.yaml",
+        "patchSetId": 11
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-06T16:50:50Z",
+      "side": 1,
+      "message": "I think it\u0027s going to be confusing for consumers to have a \"power\" and a \"power_metric\" projects given that these appear in the table pathnames. They both sound like they would contain power-related metrics.\n\nMaybe the existing one should have been named \"power_manager\" if it was more meant to track internal metrics to the component, but let\u0027s still just use \"power\". It\u0027s okay to have metrics of different semantics within the same project.",
+      "parentUuid": "ab7e26c3_7cd0d48d",
+      "range": {
+        "startLine": 136,
+        "startChar": 23,
+        "endLine": 136,
+        "endChar": 36
+      },
+      "revId": "4af5177c2527c89be4b92aa2aa9c2bb699992a35",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
