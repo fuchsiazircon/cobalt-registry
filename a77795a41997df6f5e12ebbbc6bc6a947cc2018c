@@ -115,6 +115,30 @@
       },
       "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d8c47995_a140df21",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 12
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-06T22:27:00Z",
+      "side": 1,
+      "message": "We will have to make a new report and that\u0027s a device-side change (given that each device is sending a histogram itself).\n\nIt\u0027s just that there is a bandwidth cost and a storage cost to having a large number of buckets. So customers usually start with 50 and occasionally refine if needed.",
+      "parentUuid": "f15164f4_69ec6374",
+      "range": {
+        "startLine": 126,
+        "startChar": 23,
+        "endLine": 126,
+        "endChar": 26
+      },
+      "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
