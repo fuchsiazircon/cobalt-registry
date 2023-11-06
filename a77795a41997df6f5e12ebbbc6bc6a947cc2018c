@@ -91,6 +91,30 @@
       },
       "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f15164f4_69ec6374",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 12
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 31699
+      },
+      "writtenOn": "2023-11-06T22:16:49Z",
+      "side": 1,
+      "message": "How difficult is it to adjust buckets after the fact? I believe the count is driven by the resolution of the sensors we\u0027re dealing with on nelson.",
+      "parentUuid": "8054e583_5da64f7e",
+      "range": {
+        "startLine": 126,
+        "startChar": 23,
+        "endLine": 126,
+        "endChar": 26
+      },
+      "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
