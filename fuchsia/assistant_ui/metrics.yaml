@@ -1,0 +1,85 @@
+# Copyright 2023 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+#####################################################################
+# Cobalt Project: assistant_ui
+#####################################################################
+
+metric_definitions:
+
+#####################################################################
+# Next Metric ID: 3
+#####################################################################
+
+#####################################################################
+# ambient_events
+#
+# We log each time one of the following events occurs.
+#####################################################################
+- id: 1
+  metric_name: ambient_events
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    # What kind of event occurred?
+    - dimension: event_type
+      event_codes:
+        0: Unknown
+        1: AmbientRequest
+        2: TransitionToLowlight
+        3: TransitionToAmbient
+        4: TransitionToHome
+        5: TransitionToActivity
+        6: PowerSwipe
+        7: AmbientPhotoError
+        8: AmbientPhotoSuccess
+        9: AmbientClockFace
+        10: AmbientFroggy
+  reports:
+    #####################################################################
+    # counts
+    #
+    # The total number of occurrences of each event type across the
+    # fleet, for each day.
+    #####################################################################
+    - report_name: counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/11/07"
+
+#####################################################################
+# ambient_request_period
+#
+# Time between ambient requests in milliseconds.
+#
+# Requests typically occur on the order of minutes to hours.
+#####################################################################
+- id: 2
+  metric_name: ambient_request_delta
+  metric_type: INTEGER
+  metric_units: MILLISECONDS
+  metric_semantics: [LATENCY]
+  reports:
+    #####################################################################
+    # stats
+    #
+    # Statistics of per-device mean time between ambient requests across
+    # the fleet, for each day.
+    #####################################################################
+    - report_name: per_device_stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MEAN
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/11/07"
