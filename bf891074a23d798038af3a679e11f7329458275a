@@ -1,0 +1,188 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6bf43439_34c1fdfb",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-07T21:10:19Z",
+      "side": 1,
+      "message": "just like with proto, always use an 0: Unknown for when clients don\u0027t log an event code",
+      "range": {
+        "startLine": 28,
+        "startChar": 11,
+        "endLine": 28,
+        "endChar": 25
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f4abd4f8_1039651f",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-07T21:10:19Z",
+      "side": 1,
+      "message": "not needed if the client isn\u0027t going to send an named event code that\u0027s not here (which isn\u0027t really a thing here)",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 24
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eeec0142_2e48c3e6",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-07T21:10:19Z",
+      "side": 1,
+      "message": "not needed",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 65
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4ea8abea_8a163aca",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-07T21:10:19Z",
+      "side": 1,
+      "message": "delta\n\nI feel like \"period\" sounds like how long it takes to do the ambient request",
+      "range": {
+        "startLine": 63,
+        "startChar": 31,
+        "endLine": 63,
+        "endChar": 37
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "89c6fcbc_1506cec4",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-07T21:10:19Z",
+      "side": 1,
+      "message": "if there can only be a single value, is this warranted?",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 70,
+        "endChar": 18
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "99082e39_f9101c68",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-07T21:10:19Z",
+      "side": 1,
+      "message": "per-device mean time between ambient requests",
+      "range": {
+        "startLine": 75,
+        "startChar": 20,
+        "endLine": 75,
+        "endChar": 36
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39c47e4b_60536944",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-07T21:10:19Z",
+      "side": 1,
+      "message": "per-device",
+      "range": {
+        "startLine": 75,
+        "startChar": 19,
+        "endLine": 75,
+        "endChar": 20
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4f9a73c2_9d075e39",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-07T21:10:19Z",
+      "side": 1,
+      "message": "per_device_stats\n\ngiven that the report name ends up being in the table name, it makes it more self-contained if the consumer already understands that it\u0027s per-device numbers",
+      "range": {
+        "startLine": 77,
+        "startChar": 19,
+        "endLine": 77,
+        "endChar": 24
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
