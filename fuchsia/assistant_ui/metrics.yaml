@@ -1,0 +1,87 @@
+# Copyright 2023 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+#####################################################################
+# Cobalt Project: assistant_ui
+#####################################################################
+
+metric_definitions:
+
+#####################################################################
+# Next Metric ID: 3
+#####################################################################
+
+#####################################################################
+# ambient_events
+#
+# We log each time one of the following events occurs.
+#####################################################################
+- id: 1
+  metric_name: ambient_events
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    # What kind of event occurred?
+    - dimension: event_type
+      event_codes:
+        0: AmbientRequest
+        1: TransitionToLowlight
+        2: TransitionToAmbient
+        3: TransitionToHome
+        4: TransitionToActivity
+        5: PowerSwipe
+        6: AmbientPhotoError
+        7: AmbientPhotoSuccess
+        8: AmbientClockFace
+        9: AmbientFroggy
+      max_event_code: 50
+  reports:
+    #####################################################################
+    # counts
+    #
+    # The total number of occurrences of each event type across the
+    # fleet, for each day.
+    #####################################################################
+    - report_name: counts
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      # Don't add any noise to observations. Report exact counts.
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/11/07"
+
+#####################################################################
+# ambient_request_period
+#
+# Time between ambient requests in milliseconds.
+#####################################################################
+- id: 2
+  metric_name: ambient_request_period
+  metric_type: INTEGER
+  metric_units: MILLISECONDS
+  metric_semantics: [LATENCY]
+  metric_dimensions:
+    - dimension: Result
+      event_codes:
+        0: Success
+  reports:
+    #####################################################################
+    # stats
+    #
+    # Statistics of ambient requests across the fleet, for each day.
+    #####################################################################
+    - report_name: stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MEAN
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/11/07"

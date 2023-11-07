@@ -27,7 +27,7 @@ customers:
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
-  # Next project ID:  20
+  # Next project ID:  21
   projects:
 
 ################################################################################
@@ -132,6 +132,9 @@ customers:
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    input_pipeline
       project_id:      19
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    assistant_ui
+      project_id:      20
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
 
   # Deleted project IDs that must not be reused.
