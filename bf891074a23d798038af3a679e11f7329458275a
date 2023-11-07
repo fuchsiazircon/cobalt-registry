@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "13a42bce_7ae89750",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:01:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6bf43439_34c1fdfb",
+      "range": {
+        "startLine": 28,
+        "startChar": 11,
+        "endLine": 28,
+        "endChar": 25
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f4abd4f8_1039651f",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-11-07T21:10:19Z",
       "side": 1,
       "message": "not needed if the client isn\u0027t going to send an named event code that\u0027s not here (which isn\u0027t really a thing here)",
+      "range": {
+        "startLine": 38,
+        "startChar": 0,
+        "endLine": 38,
+        "endChar": 24
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "465a1837_30953ba3",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 38,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:01:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f4abd4f8_1039651f",
       "range": {
         "startLine": 38,
         "startChar": 0,
@@ -70,6 +118,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "56f9c15c_3e6ae124",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:01:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eeec0142_2e48c3e6",
+      "range": {
+        "startLine": 49,
+        "startChar": 0,
+        "endLine": 49,
+        "endChar": 65
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4ea8abea_8a163aca",
@@ -93,6 +165,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ef6c2ca2_4a4fb30f",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:01:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4ea8abea_8a163aca",
+      "range": {
+        "startLine": 63,
+        "startChar": 31,
+        "endLine": 63,
+        "endChar": 37
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "89c6fcbc_1506cec4",
@@ -106,6 +202,30 @@
       "writtenOn": "2023-11-07T21:10:19Z",
       "side": 1,
       "message": "if there can only be a single value, is this warranted?",
+      "range": {
+        "startLine": 68,
+        "startChar": 0,
+        "endLine": 70,
+        "endChar": 18
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6aad2edd_45737768",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:01:29Z",
+      "side": 1,
+      "message": "I didn\u0027t know if I needed to have a metric_dimensions or not, all other ones had it.  I will remove metric_demensions altogether.",
+      "parentUuid": "89c6fcbc_1506cec4",
       "range": {
         "startLine": 68,
         "startChar": 0,
@@ -162,6 +282,54 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d054320_41e29e49",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:01:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "39c47e4b_60536944",
+      "range": {
+        "startLine": 75,
+        "startChar": 19,
+        "endLine": 75,
+        "endChar": 20
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cfb95ac5_fa2ff744",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 75,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:01:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99082e39_f9101c68",
+      "range": {
+        "startLine": 75,
+        "startChar": 20,
+        "endLine": 75,
+        "endChar": 36
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4f9a73c2_9d075e39",
@@ -175,6 +343,30 @@
       "writtenOn": "2023-11-07T21:10:19Z",
       "side": 1,
       "message": "per_device_stats\n\ngiven that the report name ends up being in the table name, it makes it more self-contained if the consumer already understands that it\u0027s per-device numbers",
+      "range": {
+        "startLine": 77,
+        "startChar": 19,
+        "endLine": 77,
+        "endChar": 24
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a6f22ee0_6fccf4cb",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 77,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:01:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4f9a73c2_9d075e39",
       "range": {
         "startLine": 77,
         "startChar": 19,
