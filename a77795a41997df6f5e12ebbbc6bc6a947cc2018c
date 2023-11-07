@@ -139,6 +139,30 @@
       },
       "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aa9d0af0_10d4bcd5",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 12
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 31699
+      },
+      "writtenOn": "2023-11-07T19:52:23Z",
+      "side": 1,
+      "message": "Ok. Starting with 100 may be fine. It\u0027s hard to say without existing metrics. \n\n@alexdwong@google.com Try collecting some local metrics over `ffx` with the existing metrics tools to see if 150mW divisions is reasonable. That would give us 100 buckets in the end.",
+      "parentUuid": "d8c47995_a140df21",
+      "range": {
+        "startLine": 126,
+        "startChar": 23,
+        "endLine": 126,
+        "endChar": 26
+      },
+      "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
