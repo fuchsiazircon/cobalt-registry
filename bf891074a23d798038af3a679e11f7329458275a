@@ -167,6 +167,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "71683bf0_825e453d",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:16:51Z",
+      "side": 1,
+      "message": "Hmm, I\u0027m not sure what you\u0027re looking for here.  I\u0027m not sure there\u0027s an ideal time.  It depends on the situation.",
+      "parentUuid": "2bd42943_43e1f1f8",
+      "range": {
+        "startLine": 60,
+        "startChar": 2,
+        "endLine": 60,
+        "endChar": 48
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4ea8abea_8a163aca",
         "filename": "fuchsia/assistant_ui/metrics.yaml",
         "patchSetId": 2
@@ -225,6 +249,30 @@
       "writtenOn": "2023-11-07T22:07:51Z",
       "side": 1,
       "message": "nit: lowercase",
+      "range": {
+        "startLine": 68,
+        "startChar": 17,
+        "endLine": 68,
+        "endChar": 18
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0e384aaa_a727e42d",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 68,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-07T22:16:51Z",
+      "side": 1,
+      "message": "removed",
+      "parentUuid": "b300b3b5_a9ea0eab",
       "range": {
         "startLine": 68,
         "startChar": 17,
