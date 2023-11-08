@@ -191,6 +191,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "53d3d89e_d174aeb6",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2023-11-08T00:48:17Z",
+      "side": 1,
+      "message": "A high-level description of how often requests will be made, which I\u0027m assuming is how often Cobalt will be logged to, is fine. It\u0027s generally good to have a an expectation about how often events will be logged to set expectations.",
+      "parentUuid": "71683bf0_825e453d",
+      "range": {
+        "startLine": 60,
+        "startChar": 2,
+        "endLine": 60,
+        "endChar": 48
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "4ea8abea_8a163aca",
         "filename": "fuchsia/assistant_ui/metrics.yaml",
         "patchSetId": 2
