@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "00bd10dd_7cb256d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-08T18:09:49Z",
+      "side": 1,
+      "message": "Waiting on email thread discussion.",
+      "revId": "c3b159b4eee4b453def053cbf7f199ef907049be",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
