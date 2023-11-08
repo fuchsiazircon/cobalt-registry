@@ -213,6 +213,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7f47adfe_1c5a2933",
+        "filename": "fuchsia/assistant_ui/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 60,
+      "author": {
+        "id": 6760
+      },
+      "writtenOn": "2023-11-08T17:13:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "53d3d89e_d174aeb6",
+      "range": {
+        "startLine": 60,
+        "startChar": 2,
+        "endLine": 60,
+        "endChar": 48
+      },
+      "revId": "bf891074a23d798038af3a679e11f7329458275a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4ea8abea_8a163aca",
