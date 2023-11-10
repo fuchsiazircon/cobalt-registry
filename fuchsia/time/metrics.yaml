@@ -407,62 +407,6 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/08/31"
 ################################################################################
-# Timekeeper frequency estimates, as a parts per million deviation.
-#
-# NOTE: THESE METRICS SUFFERED FROM A SIGNED/UNSIGNED MISMATCH IN THE COBALT
-# DEFINITIONS AND THEIR DATA IS CORRUPTED. THEY WILL BE REMOVED ONCE ALL DEVICES
-# HAVE SUCCESSFULLY MIGRATED TO THE REPLACEMENT METRICS BELOW.
-#
-# Records a change to the estimated local oscillator frequency as calculated by
-# Timekeeper for a particular time track. Values are expressed as a ppm
-# deviation from the nominal one utc nanosecond per monotonic nanosecond, with
-# positive values indicating a higher than 1,000,000ppm tick rate,
-# i.e. compensation for an oscillator that is running slow.
-################################################################################
-- id: 22
-  metric_name: timekeeper_frequency_estimate_migrated
-  metric_type: INTEGER
-  metric_units_other: ppm
-  metric_semantics: [OUTSIDE_ENVIRONMENT]
-  metric_dimensions: &tfe_dimensions
-    - dimension: iteration
-      event_codes:
-        # The first time a frequency could be estimated.
-        0: First
-        # The second time a frequency could be estimated, also incorporating data
-        # from the initial estimate.
-        1: Second
-        # The third or greater time a frequency could be estimated, also
-        # incorporating data from all previous estimates.
-        2: Subsequent
-    - dimension: track
-      event_codes: *tracks
-    - dimension: experiment
-      event_codes: *experiments
-  reports:
-    - report_name: hourly_device_average
-      id: 1
-      report_type: HOURLY_VALUE_NUMERIC_STATS
-      local_aggregation_procedure: MEAN
-      privacy_level: NO_ADDED_PRIVACY
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: histogram
-      id: 2
-      report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets:
-        linear:
-          floor: -200
-          num_buckets: 400
-          step_size: 1
-      privacy_level: NO_ADDED_PRIVACY
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2023/08/31"
-#
-################################################################################
 # Timekeeper frequency estimates, as an absolute parts per million rate.
 #
 # Records a change to the estimated local oscillator frequency as calculated by
@@ -477,7 +421,21 @@ metric_definitions:
   metric_type: INTEGER
   metric_units_other: ppm
   metric_semantics: [OUTSIDE_ENVIRONMENT]
-  metric_dimensions: *tfe_dimensions
+  metric_dimensions:
+    - dimension: iteration
+      event_codes:
+        # The first time a frequency could be estimated.
+        0: First
+        # The second time a frequency could be estimated, also incorporating data
+        # from the initial estimate.
+        1: Second
+        # The third or greater time a frequency could be estimated, also
+        # incorporating data from all previous estimates.
+        2: Subsequent
+    - dimension: track
+      event_codes: *tracks
+    - dimension: experiment
+      event_codes: *experiments
   reports:
     - report_name: hourly_device_average
       id: 1
@@ -586,4 +544,4 @@ metric_definitions:
     expiration_date: "2023/08/31"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,21,23]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,21,22,23]
