@@ -2690,6 +2690,7 @@ metric_definitions:
         2: NetworkSelection
         3: BssSelection
         4: BssSelectionAugmentation
+        5: ProactiveRoaming
 
 ################################################################################
 # Scan queue statistics after a completed scan
