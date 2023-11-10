@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "109728a5_33ef8f7d",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 12
+      },
+      "lineNbr": 99,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-10T02:57:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "643eb9f6_eb798628",
+      "range": {
+        "startLine": 99,
+        "startChar": 2,
+        "endLine": 99,
+        "endChar": 40
+      },
+      "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c38ec12d_7106b83c",
@@ -37,6 +61,30 @@
       "writtenOn": "2023-11-06T22:06:13Z",
       "side": 1,
       "message": "fleetwide_histograms\n\nthe table name will be metric_name.report_name so no need to repeat the metric name in it",
+      "range": {
+        "startLine": 121,
+        "startChar": 19,
+        "endLine": 121,
+        "endChar": 60
+      },
+      "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b434bb3a_59a37ca7",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 12
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-10T02:57:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c38ec12d_7106b83c",
       "range": {
         "startLine": 121,
         "startChar": 19,
@@ -155,6 +203,54 @@
       "side": 1,
       "message": "Ok. Starting with 100 may be fine. It\u0027s hard to say without existing metrics. \n\n@alexdwong@google.com Try collecting some local metrics over `ffx` with the existing metrics tools to see if 150mW divisions is reasonable. That would give us 100 buckets in the end.",
       "parentUuid": "d8c47995_a140df21",
+      "range": {
+        "startLine": 126,
+        "startChar": 23,
+        "endLine": 126,
+        "endChar": 26
+      },
+      "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0f7edbf_49526527",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 12
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-10T02:57:21Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "095367dc_2d473acf",
+      "range": {
+        "startLine": 126,
+        "startChar": 23,
+        "endLine": 126,
+        "endChar": 26
+      },
+      "revId": "a77795a41997df6f5e12ebbbc6bc6a947cc2018c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5b3a50b_ef742680",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 12
+      },
+      "lineNbr": 126,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-10T02:57:21Z",
+      "side": 1,
+      "message": "Ran some local collections from the sensors. Looks like we can retain 50mW buckets and cut down to 100 buckets total and it\u0027ll still give us good coverage of measured power. We may be able to refine it further with more tests.",
+      "parentUuid": "aa9d0af0_10d4bcd5",
       "range": {
         "startLine": 126,
         "startChar": 23,
