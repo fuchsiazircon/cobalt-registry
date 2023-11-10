@@ -1,0 +1,136 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c13958ad_2e94d0e4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-10T23:39:03Z",
+      "side": 1,
+      "message": "out of curiosity, over one minute, how many samples do we start with? I am curious how min/max/avg/median differ from each other",
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "654110a1_a83eb8c1",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-10T23:39:03Z",
+      "side": 1,
+      "message": "histograms\n\nagain, the final table will be $metric_name.$report_name",
+      "range": {
+        "startLine": 121,
+        "startChar": 19,
+        "endLine": 121,
+        "endChar": 40
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "168b0ec7_e8d9f5c7",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-10T23:39:03Z",
+      "side": 1,
+      "message": "histograms",
+      "range": {
+        "startLine": 159,
+        "startChar": 19,
+        "endLine": 159,
+        "endChar": 40
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4b8e4fd1_74fd4144",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-10T23:39:03Z",
+      "side": 1,
+      "message": "per_device_histograms",
+      "range": {
+        "startLine": 178,
+        "startChar": 19,
+        "endLine": 178,
+        "endChar": 43
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f8f12d9b_6dcf90b5",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-10T23:39:03Z",
+      "side": 1,
+      "message": "histograms",
+      "range": {
+        "startLine": 211,
+        "startChar": 19,
+        "endLine": 211,
+        "endChar": 40
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30e91a80_bd1faa38",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-10T23:39:03Z",
+      "side": 1,
+      "message": "histograms",
+      "range": {
+        "startLine": 249,
+        "startChar": 19,
+        "endLine": 249,
+        "endChar": 43
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
