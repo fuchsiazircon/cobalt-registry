@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "974033fb_b38954c0",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 14
+      },
+      "lineNbr": 104,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-11T00:32:27Z",
+      "side": 1,
+      "message": "fwiw some customers like to group their metrics and use a different offset per group, e.g., here we could restart it at 1000 to group the new ones together. this is purely a cosmetic change within this file.",
+      "range": {
+        "startLine": 104,
+        "startChar": 6,
+        "endLine": 104,
+        "endChar": 9
+      },
+      "revId": "746a9118c27133681ff9ac256c11ab980367b567",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
