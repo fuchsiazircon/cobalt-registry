@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "10eccbd1_242bef21",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 13
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-11T00:25:15Z",
+      "side": 1,
+      "message": "Sensors are sampled once a second but all results are collated over a minute (60 samples). The min, max, average, and median are derived from the collated results and reported once a minute.",
+      "parentUuid": "c13958ad_2e94d0e4",
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "654110a1_a83eb8c1",
@@ -31,6 +49,30 @@
       "writtenOn": "2023-11-10T23:39:03Z",
       "side": 1,
       "message": "histograms\n\nagain, the final table will be $metric_name.$report_name",
+      "range": {
+        "startLine": 121,
+        "startChar": 19,
+        "endLine": 121,
+        "endChar": 40
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13a41306_7ae9dace",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 121,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-11T00:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "654110a1_a83eb8c1",
       "range": {
         "startLine": 121,
         "startChar": 19,
@@ -64,6 +106,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b7e8a59c_60ab972f",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 159,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-11T00:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "168b0ec7_e8d9f5c7",
+      "range": {
+        "startLine": 159,
+        "startChar": 19,
+        "endLine": 159,
+        "endChar": 40
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4b8e4fd1_74fd4144",
@@ -77,6 +143,30 @@
       "writtenOn": "2023-11-10T23:39:03Z",
       "side": 1,
       "message": "per_device_histograms",
+      "range": {
+        "startLine": 178,
+        "startChar": 19,
+        "endLine": 178,
+        "endChar": 43
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fdcaf20b_666e2dae",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 178,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-11T00:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4b8e4fd1_74fd4144",
       "range": {
         "startLine": 178,
         "startChar": 19,
@@ -110,6 +200,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e4ee14f_1f257ba8",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 211,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-11T00:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f8f12d9b_6dcf90b5",
+      "range": {
+        "startLine": 211,
+        "startChar": 19,
+        "endLine": 211,
+        "endChar": 40
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "30e91a80_bd1faa38",
@@ -123,6 +237,30 @@
       "writtenOn": "2023-11-10T23:39:03Z",
       "side": 1,
       "message": "histograms",
+      "range": {
+        "startLine": 249,
+        "startChar": 19,
+        "endLine": 249,
+        "endChar": 43
+      },
+      "revId": "102f53dc1d3149af2936f1233589c3d40785d9af",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dd1f989d_4267344c",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 13
+      },
+      "lineNbr": 249,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2023-11-11T00:25:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "30e91a80_bd1faa38",
       "range": {
         "startLine": 249,
         "startChar": 19,
