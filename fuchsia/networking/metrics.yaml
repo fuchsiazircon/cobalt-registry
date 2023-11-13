@@ -557,5 +557,98 @@ metric_definitions:
           initial_step: 4
           step_multiplier: 4
 
+###############################################################################
+# netstack migration metrics
+#
+# These metrics are extracted by sampler config from the stack migration
+# component every hour.
+###############################################################################
+
+###############################################################################
+# stack_migration_user_setting
+#
+# User-selected netstack version (through ffx and UI).
+###############################################################################
+- id: 500
+  metric_name: stack_migration_user_setting
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/11/13"
+  metric_dimensions:
+    - dimension: netstack_version
+      event_codes:
+        1: no_selection
+        2: netstack2
+        3: netstack3
+  reports:
+    - report_name: num_devices
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_FIRST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SELECT_FIRST
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+###############################################################################
+# stack_migration_automated_setting
+#
+# Server-selected netstack version.
+###############################################################################
+- id: 501
+  metric_name: stack_migration_automated_setting
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/11/13"
+  metric_dimensions:
+    - dimension: netstack_version
+      event_codes:
+        1: no_selection
+        2: netstack2
+        3: netstack3
+  reports:
+    - report_name: num_devices
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_FIRST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SELECT_FIRST
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
+###############################################################################
+# stack_migration_current_boot
+#
+# The currently running netstack version.
+###############################################################################
+- id: 502
+  metric_name: stack_migration_current_boot
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2024/11/13"
+  metric_dimensions:
+    - dimension: netstack_version
+      event_codes:
+        2: netstack2
+        3: netstack3
+  reports:
+    - report_name: num_devices
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_FIRST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: SELECT_FIRST
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,23,24,25,27]
