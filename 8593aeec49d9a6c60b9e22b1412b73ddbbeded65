@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "20cd76f3_7be247f6",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-14T21:34:36Z",
+      "side": 1,
+      "message": "is this intended to be used? other 0: unknown and then 1: no_selection.",
+      "range": {
+        "startLine": 582,
+        "startChar": 11,
+        "endLine": 582,
+        "endChar": 23
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f09faa9_d1bc0333",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 586,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-14T21:34:36Z",
+      "side": 1,
+      "message": "num_devices\n\nthe output table will be named $metric.$report so there is no need to repeat the metric name in the report name and typically \"stack_migration_user_setting.num_devices\" become self-explanatory",
+      "range": {
+        "startLine": 586,
+        "startChar": 19,
+        "endLine": 586,
+        "endChar": 47
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6b53624_27c61400",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 615,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-14T21:34:36Z",
+      "side": 1,
+      "message": "num_devices",
+      "range": {
+        "startLine": 615,
+        "startChar": 19,
+        "endLine": 615,
+        "endChar": 52
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "68055e38_a47f268d",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 644,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-14T21:34:36Z",
+      "side": 1,
+      "message": "num_devices",
+      "range": {
+        "startLine": 644,
+        "startChar": 19,
+        "endLine": 644,
+        "endChar": 47
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "871488c0_bea8ab49",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 650,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-14T21:34:36Z",
+      "side": 1,
+      "message": "given that SELECT_FIRST is used in all the new reports, is there a particular reason to only mark this one as expedited and not all the others too?\n\nsee https://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt/src/registry/report_definition.proto;l\u003d595-608;drc\u003d9f945743edb549ab5b4d776242f97b28758354f3",
+      "range": {
+        "startLine": 650,
+        "startChar": 0,
+        "endLine": 650,
+        "endChar": 29
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
