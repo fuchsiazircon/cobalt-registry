@@ -98,6 +98,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "aa61fe8d_e55bc56f",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-14T22:06:39Z",
+      "side": 1,
+      "message": "Except 0 :-)\n\nIt\u0027s similar to proto. If the field isn\u0027t set by the caller, we need to set something and that\u0027s 0.\n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt/src/registry/metric_definition.proto;l\u003d112-118;drc\u003dd83e0937751bee973388516c9fd903fc31717c42",
+      "parentUuid": "3d33ebfc_20c0363a",
+      "range": {
+        "startLine": 582,
+        "startChar": 11,
+        "endLine": 582,
+        "endChar": 23
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9f09faa9_d1bc0333",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 3
