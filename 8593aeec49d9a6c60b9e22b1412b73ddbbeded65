@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0a5bbbef_fb9423ea",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-14T21:56:11Z",
+      "side": 1,
+      "message": "so if this is intended to be used, the 0 should be reserved for unknown (that\u0027s not intended to be used) and then 1: can be no_selection.",
+      "parentUuid": "be26e0b3_f867d5d1",
+      "range": {
+        "startLine": 582,
+        "startChar": 11,
+        "endLine": 582,
+        "endChar": 23
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9f09faa9_d1bc0333",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 3
@@ -226,6 +250,30 @@
       "side": 1,
       "message": "Good catch, I ended up changing the aggregation procedure of the other ones when iterating locally to SELECT_FIRST and forgot to add expedited sending.",
       "parentUuid": "871488c0_bea8ab49",
+      "range": {
+        "startLine": 650,
+        "startChar": 0,
+        "endLine": 650,
+        "endChar": 29
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "46d6fc05_1a14f435",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 650,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-14T21:56:11Z",
+      "side": 1,
+      "message": "do you intend to look at updates to the data throughout the day? otherwise prefer not to be expedited and then Cobalt has to check less frequently (daily instead of hourly) whether it should send data. it won\u0027t make a difference at the end of the day (pun intended!).",
+      "parentUuid": "da0be27a_d516f691",
       "range": {
         "startLine": 650,
         "startChar": 0,
