@@ -120,6 +120,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b6597fad_8a39f17f",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 32184
+      },
+      "writtenOn": "2023-11-14T22:09:53Z",
+      "side": 1,
+      "message": "oof I missed that completely. Thank you. Changed no_selection to 1",
+      "parentUuid": "aa61fe8d_e55bc56f",
+      "range": {
+        "startLine": 582,
+        "startChar": 11,
+        "endLine": 582,
+        "endChar": 23
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9f09faa9_d1bc0333",
