@@ -74,6 +74,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3d33ebfc_20c0363a",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 582,
+      "author": {
+        "id": 32184
+      },
+      "writtenOn": "2023-11-14T22:00:12Z",
+      "side": 1,
+      "message": "I\u0027m trying to keep the same values we use for [the inspect data](https://cs.opensource.google/fuchsia/fuchsia/+/main:src/connectivity/network/stack-migration/src/main.rs;l\u003d30;drc\u003dc3fb969edf9ad4d5d3741f201ce3f690a9c3cf63). Are the event codes not arbitrary?",
+      "parentUuid": "0a5bbbef_fb9423ea",
+      "range": {
+        "startLine": 582,
+        "startChar": 11,
+        "endLine": 582,
+        "endChar": 23
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9f09faa9_d1bc0333",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 3
@@ -274,6 +298,30 @@
       "side": 1,
       "message": "do you intend to look at updates to the data throughout the day? otherwise prefer not to be expedited and then Cobalt has to check less frequently (daily instead of hourly) whether it should send data. it won\u0027t make a difference at the end of the day (pun intended!).",
       "parentUuid": "da0be27a_d516f691",
+      "range": {
+        "startLine": 650,
+        "startChar": 0,
+        "endLine": 650,
+        "endChar": 29
+      },
+      "revId": "8593aeec49d9a6c60b9e22b1412b73ddbbeded65",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bab9e697_4e58c036",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 650,
+      "author": {
+        "id": 32184
+      },
+      "writtenOn": "2023-11-14T22:00:12Z",
+      "side": 1,
+      "message": "Fair enough, removed expedited_sending.",
+      "parentUuid": "46d6fc05_1a14f435",
       "range": {
         "startLine": 650,
         "startChar": 0,
