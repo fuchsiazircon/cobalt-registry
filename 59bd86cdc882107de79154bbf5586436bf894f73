@@ -46,6 +46,30 @@
       },
       "revId": "59bd86cdc882107de79154bbf5586436bf894f73",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f4a5778_aa9babf3",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 589,
+      "author": {
+        "id": 32184
+      },
+      "writtenOn": "2023-11-14T23:28:00Z",
+      "side": 1,
+      "message": "\"I\u0027d select the version from the beginning of the window\" \u003c-- I meant the netstack version here, i.e. the metric id with its EV",
+      "parentUuid": "214ba116_b88ecf5a",
+      "range": {
+        "startLine": 589,
+        "startChar": 32,
+        "endLine": 589,
+        "endChar": 44
+      },
+      "revId": "59bd86cdc882107de79154bbf5586436bf894f73",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
