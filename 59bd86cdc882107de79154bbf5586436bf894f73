@@ -22,6 +22,30 @@
       },
       "revId": "59bd86cdc882107de79154bbf5586436bf894f73",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "214ba116_b88ecf5a",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 589,
+      "author": {
+        "id": 32184
+      },
+      "writtenOn": "2023-11-14T23:26:26Z",
+      "side": 1,
+      "message": "I hadn\u0027t realized that\u0027s more standard. \n\nThe thing that felt off to me was to have a local aggregation of SELECT_FIRST and a system_profile of SELECT_LAST. Meaning that over a 1 day aggregation window if there\u0027s an update it read to me like I\u0027d select the version from the beginning of the window but report the system profile from the end of the window, or did I get that wrong?",
+      "parentUuid": "416a1b9f_c18dd5a7",
+      "range": {
+        "startLine": 589,
+        "startChar": 32,
+        "endLine": 589,
+        "endChar": 44
+      },
+      "revId": "59bd86cdc882107de79154bbf5586436bf894f73",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
