@@ -70,6 +70,30 @@
       },
       "revId": "59bd86cdc882107de79154bbf5586436bf894f73",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea544118_556f94c6",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 8
+      },
+      "lineNbr": 589,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2023-11-15T17:24:18Z",
+      "side": 1,
+      "message": "Netstack only wants to count the device in one of the 2 buckets every day so this makes sense.",
+      "parentUuid": "6f4a5778_aa9babf3",
+      "range": {
+        "startLine": 589,
+        "startChar": 32,
+        "endLine": 589,
+        "endChar": 44
+      },
+      "revId": "59bd86cdc882107de79154bbf5586436bf894f73",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
