@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "26bc072a_5651313c",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 90,
+      "author": {
+        "id": 43029
+      },
+      "writtenOn": "2023-12-01T23:35:55Z",
+      "side": 1,
+      "message": "I\u0027m not seeing any data being logged for this metric, or the per_component_inspect_maximum_size metric below. Are they needed? If not, they should be removed.",
+      "range": {
+        "startLine": 90,
+        "startChar": 15,
+        "endLine": 90,
+        "endChar": 49
+      },
+      "revId": "21ff1f95e2e10411ab794cfe636b074ea481668f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
