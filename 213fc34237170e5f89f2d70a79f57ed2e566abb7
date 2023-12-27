@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "756d1afa_2d13dfdd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 62529
+      },
+      "writtenOn": "2023-12-27T23:18:59Z",
+      "side": 1,
+      "message": "LGTM. Thank you for the cleanup!\n\nThe CL description accurately captures the internal discussion.",
+      "revId": "213fc34237170e5f89f2d70a79f57ed2e566abb7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
