@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ddc88c35_3270dc8d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44716
+      },
+      "writtenOn": "2023-12-28T23:02:11Z",
+      "side": 1,
+      "message": "May I get a Privacy-Approval for the change?",
+      "revId": "79de86e5bae3926f0f01a533fe2ca77e58740da0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
