@@ -47,7 +47,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/08"
+    expiration_date: "2025/01/01"
 
 #####################################################################
 # emergency_get_current_latency
@@ -82,7 +82,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/08"
+    expiration_date: "2025/01/01"
 
 #####################################################################
 # emergency_get_current_accuracy
@@ -118,7 +118,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/08"
+    expiration_date: "2025/01/01"
 
 #####################################################################
 # emergency_get_current_failure
@@ -160,7 +160,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/08"
+    expiration_date: "2025/01/01"
 
 #####################################################################
 # wlan_sensor_report
@@ -210,7 +210,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2021/06/08"
+    expiration_date: "2025/01/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5]
