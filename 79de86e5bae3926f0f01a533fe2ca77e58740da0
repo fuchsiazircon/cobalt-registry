@@ -16,6 +16,23 @@
       "message": "May I get a Privacy-Approval for the change?",
       "revId": "79de86e5bae3926f0f01a533fe2ca77e58740da0",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cc181b83_3b3727bb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44716
+      },
+      "writtenOn": "2024-01-04T00:26:52Z",
+      "side": 1,
+      "message": "Thank you!",
+      "revId": "79de86e5bae3926f0f01a533fe2ca77e58740da0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
