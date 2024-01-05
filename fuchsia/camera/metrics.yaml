@@ -63,7 +63,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/18"
+    expiration_date: "2025/01/03"
 
 - id: 2
   metric_name: camera_open_latency_per_stream
@@ -90,7 +90,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/18"
+    expiration_date: "2025/01/03"
 
 - id: 3
   metric_name: camera_duration_per_stream
@@ -117,7 +117,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/18"
+    expiration_date: "2025/01/03"
 
 - id: 4
   metric_name: camera_stream_close_error
@@ -164,7 +164,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/18"
+    expiration_date: "2025/01/03"
 
 - id: 5
   metric_name: camera_stream_memory_bandwidth_in_kbytes
@@ -193,7 +193,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2022/05/18"
+    expiration_date: "2025/01/03"
 
 ################################################################################
 # camera_failure_frequency
@@ -268,4 +268,4 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/04/20"
+    expiration_date: "2025/01/03"
