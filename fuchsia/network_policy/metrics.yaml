@@ -175,6 +175,12 @@ metric_definitions:
       event_codes: *yes_no_event_codes
     - dimension: dns_active
       event_codes: *yes_no_event_codes
+    - dimension: http_status
+      event_codes:
+        0: Neither
+        1: HTTP Only
+        2: HTTPS Only
+        3: Both
   <<: *duration_metric_template__metric_portion
   reports:
     - report_name: fleetwide_means
