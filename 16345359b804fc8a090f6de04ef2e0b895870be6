@@ -22,6 +22,30 @@
       },
       "revId": "16345359b804fc8a090f6de04ef2e0b895870be6",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "551f8bc7_b3162645",
+        "filename": "fuchsia/network_policy/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 180,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2024-01-17T18:48:04Z",
+      "side": 1,
+      "message": "Hmm, yeah, that\u0027s a good point. Neither probably doesn\u0027t make as much sense as a zero value as I originally was thinking. I\u0027ll change it.",
+      "parentUuid": "70b51b0a_61e5a2f5",
+      "range": {
+        "startLine": 180,
+        "startChar": 11,
+        "endLine": 180,
+        "endChar": 18
+      },
+      "revId": "16345359b804fc8a090f6de04ef2e0b895870be6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
