@@ -101,9 +101,9 @@ metric_definitions:
 # The minimum power consumption measured over the previous minute is logged
 # alongside the device idle status and identifiers for any onboard power sensors.
 ################################################################################
-- id: 1000
+- id: 1004
   metric_name: min_power_consumption
-  metric_type: INTEGER
+  metric_type: INTEGER_HISTOGRAM
   metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
   metric_units_other: "milliwatts"
   metric_dimensions:
@@ -117,14 +117,14 @@ metric_definitions:
         0: Unknown
         1: Idle
         2: Active
+  int_buckets:
+    linear:
+      floor: 0
+      num_buckets: 100 # 0-5W, 50mW bucket
+      step_size: 50
   reports:
     - report_name: histograms
       id: 1
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 100 # 0-5W, 50mW bucket
-          step_size: 50
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
@@ -139,9 +139,9 @@ metric_definitions:
 # The maximum power consumption measured over the previous minute is logged
 # alongside the device idle status and identifiers for any onboard power sensors.
 ################################################################################
-- id: 1001
+- id: 1005
   metric_name: max_power_consumption
-  metric_type: INTEGER
+  metric_type: INTEGER_HISTOGRAM
   metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
   metric_units_other: "milliwatts"
   metric_dimensions:
@@ -155,29 +155,15 @@ metric_definitions:
         0: Unknown
         1: Idle
         2: Active
+  int_buckets:
+    linear:
+      floor: 0
+      num_buckets: 100 # 0-5W, 50mW bucket
+      step_size: 50
   reports:
     - report_name: histograms
       id: 1
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 100 # 0-5W, 50mW bucket
-          step_size: 50
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-      system_profile_selection: REPORT_ALL
-    - report_name: per_device_histograms
-      id: 2
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 100 # 0-5W, 50mW bucket
-          step_size: 50
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MAX_PROCEDURE
       privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
@@ -191,9 +177,9 @@ metric_definitions:
 # The average power consumption measured over the previous minute is logged
 # alongside the device idle status and identifiers for any onboard power sensors.
 ################################################################################
-- id: 1002
+- id: 1006
   metric_name: avg_power_consumption
-  metric_type: INTEGER
+  metric_type: INTEGER_HISTOGRAM
   metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
   metric_units_other: "milliwatts"
   metric_dimensions:
@@ -207,14 +193,14 @@ metric_definitions:
         0: Unknown
         1: Idle
         2: Active
+  int_buckets:
+    linear:
+      floor: 0
+      num_buckets: 100 # 0-5W, 50mW bucket
+      step_size: 50
   reports:
     - report_name: histograms
       id: 1
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 100 # 0-5W, 50mW bucket
-          step_size: 50
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
@@ -229,9 +215,9 @@ metric_definitions:
 # The median power consumption measured over the previous minute is logged
 # alongside the device idle status and identifiers for any onboard power sensors.
 ################################################################################
-- id: 1003
+- id: 1007
   metric_name: median_power_consumption
-  metric_type: INTEGER
+  metric_type: INTEGER_HISTOGRAM
   metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
   metric_units_other: "milliwatts"
   metric_dimensions:
@@ -245,14 +231,14 @@ metric_definitions:
         0: Unknown
         1: Idle
         2: Active
+  int_buckets:
+    linear:
+      floor: 0
+      num_buckets: 100 # 0-5W, 50mW bucket
+      step_size: 50
   reports:
     - report_name: histograms
       id: 1
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 100 # 0-5W, 50mW bucket
-          step_size: 50
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
@@ -263,4 +249,4 @@ metric_definitions:
     expiration_date: "2024/08/23"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,101]
+deleted_metric_ids: [1,2,3,4,5,6,101,1000,1001,1002,1003]
