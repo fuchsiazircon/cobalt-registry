@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "62ec00d6_bd562c7a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2024-01-25T00:35:07Z",
+      "side": 1,
+      "message": "Note: Aside from changing the main metric type to INTEGER_HISTOGRAM this also removes the UNIQUE_DEVICE_HISTOGRAM report for the max power level which was originally intended to track the highest power level reported by each device over the past day, as UNIQUE_DEVICE_HISTOGRAM is not compatible with the INTEGER_HISTOGRAM type. If we want to keep this report it will have to be a separate metric in addition to the max_power_consumption metric.",
+      "revId": "34f67c3a6dbcaa8361eccedb08895f9bf91d77c5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
