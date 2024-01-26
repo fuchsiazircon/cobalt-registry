@@ -1302,7 +1302,7 @@ metric_definitions:
   deleted_report_ids: [1, 101]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    # TODO(fxbug.dev/127791): Remove this report once replaced by the newer histogram reports
+    # TODO(fxbug.dev/42078362): Remove this report once replaced by the newer histogram reports
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
       id: 100
       report_name: device_daily_max_histograms
@@ -1687,7 +1687,7 @@ metric_definitions:
   deleted_report_ids: [1, 101]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    # TODO(fxbug.dev/127791): Remove this report once replaced by the newer histogram reports
+    # TODO(fxbug.dev/42078362): Remove this report once replaced by the newer histogram reports
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
       id: 100
       report_name: device_daily_max_histograms

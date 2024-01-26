@@ -54,7 +54,7 @@ metric_definitions:
     - report_name: per_device_counts
       id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
-      # TODO(fxbug.dev/87403): switch to REPORT_ALL once available.
+      # TODO(fxbug.dev/42168521): switch to REPORT_ALL once available.
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       int_buckets:
