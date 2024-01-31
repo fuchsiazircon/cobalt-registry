@@ -188,7 +188,7 @@ metric_definitions:
 # status |Succeeded|. The event code will again contain the
 # <customer_name>/<project_name> of the project.
 #####################################################################
-- id: 17
+- id: 217
   metric_name: "per_project_bytes_uploaded_migrated"
   metric_type: INTEGER
   metric_semantics: [ NETWORK_COMMUNICATION ]
@@ -201,20 +201,6 @@ metric_definitions:
         1: Attempted
         2: Succeeded
   reports:
-    - report_name: "unique_device_histogram_5MB_buckets"
-      id: 1
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      int_buckets:
-        linear:
-          floor: 0
-          step_size: 5000000 # 5MB
-          num_buckets: 20  # max: 100MB
-      local_aggregation_procedure: SUM_PROCEDURE
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_selection: REPORT_ALL
-      system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
     - report_name: "unique_device_histogram_500KB_buckets"
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -432,4 +418,4 @@ metric_definitions:
     expiration_date: "2024/06/01"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,16,18,111]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,16,17,18,111]
