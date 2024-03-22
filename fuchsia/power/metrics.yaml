@@ -56,7 +56,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/05"
+    expiration_date: "2025/03/22"
 
 
 #####################################################################
@@ -93,7 +93,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/10/05"
+    expiration_date: "2025/03/22"
 
 ################################################################################
 # min_power_consumption
