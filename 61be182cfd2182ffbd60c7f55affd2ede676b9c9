@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1de10184_9735e1db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46459
+      },
+      "writtenOn": "2024-03-23T00:10:13Z",
+      "side": 1,
+      "message": "Didi,\n\nDo you know if we continue to need the min_power_consumption and metrics below that?",
+      "revId": "61be182cfd2182ffbd60c7f55affd2ede676b9c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
