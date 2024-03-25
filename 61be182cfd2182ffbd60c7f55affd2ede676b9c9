@@ -69,6 +69,24 @@
       "message": "Steve,\n\ncould you let us know if this is fine? We can update different metrics expiration date when needed.",
       "revId": "61be182cfd2182ffbd60c7f55affd2ede676b9c9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c1ecae1_4bfaa102",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2024-03-25T21:08:03Z",
+      "side": 1,
+      "message": "Yea, its perfectly fine to have different expiration dates for different metrics.  Some teams prefer having them all the same date, then doing one large \"bug scrub\"-like meeting to review all their metrics before renewing them all in one go, while others prefer to individually review each one as their expiration comes up. It\u0027s fine either way.",
+      "parentUuid": "0782ecf3_fe46ba47",
+      "revId": "61be182cfd2182ffbd60c7f55affd2ede676b9c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
