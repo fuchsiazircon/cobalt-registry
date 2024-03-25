@@ -34,6 +34,24 @@
       "parentUuid": "1de10184_9735e1db",
       "revId": "61be182cfd2182ffbd60c7f55affd2ede676b9c9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b1f0a60_f614e427",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44142
+      },
+      "writtenOn": "2024-03-25T18:48:35Z",
+      "side": 1,
+      "message": "We should keep those, as they\u0027re used to track measurements from the power sensors on Nelson.",
+      "parentUuid": "2e29c34d_276f2f64",
+      "revId": "61be182cfd2182ffbd60c7f55affd2ede676b9c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
