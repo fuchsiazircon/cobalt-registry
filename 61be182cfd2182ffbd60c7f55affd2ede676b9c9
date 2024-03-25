@@ -16,6 +16,24 @@
       "message": "Didi,\n\nDo you know if we continue to need the min_power_consumption and metrics below that?",
       "revId": "61be182cfd2182ffbd60c7f55affd2ede676b9c9",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2e29c34d_276f2f64",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 61979
+      },
+      "writtenOn": "2024-03-25T16:43:55Z",
+      "side": 1,
+      "message": "Looks like Alex added those cobalt configs. Added him to reviewer.",
+      "parentUuid": "1de10184_9735e1db",
+      "revId": "61be182cfd2182ffbd60c7f55affd2ede676b9c9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
