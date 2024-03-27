@@ -128,7 +128,7 @@ metric_definitions:
 #
 # Every five minutes, we log the current memory usage in bytes from kmem
 # with the usage breakdown.
-# TODO (fxb/22989): This is intended to be a copy of the fuchsia_memory_experimental
+# TODO(https://fxbug.dev/42097023): This is intended to be a copy of the fuchsia_memory_experimental
 # metric in fuchsia_system_metrics project. The original one will be removed once
 # this one get enough data to be shown on dashboard.
 #####################################################################
@@ -180,7 +180,7 @@ metric_definitions:
 # Every five minutes, we log the current memory usage in bytes from kmem
 # with the usage breakdown and time since boot breakdown, intended to detect
 # memory leak over time.
-# TODO (fxb/22989): This is intended to be a copy of the fuchsia_memory_experimental
+# TODO(https://fxbug.dev/42097023): This is intended to be a copy of the fuchsia_memory_experimental
 # metric in fuchsia_system_metrics project. The original one will be removed once
 # this one get enough data to be shown on dashboard.
 #####################################################################

@@ -284,7 +284,7 @@ metric_definitions:
 - id: 105
   metric_name: update_check_failure_migrated
   metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING] # TODO(b/278763096): Replace this with a more appropriate semantic
+  metric_semantics: [USAGE_COUNTING] # TODO(https://fxbug.dev/278763096): Replace this with a more appropriate semantic
   metric_dimensions:
     - dimension: Reason
       event_codes:
