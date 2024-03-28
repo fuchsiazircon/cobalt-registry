@@ -998,44 +998,5 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/07/28"
 
-################################################################################
-# delivery_blob_fallback
-#
-# Number of times fetching a delivery blob falls back to uncompressed blob.
-################################################################################
-- id: 28
-  metric_name: delivery_blob_fallback
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: result
-      event_codes:
-        1: success
-        2: failure
-  reports:
-    - report_name: stats
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-    - report_name: hist
-      id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: REPORT_ALL
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 20
-          step_size: 1
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2024/08/01"
-
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,101,107,108,111,114,124]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,28,101,107,108,111,114,124]
