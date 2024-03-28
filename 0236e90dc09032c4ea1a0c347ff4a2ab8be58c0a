@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a29ccca_2ed1e336",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2024-03-28T22:09:59Z",
+      "side": 1,
+      "message": "AFAIU this cl adds a new event code MaxErrorBoundSet to dimension event_type in metric timekeeper_track_events_migrated. Maybe rephrasing as \"Add a new event code for timekeeper\"?",
+      "range": {
+        "startLine": 7,
+        "startChar": 17,
+        "endLine": 7,
+        "endChar": 23
+      },
+      "revId": "0236e90dc09032c4ea1a0c347ff4a2ab8be58c0a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
