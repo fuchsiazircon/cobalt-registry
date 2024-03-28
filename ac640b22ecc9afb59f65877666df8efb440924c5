@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8d7199d8_f0f448f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31712
+      },
+      "writtenOn": "2024-03-28T22:00:20Z",
+      "side": 1,
+      "message": "Looks like I also need Privacy-Approval +1 in order to submit, could you grant that? thank you!",
+      "revId": "ac640b22ecc9afb59f65877666df8efb440924c5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
