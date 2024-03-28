@@ -276,6 +276,7 @@ metric_definitions:
         12: FrequencyWindowDiscardedBeforeWindow
         13: FrequencyWindowDiscardedSampleCount
         14: FrequencyWindowDiscardedLeapSecond
+        15: MaxErrorBoundSet
       max_event_code: 31
     - dimension: track
       event_codes: &tracks
