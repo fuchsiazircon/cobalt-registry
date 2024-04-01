@@ -21,7 +21,7 @@ metric_definitions:
   metric_name: device_counts_metric_template
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   <<: &device_counts_metric_template__metric_portion
     metric_type: OCCURRENCE
     metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
@@ -56,7 +56,7 @@ metric_definitions:
   metric_name: duration_metric_template
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   <<: &duration_metric_template__metric_portion
     metric_type: INTEGER
     metric_units: MICROSECONDS
@@ -114,7 +114,7 @@ metric_definitions:
   metric_name: occurrence_metric_template
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   <<: &occurrence_metric_template__metric_portion
     metric_type: OCCURRENCE
     metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
@@ -159,7 +159,7 @@ metric_definitions:
   metric_name: reachability_global_snapshot_duration
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   metric_dimensions:
     - &route_config_dim
       dimension: route_config
@@ -197,7 +197,7 @@ metric_definitions:
   metric_name: reachability_state_up_or_above_duration
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   <<: *duration_metric_template__metric_portion
   reports:
     - report_name: fleetwide_means
@@ -215,7 +215,7 @@ metric_definitions:
   metric_name: reachability_global_default_route_duration
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   metric_dimensions:
     - &default_route_dim
       dimension: default_route
@@ -243,7 +243,7 @@ metric_definitions:
   metric_name: reachability_global_default_route_occurrence
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   metric_dimensions:
     - *default_route_dim
   <<: *device_counts_metric_template__metric_portion
@@ -261,7 +261,7 @@ metric_definitions:
   metric_name: reachability_lost
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   metric_dimensions:
     - *route_config_dim
   <<: *occurrence_metric_template__metric_portion
@@ -291,7 +291,7 @@ metric_definitions:
   metric_name: internet_available_gateway_lost
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   <<: *device_counts_metric_template__metric_portion
   reports:
     - *device_counts_metric_template__default_report_1
@@ -307,7 +307,7 @@ metric_definitions:
   metric_name: internet_available_gateway_not_pingable
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   <<: *device_counts_metric_template__metric_portion
   reports:
     - *device_counts_metric_template__default_report_1
@@ -323,7 +323,7 @@ metric_definitions:
   metric_name: internet_available_gateway_not_discoverable
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   <<: *device_counts_metric_template__metric_portion
   reports:
     - *device_counts_metric_template__default_report_1
@@ -339,7 +339,7 @@ metric_definitions:
   metric_name: reachability_lost_duration
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/01/25"
+    expiration_date: "2025/04/01"
   metric_dimensions:
     - *route_config_dim
   <<: *duration_metric_template__metric_portion
