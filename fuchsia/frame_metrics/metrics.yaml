@@ -41,7 +41,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/09/23"
+    expiration_date: "2025/04/02"
 
 #####################################################################
 # Records the scenic frame rendering time for all recorded frames (
@@ -74,7 +74,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/09/23"
+    expiration_date: "2025/04/02"
 
 #####################################################################
 # Records the occurrence of rare events.  The expected frequencies vary
@@ -101,6 +101,6 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2023/09/23"
+    expiration_date: "2025/04/02"
 
 deleted_metric_ids: [1, 2, 3]
