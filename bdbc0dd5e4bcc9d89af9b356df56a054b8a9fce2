@@ -16,6 +16,24 @@
       "message": "Thanks Alex; adding xsa for privacy+1",
       "revId": "bdbc0dd5e4bcc9d89af9b356df56a054b8a9fce2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "32768429_8733b851",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-04-05T16:19:33Z",
+      "side": 1,
+      "message": "Forgot that I can / needed to do it, added the +1 for Privacy Approval. My bad!",
+      "parentUuid": "559fe902_4616c5fa",
+      "revId": "bdbc0dd5e4bcc9d89af9b356df56a054b8a9fce2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
