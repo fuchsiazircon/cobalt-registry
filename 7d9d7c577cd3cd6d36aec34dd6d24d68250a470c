@@ -16,6 +16,23 @@
       "message": "PTAL",
       "revId": "7d9d7c577cd3cd6d36aec34dd6d24d68250a470c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d431d0e_7452400c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19887
+      },
+      "writtenOn": "2024-04-05T08:32:04Z",
+      "side": 1,
+      "message": "@pankhurst@google.com can you add privacy approval as well?",
+      "revId": "7d9d7c577cd3cd6d36aec34dd6d24d68250a470c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
