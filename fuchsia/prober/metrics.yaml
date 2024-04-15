@@ -33,25 +33,20 @@ metric_definitions:
     - report_name: error_counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: error_counts_experiment
       id: 3
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL, EXPERIMENT_IDS]
       experiment_id: [48954961, 48954962]
     - report_name: error_counts_privacy_poisson
       id: 4
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: LOW_PRIVACY
       # Max is 1 error per second.
       min_value: 0
       max_value: 3600
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -100,17 +95,13 @@ metric_definitions:
     - report_name: error_counts
       id: 1
       report_type: STRING_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       string_buffer_max: 30
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: error_counts_privacy
       id: 5
       report_type: STRING_COUNTS
-      privacy_level: LOW_PRIVACY
       string_sketch_params: {num_hashes: 5, num_cells_per_hash: 10}
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -129,7 +120,6 @@ metric_definitions:
       id: 3
       report_type: UNIQUE_DEVICE_STRING_COUNTS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       string_buffer_max: 30
       local_aggregation_period: WINDOW_7_DAYS
@@ -138,10 +128,7 @@ metric_definitions:
       id: 6
       report_type: UNIQUE_DEVICE_STRING_COUNTS
       system_profile_selection: SELECT_LAST
-      privacy_level: LOW_PRIVACY
       string_sketch_params: {num_hashes: 5, num_cells_per_hash: 10}
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -193,15 +180,11 @@ metric_definitions:
     - report_name: file_system_cache_miss_counts
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: file_system_cache_miss_counts_privacy
       id: 7
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -228,7 +211,6 @@ metric_definitions:
       id: 2
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         exponential:
@@ -241,9 +223,6 @@ metric_definitions:
       id: 8
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -272,15 +251,11 @@ metric_definitions:
     - report_name: file_system_cache_miss_stats
       id: 3
       report_type: HOURLY_VALUE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: file_system_cache_miss_stats_privacy
       id: 9
       report_type: HOURLY_VALUE_NUMERIC_STATS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -333,7 +308,6 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_COUNTS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
@@ -343,9 +317,6 @@ metric_definitions:
       id: 3
       report_type: UNIQUE_DEVICE_COUNTS
       system_profile_selection: SELECT_LAST
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -401,15 +372,11 @@ metric_definitions:
     - report_name: update_duration_timing_stats
       id: 3
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: update_duration_timing_stats_privacy
       id: 7
       report_type: FLEETWIDE_MEANS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -441,7 +408,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_procedure: MEAN
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         exponential:
@@ -456,9 +422,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_procedure: MEAN
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -524,7 +487,6 @@ metric_definitions:
     - report_name: game_frame_rate_histograms
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         exponential:
@@ -536,9 +498,6 @@ metric_definitions:
     - report_name: game_frame_rate_histograms_privacy
       id: 7
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -572,7 +531,6 @@ metric_definitions:
     - report_name: game_frame_rate_histograms_linear_constant_width
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         linear:
@@ -583,9 +541,6 @@ metric_definitions:
     - report_name: game_frame_rate_histograms_linear_constant_width_privacy
       id: 8
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -616,15 +571,11 @@ metric_definitions:
     - report_name: game_frame_rate_stats
       id: 3
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: game_frame_rate_stats_privacy
       id: 9
       report_type: FLEETWIDE_MEANS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -689,7 +640,6 @@ metric_definitions:
     - report_name: application_memory_histograms
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         exponential:
@@ -701,9 +651,6 @@ metric_definitions:
     - report_name: application_memory_histograms_privacy
       id: 7
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -737,7 +684,6 @@ metric_definitions:
     - report_name: application_memory_histograms_linear_constant_width
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         linear:
@@ -748,9 +694,6 @@ metric_definitions:
     - report_name: application_memory_histograms_linear_constant_width_privacy
       id: 8
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -781,15 +724,11 @@ metric_definitions:
     - report_name: application_memory_stats
       id: 3
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: application_memory_stats_privacy
       id: 9
       report_type: FLEETWIDE_MEANS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -849,15 +788,11 @@ metric_definitions:
     - report_name: power_usage_histograms
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: power_usage_histograms_privacy
       id: 3
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -915,15 +850,11 @@ metric_definitions:
     - report_name: bandwidth_usage_histograms
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: bandwidth_usage_histograms_privacy
       id: 3
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -977,16 +908,12 @@ metric_definitions:
     - report_name: connection_attempts_per_device_count
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_7_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: connection_attempts_per_device_count_privacy
       id: 3
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:
@@ -1044,7 +971,6 @@ metric_definitions:
     - report_name: streaming_time_per_device_total
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: SUM_PROCEDURE
@@ -1052,9 +978,6 @@ metric_definitions:
     - report_name: streaming_time_per_device_total_privacy
       id: 3
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: LOW_PRIVACY
-      # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-      poisson_mean: 0.00160138
       privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
       reporting_threshold: 1
       shuffled_dp:

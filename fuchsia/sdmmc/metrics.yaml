@@ -26,7 +26,6 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       # (-inf, 1) [1, 3) [3, 7) [7, 19) [19, 55) [55, 163) [163, 487) [487, 1459) [1459, inf)
       int_buckets: &sdio_error_buckets
@@ -41,7 +40,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets: *sdio_error_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
@@ -63,7 +61,6 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets: *sdio_error_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
@@ -72,7 +69,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets: *sdio_error_buckets
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
@@ -95,7 +91,6 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *sdio_error_buckets
@@ -105,7 +100,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *sdio_error_buckets
@@ -115,7 +109,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_30_DAYS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *sdio_error_buckets
@@ -139,7 +132,6 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *sdio_error_buckets
@@ -149,7 +141,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *sdio_error_buckets
@@ -159,7 +150,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_30_DAYS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *sdio_error_buckets
@@ -183,7 +173,6 @@ metric_definitions:
     - report_name: total_count
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -204,7 +193,6 @@ metric_definitions:
     - report_name: total_count
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -235,7 +223,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       # Choose the maximum value that the device has reported, which should be
       # the most pessimistic indicator of the lifetime used if multiple values
@@ -270,7 +257,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *emmc_lifetime_buckets

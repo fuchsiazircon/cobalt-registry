@@ -31,7 +31,6 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       # (-inf, 1) [1, 11) [11, 51) [51, 251) [251, 1251) [1251, 6251)
@@ -48,7 +47,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *radar_error_buckets
@@ -58,7 +56,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_30_DAYS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *radar_error_buckets
@@ -83,7 +80,6 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *radar_error_buckets
@@ -93,7 +89,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *radar_error_buckets
@@ -103,7 +98,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_30_DAYS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *radar_error_buckets
@@ -128,7 +122,6 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *radar_error_buckets
@@ -138,7 +131,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *radar_error_buckets
@@ -148,7 +140,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_30_DAYS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets: *radar_error_buckets

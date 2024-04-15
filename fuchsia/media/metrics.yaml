@@ -38,7 +38,6 @@ metric_definitions:
     - report_name: audio_session_duration_stats
       id: 1
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: audio_session_duration_histograms
@@ -53,7 +52,6 @@ metric_definitions:
           num_buckets: 27
           initial_step: 1000000
           step_multiplier: 2
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
@@ -78,7 +76,6 @@ metric_definitions:
     - report_name: audio_overflow_duration_stats
       id: 1
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: audio_overflow_duration_histograms
@@ -93,7 +90,6 @@ metric_definitions:
           num_buckets: 20
           initial_step: 1000000
           step_multiplier: 2
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
@@ -118,13 +114,11 @@ metric_definitions:
     - report_name: audio_underflow_duration_stats
       id: 1
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: audio_underflow_duration_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_ten_minutes
@@ -157,7 +151,6 @@ metric_definitions:
     - report_name: audio_time_since_last_overflow_or_session_start_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_one_day
@@ -193,7 +186,6 @@ metric_definitions:
     - report_name: audio_time_since_last_overflow_or_session_start_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_one_day
@@ -245,7 +237,6 @@ metric_definitions:
     - report_name: audio_objects_created_stats
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
@@ -390,14 +381,12 @@ metric_definitions:
           initial_step: 1
           step_multiplier: 2
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: stream_processor_events_device_stats
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: stream_processor_events_fleet_histogram
@@ -410,20 +399,17 @@ metric_definitions:
           num_buckets: 48
           initial_step: 1
           step_multiplier: 2
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: stream_processor_events_fleet_stats
       id: 4
       report_type: HOURLY_VALUE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     # This report is not supported in Cobalt 1.1, as it uses component strings
     # - report_name: stream_processor_events_component_occurrence_count
     #   id: 5
     #   report_type: EVENT_COMPONENT_OCCURRENCE_COUNT
-    #   privacy_level: NO_ADDED_PRIVACY
     #   system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
@@ -453,7 +439,6 @@ metric_definitions:
     - report_name: audio_thermal_state_duration_stats
       id: 1
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
@@ -485,7 +470,6 @@ metric_definitions:
     - report_name: audio_thermal_state_transitions_histograms
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
