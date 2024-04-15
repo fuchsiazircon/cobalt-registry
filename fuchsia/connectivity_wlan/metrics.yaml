@@ -33,7 +33,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: &default_system_profile_field [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: saved_networks_in_scan_results_unique_devices_7_days
@@ -42,7 +41,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -75,7 +73,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: bss_per_saved_network_in_scan_result_unique_devices_7_days
@@ -84,7 +81,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -116,7 +112,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: saved_networks_on_device_unique_devices_7_days
@@ -125,7 +120,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -158,7 +152,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: saved_configurations_per_saved_network_unique_devices_7_days
@@ -167,7 +160,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -188,7 +180,6 @@ metric_definitions:
           floor: 0
           num_buckets: 60  # combined with the step size, 5 minutes of buckets
           step_size: 5000000  # 5 seconds in microsends
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -222,7 +213,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
@@ -231,7 +221,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     ############################################################################
@@ -240,7 +229,6 @@ metric_definitions:
     - report_name: active_scan_requested_for_network_selection_ssid_count
       id: 3
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -274,7 +262,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
@@ -283,7 +270,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     ############################################################################
@@ -293,7 +279,6 @@ metric_definitions:
     - report_name: active_scan_results_for_network_selection_ssid_count
       id: 3
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -325,7 +310,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: policy_connection_reasons_unique_devices_7_days
@@ -334,7 +318,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     ############################################################################
@@ -343,7 +326,6 @@ metric_definitions:
     - report_name: policy_connection_reasons_count
       id: 3
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     ############################################################################
@@ -354,7 +336,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
       int_buckets:
@@ -395,7 +376,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: policy_disconnection_reasons_unique_devices_7_days
@@ -404,7 +384,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     ############################################################################
@@ -413,7 +392,6 @@ metric_definitions:
     - report_name: policy_disconnection_reasons_count
       id: 3
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -431,7 +409,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MEAN
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: client_connections_enabled_duration_7_days
@@ -439,7 +416,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: MEAN
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -457,7 +433,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MEAN
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: access_point_enabled_duration_7_days
@@ -465,7 +440,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: MEAN
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -486,7 +460,6 @@ metric_definitions:
     - report_name: brcmfmac_firmware_recovery_total_count
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   # Use a single anchor so every metric shares the same expiration date
@@ -525,7 +498,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     - report_name: active_scan_ssids_requested_for_policy_api_unique_devices_7_days
@@ -534,7 +506,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
     ############################################################################
@@ -543,7 +514,6 @@ metric_definitions:
     - report_name: active_scan_ssids_requested_for_policy_api_counts
       id: 3
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   meta_data:
@@ -573,7 +543,6 @@ metric_definitions:
         id: 1
         report_type: HOURLY_VALUE_NUMERIC_STATS
         local_aggregation_procedure: SUM_PROCEDURE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
 
@@ -591,7 +560,6 @@ metric_definitions:
       <<: &fleetwide_total_time_quality_metric_template__report_1_with_exp
         report_type: HOURLY_VALUE_NUMERIC_STATS
         local_aggregation_procedure: SUM_PROCEDURE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: &default_system_profile_field_with_exp [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION, EXPERIMENT_IDS]
     - id: 102
@@ -606,7 +574,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
         local_aggregation_procedure: SUM_PROCEDURE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
 
@@ -630,7 +597,6 @@ metric_definitions:
         report_type: UNIQUE_DEVICE_NUMERIC_STATS
         local_aggregation_period: WINDOW_1_DAY
         local_aggregation_procedure: MEAN
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
 
@@ -654,7 +620,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
         local_aggregation_procedure: MAX_PROCEDURE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
     - id: 102
@@ -664,7 +629,6 @@ metric_definitions:
         report_type: UNIQUE_DEVICE_NUMERIC_STATS
         local_aggregation_period: WINDOW_1_DAY
         local_aggregation_procedure: MEAN
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field_with_exp
 
@@ -689,7 +653,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
         local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
       - &device_counts_metric_template__default_report_4
@@ -699,7 +662,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_7_DAYS
         local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
 
@@ -719,7 +681,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
         local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field_with_exp
     - id: 104
@@ -730,7 +691,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_7_DAYS
         local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field_with_exp
 
@@ -753,7 +713,6 @@ metric_definitions:
         report_name: device_daily_occurrence_system_ver
         id: 2
         report_type: FLEETWIDE_OCCURRENCE_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
 
@@ -787,7 +746,6 @@ metric_definitions:
         id: 1
         report_name: fleetwide_occurrence_counts
         report_type: FLEETWIDE_OCCURRENCE_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
       - &detailed_occurrence_metric_template__default_report_11
@@ -797,7 +755,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
         local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
       - &detailed_occurrence_metric_template__default_report_13
@@ -807,7 +764,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
         local_aggregation_procedure: SELECT_MOST_COMMON
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
       - &detailed_occurrence_metric_template__default_report_21
@@ -817,7 +773,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_7_DAYS
         local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
       - &detailed_occurrence_metric_template__default_report_23
@@ -827,7 +782,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_7_DAYS
         local_aggregation_procedure: SELECT_MOST_COMMON
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
 
@@ -856,7 +810,6 @@ metric_definitions:
         report_name: string_counts
         id: 1
         report_type: STRING_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         string_buffer_max: 20
         system_profile_field: *default_system_profile_field
@@ -888,7 +841,6 @@ metric_definitions:
         id: 2
         report_type: UNIQUE_DEVICE_STRING_COUNTS
         system_profile_selection: SELECT_LAST
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         string_buffer_max: 20
         local_aggregation_period: WINDOW_1_DAY
@@ -922,7 +874,6 @@ metric_definitions:
       id: 100
       <<: &occurrence_metric_template__report_fleetwide_occurrence_counts
         report_type: FLEETWIDE_OCCURRENCE_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
     - report_name: device_daily_occurrence_histograms
@@ -936,7 +887,6 @@ metric_definitions:
         report_type: UNIQUE_DEVICE_HISTOGRAMS
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
     - report_name: fleetwide_occurrence_counts__ps_exp
@@ -944,7 +894,6 @@ metric_definitions:
       experiment_id: [12345678, 87654321]
       <<: &occurrence_metric_template__report_fleetwide_occurrence_counts_with_exp
         report_type: FLEETWIDE_OCCURRENCE_COUNTS
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
     - report_name: device_weekly_occurrence_histograms
@@ -958,7 +907,6 @@ metric_definitions:
         report_type: UNIQUE_DEVICE_HISTOGRAMS
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_7_DAYS
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
 
@@ -986,7 +934,6 @@ metric_definitions:
           step_size: 1
       <<: &integer_metric_template__report_fleetwide_histograms
         report_type: FLEETWIDE_HISTOGRAMS
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
     - report_name: device_daily_median_histogram
@@ -1001,7 +948,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_procedure: MEDIAN
         local_aggregation_period: WINDOW_1_DAY
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
     - report_name: device_daily_mean_histogram
@@ -1016,7 +962,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_procedure: MEAN
         local_aggregation_period: WINDOW_1_DAY
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
     - report_name: device_daily_max_histogram
@@ -1031,7 +976,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_procedure: MAX_PROCEDURE
         local_aggregation_period: WINDOW_1_DAY
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
     - report_name: device_daily_min_histogram
@@ -1046,7 +990,6 @@ metric_definitions:
         system_profile_selection: SELECT_LAST
         local_aggregation_procedure: MIN_PROCEDURE
         local_aggregation_period: WINDOW_1_DAY
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
 
@@ -1837,7 +1780,6 @@ metric_definitions:
     - report_name: fleetwide_means
       id: 1
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
   <<: *ga_release_metadata
@@ -2112,7 +2054,6 @@ metric_definitions:
         report_type: UNIQUE_DEVICE_HISTOGRAMS
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
       int_buckets:
@@ -2184,7 +2125,6 @@ metric_definitions:
           report_name: fleetwide_histograms
         <<: &fleetwide_histograms_report
           report_type: FLEETWIDE_HISTOGRAMS
-          privacy_level: NO_ADDED_PRIVACY
           privacy_mechanism: DE_IDENTIFICATION
           system_profile_field: *default_system_profile_field
         int_buckets:
@@ -2650,7 +2590,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
       int_buckets:

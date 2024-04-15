@@ -62,7 +62,6 @@ metric_definitions:
           floor: 1
           num_buckets: 10 # past 10 failures a day, it will just be the overflow bucket.
           step_size: 1
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -125,7 +124,6 @@ metric_definitions:
           num_buckets: 10
           # The power to which the step increases by.
           step_multiplier: 2
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -155,7 +153,6 @@ metric_definitions:
     - report_name: max_listeners_day
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       local_aggregation_procedure: MAX_PROCEDURE
@@ -204,7 +201,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: REPORT_ALL
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         exponential:
@@ -250,7 +246,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: REPORT_ALL
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       int_buckets:
         exponential:
