@@ -24,15 +24,11 @@ metric_definitions:
   - report_name: error_counts_no_added_privacy
     id: 1
     report_type: FLEETWIDE_OCCURRENCE_COUNTS
-    privacy_level: NO_ADDED_PRIVACY
     privacy_mechanism: DE_IDENTIFICATION
     system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   - report_name: error_counts_low_privacy
     id: 3
     report_type: FLEETWIDE_OCCURRENCE_COUNTS
-    privacy_level: LOW_PRIVACY
-    # Manually-specified parameters for epsilon = 10, delta = 1e(-6), sparsity = 9, population = 1e4
-    poisson_mean: 0.00160138
     privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
     reporting_threshold: 1
     shuffled_dp:

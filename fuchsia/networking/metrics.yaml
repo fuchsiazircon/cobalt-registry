@@ -31,7 +31,6 @@ metric_definitions:
     - report_name: socket_count_max
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -46,7 +45,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -72,7 +70,6 @@ metric_definitions:
     - report_name: sockets_created
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: sockets_created_per_device_max
@@ -80,7 +77,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -106,7 +102,6 @@ metric_definitions:
     - report_name: sockets_destroyed
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: sockets_destroyed_per_device_max
@@ -114,7 +109,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -142,7 +136,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -170,7 +163,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -198,7 +190,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -226,7 +217,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -264,7 +254,6 @@ metric_definitions:
     - report_name: tcp_connections_established_total
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -279,7 +268,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -306,7 +294,6 @@ metric_definitions:
     - report_name: tcp_connections_closed
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: tcp_connections_closed_per_device_max
@@ -314,7 +301,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -341,7 +327,6 @@ metric_definitions:
     - report_name: tcp_connections_reset
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: tcp_connections_reset_per_device_max
@@ -349,7 +334,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -376,7 +360,6 @@ metric_definitions:
     - report_name: tcp_connections_timed_out
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: tcp_connections_timed_out_per_device_max
@@ -384,7 +367,6 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -420,7 +402,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: dhcp_v6_configuration_7_day_actives
@@ -429,7 +410,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
@@ -457,14 +437,12 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_1_DAY
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: available_dynamic_ipv6_address_config_7_day_actives
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_7_DAYS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
@@ -547,7 +525,6 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
@@ -726,7 +703,6 @@ metric_definitions:
       system_profile_selection: SELECT_FIRST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_FIRST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
@@ -755,7 +731,6 @@ metric_definitions:
       system_profile_selection: SELECT_FIRST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_FIRST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
@@ -783,7 +758,6 @@ metric_definitions:
       system_profile_selection: SELECT_FIRST
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_FIRST
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
