@@ -54,7 +54,6 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       expedited_sending: true
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       #####################################################################
       # fuchsia_up_ping
@@ -68,7 +67,6 @@ metric_definitions:
       id: 2
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       #####################################################################
       # fuchsia_7_day_actives
@@ -88,7 +86,6 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_7_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       #####################################################################
       # fuchsia_28_day_actives
@@ -108,7 +105,6 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_28_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       #####################################################################
       # fuchsia_30_day_actives
@@ -128,7 +124,6 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_30_DAYS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
   # Deleted report IDs that must not be reused.
   deleted_report_ids: [6]
@@ -165,7 +160,6 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       #####################################################################
       # fuchsia_unique_device_lifetime_event_counts
@@ -182,7 +176,6 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
   meta_data:
     max_release_stage: GA
@@ -226,7 +219,6 @@ metric_definitions:
           num_buckets: 336
           step_size: 1
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       #####################################################################
@@ -248,7 +240,6 @@ metric_definitions:
           num_buckets: 14
           step_size: 24
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MAX_PROCEDURE
       #####################################################################
@@ -266,7 +257,6 @@ metric_definitions:
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
   meta_data:
     max_release_stage: GA
@@ -309,7 +299,6 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
   meta_data:
     max_release_stage: GA
@@ -331,7 +320,6 @@ metric_definitions:
       id: 1
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SUM_PROCEDURE

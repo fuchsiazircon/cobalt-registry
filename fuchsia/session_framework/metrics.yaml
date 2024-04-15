@@ -37,7 +37,6 @@ metric_definitions:
     - report_name: session_launch_time_stats
       id: 1
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
@@ -73,7 +72,6 @@ metric_definitions:
     - report_name: element_launch_time_stats
       id: 1
       report_type: FLEETWIDE_MEANS
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
