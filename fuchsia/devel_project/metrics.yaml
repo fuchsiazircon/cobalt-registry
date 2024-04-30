@@ -42,6 +42,7 @@ metric_definitions:
       # thresholding.
       reporting_threshold: 1
       poisson_mean: 0.00160138
+      skip_poisson_mean_validation_test_only: true
     num_index_points: 10
     system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     max_value: 20

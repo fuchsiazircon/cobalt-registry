@@ -61,6 +61,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   deleted_report_ids: [2]
@@ -119,6 +120,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       string_buffer_max: 30
       max_count: 10
@@ -149,6 +151,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 1
       string_buffer_max: 30
       local_aggregation_period: WINDOW_7_DAYS
@@ -208,6 +211,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is one per millisecond.
       min_value: 0
@@ -249,6 +253,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 1
       int_buckets:
         exponential:
@@ -285,6 +290,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is one per millisecond.
       min_value: 0
@@ -349,6 +355,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 1
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
@@ -412,6 +419,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is one update per second.
       max_count: 3600
@@ -460,6 +468,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 1
       int_buckets:
         exponential:
@@ -539,6 +548,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is one logged value per second.
       max_count: 3600
@@ -585,6 +595,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is one logged value per second.
       max_count: 3600
@@ -623,6 +634,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is one logged value per second.
       max_count: 3600
@@ -701,6 +713,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is one logged value per second.
       max_count: 3600
@@ -747,6 +760,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is one logged value per second.
       max_count: 3600
@@ -785,6 +799,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is one logged value per second.
       max_count: 3600
@@ -852,6 +867,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       max_count: 3600
       event_vector_buffer_max: 2
@@ -917,6 +933,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       max_count: 3600
       event_vector_buffer_max: 5
@@ -979,6 +996,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Up to 10000 attempts per day.
       min_value: 0
@@ -1046,6 +1064,7 @@ metric_definitions:
         # thresholding.
         reporting_threshold: 1
         poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
       num_index_points: 10
       # Max is 7 days in seconds.
       min_value: 0
