@@ -961,6 +961,24 @@ metric_definitions:
         privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
+    - report_name: device_daily_stats
+      id: 104
+      <<: &occurrence_metric_template__report_device_daily_stats
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
+    - report_name: device_daily_counts
+      id: 105
+      <<: &occurrence_metric_template__report_device_daily_counts
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_level: NO_ADDED_PRIVACY
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
 
 ###############################################################################
 # integer_metric_template
@@ -1049,10 +1067,544 @@ metric_definitions:
         privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
+    - report_name: device_daily_median_stats
+      id: 105
+      <<: &integer_metric_template__report_device_daily_median_stats
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: MEDIAN
+        privacy_level: NO_ADDED_PRIVACY
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
 
-##########################
-### 1XXX - Quality metrics
-##########################
+################################################################################
+### Monitoring metrics - This consists of metrics with the properties required
+###                      for monitoring.
+###
+### Metric IDs reserved for this purpose:
+### - 1100-1999
+### - Existing metrics that have been repurposed to be monitoring metrics:
+###   - 1002, 4027-4028, 4040-4041, 4045-4050
+################################################################################
+
+################################################################################
+# Successive connect attempt failures
+################################################################################
+- id: 1100
+  metric_name: successive_connect_attempt_failures
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Total number of disconnects
+#
+# Whenever a client has disconnected from an AP, log the occurrence.
+################################################################################
+- id: 1002
+  metric_name: total_disconnect_count
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_counts
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 101
+      report_name: fleetwide_occurrence_counts__ps_exp
+      experiment_id: *ps_exp_ids
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts_with_exp
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+
+################################################################################
+# Connected duration on disconnect
+################################################################################
+- id: 1101
+  metric_name: connected_duration_on_disconnect
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Downtime post disconnect
+################################################################################
+- id: 1102
+  metric_name: downtime_post_disconnect
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Bad RX rate
+################################################################################
+- id: 1103
+  metric_name: bad_rx_rate
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "TenThousandth"
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Bad TX rate
+################################################################################
+- id: 1104
+  metric_name: bad_tx_rate
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "TenThousandth"
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Successive roaming attempt failures
+################################################################################
+- id: 1105
+  metric_name: successive_roaming_attempt_failures
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Roaming proactive network switches per day
+#
+# Log when a device decides to leave the current AP and attempt to connect to
+# another one. Report how many times each device does this each day.
+################################################################################
+- id: 4027
+  metric_name: network_roaming_disconnect_counts
+  <<: &disconnect_counts_metric
+    metric_type: OCCURRENCE
+    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    reports:
+      - id: 1
+        <<: *default_device_daily_occurrence_histograms_report_name
+        <<: *device_daily_histograms_report
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 24
+            step_size: 1
+      # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+      # with floating-point base
+    <<: *ga_release_metadata
+
+################################################################################
+# Non-roaming disconnects per day
+#
+# Log when a device disconnects, but not because of roaming. This does not
+# include disconnects from a user forgetting a network or manually connecting
+# to a new one.
+################################################################################
+- id: 4028
+  metric_name: network_non_roaming_disconnect_counts
+  <<: *disconnect_counts_metric
+
+################################################################################
+# Connected duration on roaming disconnect
+################################################################################
+- id: 1106
+  metric_name: connected_duration_on_roaming_disconnect
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Connected duration on non-roaming disconnect
+################################################################################
+- id: 1107
+  metric_name: connected_duration_on_non_roaming_disconnect
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Downtime post roaming disconnect
+################################################################################
+- id: 1108
+  metric_name: downtime_post_roaming_disconnect
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Downtime post non-roaming disconnect
+################################################################################
+- id: 1109
+  metric_name: downtime_post_non_roaming_disconnect
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# WLAN user restart counts
+#
+# Whenever a user quickly stops and starts client connections, log an
+# occurrence. Users often toggle WLAN when something is not working well, so
+# this indicates something may be wrong.
+################################################################################
+- id: 4040
+  metric_name: client_connections_stop_and_start
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+
+################################################################################
+# WLAN manual network change counts
+#
+# Whenever already has a client connection and a user manually connects to a
+# different network, log an occurrence. Switching to another network manually
+# may indicate that the user thought something was wrong with the previous
+# network or new network is better and WLAN should have proactively switched to
+# that network.
+################################################################################
+- id: 4041
+  metric_name: manual_network_change
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+    # with floating-point base
+
+################################################################################
+# Device attempts to create an interface and fails
+#
+# Interfaces are created in the course of service the WLAN policy API in an
+# attempt to service client requests (eg: connecting to a network or starting
+# and access point).  This metric represents a failure to create an interface.
+#
+# This metric will be used for setting thresholds beyond which the WLAN stack
+# will attempt to reset and recover a PHY.
+################################################################################
+- id: 4045
+  metric_name: interface_creation_failure
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 1
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+    # with floating-point base. Add `device_daily_stats` report
+
+################################################################################
+# Device attempts to destroy an interface and fails
+#
+# Interfaces are torn down when policy layer API clients request that client or
+# AP functionality be disabled.  This metric represents a failure to destroy a
+# WLAN interface.
+#
+# This metric will be used for setting thresholds beyond which the WLAN stack
+# will attempt to reset and recover a PHY.
+################################################################################
+- id: 4046
+  metric_name: interface_destruction_failure
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 1
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+    # with floating-point base. Add `device_daily_stats` report
+
+################################################################################
+# Access point fails to start
+#
+# This metric represents a failure to bring up a soft AP
+#
+# This metric will be used for setting thresholds beyond which the WLAN stack
+# will attempt to reset and recover a PHY.
+################################################################################
+- id: 4047
+  metric_name: ap_start_failure
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 51
+          step_size: 1
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+    # with floating-point base. Add `device_daily_stats` report
+
+################################################################################
+# Client scan failures
+#
+# Scans are initiated to fulfill a variety of client functions.  This metric
+# represents a failure to initiate a scan or a failure in the scanning process.
+#
+# One of the reasons for device connectivity issues that has been observed in
+# the field is a repeated inability to scan.  This metric will help to quantify
+# the prevalence of this defect and judge whether or not eventual recovery
+# measures are effective in reducing it.
+################################################################################
+- id: 4048
+  metric_name: client_scan_failure
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 501
+          step_size: 1
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+    # with floating-point base. Add `device_daily_stats` report
+
+################################################################################
+# Aborted client scan
+#
+# Scans are periodically cancelled due to competing API requests.  This metric
+# represents a scan that is internally cancelled to differentiate it from the
+# scan failures.
+################################################################################
+- id: 4049
+  metric_name: aborted_scan
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 501
+          step_size: 1
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+    # with floating-point base. Add `device_daily_stats` report
+
+################################################################################
+# Empty scan results
+#
+# Scanning for WLAN networks is expected to yield some results.  This metric
+# represents the situations in which scan results are empty.
+#
+# One of the reasons that devices in the field are observed to have trouble
+# reconnecting to an AP is because they repeatedly see empty scan results.  This
+# metric will help to quantify how often this occurs and whether or not recovery
+# measures are effective in reducing it.
+################################################################################
+- id: 4050
+  metric_name: empty_scan_results
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 501
+          step_size: 1
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+    # with floating-point base. Add `device_daily_stats` report
+
+################################################################################
+# Counter stats failure
+################################################################################
+- id: 1110
+  metric_name: counter_stats_failure
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+
+################################################################################
+# Scan fulfillment time
+################################################################################
+- id: 1111
+  metric_name: scan_fulfillment_time
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Client request scan fulfillment time
+################################################################################
+- id: 1111
+  metric_name: client_request_scan_fulfillment_time
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Network selection scan fulfillment time
+################################################################################
+- id: 1112
+  metric_name: network_selection_scan_fulfillment_time
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# BSS selection scan fulfillment time
+################################################################################
+- id: 1113
+  metric_name: bss_selection_scan_fulfillment_time
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# BSS selection augmentation scan fulfillment time
+################################################################################
+- id: 1114
+  metric_name: bss_selection_augmentation_scan_fulfillment_time
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Roaming scan fulfillment time
+################################################################################
+- id: 1115
+  metric_name: roaming_scan_fulfillment_time
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Client connection enabled occurrence
+################################################################################
+- id: 1116
+  metric_name: client_connection_enabled_occurrence
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+
+################################################################################
+# Client connection enabled duration
+################################################################################
+- id: 1117
+  metric_name: client_connection_enabled_duration
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+################################################################################
+# Access point enabled occurrence
+################################################################################
+- id: 1118
+  metric_name: access_point_enabled_occurrence
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram report
+
+################################################################################
+# Access point enabled duration
+################################################################################
+- id: 1119
+  metric_name: access_point_enabled_duration
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_median_stats
+      id: 1
+      <<: *integer_metric_template__report_device_daily_median_stats
+    # TODO(https://fxbug.dev/338665489): Add exponential histogram reports
+
+
+#########################################
+### 1000-1099 - Quality metrics from 2021
+#########################################
 
 ################################################################################
 # Total WLAN uptime near saved network
@@ -1103,23 +1655,6 @@ metric_definitions:
           floor: 0
           num_buckets: 144
           step_size: 600_000_000
-
-################################################################################
-# Total number of disconnects
-#
-# Whenever a client has disconnected from an AP, log the occurrence.
-################################################################################
-- id: 1002
-  metric_name: total_disconnect_count
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: fleetwide_occurrence_counts
-      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
-    - id: 101
-      report_name: fleetwide_occurrence_counts__ps_exp
-      experiment_id: *ps_exp_ids
-      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts_with_exp
 
 ################################################################################
 # Time with high RX packet drop
@@ -2123,39 +2658,6 @@ metric_definitions:
   <<: *ga_release_metadata
 
 ################################################################################
-# Roaming proactive network switches per day
-#
-# Log when a device decides to leave the current AP and attempt to connect to
-# another one. Report how many times each device does this each day.
-################################################################################
-- id: 4027
-  metric_name: network_roaming_disconnect_counts
-  <<: &disconnect_counts_metric
-    metric_type: OCCURRENCE
-    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-    reports:
-      - id: 1
-        <<: *default_device_daily_occurrence_histograms_report_name
-        <<: *device_daily_histograms_report
-        int_buckets:
-          linear:
-            floor: 0
-            num_buckets: 24
-            step_size: 1
-    <<: *ga_release_metadata
-
-################################################################################
-# Non-roaming disconnects per day
-#
-# Log when a device disconnects, but not because of roaming. This does not
-# include disconnects from a user forgetting a network or manually connecting
-# to a new one.
-################################################################################
-- id: 4028
-  metric_name: network_non_roaming_disconnect_counts
-  <<: *disconnect_counts_metric
-
-################################################################################
 # All disconnects per day
 #
 # Log when a device disconnects for any reason. The histogram buckets match
@@ -2346,48 +2848,6 @@ metric_definitions:
     - *security_type_dim
 
 ################################################################################
-# WLAN user restart counts
-#
-# Whenever a user quickly stops and starts client connections, log an
-# occurrence. Users often toggle WLAN when something is not working well, so
-# this indicates something may be wrong.
-################################################################################
-- id: 4040
-  metric_name: client_connections_stop_and_start
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: device_daily_occurrence_histograms
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 10
-          step_size: 1
-
-################################################################################
-# WLAN manual network change counts
-#
-# Whenever already has a client connection and a user manually connects to a
-# different network, log an occurrence. Switching to another network manually
-# may indicate that the user thought something was wrong with the previous
-# network or new network is better and WLAN should have proactively switched to
-# that network.
-################################################################################
-- id: 4041
-  metric_name: manual_network_change
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: device_daily_occurrence_histograms
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 10
-          step_size: 1
-
-################################################################################
 # Percent good roams
 #
 # Once a day, if the device has roamed at all log what percent of roams that
@@ -2469,141 +2929,6 @@ metric_definitions:
         linear:
           floor: 0
           num_buckets: 10
-          step_size: 1
-
-################################################################################
-# Device attempts to create an interface and fails
-#
-# Interfaces are created in the course of service the WLAN policy API in an
-# attempt to service client requests (eg: connecting to a network or starting
-# and access point).  This metric represents a failure to create an interface.
-#
-# This metric will be used for setting thresholds beyond which the WLAN stack
-# will attempt to reset and recover a PHY.
-################################################################################
-- id: 4045
-  metric_name: interface_creation_failure
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: device_daily_occurrence_histograms
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 51
-          step_size: 1
-
-################################################################################
-# Device attempts to destroy an interface and fails
-#
-# Interfaces are torn down when policy layer API clients request that client or
-# AP functionality be disabled.  This metric represents a failure to destroy a
-# WLAN interface.
-#
-# This metric will be used for setting thresholds beyond which the WLAN stack
-# will attempt to reset and recover a PHY.
-################################################################################
-- id: 4046
-  metric_name: interface_destruction_failure
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: device_daily_occurrence_histograms
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 51
-          step_size: 1
-
-################################################################################
-# Access point fails to start
-#
-# This metric represents a failure to bring up a soft AP
-#
-# This metric will be used for setting thresholds beyond which the WLAN stack
-# will attempt to reset and recover a PHY.
-################################################################################
-- id: 4047
-  metric_name: ap_start_failure
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: device_daily_occurrence_histograms
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 51
-          step_size: 1
-
-################################################################################
-# Client scan failures
-#
-# Scans are initiated to fulfill a variety of client functions.  This metric
-# represents a failure to initiate a scan or a failure in the scanning process.
-#
-# One of the reasons for device connectivity issues that has been observed in
-# the field is a repeated inability to scan.  This metric will help to quantify
-# the prevalence of this defect and judge whether or not eventual recovery
-# measures are effective in reducing it.
-################################################################################
-- id: 4048
-  metric_name: client_scan_failure
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: device_daily_occurrence_histograms
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 501
-          step_size: 1
-
-################################################################################
-# Aborted client scan
-#
-# Scans are periodically cancelled due to competing API requests.  This metric
-# represents a scan that is internally cancelled to differentiate it from the
-# scan failures.
-################################################################################
-- id: 4049
-  metric_name: aborted_scan
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: device_daily_occurrence_histograms
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 501
-          step_size: 1
-
-################################################################################
-# Empty scan results
-#
-# Scanning for WLAN networks is expected to yield some results.  This metric
-# represents the situations in which scan results are empty.
-#
-# One of the reasons that devices in the field are observed to have trouble
-# reconnecting to an AP is because they repeatedly see empty scan results.  This
-# metric will help to quantify how often this occurs and whether or not recovery
-# measures are effective in reducing it.
-################################################################################
-- id: 4050
-  metric_name: empty_scan_results
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: device_daily_occurrence_histograms
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 501
           step_size: 1
 
 ################################################################################
