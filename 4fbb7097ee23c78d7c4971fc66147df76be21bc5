@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1370318d_11f00f6b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-05-15T19:44:07Z",
+      "side": 1,
+      "message": "Note that the metrics that are not 11XX (such as the user restart counts metric you mentioned) are existing metrics that were previously approved, and they are unmodified in this commit.",
+      "parentUuid": "e354bc11_72fd7e49",
+      "revId": "4fbb7097ee23c78d7c4971fc66147df76be21bc5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "07fa7497_6652f95b",
