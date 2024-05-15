@@ -1,0 +1,72 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e354bc11_72fd7e49",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2024-05-15T00:13:46Z",
+      "side": 1,
+      "message": "+glamrock for privacy approval, due to some metrics being the result of user actions (like the user restart counts metric)",
+      "revId": "4fbb7097ee23c78d7c4971fc66147df76be21bc5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "07fa7497_6652f95b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 1454,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2024-05-15T00:13:46Z",
+      "side": 1,
+      "message": "Do you have Plx dashboards where its important to show the 0-count buckets?  If not, it would be highly suggested to set `sparse_output: true` on this histogram bucket (I was going to suggest instead decreasing the number of buckets and increasing the step size, but then realized that this metric isn\u0027t new, it\u0027s just moved from the original definition further below).  Doing this will omit writing out the 0-count buckets as separate rows in the output report, helping us save on storage costs in the long run (although saving a few hundred rows might not seem like too much, when multiplied by the number of system profiles seen, the number of different reports with similar number of buckets, and reports every day for the duration of the retention period, the storage costs add up), and also should help decrease loading times for dashboards reading this report\u0027s data.  From [this script](http://shortn/_d0e6pDs3pS), 95+% of the report rows for the histogram reports moved here and below are 0-count buckets.  The downside is that if you have charts that graph out the bucket counts, you wouldn\u0027t be able to explicitly see gaps in the histogram bucket range\u0027s values, unless your chart itself injects the additional 0-count buckets.",
+      "revId": "4fbb7097ee23c78d7c4971fc66147df76be21bc5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9f4d1c2d_b7b7be89",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 1477,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2024-05-15T00:13:46Z",
+      "side": 1,
+      "message": "Same comment here regarding setting `sparse_output: true`.",
+      "revId": "4fbb7097ee23c78d7c4971fc66147df76be21bc5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ec0824ae_7d9e633d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 1503,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2024-05-15T00:13:46Z",
+      "side": 1,
+      "message": "Same comment here regarding setting `sparse_output: true`.",
+      "revId": "4fbb7097ee23c78d7c4971fc66147df76be21bc5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
