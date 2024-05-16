@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e24a8e9e_4d94471c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 1454,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-05-16T05:47:09Z",
+      "side": 1,
+      "message": "Could we have a utility function which automatically injects 0-count buckets when reading the plx tables? That seems like the best of both worlds: we save on storage costs, but the graphs are unaffected",
+      "parentUuid": "07fa7497_6652f95b",
+      "revId": "4fbb7097ee23c78d7c4971fc66147df76be21bc5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "9f4d1c2d_b7b7be89",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 5
