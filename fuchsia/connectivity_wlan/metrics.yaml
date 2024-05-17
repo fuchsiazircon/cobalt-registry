@@ -1733,6 +1733,37 @@ metric_definitions:
           num_buckets: 6
           step_size: 50000  # Each bucket is 5:1 ratio
 
+################################################################################
+# Stash Migration Results
+#
+# This metric tracks the success or failure of migration from stash to storage.
+# It will be used to determine whether legacy stash code and migration code can
+# be removed.
+################################################################################
+- id: 2011
+  metric_name: stash_migration_results
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: migration_result
+      event_codes:
+        1: Success
+        2: AlreadyMigrated
+        3: MigratedButFailedToDeleteLegacy
+        4: FailedToWriteNewStore
+        5: FailedToLoadLegacyData
+  reports:
+    - report_name: device_counts
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_FIRST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/04/26"
 
 #############################################
 ### 3XXX - Monitoring metrics (device counts)
