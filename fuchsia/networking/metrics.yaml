@@ -558,6 +558,143 @@ metric_definitions:
           step_multiplier: 4
 
 ###############################################################################
+# need_more_fragments
+#
+# The number of times since boot that the netstack has required more fragments
+# to reassemble a packet.
+###############################################################################
+- id: 39
+  metric_name: need_more_fragments
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/03/01"
+  metric_dimensions:
+    - dimension: ip_version
+      event_codes:
+        4: ipv4
+        6: ipv6
+  reports:
+    - report_name: per_device_histograms_1day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 16
+          initial_step: 10
+          step_multiplier: 2
+
+###############################################################################
+# conntrack_num_connections
+#
+# The current number of connections currently being tracked by conntrack.
+###############################################################################
+- id: 40
+  metric_name: conntrack_num_connections
+  metric_type: INTEGER
+  metric_units_other: "connections"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/03/01"
+  metric_dimensions:
+    - dimension: ip_version
+      event_codes:
+        4: ipv4
+        6: ipv6
+  reports:
+    - report_name: per_device_histograms_1day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 16
+          initial_step: 10
+          step_multiplier: 2
+
+###############################################################################
+# conntrack_table_limit_hits
+#
+# The number of times since boot that the conntrack connection limit has been
+# hit.
+###############################################################################
+- id: 41
+  metric_name: conntrack_table_limit_hits
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/03/01"
+  metric_dimensions:
+    - dimension: ip_version
+      event_codes:
+        4: ipv4
+        6: ipv6
+  reports:
+    - report_name: per_device_histograms_1day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 16
+          initial_step: 10
+          step_multiplier: 2
+
+###############################################################################
+# conntrack_table_limit_drops
+#
+# The number of times since boot that a packet has been dropped because room
+# could not be made in the conntrack table.
+###############################################################################
+- id: 42
+  metric_name: conntrack_table_limit_drops
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/03/01"
+  metric_dimensions:
+    - dimension: ip_version
+      event_codes:
+        4: ipv4
+        6: ipv6
+  reports:
+    - report_name: device_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 16
+          initial_step: 10
+          step_multiplier: 2
+
+###############################################################################
 # netstack migration metrics
 #
 # These metrics are extracted by sampler config from the stack migration
