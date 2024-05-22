@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "471af5ac_6a2c095c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1753,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2024-05-22T23:11:41Z",
+      "side": 1,
+      "message": "I\u0027m a little unclear on what these variants mean.  Are these like \"already migrated, but failed to \u003coperation\u003e\"?",
+      "range": {
+        "startLine": 1752,
+        "startChar": 0,
+        "endLine": 1753,
+        "endChar": 40
+      },
+      "revId": "b51c7364093ed763d065942cad85ea36ab132109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
