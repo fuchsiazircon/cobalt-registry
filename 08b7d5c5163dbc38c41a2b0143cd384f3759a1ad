@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ad123d2_7d892372",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-23T16:33:03Z",
+      "side": 1,
+      "message": "nit: `https://fxbug.dev/340854613`\n\nOr is the TODO outdated? There are some reports with each metric",
+      "range": {
+        "startLine": 560,
+        "startChar": 7,
+        "endLine": 560,
+        "endChar": 14
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "87342018_ac044ac8",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 580,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-23T16:33:03Z",
+      "side": 1,
+      "message": "Not required, but recommend using a name that captures what the report is aggregating.\n\nIf you don\u0027t already know, the final table names will be are `turquoise_cobalt_plx.tq_cobalt_table.fuchsia.networking.$METRIC_NAME.$REPORT_NAME` and making the same `$METRIC_NAME` and `$REPORT_NAME` can be redundant.",
+      "range": {
+        "startLine": 580,
+        "startChar": 19,
+        "endLine": 580,
+        "endChar": 38
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f898a1cd_f31b77fa",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 614,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-23T16:33:03Z",
+      "side": 1,
+      "message": "Same comment as above",
+      "range": {
+        "startLine": 614,
+        "startChar": 31,
+        "endLine": 614,
+        "endChar": 32
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a45f12fa_04c277ab",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 649,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-23T16:33:03Z",
+      "side": 1,
+      "message": "Same comment as above",
+      "range": {
+        "startLine": 649,
+        "startChar": 19,
+        "endLine": 649,
+        "endChar": 45
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bad885fe_c09257f7",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 683,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-23T16:33:03Z",
+      "side": 1,
+      "message": "Same comment as above",
+      "range": {
+        "startLine": 683,
+        "startChar": 19,
+        "endLine": 683,
+        "endChar": 46
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
