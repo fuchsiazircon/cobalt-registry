@@ -506,6 +506,8 @@ metric_definitions:
 ################################################################################
 # FTL: Block Operation Count
 #
+# DEPRECATED: Use ftl_block_events below.
+#
 # A counter representing the number of block operations the FTL receives.
 #
 # Allows measuring the IO pressure on the FTL. When combined with the
@@ -564,10 +566,12 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2024/06/01"
 
 ################################################################################
 # FTL: NAND Operation Count
+#
+# DEPRECATED: Use ftl_nand_operation_events below.
 #
 # A counter representing the number of block operations the FTL receives.
 #
@@ -636,7 +640,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2024/06/01"
 
 ################################################################################
 # Nand bit flips corrected by ECC per call.
@@ -868,7 +872,122 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2025/04/05"
 
-# Next ID: 2012
+################################################################################
+# FTL: Block Operation Events
+#
+# A counter representing the number of block operations the FTL receives.
+#
+# Allows measuring the IO pressure on the FTL. When combined with the
+# |ftl_nand_operation_events| an approximate operation amplification can be
+# estimated. Supersedes ftl_block_operation_count_migrated.
+#
+# Sampling Frequency: 1 sample per 10 minutes.
+#
+# |operation_type|: Refers to the type of block operation received in the FTL
+#                   Layer.
+################################################################################
+- id: 2012
+  metric_name: ftl_block_operation_events
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+   - dimension: operation_type
+     event_codes:
+       0: Unknown
+       1: BLOCK_READ
+       2: BLOCK_WRITE
+       3: BLOCK_FLUSH
+       4: BLOCK_TRIM
+  reports:
+    ###################################################
+    # Percentile ranges for daily ftl block operations.
+    ###################################################
+    - report_name: ftl_nand_daily_operations_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    ############################################################################
+    # Percentile ranges for weekly ftl block operations. Combined with the daily
+    # report can provide insight into whether higher operation counts are bursty
+    # or more consistent per-device.
+    ############################################################################
+    - report_name: ftl_nand_weekly_operations_per_device
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/05/23"
+
+################################################################################
+# FTL: NAND Operation Events
+#
+# A counter representing the number of nand operations performed, tracking which
+# block operations triggered them.
+#
+# Allows measuring the IO pressure on the FTL. When combined with the
+# |ftl_block_operation_events| an approximate operation amplification
+# can be estimated. Supersedes ftl_nand_operation_count_migrated.
+#
+# Sampling Frequency: 1 sample per 10 minutes.
+#
+# |operation_type|: Refers to the type of NAND operation issued to the NAND
+#                   layer by the ftl, in response to a given operation type.
+# |source_operation_type|: Refers to the type of block operation received in the
+#                         FTL Layer.
+################################################################################
+- id: 2013
+  metric_name: ftl_nand_operation_events
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+   - dimension: operation_type
+     event_codes:
+       0: Unknown
+       1: NAND_READ
+       2: NAND_WRITE
+       3: NAND_ERASE
+   - dimension: source_operation_type
+     event_codes:
+       0: Unknown
+       1: BLOCK_READ
+       2: BLOCK_WRITE
+       3: BLOCK_FLUSH
+       4: BLOCK_TRIM
+  reports:
+    ##############################################
+    # Percentile ranges for daily nand operations.
+    ##############################################
+    - report_name: ftl_nand_daily_operations_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    ############################################################################
+    # Percentile ranges for weekly nand operations. Combined with the daily
+    # report can provide insight into whether higher operation counts are bursty
+    # or more consistent per-device.
+    ############################################################################
+    - report_name: ftl_nand_weekly_operations_per_device
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/05/23"
+
+# Next ID: 2014
 
 ################################################################################
 
