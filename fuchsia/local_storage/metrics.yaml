@@ -1373,7 +1373,79 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2025/04/05"
 
-# Next ID: 9006
+################################################################################
+# Allocation size histogram.
+#
+# A histogram of allocation counts by size on Fxfs.
+# Each bucket represents a size in 4kB (i.e. block) increments.
+# The value represents the number of allocations of a given size since boot time.
+################################################################################
+- id: 9006
+  metric_name: allocation_size_histogram
+  metric_type: INTEGER_HISTOGRAM
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: "allocations"
+  int_buckets:
+    linear:
+      step_size: 1
+      num_buckets: 64
+  reports:
+    ############################################################################
+    # A daily histogram of the size of allocations requested from the filesystem.
+    # This is useful for local storage engineers to understand and optimize disk usage
+    # patterns. Specifically, how many free extents we might want to keep in RAM and
+    # in reasoning about fragmentation WRT allocation patterns.
+    ############################################################################
+    - report_name: allocation_size_histogram_report
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_selection: SELECT_LAST
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/06/01"
+
+################################################################################
+# Allocator rebuild trigger histogram.
+#
+# The Fxfs allocator stores a capped number of free extents in RAM (to bound
+# the memory overhead of tracking this data). This histogram gets updated when
+# an allocation is required but we've exhausted on in-RAM list.
+# Each bucket represents a size in 4kB (i.e. block) increments.
+#
+# If this occurs frequently, or only at a specific sizes, or we see a step-change
+# in rebuild frequency, this may indicate we have further tuning to do.
+################################################################################
+- id: 9007
+  metric_name: rebuild_strategy_triggers
+  metric_type: INTEGER_HISTOGRAM
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: "rebuilds"
+  int_buckets:
+    linear:
+      step_size: 1
+      num_buckets: 64
+  reports:
+    ############################################################################
+    # A daily histogram of the size bucket that was exhausted, leading to a refresh of
+    # free extent data from disk. This is really only useful for the Fxfs team in
+    # adjusting the number of in-memory extents we keep to reduce the frequency at which
+    # we have to refresh this data from disk, without pinning too much memory.
+    ############################################################################
+    - report_name: rebuild_strategy_triggers_report
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_selection: SELECT_LAST
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/06/01"
+
+# Next ID: 9008
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,51,52,53,54,55,56,57,58,59,60,68,69,2000,2001,2002,3000,4000,4002,4004,4006,9000,9001,9002]
