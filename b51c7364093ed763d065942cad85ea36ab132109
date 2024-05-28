@@ -22,6 +22,30 @@
       },
       "revId": "b51c7364093ed763d065942cad85ea36ab132109",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c9a0bb92_5de9a2b1",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1753,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-05-28T20:33:00Z",
+      "side": 1,
+      "message": "These are supposed to be \"migration just happened and basically succeeded, but ______ failed\". But now that you\u0027ve brought it up, I think that failing to write to the new store would be a migration failure since the migration would need to happen next boot. I\u0027ll rename it to FaieldToWriteNewStore\n\nNote for the MigratedFailedToDeleteLegacy case - migration would not be attempted again in future boots and the data would just stay stash until that stash component\u0027s data goes away.",
+      "parentUuid": "471af5ac_6a2c095c",
+      "range": {
+        "startLine": 1752,
+        "startChar": 0,
+        "endLine": 1753,
+        "endChar": 40
+      },
+      "revId": "b51c7364093ed763d065942cad85ea36ab132109",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
