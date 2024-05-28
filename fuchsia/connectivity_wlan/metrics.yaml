@@ -2947,6 +2947,42 @@ metric_definitions:
     - id: 3
       <<: *recovery_weekly_occurrence_histograms
 
+################################################################################
+# Roaming scans per day by roam reason
+#
+# Log when policy decides to perform a scan to look for networks to roam, broken
+# down by roam reason. More roam reason event codes may be added as new roam
+# triggers are added.
+################################################################################
+- id: 4063
+  metric_name: roam_scans_by_roam_reason
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: reason
+      event_codes:
+        0: RssiBelowThreshold
+        1: SnrBelowThreshold
+        # Add more event codes for new roam reasons as features are added.
+  reports:
+    - id: 1
+      # Use this name if there is only one such report for the metric.
+      <<: &default_device_daily_occurrence_histograms_report_name
+        report_name: device_daily_occurrence_histograms
+      <<: &device_daily_histograms_report
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_level: NO_ADDED_PRIVACY
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 150
+          step_size: 1
+  <<: *ga_release_metadata
+
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
 ##################################################
@@ -3581,6 +3617,150 @@ metric_definitions:
       <<: *integer_metric_template__report_fleetwide_histograms
       int_buckets:
         *score_int_buckets
+
+################################################################################
+# Fleetwide histogram of average RSSI delta after connection - breakdown by
+# initial RSSI and time since connect.
+#
+# * Logs 4 times, one for each time_since_connect event_code iff connection
+#   duration reaches 30s. Else, none are logged.
+# * I.E.
+#   * (average RSSI over 1 second after connect) - (RSSI at connect time)
+#   * (average RSSI over 5 seconds after connect) - (RSSI at connect time)
+#   * (average RSSI over 10 seconds after connect) - (RSSI at connect time)
+#   * (average RSSI over 30 seconds after connect) - (RSSI at connect time)
+################################################################################
+- id: 6307
+  metric_name: average_rssi_delta_after_connection_by_initial_rssi
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "dBm"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: rssi_bucket
+      event_codes:
+        1: From128To90
+        2: From89To86
+        3: From85To83
+        4: From82To80
+        5: From79To77
+        6: From76To74
+        7: From73To71
+        8: From70To66
+        9: From65To61
+        10: From60To51
+        11: From50To35
+        # RSSI greater than -35dBm is considered too strong, which degrades
+        # throughput performance:
+        # https://helpcenter.engeniustech.com/hc/en-us/articles/360015304031-Outdoor-RSSI-and-Acceptable-Signal-Strength
+        12: From34To28
+        13: From27To1
+        14: "0"
+    - dimension: time_since_connect
+      event_codes:
+        1: OneSecond
+        2: FiveSeconds
+        3: TenSeconds
+        4: ThirtySeconds
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets: &dbm_delta_int_buckets
+        linear:
+          floor: -128
+          num_buckets: 129
+          step_size: 2
+
+################################################################################
+# Fleetwide histogram of average RSSI delta before disconnect - breakdown by
+# final RSSI and time before disconnect.
+#
+# * Logs 4 times, one for each time_until_disconnect event_code, iff connection
+#   duration reaches 30s. Else, none are logged.
+# * I.E.
+#   * (average RSSI over 1 second before disconnect) - (RSSI at disconnect time)
+#   * (average RSSI over 5 seconds before disconnect) - (RSSI at disconnect time)
+#   * (average RSSI over 10 seconds before disconnect) - (RSSI at disconnect time)
+#   * (average RSSI over 30 seconds before disconnect) - (RSSI at disconnect time)
+################################################################################
+- id: 6308
+  metric_name: average_rssi_delta_before_disconnect_by_final_rssi
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "dBm"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: rssi_bucket
+      event_codes:
+        1: From128To90
+        2: From89To86
+        3: From85To83
+        4: From82To80
+        5: From79To77
+        6: From76To74
+        7: From73To71
+        8: From70To66
+        9: From65To61
+        10: From60To51
+        11: From50To35
+        # RSSI greater than -35dBm is considered too strong, which degrades
+        # throughput performance:
+        # https://helpcenter.engeniustech.com/hc/en-us/articles/360015304031-Outdoor-RSSI-and-Acceptable-Signal-Strength
+        12: From34To28
+        13: From27To1
+        14: "0"
+    - dimension: time_until_disconnect
+      event_codes:
+        1: OneSecond
+        2: FiveSeconds
+        3: TenSeconds
+        4: ThirtySeconds
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets: *dbm_delta_int_buckets
+
+################################################################################
+# Fleetwide histogram of average RSSI for connection - breakdown by short/long
+# duration
+# and
+# Unique device histogram of [mean|median] RSSI for connection - breakdown by
+# short/long duration
+#
+# * Logged at either disconnect time (with ShortDuration event code) or the long
+# duration threshold time (with LongDuration event code), whichever comes first.
+#
+# For this metric, a connection is considered ShortDuration if it lasts less
+# than 90 seconds.
+################################################################################
+
+- id: 6309
+  metric_name: connection_rssi_average
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "dBm"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: duration
+      event_codes:
+        1: ShortDuration
+        2: LongDuration
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets: &rssi_int_buckets
+        linear:
+          floor: -128
+          num_buckets: 129
+          step_size: 1
+    - id: 2
+      report_name: device_daily_mean_histogram
+      <<: *integer_metric_template__report_device_daily_mean_histograms
+      int_buckets: *rssi_int_buckets
+    - id: 3
+      report_name: device_daily_median_histogram
+      <<: *integer_metric_template__report_device_daily_median_histograms
+      int_buckets: *rssi_int_buckets
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,
