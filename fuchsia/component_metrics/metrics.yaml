@@ -5,7 +5,7 @@
 metric_definitions:
 
 ################################################################################
-# Next Metric ID: 7
+# Next Metric ID: 8
 ################################################################################
 
 #####################################################################
@@ -156,5 +156,39 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/11/01"
+
+#####################################################################
+# Per-component minfs usage
+#
+# This metric gathers statistics on the amount of minfs storage used
+# by each component.
+#
+# Every hour, Sampler will send an observation of the disk space
+# used. Local aggregation will be Max Integer. Report generation will
+# be Statistics for Hourly data.
+#
+# This data is currently being reported for most 1p components (after a privacy
+# review). New components may be added in the future, after a privacy review.
+#####################################################################
+- id: 7
+  metric_name: per_component_minfs_storage_size
+  metric_type: INTEGER
+  metric_semantics: [DATA_SIZE]
+  metric_dimensions:
+    - dimension: component
+      max_event_code: 100000 # Supports 100 config files, each with up to 1000 components
+  metric_units: BYTES
+  reports:
+    - id: 1
+      report_name: max_size_stats
+      report_type: HOURLY_VALUE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      event_vector_buffer_max: 500
+      privacy_level: NO_ADDED_PRIVACY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/05/28"
 
 deleted_metric_ids: [3,4]
