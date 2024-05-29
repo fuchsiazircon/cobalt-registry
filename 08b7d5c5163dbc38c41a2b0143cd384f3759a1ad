@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f9fead4f_3116bb9d",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 560,
+      "author": {
+        "id": 66174
+      },
+      "writtenOn": "2024-05-29T15:40:53Z",
+      "side": 1,
+      "message": "That was a reminder for me that was supposed to be removed before uploading.  Removed",
+      "parentUuid": "9ad123d2_7d892372",
+      "range": {
+        "startLine": 560,
+        "startChar": 7,
+        "endLine": 560,
+        "endChar": 14
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "87342018_ac044ac8",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-05-23T16:33:03Z",
       "side": 1,
       "message": "Not required, but recommend using a name that captures what the report is aggregating.\n\nIf you don\u0027t already know, the final table names will be are `turquoise_cobalt_plx.tq_cobalt_table.fuchsia.networking.$METRIC_NAME.$REPORT_NAME` and making the same `$METRIC_NAME` and `$REPORT_NAME` can be redundant.",
+      "range": {
+        "startLine": 580,
+        "startChar": 19,
+        "endLine": 580,
+        "endChar": 38
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49f25265_da79ccee",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 580,
+      "author": {
+        "id": 66174
+      },
+      "writtenOn": "2024-05-29T15:40:53Z",
+      "side": 1,
+      "message": "Ah that\u0027s very good to know!  Updated the names to be more descriptive",
+      "parentUuid": "87342018_ac044ac8",
       "range": {
         "startLine": 580,
         "startChar": 19,
@@ -70,6 +118,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7422ae73_082975a4",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 614,
+      "author": {
+        "id": 66174
+      },
+      "writtenOn": "2024-05-29T15:40:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f898a1cd_f31b77fa",
+      "range": {
+        "startLine": 614,
+        "startChar": 31,
+        "endLine": 614,
+        "endChar": 32
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a45f12fa_04c277ab",
@@ -93,6 +165,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5b802ec7_ca149dc0",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 649,
+      "author": {
+        "id": 66174
+      },
+      "writtenOn": "2024-05-29T15:40:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a45f12fa_04c277ab",
+      "range": {
+        "startLine": 649,
+        "startChar": 19,
+        "endLine": 649,
+        "endChar": 45
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bad885fe_c09257f7",
@@ -106,6 +202,30 @@
       "writtenOn": "2024-05-23T16:33:03Z",
       "side": 1,
       "message": "Same comment as above",
+      "range": {
+        "startLine": 683,
+        "startChar": 19,
+        "endLine": 683,
+        "endChar": 46
+      },
+      "revId": "08b7d5c5163dbc38c41a2b0143cd384f3759a1ad",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a8c032e5_c123603e",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 683,
+      "author": {
+        "id": 66174
+      },
+      "writtenOn": "2024-05-29T15:40:53Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "bad885fe_c09257f7",
       "range": {
         "startLine": 683,
         "startChar": 19,
