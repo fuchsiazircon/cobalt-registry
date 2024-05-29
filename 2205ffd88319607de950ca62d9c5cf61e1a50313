@@ -85,6 +85,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "307f2d9c_3c5ba434",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-29T21:16:30Z",
+      "side": 1,
+      "message": "It\u0027s y\u0027all\u0027s choice, both are fine. The only implication is a notification that the metrics are about to expire.",
+      "parentUuid": "201a7b5c_4c626749",
+      "range": {
+        "startLine": 572,
+        "startChar": 21,
+        "endLine": 572,
+        "endChar": 33
+      },
+      "revId": "2205ffd88319607de950ca62d9c5cf61e1a50313",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bb26eae8_b31f8397",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 3
