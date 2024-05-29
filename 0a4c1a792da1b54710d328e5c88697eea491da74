@@ -1,0 +1,55 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e1b921f0_8523dfee",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3625,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-05-29T20:11:50Z",
+      "side": 1,
+      "message": "This description makes me think the metric would always be logged 30 seconds after the connection happened, or not at all. But it doesn\u0027t seem like that\u0027s the case since there are event codes for one, five, ten, and thirty seconds?\n\nMaybe the event codes should be OneSecondOrLess, OneToFiveSeconds, etc",
+      "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35cf90a7_5517b023",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3670,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-05-29T20:11:50Z",
+      "side": 1,
+      "message": "What is this a delta between? Is it delta from RSSI at connect and RSSI at disconnect?",
+      "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50ad87d6_946c3a25",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3721,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-05-29T20:11:50Z",
+      "side": 1,
+      "message": "Could you also add to this description what the cutoff is for long vs short connection?",
+      "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
