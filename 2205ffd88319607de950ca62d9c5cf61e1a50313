@@ -61,6 +61,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "201a7b5c_4c626749",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 66174
+      },
+      "writtenOn": "2024-05-29T19:05:16Z",
+      "side": 1,
+      "message": "I kept the same expiration date as the rest of the metrics in the file.  https://fxrev.dev/1001292 synchronized all of the expiration dates",
+      "parentUuid": "d6869f6b_74112c7a",
+      "range": {
+        "startLine": 572,
+        "startChar": 21,
+        "endLine": 572,
+        "endChar": 33
+      },
+      "revId": "2205ffd88319607de950ca62d9c5cf61e1a50313",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bb26eae8_b31f8397",
         "filename": "fuchsia/networking/metrics.yaml",
         "patchSetId": 3
@@ -72,6 +96,30 @@
       "writtenOn": "2024-05-29T19:01:57Z",
       "side": 1,
       "message": "Why do we set this unit here but not for the other new metrics?",
+      "range": {
+        "startLine": 602,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 35
+      },
+      "revId": "2205ffd88319607de950ca62d9c5cf61e1a50313",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1ea25564_0e1145cc",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 66174
+      },
+      "writtenOn": "2024-05-29T19:05:16Z",
+      "side": 1,
+      "message": "This is the only `INTEGER` metric of the new ones, and `OCCURRENCE` metrics don\u0027t take units",
+      "parentUuid": "bb26eae8_b31f8397",
       "range": {
         "startLine": 602,
         "startChar": 0,
