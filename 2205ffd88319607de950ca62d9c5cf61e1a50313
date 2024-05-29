@@ -107,6 +107,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "248a5916_0338000b",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 47170
+      },
+      "writtenOn": "2024-05-29T21:23:17Z",
+      "side": 1,
+      "message": "Thanks for noting that Peter, leaving them synchronized works for me.",
+      "parentUuid": "307f2d9c_3c5ba434",
+      "range": {
+        "startLine": 572,
+        "startChar": 21,
+        "endLine": 572,
+        "endChar": 33
+      },
+      "revId": "2205ffd88319607de950ca62d9c5cf61e1a50313",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bb26eae8_b31f8397",
@@ -144,6 +168,30 @@
       "side": 1,
       "message": "This is the only `INTEGER` metric of the new ones, and `OCCURRENCE` metrics don\u0027t take units",
       "parentUuid": "bb26eae8_b31f8397",
+      "range": {
+        "startLine": 602,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 35
+      },
+      "revId": "2205ffd88319607de950ca62d9c5cf61e1a50313",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "312bdf5c_ca7c4ce3",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 47170
+      },
+      "writtenOn": "2024-05-29T21:23:17Z",
+      "side": 1,
+      "message": "Gotcha, thanks!",
+      "parentUuid": "1ea25564_0e1145cc",
       "range": {
         "startLine": 602,
         "startChar": 0,
