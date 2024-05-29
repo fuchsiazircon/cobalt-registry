@@ -113,6 +113,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "025bbef2_6c889123",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2024-05-29T17:33:54Z",
+      "side": 1,
+      "message": "Thanks. (I missed it because I was looking in the metric definition, not the report definition.)",
+      "parentUuid": "3590d8e0_0372e6dd",
+      "range": {
+        "startLine": 167,
+        "startChar": 8,
+        "endLine": 167,
+        "endChar": 45
+      },
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "ea619f83_7b424a9e",
@@ -130,6 +154,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9b6cdb1b_e6ff58ff",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2024-05-29T17:33:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "ea619f83_7b424a9e",
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "30f60d01_3b219d2b",
@@ -143,6 +185,30 @@
       "writtenOn": "2024-05-29T01:51:27Z",
       "side": 1,
       "message": "Cobalt only allows an expiration date 1 year in the future, so this needs to be changed to `05` or earlier",
+      "range": {
+        "startLine": 192,
+        "startChar": 27,
+        "endLine": 192,
+        "endChar": 29
+      },
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "334b67cb_4c424313",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2024-05-29T17:33:54Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "30f60d01_3b219d2b",
       "range": {
         "startLine": 192,
         "startChar": 27,
