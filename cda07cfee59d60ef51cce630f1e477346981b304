@@ -16,6 +16,23 @@
       "message": "See also https://fxrev.dev/1055272",
       "revId": "cda07cfee59d60ef51cce630f1e477346981b304",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "aac45ddb_a53b8594",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-29T00:40:37Z",
+      "side": 1,
+      "message": "Hey Aaron, \n\nNeither metric has any reports and Cobalt won\u0027t produce any tables. Checking this is intentional?\n\nAlso, would you have a teammate review the CL as well?",
+      "revId": "cda07cfee59d60ef51cce630f1e477346981b304",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
