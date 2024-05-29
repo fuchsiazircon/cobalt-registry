@@ -91,6 +91,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3590d8e0_0372e6dd",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2024-05-29T01:51:27Z",
+      "side": 1,
+      "message": "Alternatively to running the full CQ dry run, you can also add the `cobalt-config` trybot.",
+      "parentUuid": "b4864eae_fe6a0fe9",
+      "range": {
+        "startLine": 167,
+        "startChar": 8,
+        "endLine": 167,
+        "endChar": 45
+      },
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ea619f83_7b424a9e",
         "filename": "fuchsia/component_metrics/metrics.yaml",
         "patchSetId": 4
@@ -102,6 +126,29 @@
       "writtenOn": "2024-05-29T00:44:40Z",
       "side": 1,
       "message": "nit: line break is off",
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "30f60d01_3b219d2b",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 192,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2024-05-29T01:51:27Z",
+      "side": 1,
+      "message": "Cobalt only allows an expiration date 1 year in the future, so this needs to be changed to `05` or earlier",
+      "range": {
+        "startLine": 192,
+        "startChar": 27,
+        "endLine": 192,
+        "endChar": 29
+      },
       "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
