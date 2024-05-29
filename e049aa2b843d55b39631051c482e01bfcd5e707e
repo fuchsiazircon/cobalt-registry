@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d1b60d0c_5994bb42",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 19254
+      },
+      "writtenOn": "2024-05-29T01:06:19Z",
+      "side": 1,
+      "message": "No, Cobalt on-device. When I wrote this I thought I\u0027d read that Cobalt would use a math function (like Max) on integer-type data to aggregate local data, before sending off-device once per hour. But I don\u0027t see where to configure that, and now I can\u0027t find it in the Cobalt docs either. Where am I confused?",
+      "parentUuid": "25be093a_ef4b49d1",
+      "range": {
+        "startLine": 167,
+        "startChar": 8,
+        "endLine": 167,
+        "endChar": 45
+      },
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ea619f83_7b424a9e",
         "filename": "fuchsia/component_metrics/metrics.yaml",
         "patchSetId": 4
