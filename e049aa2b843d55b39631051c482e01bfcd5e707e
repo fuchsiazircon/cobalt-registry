@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "21d5214d_c193b944",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-29T00:44:40Z",
+      "side": 1,
+      "message": "Generally LGTM, adding Miguel as well since I\u0027m new to the sampler collected metrics :-D",
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "25be093a_ef4b49d1",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-29T00:44:40Z",
+      "side": 1,
+      "message": "Just making sure I understand, local aggregation refers to aggregation sampler does?",
+      "range": {
+        "startLine": 167,
+        "startChar": 8,
+        "endLine": 167,
+        "endChar": 45
+      },
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ea619f83_7b424a9e",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 171,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-29T00:44:40Z",
+      "side": 1,
+      "message": "nit: line break is off",
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
