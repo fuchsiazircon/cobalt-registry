@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0cb4af7c_992329f4",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 183,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-29T21:21:12Z",
+      "side": 1,
+      "message": "`max_size_stats` in case another HOURLY_VALUE_NUMERIC_STATS report is added, but with a different local aggregation procedure?",
+      "range": {
+        "startLine": 183,
+        "startChar": 19,
+        "endLine": 183,
+        "endChar": 29
+      },
+      "revId": "7174869ece223407b292545c15d695237282e8d5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
