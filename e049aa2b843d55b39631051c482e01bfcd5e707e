@@ -67,6 +67,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b4864eae_fe6a0fe9",
+        "filename": "fuchsia/component_metrics/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 167,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2024-05-29T01:40:28Z",
+      "side": 1,
+      "message": "I think you\u0027re referring to the `local_aggregation_procedure` field in the report definition: http://shortn/_dvghIuUMKS.  I think if you run the CQ on this CL, it _should_ actually fail the Cobalt validator and tell you the report needs to set this field, as `local_aggregation_procedure` is a required field for `HOURLY_VALUE_NUMERIC_STATS` report types",
+      "parentUuid": "d1b60d0c_5994bb42",
+      "range": {
+        "startLine": 167,
+        "startChar": 8,
+        "endLine": 167,
+        "endChar": 45
+      },
+      "revId": "e049aa2b843d55b39631051c482e01bfcd5e707e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "ea619f83_7b424a9e",
         "filename": "fuchsia/component_metrics/metrics.yaml",
         "patchSetId": 4
