@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e9b10e3e_07304d4c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3625,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2024-05-29T20:31:14Z",
+      "side": 1,
+      "message": "\u003e This description makes me think the metric would always be logged 30 seconds after the connection happened, or not at all\n\nThis is actually true. We only log when the connection uptime reaches 30 seconds, so short connections don\u0027t log this metric at all. When we reach 30 second uptime we log the OneSecond average, FiveSeconds average, TenSeconds average, and ThirtySeconds average.\n\nThis dashboard is for an identical metric that uses score instead of RSSI, which I think makes it a bit more clear: https://dashboards.corp.google.com/_3f444ac3_f9c7_4ad0_8dce_5c1a3247d310#jgx67e.",
+      "parentUuid": "e1b921f0_8523dfee",
+      "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "35cf90a7_5517b023",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
@@ -37,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b04b01a4_ecae2a95",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3670,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2024-05-29T20:31:14Z",
+      "side": 1,
+      "message": "Above comment has some context, but both these metrics log the delta between some baseline rssi and \"average rssi over a time frame\"\n\nSo this is the delta between the rssi at disconnect and the average rssi over 1 second before disconnecting, 5 seconds before disconnecting, etc.\n\nThe above metric is the same, except baseline is the rssi at connect.",
+      "parentUuid": "35cf90a7_5517b023",
+      "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "50ad87d6_946c3a25",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
@@ -48,6 +84,24 @@
       "writtenOn": "2024-05-29T20:11:50Z",
       "side": 1,
       "message": "Could you also add to this description what the cutoff is for long vs short connection?",
+      "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dff92bcf_f2072dc5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3721,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2024-05-29T20:31:14Z",
+      "side": 1,
+      "message": "Done, thanks!",
+      "parentUuid": "50ad87d6_946c3a25",
       "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
