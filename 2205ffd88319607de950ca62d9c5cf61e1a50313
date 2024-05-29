@@ -34,6 +34,52 @@
       "parentUuid": "fe9c950e_c9559570",
       "revId": "2205ffd88319607de950ca62d9c5cf61e1a50313",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6869f6b_74112c7a",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 572,
+      "author": {
+        "id": 47170
+      },
+      "writtenOn": "2024-05-29T19:01:57Z",
+      "side": 1,
+      "message": "Maybe we should have these expire a year from now? Not really sure what the significance is of this date we\u0027re picking, maybe @pankhurst@google.com can chime in.",
+      "range": {
+        "startLine": 572,
+        "startChar": 21,
+        "endLine": 572,
+        "endChar": 33
+      },
+      "revId": "2205ffd88319607de950ca62d9c5cf61e1a50313",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb26eae8_b31f8397",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 602,
+      "author": {
+        "id": 47170
+      },
+      "writtenOn": "2024-05-29T19:01:57Z",
+      "side": 1,
+      "message": "Why do we set this unit here but not for the other new metrics?",
+      "range": {
+        "startLine": 602,
+        "startChar": 0,
+        "endLine": 602,
+        "endChar": 35
+      },
+      "revId": "2205ffd88319607de950ca62d9c5cf61e1a50313",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
