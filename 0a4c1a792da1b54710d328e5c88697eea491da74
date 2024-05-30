@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "13019908_b19dcb37",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3625,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-05-30T19:57:11Z",
+      "side": 1,
+      "message": "Sounds good! Maybe it would be good to say in the description that a device will log either all or none of the `time_since_disconnect` event codes",
+      "parentUuid": "e9b10e3e_07304d4c",
+      "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "35cf90a7_5517b023",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
@@ -67,6 +85,24 @@
       "side": 1,
       "message": "Above comment has some context, but both these metrics log the delta between some baseline rssi and \"average rssi over a time frame\"\n\nSo this is the delta between the rssi at disconnect and the average rssi over 1 second before disconnecting, 5 seconds before disconnecting, etc.\n\nThe above metric is the same, except baseline is the rssi at connect.",
       "parentUuid": "35cf90a7_5517b023",
+      "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c123e12c_d53fe243",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3670,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-05-30T19:57:11Z",
+      "side": 1,
+      "message": "Thanks for the explanation, I think I might get it now. So the delta is between avg RSSI and RSSI [1|5|10|30] seconds before disconnect?\n\nDo you think you could add a bit more clarification to this description? Maybe just add \"breakdown by final RSSI and time before disconnect\" or a concrete example like \"-5 logged with event codes From70To66 and TenSeconds corresponds to a device with RSSI 5 dbm lower than average 10 seconds before disconnecting, and an RSSI between -70 and -66 when disconnecting\"",
+      "parentUuid": "b04b01a4_ecae2a95",
       "revId": "0a4c1a792da1b54710d328e5c88697eea491da74",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
