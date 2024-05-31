@@ -43,6 +43,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "340e6825_16e40de3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3657,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2024-05-31T17:50:23Z",
+      "side": 1,
+      "message": "In theory, RSSI is bound from -1 to -128, but in practice, we sometimes get reports of 0 (often when we are experiencing issues). I copied it from another metric that uses the same dimension, but I believe that the intention is to capture those.",
+      "parentUuid": "141b1547_d0a8b8da",
+      "range": {
+        "startLine": 3657,
+        "startChar": 12,
+        "endLine": 3657,
+        "endChar": 15
+      },
+      "revId": "c619b72e0fccb82dea4cc34888e5267b222df6c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "3c677e6f_03552f66",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 3
@@ -54,6 +78,30 @@
       "writtenOn": "2024-05-31T16:10:14Z",
       "side": 1,
       "message": "What\u0027s the intention of setting `max_event_code` on some dimensions (here and below)?",
+      "range": {
+        "startLine": 3664,
+        "startChar": 6,
+        "endLine": 3664,
+        "endChar": 23
+      },
+      "revId": "c619b72e0fccb82dea4cc34888e5267b222df6c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "892a6aa4_146a0bd3",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3664,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2024-05-31T17:50:23Z",
+      "side": 1,
+      "message": "I don\u0027t think the `max_event_code` is necessary, just copied syntax from other metrics. Removed!",
+      "parentUuid": "3c677e6f_03552f66",
       "range": {
         "startLine": 3664,
         "startChar": 6,
