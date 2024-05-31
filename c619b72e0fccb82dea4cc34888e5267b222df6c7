@@ -16,6 +16,52 @@
       "message": "Thanks Naomi! Adding Alexandre for owners review.",
       "revId": "c619b72e0fccb82dea4cc34888e5267b222df6c7",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "141b1547_d0a8b8da",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3657,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-31T16:10:14Z",
+      "side": 1,
+      "message": "What\u0027s the intention of this value (here and below)?",
+      "range": {
+        "startLine": 3657,
+        "startChar": 12,
+        "endLine": 3657,
+        "endChar": 15
+      },
+      "revId": "c619b72e0fccb82dea4cc34888e5267b222df6c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3c677e6f_03552f66",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3664,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-05-31T16:10:14Z",
+      "side": 1,
+      "message": "What\u0027s the intention of setting `max_event_code` on some dimensions (here and below)?",
+      "range": {
+        "startLine": 3664,
+        "startChar": 6,
+        "endLine": 3664,
+        "endChar": 23
+      },
+      "revId": "c619b72e0fccb82dea4cc34888e5267b222df6c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
