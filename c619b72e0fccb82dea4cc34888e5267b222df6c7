@@ -65,6 +65,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e14c1a38_ec732939",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 3657,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2024-05-31T18:46:39Z",
+      "side": 1,
+      "message": "whoops, forgot to resolve this. Feel free to re-open if you\u0027d like me to change this.",
+      "parentUuid": "340e6825_16e40de3",
+      "range": {
+        "startLine": 3657,
+        "startChar": 12,
+        "endLine": 3657,
+        "endChar": 15
+      },
+      "revId": "c619b72e0fccb82dea4cc34888e5267b222df6c7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3c677e6f_03552f66",
