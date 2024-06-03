@@ -504,6 +504,7 @@ metric_definitions:
     expiration_date: "2025/04/05"
 
 ################################################################################
+<<<<<<< Updated upstream
 # FTL: Block Operation Count
 #
 # A counter representing the number of block operations the FTL receives.
@@ -639,6 +640,8 @@ metric_definitions:
     expiration_date: "2025/04/05"
 
 ################################################################################
+=======
+>>>>>>> Stashed changes
 # Nand bit flips corrected by ECC per call.
 #
 # A histogram of the number of bitflips correct by ECC on a read. Excess bit
