@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d48c8927_e8d64399",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-06-04T21:18:54Z",
+      "side": 1,
+      "message": "CL has approval from team and is ready for cobalt team approval :)",
+      "revId": "83a35981cf9485d1a72bb6d3e13af19edd491849",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
