@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e261a90_49351a84",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 1763,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-06-06T21:27:27Z",
+      "side": 1,
+      "message": "there are no experiment IDs specified in the report so you likely want default_system_profile_field instead",
+      "range": {
+        "startLine": 1763,
+        "startChar": 57,
+        "endLine": 1763,
+        "endChar": 66
+      },
+      "revId": "6f8a8686184ade4caa2860636adece544930e6a2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
