@@ -2912,7 +2912,6 @@ metric_definitions:
         report_type: UNIQUE_DEVICE_HISTOGRAMS
         system_profile_selection: SELECT_LAST
         local_aggregation_period: WINDOW_1_DAY
-        privacy_level: NO_ADDED_PRIVACY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
       int_buckets:
