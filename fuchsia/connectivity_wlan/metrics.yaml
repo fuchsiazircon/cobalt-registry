@@ -2941,10 +2941,11 @@ metric_definitions:
   metric_type: OCCURRENCE
   metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
   metric_dimensions:
-    - dimension: reason
-      event_codes:
-        0: RssiBelowThreshold
-        1: SnrBelowThreshold
+    - &roam_reason_dimension
+        dimension: reason
+        event_codes:
+          0: RssiBelowThreshold
+          1: SnrBelowThreshold
         # Add more event codes for new roam reasons as features are added.
   reports:
     - id: 1
@@ -2963,6 +2964,39 @@ metric_definitions:
           num_buckets: 150
           step_size: 1
   <<: *ga_release_metadata
+
+################################################################################
+# Roaming attempts per day by roam reason
+#
+# Log when policy decides to attempt a roam, broken down by roam reason. More
+# roam reason event codes may be added as new roam triggers are added.
+################################################################################
+- id: 4064
+  metric_name: roam_attempts_by_roam_reason
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - *roam_reason_dimension
+  reports:
+    - id: 1
+      <<: *default_device_daily_occurrence_histograms_report_name
+      <<: *device_daily_histograms_report
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 150
+          step_size: 1
+  <<: *ga_release_metadata
+
+################################################################################
+# Roam success rate by roam reason
+################################################################################
+- <<: *device_log_local_ratio_once_daily_monitoring_metric_template
+  id: 4065
+  metric_name: daily_roam_success_rate_by_roam_reason
+  metric_dimensions:
+    - *roam_reason_dimension
+
 
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
@@ -3087,7 +3121,7 @@ metric_definitions:
   metric_name: connect_to_likely_hidden_network
 
 ##############################
-### 6XXX - Connection Selection Metrics
+### 6XXX - Connection Selection And Roaming Metrics
 ##############################
 
 ################################################################################
@@ -3742,6 +3776,126 @@ metric_definitions:
       report_name: device_daily_median_histogram
       <<: *integer_metric_template__report_device_daily_median_histograms
       int_buckets: *rssi_int_buckets
+
+################################################################################
+# Fleetwide histogram of the delta between the RSSI on the original BSS (at
+# disconenct time) and the RSSI on the new BSS (at connect time) -  breakdown by
+# roam reason.
+#
+# * E.G. If RSSI at disconnect time is -80dBm and the RSSI after roaming is -60dBm,
+#   device will log +20dBm delta.
+################################################################################
+- id: 6310
+  metric_name: roam_transition_rssi_delta_by_roam_reason
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "dBm"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - *roam_reason_dimension
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets: *dbm_delta_int_buckets
+
+################################################################################
+# Fleetwide histogram of average RSSI delta before a roam - breakdown by
+# roam reason and time before roam.
+#
+# * Logs 4 times, one for each time_before_roam event_code iff connection
+#   duration reaches 30s. Else, none are logged.
+# * I.E.
+#   * (average RSSI over 1 second before roam) - (RSSI at roam time)
+#   * (average RSSI over 5 seconds before roam) - (RSSI at roam time)
+#   * (average RSSI over 10 seconds before roam) - (RSSI at roam time)
+#   * (average RSSI over 30 seconds before roam) - (RSSI at roam time)
+################################################################################
+- id: 6311
+  metric_name: average_rssi_delta_pre_roam_by_roam_reason
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "dBm"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - *roam_reason_dimension
+    - dimension: time_before_roam
+      event_codes:
+        1: OneSecond
+        2: FiveSeconds
+        3: TenSeconds
+        4: ThirtySeconds
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets: *dbm_delta_int_buckets
+
+################################################################################
+# Fleetwide histogram of average RSSI delta after a roam connection - breakdown by
+# roam reason and time since roam.
+#
+# * Logs 4 times, one for each time_since_roam event_code iff connection
+#   duration reaches 30s. Else, none are logged.
+# * I.E.
+#   * (average RSSI over 1 second after roam) - (RSSI at roam connect time)
+#   * (average RSSI over 5 seconds after roam) - (RSSI at roam connect time)
+#   * (average RSSI over 10 seconds after connect) - (RSSI at roam connect time)
+#   * (average RSSI over 30 seconds after connect) - (RSSI at roam connect time)
+################################################################################
+- id: 6312
+  metric_name: average_rssi_delta_after_roam_by_roam_reason
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "dBm"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - *roam_reason_dimension
+    - dimension: time_since_roam
+      event_codes:
+        1: OneSecond
+        2: FiveSeconds
+        3: TenSeconds
+        4: ThirtySeconds
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets: *dbm_delta_int_buckets
+
+################################################################################
+# Fleetwide count of roam attempts, broken down by several dimensions so we can
+# observe correlations.
+################################################################################
+- id: 6313
+  metric_name: roam_attempt_count
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *roam_reason_dimension
+    - dimension: was_roam_successful
+      event_codes:
+        1: "Yes"
+        2: "No"
+    - dimension: ghz_band_transition
+      event_codes:
+        1: From2gTo2g
+        2: From2gTo5g
+        3: From2gTo6g
+        4: From5gTo2g
+        5: From5gTo5g
+        6: From5gTo6g
+        7: From6gTo2g
+        8: From6gTo5g
+        9: From6gTo6g
+    - dimension: dfs_channel_transition
+      event_codes:
+        1: DfsToDfs
+        2: DfsToNonDfs
+        3: NonDfsToDfs
+        4: NonDfsToNonDfs
+
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_counts
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,
