@@ -110,7 +110,6 @@ metric_definitions:
       report_name: fleetwide_histogram
       report_type: FLEETWIDE_HISTOGRAMS
       event_vector_buffer_max: 500
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
@@ -148,7 +147,6 @@ metric_definitions:
       report_name: fleetwide_histogram
       report_type: FLEETWIDE_HISTOGRAMS
       event_vector_buffer_max: 500
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
@@ -182,7 +180,6 @@ metric_definitions:
       report_type: HOURLY_VALUE_NUMERIC_STATS
       local_aggregation_procedure: MAX_PROCEDURE
       event_vector_buffer_max: 500
-      privacy_level: NO_ADDED_PRIVACY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
   meta_data:
