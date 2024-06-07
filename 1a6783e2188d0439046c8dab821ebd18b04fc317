@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9503c12e_9ebb363a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2024-06-07T19:58:28Z",
+      "side": 1,
+      "message": "Hey Steve, just noticed that there are some new metrics reintroduced the deprecated privacy fields. This cl cleans them up and please expecting another gitlink change in standalone Cobalt.",
+      "revId": "1a6783e2188d0439046c8dab821ebd18b04fc317",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
