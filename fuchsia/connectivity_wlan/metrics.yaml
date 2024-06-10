@@ -2140,7 +2140,7 @@ metric_definitions:
         int_buckets:
           linear:
             floor: 0
-            num_buckets: 24
+            num_buckets: 150
             step_size: 1
     <<: *ga_release_metadata
 
