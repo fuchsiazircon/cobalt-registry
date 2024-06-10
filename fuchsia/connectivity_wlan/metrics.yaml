@@ -3762,6 +3762,35 @@ metric_definitions:
       <<: *integer_metric_template__report_device_daily_median_histograms
       int_buckets: *rssi_int_buckets
 
+################################################################################
+# Fleetwide histogram of RSSI for all BSS candidates - breakdown by reason
+# code and GHz band of the candidate.
+#
+# * Logged at the end of BSS selection
+################################################################################
+
+- id: 6310
+  metric_name: bss_candidate_rssi
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "dBm"
+  <<: *integer_metric_template__metric_portion
+  metric_dimensions:
+    - *connect_reason_dim
+    - dimension: band
+      event_codes:
+        1: Band2Dot4GHz
+        2: Band5Ghz
+        3: Band6Ghz
+  reports:
+    - id: 1
+      report_name: fleetwide_histogram
+      <<: *integer_metric_template__report_fleetwide_histograms
+      int_buckets:
+        linear:
+          floor: -128
+          num_buckets: 129
+          step_size: 1
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,
                      100,101,102,103,110,111,112,113,114,116,117,
