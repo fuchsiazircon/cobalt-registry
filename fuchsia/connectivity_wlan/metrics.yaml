@@ -2115,14 +2115,15 @@ metric_definitions:
   <<: &disconnect_counts_metric
     metric_type: OCCURRENCE
     metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    deleted_report_ids: [1]
     reports:
-      - id: 1
+      - id: 2
         <<: *default_device_daily_occurrence_histograms_report_name
         <<: *device_daily_histograms_report
         int_buckets:
           linear:
             floor: 0
-            num_buckets: 24
+            num_buckets: 150
             step_size: 1
     <<: *ga_release_metadata
 
