@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "987b24bc_6b804bc7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 7
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 49294
+      },
+      "writtenOn": "2024-06-19T20:51:06Z",
+      "side": 1,
+      "message": "These metrics are still being reported by devices in prod, but not at head. Let me know if I should wait longer to remove them. As of now they produce data that is misleading.",
+      "revId": "3c16202ed564b1f7ccc291fafd1c32bdf5d7a0b9",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
