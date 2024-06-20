@@ -16,6 +16,24 @@
       "message": "Let me know if I should wait (and extend the expiration on this) since the metrics are still being collected right now from devices. I\u0027ve removed the Sampler config that populates them at head. We\u0027re still getting data from prod devices, but it is kind of meaningless unfortunately as it is a distribution of operations for each device since boot, which doesn\u0027t give us good rate information.",
       "revId": "fbc89c4938ccae8b1457fc0a46f036ea034447da",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9d3d237f_7452ac18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2024-06-20T16:20:42Z",
+      "side": 1,
+      "message": "The observation uploaded for removed metric will be dropped by the Cobalt server pipeline. No need to wait.",
+      "parentUuid": "b6f5c9c2_47316190",
+      "revId": "fbc89c4938ccae8b1457fc0a46f036ea034447da",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
