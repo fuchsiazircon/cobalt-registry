@@ -129,7 +129,7 @@ metric_definitions:
   deleted_report_ids: [6]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/06/01"
+    expiration_date: "2025/07/01"
 
 
 #####################################################################
@@ -179,7 +179,7 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/06/01"
+    expiration_date: "2025/07/01"
 
 
 #####################################################################
@@ -260,7 +260,7 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/06/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # fuchsia CPU% * 100 averaged over all cores taken per sec
@@ -302,7 +302,7 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/06/01"
+    expiration_date: "2025/07/01"
 
 ################################################################################
 # Active Time
@@ -325,7 +325,7 @@ metric_definitions:
       local_aggregation_procedure: SUM_PROCEDURE
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/06/01"
+    expiration_date: "2025/07/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,109,110,111,112,113]
