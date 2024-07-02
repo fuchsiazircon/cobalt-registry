@@ -16,6 +16,24 @@
       "message": "Thanks for taking this on! Will you use `2025/07/01` as the expiration data to get us an extra month next time?",
       "revId": "f8a50a965ee404aac77d63205c2c8770a3687218",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a34c4c9_da9e0c38",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2024-07-02T20:54:43Z",
+      "side": 1,
+      "message": "Sure!",
+      "parentUuid": "4b8afe97_1c49d960",
+      "revId": "f8a50a965ee404aac77d63205c2c8770a3687218",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
