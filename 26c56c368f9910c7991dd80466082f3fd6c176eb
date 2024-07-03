@@ -18,6 +18,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cbeb7ca7_8bd43684",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-07-03T20:55:52Z",
+      "side": 1,
+      "message": "LGTM!",
+      "revId": "26c56c368f9910c7991dd80466082f3fd6c176eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7ad9efee_1cd40cba",
@@ -49,6 +66,24 @@
       "side": 1,
       "message": "\u003e Is it basically the RSSI 1 second before roaming?\nYeah that would end up being basically the same as the average over 1 second, I\u0027ll change that.\n\nAnd good idea. The general idea if there are any trends in how the RSSI tends to change before a roam occurs so I\u0027ll add a sentence about that.\n\nNow that I\u0027m thinking about it, maybe it makes more sense to do not average over the entire time window.\n\nLike instead of (average RSSI over 30 seconds before roam) - (RSSI at roam time), it could be (RSSI AT 30 seconds before roam) - (RSSI at roam time).",
       "parentUuid": "7ad9efee_1cd40cba",
+      "revId": "26c56c368f9910c7991dd80466082f3fd6c176eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "97adfd4c_fccfb8fc",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3803,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-07-03T20:55:52Z",
+      "side": 1,
+      "message": "cool that sounds reasonable to me! Easier to make sense of and simpler to implement. I assume it will be the smoothed EWMA RSSI too so noisy RSSI shouldn\u0027t be an issue.",
+      "parentUuid": "726f27dd_d9b69da8",
       "revId": "26c56c368f9910c7991dd80466082f3fd6c176eb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
