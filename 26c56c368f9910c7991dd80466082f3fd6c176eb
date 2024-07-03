@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d51bc3e2_19f86afb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-07-03T18:52:04Z",
+      "side": 1,
+      "message": "LGTM overall",
+      "revId": "26c56c368f9910c7991dd80466082f3fd6c176eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ad9efee_1cd40cba",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 3803,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-07-03T18:52:04Z",
+      "side": 1,
+      "message": "nit: is average over 1 second before roam time going to be different than RSSI at roam time? Is it basically the RSSI 1 second before roaming?\n\nAlso I might find it helpful to have a sentence about what this should be useful for - ie is it mainly expected to tell us whether devices roams after dropping a significant RSSI?",
+      "revId": "26c56c368f9910c7991dd80466082f3fd6c176eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
