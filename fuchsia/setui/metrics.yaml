@@ -66,7 +66,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/11"
+    expiration_date: "2025/07/09"
 
 #####################################################################
 # request_responses
@@ -128,7 +128,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/14"
+    expiration_date: "2025/07/09"
 ######################################################################
 # active_listeners
 #
@@ -159,7 +159,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/14"
+    expiration_date: "2025/07/09"
 #####################################################################
 # external_apis
 #
@@ -213,7 +213,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/16"
+    expiration_date: "2025/07/09"
 
 #####################################################################
 # api_usage_counts
@@ -258,7 +258,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/22"
+    expiration_date: "2025/07/09"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [4,5,6,7,9]
