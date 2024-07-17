@@ -92,6 +92,7 @@ metric_definitions:
         72: "Storage"
         73: "Fxblob"
         74: "Photon"
+        75: "Code75"
   reports:
     - report_name: memory_bucket_bytes_per_hour_max
       id: 1
