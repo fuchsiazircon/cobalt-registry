@@ -91,8 +91,12 @@ metric_definitions:
         71: "Netsvc"
         72: "Storage"
         73: "Fxblob"
+<<<<<<< PATCH SET (597076 [memory] Repurpose bucket)
+        74: "Code74"
+=======
         74: "Photon"
         75: "Code75"
+>>>>>>> BASE      (f5dbfe [memory] Add additional platform memory bucket)
   reports:
     - report_name: memory_bucket_bytes_per_hour_max
       id: 1
