@@ -91,7 +91,7 @@ metric_definitions:
         71: "Netsvc"
         72: "Storage"
         73: "Fxblob"
-        74: "Photon"
+        74: "Code74"
         75: "Code75"
   reports:
     - report_name: memory_bucket_bytes_per_hour_max
