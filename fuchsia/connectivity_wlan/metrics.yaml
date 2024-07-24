@@ -449,15 +449,21 @@ metric_definitions:
 ################################################################################
 # Firmware recovery occurrence in brcmfmac driver..
 #
-# When an instance of brcmfmac firmware recovery happened in any device,
-# increase the counter by 1.
+# Count the occurrence of both total and successful firmware recoveries in
+# brmcfmac driver.
 ################################################################################
 - id: 340
   metric_name: brcmfmac_firmware_recovery_occurrence
   metric_type: OCCURRENCE
   metric_semantics: [NETWORK_COMMUNICATION]
+   metric_dimensions:
+    - dimension: total_or_success
+      event_codes:
+        0: Total
+        1: Success
+      max_event_code: 2
   reports:
-    - report_name: brcmfmac_firmware_recovery_total_count
+    - report_name: brcmfmac_firmware_recovery_count
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
