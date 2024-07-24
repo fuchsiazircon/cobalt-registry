@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2fc9897_d7fb67b7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 44424
+      },
+      "writtenOn": "2024-07-24T19:00:20Z",
+      "side": 1,
+      "message": "Hi @kiettran@google.com, do you think it makes sense to add a dimension in the existing metric and modify Lapis config to let it report to different event codes: \nhttps://fuchsia-review.git.corp.google.com/c/fuchsia/+/1048029/4/src/diagnostics/config/sampler/driver_manager_all.json ?",
+      "revId": "4ee75b8e273e134507a9de2bf652e152d194e10c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
