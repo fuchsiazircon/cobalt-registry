@@ -16,6 +16,24 @@
       "message": "Hi @kiettran@google.com, do you think it makes sense to add a dimension in the existing metric and modify Lapis config to let it report to different event codes: \nhttps://fuchsia-review.git.corp.google.com/c/fuchsia/+/1048029/4/src/diagnostics/config/sampler/driver_manager_all.json ?",
       "revId": "4ee75b8e273e134507a9de2bf652e152d194e10c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3fb350c4_ee9ab87b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-07-24T19:48:14Z",
+      "side": 1,
+      "message": "There are some nuances introducing an additional dimension when there was none previously, but I don\u0027t really remember the details.\n\nI personally prefer having a separate metric for the success case and the total case. Maybe add a metric definition named `brcmfmac_firmware_recovery_attempt_occurrence` and use that to log the total.",
+      "parentUuid": "d2fc9897_d7fb67b7",
+      "revId": "4ee75b8e273e134507a9de2bf652e152d194e10c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
