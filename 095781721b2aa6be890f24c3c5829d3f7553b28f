@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e60ff839_18ba6b02",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-07-24T22:53:53Z",
+      "side": 1,
+      "message": "This anchor is being defined twice now. Change this to `\u003c\u003c: *ga_release_metadata`",
+      "range": {
+        "startLine": 488,
+        "startChar": 0,
+        "endLine": 492,
+        "endChar": 0
+      },
+      "revId": "095781721b2aa6be890f24c3c5829d3f7553b28f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
