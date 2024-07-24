@@ -447,17 +447,14 @@ metric_definitions:
     expiration_date: "2024/08/04"
 
 ################################################################################
-# Firmware recovery occurrence in brcmfmac driver..
-#
-# When an instance of brcmfmac firmware recovery happened in any device,
-# increase the counter by 1.
+# Count the occurrence of all firmware recoveries in brmcfmac driver.
 ################################################################################
-- id: 340
-  metric_name: brcmfmac_firmware_recovery_occurrence
+- id: 339
+  metric_name: brcmfmac_firmware_recovery_attempt_occurrence
   metric_type: OCCURRENCE
   metric_semantics: [NETWORK_COMMUNICATION]
   reports:
-    - report_name: brcmfmac_firmware_recovery_total_count
+    - report_name: brcmfmac_firmware_recovery_attempt_count
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
@@ -470,6 +467,21 @@ metric_definitions:
     meta_data:
       max_release_stage: GA
       expiration_date: "2024/08/04"
+
+################################################################################
+# Count the occurrence of successful firmware recoveries in brmcfmac driver.
+################################################################################
+- id: 340
+  metric_name: brcmfmac_firmware_recovery_occurrence
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: brcmfmac_firmware_recovery_total_count
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  <<: *ga_release_metadata
 
 - id: 341
   metric_name: active_scan_requested_for_policy_api
