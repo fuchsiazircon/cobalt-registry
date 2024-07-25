@@ -46,6 +46,30 @@
       },
       "revId": "095781721b2aa6be890f24c3c5829d3f7553b28f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "26c8c330_3577ac74",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 492,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-07-25T19:11:52Z",
+      "side": 1,
+      "message": "You need to remove lines 489-491, too. `\u003c\u003c: *ga_release_metadata` has the effect of pasting the meta_data field.",
+      "parentUuid": "8f46d051_ad53adfa",
+      "range": {
+        "startLine": 488,
+        "startChar": 0,
+        "endLine": 492,
+        "endChar": 0
+      },
+      "revId": "095781721b2aa6be890f24c3c5829d3f7553b28f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
