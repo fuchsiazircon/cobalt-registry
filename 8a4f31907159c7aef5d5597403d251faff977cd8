@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "871dfd76_e6b49deb",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 488,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-07-29T21:42:45Z",
+      "side": 1,
+      "message": "This comment can be removed, too, as it\u0027s already copied to lines 462-465.",
+      "range": {
+        "startLine": 484,
+        "startChar": 0,
+        "endLine": 488,
+        "endChar": 0
+      },
+      "revId": "8a4f31907159c7aef5d5597403d251faff977cd8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
