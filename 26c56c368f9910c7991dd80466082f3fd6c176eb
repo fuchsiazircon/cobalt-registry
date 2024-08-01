@@ -54,6 +54,52 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f68307a4_b18f5803",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2932,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-08-01T18:58:52Z",
+      "side": 1,
+      "message": "dimension\n\nall the other aliases seem to spell out \"report\", \"bucket\", etc.",
+      "range": {
+        "startLine": 2932,
+        "startChar": 19,
+        "endLine": 2932,
+        "endChar": 22
+      },
+      "revId": "26c56c368f9910c7991dd80466082f3fd6c176eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d964062_c4e0da23",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 2970,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-08-01T18:58:52Z",
+      "side": 1,
+      "message": "that sounds like the comment for the definition of this alias, not a comment that should be repeated for every use of the alais",
+      "range": {
+        "startLine": 2970,
+        "startChar": 0,
+        "endLine": 2970,
+        "endChar": 70
+      },
+      "revId": "26c56c368f9910c7991dd80466082f3fd6c176eb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "7ad9efee_1cd40cba",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 4
