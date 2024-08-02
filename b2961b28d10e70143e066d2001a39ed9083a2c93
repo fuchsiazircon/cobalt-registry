@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cbe47380_c2656205",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2127,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-08-02T21:00:16Z",
+      "side": 1,
+      "message": "this will change the semantics of the last bucket that represents [max, +inf). it\u0027s fine if the data is always sliced by version but data will be distorted if viewed across versions that have a different number of buckets. is this intended?",
+      "range": {
+        "startLine": 2127,
+        "startChar": 25,
+        "endLine": 2127,
+        "endChar": 28
+      },
+      "revId": "b2961b28d10e70143e066d2001a39ed9083a2c93",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
