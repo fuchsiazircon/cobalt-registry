@@ -94,6 +94,30 @@
       },
       "revId": "b2961b28d10e70143e066d2001a39ed9083a2c93",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b1bbebad_ef0bda38",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2127,
+      "author": {
+        "id": 45893
+      },
+      "writtenOn": "2024-08-02T23:00:57Z",
+      "side": 1,
+      "message": "I\u0027m also okay with the distorted data between versions, although it would be nice to keep the metric unchanged between the version before roaming is turned on and the version where roaming is turned on. Do you think we will want to enable roaming in the same release?",
+      "parentUuid": "1fa3af39_65228e9c",
+      "range": {
+        "startLine": 2127,
+        "startChar": 25,
+        "endLine": 2127,
+        "endChar": 28
+      },
+      "revId": "b2961b28d10e70143e066d2001a39ed9083a2c93",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
