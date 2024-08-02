@@ -46,6 +46,30 @@
       },
       "revId": "b2961b28d10e70143e066d2001a39ed9083a2c93",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1fa3af39_65228e9c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2127,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2024-08-02T22:00:45Z",
+      "side": 1,
+      "message": "Thanks for the info on this! I think the negative consequences re: visualization are okay. The feature that we will use this metric for has not been enabled yet, so im not too concerned with the view before/after this change being distorted.\n\nI do see that this is generally not good practice, so if you\u0027d prefer me to make a new metric ID, I\u0027m happy to do that 😊",
+      "parentUuid": "a1d32950_af219ddf",
+      "range": {
+        "startLine": 2127,
+        "startChar": 25,
+        "endLine": 2127,
+        "endChar": 28
+      },
+      "revId": "b2961b28d10e70143e066d2001a39ed9083a2c93",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
