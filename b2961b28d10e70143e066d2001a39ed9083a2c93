@@ -22,6 +22,30 @@
       },
       "revId": "b2961b28d10e70143e066d2001a39ed9083a2c93",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a1d32950_af219ddf",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2127,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-08-02T21:26:58Z",
+      "side": 1,
+      "message": "actually my bad, device_daily_histograms_report is a UNIQUE_DEVICE_HISTOGRAMS\n\nsee details in go/tq-cobalt-registry-changes#modifying-histogram-buckets-for-non-privacy-enabled-reports-of-type-unique-device-histograms-or-hourly-value-histograms\n\nso it\u0027s not about \"across device versions\" and instead about \"across server processing days\" and also whether your dashboard uses the bucket index or the bucket labels.",
+      "parentUuid": "cbe47380_c2656205",
+      "range": {
+        "startLine": 2127,
+        "startChar": 25,
+        "endLine": 2127,
+        "endChar": 28
+      },
+      "revId": "b2961b28d10e70143e066d2001a39ed9083a2c93",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
