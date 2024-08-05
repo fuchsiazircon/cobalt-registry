@@ -118,6 +118,30 @@
       },
       "revId": "b2961b28d10e70143e066d2001a39ed9083a2c93",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "00695872_63d67d8f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 2127,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2024-08-05T17:26:04Z",
+      "side": 1,
+      "message": "I don\u0027t think roaming will be enabled in the same release, given that the API changes are still in progress. But it does seem to make sense to follow good practice and just update the report ID. Changed it to 2 here 😊",
+      "parentUuid": "b1bbebad_ef0bda38",
+      "range": {
+        "startLine": 2127,
+        "startChar": 25,
+        "endLine": 2127,
+        "endChar": 28
+      },
+      "revId": "b2961b28d10e70143e066d2001a39ed9083a2c93",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
