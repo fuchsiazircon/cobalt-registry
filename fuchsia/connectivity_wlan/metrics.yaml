@@ -45,7 +45,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 322
   metric_name: saved_network_in_scan_result_migrated
@@ -85,7 +85,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 323
   metric_name: saved_networks_migrated
@@ -124,7 +124,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 324
   metric_name: saved_configurations_for_saved_network_migrated
@@ -164,7 +164,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 325
   metric_name: last_scan_age_when_scan_requested_migrated
@@ -184,7 +184,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 326
   metric_name: active_scan_requested_for_network_selection_migrated
@@ -233,7 +233,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 327
   metric_name: saved_network_in_scan_result_with_active_scan_migrated
@@ -283,7 +283,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 329
   metric_name: policy_connection_attempt_migrated
@@ -346,7 +346,7 @@ metric_definitions:
           num_buckets: 10
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 330
   metric_name: policy_disconnection_migrated
@@ -396,7 +396,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 331
   metric_name: client_connections_enabled_duration_migrated
@@ -420,7 +420,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 - id: 332
   metric_name: access_point_enabled_duration_migrated
@@ -444,7 +444,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 ################################################################################
 # Count the occurrence of all firmware recoveries in brmcfmac driver.
@@ -466,7 +466,7 @@ metric_definitions:
   <<: &ga_release_metadata
     meta_data:
       max_release_stage: GA
-      expiration_date: "2024/08/04"
+      expiration_date: "2025/08/09"
 
 ################################################################################
 # Count the occurrence of successful firmware recoveries in brmcfmac driver.
@@ -530,7 +530,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/04"
+    expiration_date: "2025/08/09"
 
 ##############################
 ### 9XX - Template definitions
@@ -1716,9 +1716,7 @@ metric_definitions:
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2025/04/26"
+  <<: *ga_release_metadata
 
 #############################################
 ### 3XXX - Monitoring metrics (device counts)
