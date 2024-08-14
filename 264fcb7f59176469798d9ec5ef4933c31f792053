@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f5018142_bd6709fe",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-08-14T21:53:49Z",
+      "side": 1,
+      "message": "FYI commit messages in Cobalt core / Cobalt registry / Fuchsia should generally follow the style described by https://fuchsia.dev/fuchsia-src/contribute/commit-message-style-guide?hl\u003den.\n\nFor the former, and this CL, we don\u0027t need to add a tag b/c the intention of tags are to indicate which subproject a change is applicable to",
+      "revId": "264fcb7f59176469798d9ec5ef4933c31f792053",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d38901a4_93f8c69b",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 2
+      },
+      "lineNbr": 8,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-08-14T21:53:49Z",
+      "side": 1,
+      "message": "Add a new line after the issue title, Gerrit shows the issue title as \"Add sarahlizhammond@ to OWNERS file for cobalt registry Bug: 359638434 Change-Id: I70b6636df2dc47b372ee9df00d11540b10c9a6eb\"",
+      "revId": "264fcb7f59176469798d9ec5ef4933c31f792053",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
