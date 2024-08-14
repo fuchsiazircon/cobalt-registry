@@ -136,6 +136,9 @@ customers:
     - project_name:    assistant_ui
       project_id:      20
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
+    - project_name:    component_framework
+      project_id:      21
+      project_contact: fuchsia-cobalt-dashboard-owners@google.com
 
   # Deleted project IDs that must not be reused.
   deleted_project_ids: [11,100,101,102,103,104,105,106,107,108,109,1672220376]

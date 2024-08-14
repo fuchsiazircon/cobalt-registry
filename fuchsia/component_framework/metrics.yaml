@@ -1,0 +1,57 @@
+# Copyright 2024 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+################################################################################
+# Cobalt Project: component_framework
+################################################################################
+
+metric_definitions:
+################################################################################
+# Cache evictions
+#
+# Log when the Component Framework's Cache Manager decides to evict the `/cache`
+# data used by components on the system (typically due to high total usage
+# of the filesystem).
+################################################################################
+- id: 1
+  metric_name: cache_eviction
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: result
+      event_codes:
+        0: unused
+        1: success
+        2: failed_channel_closed
+        3: success_with_caveats
+  reports:
+    - report_name: cache_evictions_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          step_multiplier: 2
+          num_buckets: 10 # Counts up to 512 will fit in these buckets
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: cache_evictions_unique_devices_30_days
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_30_DAYS
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          step_multiplier: 2
+          num_buckets: 10 # Counts up to 512 will fit in these buckets
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/08/14"
