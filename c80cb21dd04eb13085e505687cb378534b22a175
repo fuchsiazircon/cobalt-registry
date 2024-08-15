@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bfac356a_1992c34b",
+        "filename": "fuchsia/component_framework/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-08-15T17:06:13Z",
+      "side": 1,
+      "message": "whoops, leftover from copy/paste",
+      "parentUuid": "dc577422_d0c8fde3",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 23
+      },
+      "revId": "c80cb21dd04eb13085e505687cb378534b22a175",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fc3f054a_e10c9f8e",
@@ -41,6 +65,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d18a4971_55ecfc11",
+        "filename": "fuchsia/component_framework/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-08-15T17:06:13Z",
+      "side": 1,
+      "message": "Good catch! Thank you",
+      "parentUuid": "fc3f054a_e10c9f8e",
+      "revId": "c80cb21dd04eb13085e505687cb378534b22a175",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5c84146e_18fa18d2",
@@ -54,6 +96,24 @@
       "writtenOn": "2024-08-15T17:02:11Z",
       "side": 1,
       "message": "Ditto",
+      "revId": "c80cb21dd04eb13085e505687cb378534b22a175",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "590f6e3e_b9d9acfe",
+        "filename": "fuchsia/component_framework/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-08-15T17:06:13Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5c84146e_18fa18d2",
       "revId": "c80cb21dd04eb13085e505687cb378534b22a175",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
