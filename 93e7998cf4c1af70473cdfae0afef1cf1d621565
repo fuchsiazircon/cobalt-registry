@@ -16,6 +16,23 @@
       "message": "LGTM but it seems I don\u0027t have OWNERS and I\u0027m not very familiar with these configs.",
       "revId": "93e7998cf4c1af70473cdfae0afef1cf1d621565",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d114b645_54bc23d9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-08-15T15:13:49Z",
+      "side": 1,
+      "message": "Adding Anivia as the gerritt-sugested owner",
+      "revId": "93e7998cf4c1af70473cdfae0afef1cf1d621565",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
