@@ -16,6 +16,24 @@
       "message": "LGTM from the Cobalt side, will give final approval after Claire approves from the CF side",
       "revId": "4580c85cc32eb9e3a2244272a9227de7ffebd14c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8abb8697_90b2c237",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-08-15T17:09:02Z",
+      "side": 1,
+      "message": "Thanks! I think Gary\u0027s review covers the CF side, I added both of them for CF",
+      "parentUuid": "e88eecc1_b69225ad",
+      "revId": "4580c85cc32eb9e3a2244272a9227de7ffebd14c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
