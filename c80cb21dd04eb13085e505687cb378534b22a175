@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dc577422_d0c8fde3",
+        "filename": "fuchsia/component_framework/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 28,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-08-15T17:02:11Z",
+      "side": 1,
+      "message": "nit: `max_event_code` doesn\u0027t need to be set",
+      "range": {
+        "startLine": 28,
+        "startChar": 6,
+        "endLine": 28,
+        "endChar": 23
+      },
+      "revId": "c80cb21dd04eb13085e505687cb378534b22a175",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fc3f054a_e10c9f8e",
+        "filename": "fuchsia/component_framework/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 40,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-08-15T17:02:11Z",
+      "side": 1,
+      "message": "FYI the buckets defined by this histogram are actually \n\n```\nlower: (-infinity, 0)\n    1: [0, 1),\n    2: [1, 2),\n    3: [2, 4),\n    4: [4, 8),\n    5: [8, 16),\n    6: [16, 32),\n    7: [32, 64),\n    8: [64, 128),\n    9: [128, 256),\n   10: [256, 512),\nupper: [512, +inf)\n```\n\nFrom the Cobalt report definition proto:\n\n```\n// ExponentialIntegerBuckets is used to define a partition of the integers into\n// a finite number of exponentially increasing buckets.\n//\n// Let n \u003d num_buckets. Then there are n+2 buckets indexed 0,...,n+1.\n//\n// The bucket boundaries are:\n// a[0] \u003d floor\n// a[1] \u003d floor + initial_step\n// a[2] \u003d floor + initial_step * step_multiplier\n// a[3] \u003d floor + initial_step * step_multiplier ^ 2\n// a[4] \u003d floor + initial_step * step_multiplier ^ 3\n// and in general, for i \u003d 1, 2, 3 ... n\n// a[i] \u003d floor + initial_step * step_multiplier ^ (i-1)\n```\n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt/src/registry/report_definition.proto;l\u003d781;drc\u003d65a1c725db6ec8c0b2adafdf667fd7c5dfe72686",
+      "revId": "c80cb21dd04eb13085e505687cb378534b22a175",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c84146e_18fa18d2",
+        "filename": "fuchsia/component_framework/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 53,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-08-15T17:02:11Z",
+      "side": 1,
+      "message": "Ditto",
+      "revId": "c80cb21dd04eb13085e505687cb378534b22a175",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
