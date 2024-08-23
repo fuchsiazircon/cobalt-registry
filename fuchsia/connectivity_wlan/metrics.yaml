@@ -907,7 +907,7 @@ metric_definitions:
       <<: &occurrence_metric_template__report_fleetwide_occurrence_counts_with_exp
         report_type: FLEETWIDE_OCCURRENCE_COUNTS
         privacy_mechanism: DE_IDENTIFICATION
-        system_profile_field: *default_system_profile_field
+        system_profile_field: *default_system_profile_field_with_exp
     - report_name: device_weekly_occurrence_histograms
       id: 103
       int_buckets:
