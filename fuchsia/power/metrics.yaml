@@ -127,7 +127,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/23"
+    expiration_date: "2025/08/23"
 ################################################################################
 # max_power_consumption
 #
@@ -164,7 +164,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/23"
+    expiration_date: "2025/08/23"
 ################################################################################
 # avg_power_consumption
 #
@@ -201,7 +201,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/23"
+    expiration_date: "2025/08/23"
 ################################################################################
 # median_power_consumption
 #
@@ -238,7 +238,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/08/23"
+    expiration_date: "2025/08/23"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,101,1000,1001,1002,1003]
