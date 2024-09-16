@@ -45,7 +45,7 @@ metric_definitions:
   deleted_report_ids: [2]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2024/08/01"
+    expiration_date: "2025/08/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1]
