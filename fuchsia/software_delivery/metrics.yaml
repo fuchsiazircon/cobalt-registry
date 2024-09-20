@@ -791,7 +791,7 @@ metric_definitions:
 #
 # Sampling Frequency: 1 sample per hour (though we will only
 # upload once). It's acceptable to have a low sampling frequency
-# because when we trigger a reboot, Lapis will take a snapshot and
+# because when we trigger a reboot, Sampler will take a snapshot and
 # sample anyway.
 #####################################################################
 - id: 122
@@ -960,6 +960,62 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/07/28"
+
+#####################################################################
+# OTA successful commit boot attempts count
+#
+# The number of boot attempts before an OTA was successfully committed.
+#
+# Will be 1 if everything works correctly the first time.
+# Will be at most 7 [0].
+# Will be 0 and the "paver_reported_value" dimension will be "false" if the paver erronously does
+# not report the value.
+#
+# No events for this metric will be emitted if the OTA is not successfully committed (e.g. if the
+# system-update-committer health checks fail 7 times and the bootloader falls back to the previous
+# configuration).
+#
+# Sampler Sampling Frequency: 1 sample per hour (though we will only
+# upload once).
+# [0] https://cs.opensource.google/fuchsia/fuchsia/+/main:sdk/fidl/fuchsia.paver/paver.fidl;l=46;drc=3c57012e0f5b7373f7a72d35d8a243c6e68ad63f
+#####################################################################
+- id: 29
+  metric_name: ota_successful_commit_boot_attempts_count
+  metric_type: INTEGER
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "boot attempts count"
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  metric_dimensions:
+  - dimension: paver_reported_value
+    event_codes:
+      1: 'true'
+      2: 'false'
+  reports:
+    - report_name: stats
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    - report_name: hist
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        # [0, 7]
+        linear:
+          floor: 0
+          num_buckets: 8
+          step_size: 1
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/09/20"
+
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,28,101,107,108,111,114,124]
