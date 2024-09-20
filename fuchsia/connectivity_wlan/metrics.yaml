@@ -2730,6 +2730,7 @@ metric_definitions:
         5: ScanFailure
         6: ScanCancellation
         7: ScanResultsEmpty
+        8: Timeout
   reports:
     - id: 1
       report_name: fleetwide_occurrence_count
@@ -2996,6 +2997,89 @@ metric_definitions:
   metric_dimensions:
     - *roam_reason_dimension
 
+################################################################################
+# SME operation timeouts
+#
+# All WLAN operations are expected to complete in a timely manner.  This metric
+# logs instances when operations do not complete along with the associated
+# operation that has timed out.
+################################################################################
+- id: 4066
+  metric_name: sme_operation_timeout
+  metric_dimensions:
+    - dimension: stalled_operation
+      event_codes:
+        1:   Scan,
+        2:   Connect,
+        3:   Disconnect,
+        4:   ClientStatus,
+        5:   WmmStatus,
+        6:   ApStart,
+        7:   ApStop,
+        8:   ApStatus,
+        9:   GetCounterStats,
+        10:  GetHistogramStats,
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: &recovery_daily_occurrence_histograms
+        report_name: device_daily_occurrence_histograms
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 101
+            step_size: 1
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+    - id: 3
+      <<: &recovery_weekly_occurrence_histograms
+        report_name: device_weekly_occurrence_histograms
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 101
+            step_size: 1
+      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+
+################################################################################
+# Accounts for the outcomes of recovery on the ability to control SMEs.
+#
+# After recovery occurs, log a metric to record whether or not the SME is able
+# to operate normally.
+################################################################################
+- id: 4067
+  metric_name: timeout_recovery_outcome
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *recovery_results
+    - dimension: timeout_recovery_mechanism
+      event_codes:
+        1: DestroyIface
+        2: PhyReset
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      <<: &recovery_daily_occurrence_histograms
+        report_name: device_daily_occurrence_histograms
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 101
+            step_size: 1
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+    - id: 3
+      <<: &recovery_weekly_occurrence_histograms
+        report_name: device_weekly_occurrence_histograms
+        int_buckets:
+          linear:
+            floor: 0
+            num_buckets: 101
+            step_size: 1
+      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
 
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
