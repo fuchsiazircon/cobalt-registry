@@ -16,6 +16,98 @@
       "message": "+francois for owners approval",
       "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cd5adb8c_de7afcc9",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 971,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-09-23T21:06:34Z",
+      "side": 1,
+      "message": "wouldn\u0027t the -1 affect the numeric stats in a way we wouldn\u0027t want? it wouldn\u0027t be a problem as a named dimension value though.",
+      "range": {
+        "startLine": 971,
+        "startChar": 10,
+        "endLine": 971,
+        "endChar": 12
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "79076f8c_19f77906",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 973,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-09-23T21:06:34Z",
+      "side": 1,
+      "message": "Sampler\n\nLapis is a name I haven\u0027t seen in a long time!",
+      "range": {
+        "startLine": 973,
+        "startChar": 2,
+        "endLine": 973,
+        "endChar": 7
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a99076b3_55ce3d8c",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-09-23T21:06:34Z",
+      "side": 1,
+      "message": "if you tell Cobalt [-1, 7], it ends up doing [-Inf, -1[, [-1, 0[, ..., [6, 7[, [7, +Inf[ as histogram buckets so you don\u0027t really need to tell it [-2, 8].",
+      "range": {
+        "startLine": 996,
+        "startChar": 8,
+        "endLine": 996,
+        "endChar": 46
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e3dd544e_5cf47b38",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-09-23T21:06:34Z",
+      "side": 1,
+      "message": "out of curiosity, you prefer to have the output data such that `stats` gives you the \"average\" attempt index (by average, it ends up being a bunch of percentiles) and `hist` gives you as histogram bucket each attempt index?\n\nas opposed to have as a named dimension the attempt index (including the -1 for an error) and then a simpler FLEETWIDE_COUNTS report to get the total number of occurrences for attempt index?",
+      "range": {
+        "startLine": 984,
+        "startChar": 0,
+        "endLine": 1000,
+        "endChar": 22
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
