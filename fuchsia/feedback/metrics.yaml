@@ -37,7 +37,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/10/01"
+    expiration_date: "2025/10/01"
 
 #####################################################################
 # crash_upload_attempts
@@ -88,7 +88,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/10/01"
+    expiration_date: "2025/10/01"
 
 #####################################################################
 # feedback_data_collection_timeout
@@ -127,7 +127,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/10/01"
+    expiration_date: "2025/10/01"
 
 #####################################################################
 # snapshot_generation_duration_usecs
@@ -171,7 +171,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/10/01"
+    expiration_date: "2025/10/01"
 
 #####################################################################
 # last_reboot_uptime
@@ -228,7 +228,7 @@ metric_definitions:
       system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/10/01"
+    expiration_date: "2025/10/01"
 
 #####################################################################
 # previous_boot_log_compression_ratio
@@ -288,7 +288,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/10/01"
+    expiration_date: "2025/10/01"
 
 
 #####################################################################
@@ -348,7 +348,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/10/01"
+    expiration_date: "2025/10/01"
 
 #####################################################################
 # max_input_inspect_budget
@@ -379,7 +379,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2024/10/01"
+    expiration_date: "2025/10/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,107]
