@@ -99,7 +99,7 @@ metric_definitions:
       report_type: HOURLY_VALUE_NUMERIC_STATS
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: memory_bucket_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
@@ -110,14 +110,14 @@ metric_definitions:
           step_size: 10485760 # 10 MiB
         sparse_output: true
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: memory_bucket_per_device_max
       id: 3
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/07/01"
@@ -159,14 +159,14 @@ metric_definitions:
       report_type: HOURLY_VALUE_NUMERIC_STATS
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: numeric_aggr_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/07/01"
@@ -210,12 +210,12 @@ metric_definitions:
       report_type: HOURLY_VALUE_NUMERIC_STATS
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: histogram
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets:
         linear: &linear_buckets
           floor: 0
@@ -228,7 +228,7 @@ metric_definitions:
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: histogram_per_device_max
       id: 4
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -239,7 +239,7 @@ metric_definitions:
         linear: *linear_buckets
         sparse_output: true
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2023/07/01"

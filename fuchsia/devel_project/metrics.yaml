@@ -25,7 +25,7 @@ metric_definitions:
     id: 1
     report_type: FLEETWIDE_OCCURRENCE_COUNTS
     privacy_mechanism: DE_IDENTIFICATION
-    system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   - report_name: error_counts_low_privacy
     id: 3
     report_type: FLEETWIDE_OCCURRENCE_COUNTS
@@ -40,7 +40,7 @@ metric_definitions:
       poisson_mean: 0.00160138
       skip_poisson_mean_validation_test_only: true
     num_index_points: 10
-    system_profile_field: [OS, ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+    system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     max_value: 20
   deleted_report_ids: [2]
   meta_data:

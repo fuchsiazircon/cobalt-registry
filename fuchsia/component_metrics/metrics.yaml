@@ -46,7 +46,7 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       event_vector_buffer_max: 500
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/11/01"
@@ -74,7 +74,7 @@ metric_definitions:
       report_type: HOURLY_VALUE_NUMERIC_STATS
       event_vector_buffer_max: 500
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/11/01"
@@ -111,7 +111,7 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       event_vector_buffer_max: 500
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/11/01"
@@ -148,7 +148,7 @@ metric_definitions:
       report_type: FLEETWIDE_HISTOGRAMS
       event_vector_buffer_max: 500
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/11/01"
@@ -181,7 +181,7 @@ metric_definitions:
       local_aggregation_procedure: MAX_PROCEDURE
       event_vector_buffer_max: 500
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, ARCH, SYSTEM_VERSION, OS, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/05/28"
