@@ -89,6 +89,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "15c6bf0c_8719907e",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 971,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2024-10-04T22:14:44Z",
+      "side": 1,
+      "message": "ok, i was just thinking to make the error value obvious even with the dimension in case someone is playing around with the data and forgets to filter out by dimension or something",
+      "parentUuid": "959553c7_cecea882",
+      "range": {
+        "startLine": 971,
+        "startChar": 10,
+        "endLine": 971,
+        "endChar": 12
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "79076f8c_19f77906",
@@ -197,6 +221,30 @@
       "side": 1,
       "message": "Cobalt will already give two extra buckets outside of the range.",
       "parentUuid": "7c5b1c35_7b5299cc",
+      "range": {
+        "startLine": 996,
+        "startChar": 8,
+        "endLine": 996,
+        "endChar": 46
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7aae2089_ca7f41a6",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2024-10-04T22:14:44Z",
+      "side": 1,
+      "message": "sorry, i misread the square-brackets-facing-away notation, i\u0027m used to parens being used for open intervals (should have been obvious to me from the context, regardless)",
+      "parentUuid": "efcf0489_d51cfc0c",
       "range": {
         "startLine": 996,
         "startChar": 8,
