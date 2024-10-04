@@ -39,7 +39,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_MEANS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: audio_session_duration_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
@@ -53,7 +53,7 @@ metric_definitions:
           initial_step: 1000000
           step_multiplier: 2
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA
@@ -77,7 +77,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_MEANS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: audio_overflow_duration_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
@@ -91,7 +91,7 @@ metric_definitions:
           initial_step: 1000000
           step_multiplier: 2
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA
@@ -115,12 +115,12 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_MEANS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
     - report_name: audio_underflow_duration_histograms
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_ten_minutes
 
   meta_data:
@@ -152,7 +152,7 @@ metric_definitions:
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_one_day
 
   # Deleted report IDs that must not be reused.
@@ -187,7 +187,7 @@ metric_definitions:
       id: 2
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
       int_buckets: *nanosecond_duration_buckets_one_day
 
   # Deleted report IDs that must not be reused.
@@ -238,7 +238,7 @@ metric_definitions:
       id: 1
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA
@@ -440,7 +440,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_MEANS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA
@@ -471,7 +471,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [ARCH, BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
 
   meta_data:
     max_release_stage: GA
