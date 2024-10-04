@@ -41,6 +41,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "601dc8d3_9b7c39e0",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 971,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2024-10-04T18:06:02Z",
+      "side": 1,
+      "message": "good point",
+      "parentUuid": "cd5adb8c_de7afcc9",
+      "range": {
+        "startLine": 971,
+        "startChar": 10,
+        "endLine": 971,
+        "endChar": 12
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "79076f8c_19f77906",
@@ -54,6 +78,30 @@
       "writtenOn": "2024-09-23T21:06:34Z",
       "side": 1,
       "message": "Sampler\n\nLapis is a name I haven\u0027t seen in a long time!",
+      "range": {
+        "startLine": 973,
+        "startChar": 2,
+        "endLine": 973,
+        "endChar": 7
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "29b0bdd9_312f5535",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 973,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2024-10-04T18:06:02Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "79076f8c_19f77906",
       "range": {
         "startLine": 973,
         "startChar": 2,
@@ -89,6 +137,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "7c5b1c35_7b5299cc",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2024-10-04T18:06:02Z",
+      "side": 1,
+      "message": "i was thinking that [-2, 8] would let us know if we were getting values outside of the expected range",
+      "parentUuid": "a99076b3_55ce3d8c",
+      "range": {
+        "startLine": 996,
+        "startChar": 8,
+        "endLine": 996,
+        "endChar": 46
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e3dd544e_5cf47b38",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 2
@@ -100,6 +172,30 @@
       "writtenOn": "2024-09-23T21:06:34Z",
       "side": 1,
       "message": "out of curiosity, you prefer to have the output data such that `stats` gives you the \"average\" attempt index (by average, it ends up being a bunch of percentiles) and `hist` gives you as histogram bucket each attempt index?\n\nas opposed to have as a named dimension the attempt index (including the -1 for an error) and then a simpler FLEETWIDE_COUNTS report to get the total number of occurrences for attempt index?",
+      "range": {
+        "startLine": 984,
+        "startChar": 0,
+        "endLine": 1000,
+        "endChar": 22
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9696fa87_f056774b",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2024-10-04T18:06:02Z",
+      "side": 1,
+      "message": "hmm, we have been preferring the `UNIQUE_DEVICE_` reports to avoid the stats being skewed by one bad device emitting many events. for this metric (and many of the others) i ?think? we just need the `HISTOGRAMS` report, but we\u0027ve been including `STATS` as well in case we overlooked something.\n\nit seems very unlikely that a prod device would emit multiple of these events with the same system profile in the same day, so `FLEETWIDE_COUNTS` would probably also work, but the `MAX` local aggregation procedure also seems okay, because i think we are just interested in how many devices are taking multiple attempts to commit.\n\ni think we still prefer the unique-device-ness over the more granular data on each successful commit",
+      "parentUuid": "e3dd544e_5cf47b38",
       "range": {
         "startLine": 984,
         "startChar": 0,
