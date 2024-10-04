@@ -67,6 +67,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "959553c7_cecea882",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 971,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-10-04T21:26:26Z",
+      "side": 1,
+      "message": "so shouldn\u0027t we remove the -1 below?",
+      "parentUuid": "601dc8d3_9b7c39e0",
+      "range": {
+        "startLine": 971,
+        "startChar": 10,
+        "endLine": 971,
+        "endChar": 12
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "79076f8c_19f77906",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 2
@@ -161,6 +185,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "efcf0489_d51cfc0c",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 996,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-10-04T21:26:26Z",
+      "side": 1,
+      "message": "Cobalt will already give two extra buckets outside of the range.",
+      "parentUuid": "7c5b1c35_7b5299cc",
+      "range": {
+        "startLine": 996,
+        "startChar": 8,
+        "endLine": 996,
+        "endChar": 46
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e3dd544e_5cf47b38",
         "filename": "fuchsia/software_delivery/metrics.yaml",
         "patchSetId": 2
@@ -196,6 +244,30 @@
       "side": 1,
       "message": "hmm, we have been preferring the `UNIQUE_DEVICE_` reports to avoid the stats being skewed by one bad device emitting many events. for this metric (and many of the others) i ?think? we just need the `HISTOGRAMS` report, but we\u0027ve been including `STATS` as well in case we overlooked something.\n\nit seems very unlikely that a prod device would emit multiple of these events with the same system profile in the same day, so `FLEETWIDE_COUNTS` would probably also work, but the `MAX` local aggregation procedure also seems okay, because i think we are just interested in how many devices are taking multiple attempts to commit.\n\ni think we still prefer the unique-device-ness over the more granular data on each successful commit",
       "parentUuid": "e3dd544e_5cf47b38",
+      "range": {
+        "startLine": 984,
+        "startChar": 0,
+        "endLine": 1000,
+        "endChar": 22
+      },
+      "revId": "acc2c395c2c9f274b83c123a90dd4bed6ad73124",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a2ca2ca4_6c11e405",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1000,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-10-04T21:26:26Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "9696fa87_f056774b",
       "range": {
         "startLine": 984,
         "startChar": 0,
