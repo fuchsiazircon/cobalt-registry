@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c269317_5e08ab1e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2024-10-07T21:33:06Z",
+      "side": 1,
+      "message": "Hi Alexandre, could you please take a look for OWNERS\u0027 approval?",
+      "revId": "9a5e7f22654060d3ef8309bbdf08818b9de4be4b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
