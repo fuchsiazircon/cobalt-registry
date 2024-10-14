@@ -27,7 +27,7 @@ customers:
 
   # When adding new projects, also make sure to update the internal list of
   # Cobalt projects: go/cobalt-internal-registry-metadata
-  # Next project ID:  21
+  # Next project ID:  22
   projects:
 
 ################################################################################
