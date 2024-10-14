@@ -16,6 +16,23 @@
       "message": "Small consistency fix",
       "revId": "8ce9009c83a5fbfca2380e83b606156ddd768483",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "281b84cd_b3975dfd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-14T23:37:17Z",
+      "side": 1,
+      "message": "Thanks!",
+      "revId": "8ce9009c83a5fbfca2380e83b606156ddd768483",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
