@@ -240,5 +240,25 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2025/08/23"
 
+################################################################################
+# Power Broker Inspect VMO, used bytes
+################################################################################
+- id: 7
+  metric_name: power_broker_inspect_vmo_used_bytes
+  metric_type: INTEGER
+  metric_units: BYTES
+  metric_semantics: [DATA_SIZE]
+  reports:
+    - report_name: per_device_daily_max
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    expiration_date: "2025/10/18"
+    max_release_stage: GA
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,101,1000,1001,1002,1003]
