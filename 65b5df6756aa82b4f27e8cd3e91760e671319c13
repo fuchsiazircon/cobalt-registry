@@ -69,6 +69,24 @@
       "parentUuid": "51654979_2d3931c0",
       "revId": "65b5df6756aa82b4f27e8cd3e91760e671319c13",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "edfef410_d9b2ba74",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-18T21:16:43Z",
+      "side": 1,
+      "message": "\u003e We can also query the upper limit of observed max bytes, right?\n\nCobalt doesn\u0027t output the min and max values (I believe it\u0027s considered a privacy issue, but that predates me by a bit), but you will get the 1st and 99th percentiles. The full list of stats you\u0027ll get can be found in the `NumericStatsReportRow` [1].\n\n[1] https://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt/src/pb/report_row.proto;l\u003d190;drc\u003df8a157ede9c2287d1e6a88cc478da8329e0a9bda",
+      "parentUuid": "b63e0df3_c96f40e5",
+      "revId": "65b5df6756aa82b4f27e8cd3e91760e671319c13",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
