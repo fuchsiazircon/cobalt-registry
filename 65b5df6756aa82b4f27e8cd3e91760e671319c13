@@ -33,6 +33,24 @@
       "message": "basic idea - want to see the max bytes attained on a daily basis, roughly to know what % of devices hit max on a rolling basis. is this the right approach?",
       "revId": "65b5df6756aa82b4f27e8cd3e91760e671319c13",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "51654979_2d3931c0",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-18T20:48:33Z",
+      "side": 1,
+      "message": "Just to make sure we\u0027re on the same page: power broker has a predefined max number of bytes it\u0027s inspect VMO should use? And the goal of this report is to understand if whether devices are hitting this max?\n\nAnd sharing the context from my end, in case it helps us align. Each device will report the max value of bytes logged each day and the output are per-day statistics about the max values each device reports. In plain English an example of one row in the output would be \"the median of per-device max number of bytes used in Power Broker\u0027s inspect VMO across the fleet on October 18th\"",
+      "parentUuid": "e717be0e_d366bdfd",
+      "revId": "65b5df6756aa82b4f27e8cd3e91760e671319c13",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
