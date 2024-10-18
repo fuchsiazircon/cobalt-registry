@@ -16,6 +16,24 @@
       "message": "Anything else to fix up? I think I understand what I\u0027ll get out of this one, and it seems like a useful start.",
       "revId": "25ce120bb45867a44246cd12949fd6c930bc6b2a",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bebf2f44_aec69fa9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-18T22:16:55Z",
+      "side": 1,
+      "message": "(Sampler-side CL in fxr/1141015)",
+      "parentUuid": "0c6fdc7b_75f3970b",
+      "revId": "25ce120bb45867a44246cd12949fd6c930bc6b2a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
