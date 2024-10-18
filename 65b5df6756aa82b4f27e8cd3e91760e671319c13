@@ -51,6 +51,24 @@
       "parentUuid": "e717be0e_d366bdfd",
       "revId": "65b5df6756aa82b4f27e8cd3e91760e671319c13",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b63e0df3_c96f40e5",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 252,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-18T20:54:51Z",
+      "side": 1,
+      "message": "\"PB has a predefined max # of bytes in its inspect VMO\" - yes.\n\nAn example of one row, \"the median of per-device PB-inspect-VMO max bytes across the fleet on oct 18\" - yes. We can also query the upper limit of observed max bytes, right?\n\nThere are some other numbers I\u0027d like, but later. Like we can update the PB inspect VMO\u0027s max size, so eventually I\u0027ll want to plot \"% of vmo used\" as a ratio tracked, in a similar way to here. But that involves doing a bit of cobalt integration beyond Sampler. Ditto for \"PB inspect VMO, what is the shortest length of history it tracks on each device across the fleet each day?\" is a different query I\u0027d like to track.",
+      "parentUuid": "51654979_2d3931c0",
+      "revId": "65b5df6756aa82b4f27e8cd3e91760e671319c13",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
