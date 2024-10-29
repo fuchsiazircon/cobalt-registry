@@ -242,6 +242,9 @@ metric_definitions:
 
 ################################################################################
 # Power Broker Inspect VMO, used bytes
+#
+# Over 1 day, the maximum observed bytes used in Power Broker's Inspect VMO.
+# If it gets too large, we will fail to capture events.
 ################################################################################
 - id: 7
   metric_name: power_broker_inspect_vmo_used_bytes
@@ -257,7 +260,88 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
-    expiration_date: "2025/10/18"
+    expiration_date: "2025/11/05"
+    max_release_stage: GA
+
+################################################################################
+# Power Broker Inspect VMO, used fraction in fixed-point decimal with two
+# fractional digits. E.g., 5626 means 56.26%.
+#
+# Over 1 day, the maximum observed used ratio in Power Broker's Inspect VMO.
+# If it reaches 10000 (ie 100%), we will fail to capture events.
+# The values are truncated downward on the client.
+################################################################################
+- id: 8
+  metric_name: power_broker_inspect_vmo_used_per_ten_k
+  metric_type: INTEGER
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "per_ten_k"
+  metric_semantics: [DATA_SIZE]
+  reports:
+    - report_name: per_device_daily_max
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    expiration_date: "2025/11/05"
+    max_release_stage: GA
+
+################################################################################
+# Power Broker Inspect, capacity of power event buffer
+#
+# Over 1 day, the maximum buffer capacity observed in Power Broker's Inspect.
+# If we roll out a capacity increase, we want to observe its propagation.
+################################################################################
+- id: 9
+  metric_name: power_broker_inspect_event_buffer_capacity
+  metric_type: INTEGER
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "count"
+  metric_semantics: [DATA_SIZE]
+  reports:
+    - report_name: per_device_daily_min
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets:
+        linear:
+          floor: 1048576    # 1 MB
+          step_size: 262144 # 256 KB, Inspect's default vmo size
+          num_buckets: 100  # 25 MB of dynamic range, 1 MB - 26 MB
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_selection: SELECT_LAST
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    expiration_date: "2025/11/05"
+    max_release_stage: GA
+
+################################################################################
+# Power Broker Inspect, power event history duration
+#
+# Over 1 day, the minimum wall clock period captured by Power Broker's Inspect.
+# If it gets smaller, we will fail to capture earlier events of interest.
+# Measurement happens on Inspect sampling, a lazy node is inflated with the
+# device's current history duration when Inspect event buffer is at capacity.
+################################################################################
+- id: 10
+  metric_name: power_broker_inspect_event_history_duration
+  metric_type: INTEGER
+  metric_units: NANOSECONDS
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: per_device_daily_min
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MIN_PROCEDURE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    expiration_date: "2025/11/05"
     max_release_stage: GA
 
 # Deleted metric IDs that must not be reused.
