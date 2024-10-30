@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6987b921_066bdcc3",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-30T17:04:47Z",
+      "side": 1,
+      "message": "suggestion: fixed point decimal with 2 fractional digits.",
+      "range": {
+        "startLine": 267,
+        "startChar": 45,
+        "endLine": 267,
+        "endChar": 54
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "58b0f0c7_533b6310",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-30T17:04:47Z",
+      "side": 1,
+      "message": "I recommend documenting how truncation works, e.g. are values rounded up or down?",
+      "range": {
+        "startLine": 270,
+        "startChar": 63,
+        "endLine": 270,
+        "endChar": 64
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e4a62c3_eef138d2",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-30T17:04:47Z",
+      "side": 1,
+      "message": "For my context, will you elaborate why 2 decimal points of precision are needed? Without context it\u0027s hard to know if say 87.67% is more meaningful vs 87.7%?",
+      "range": {
+        "startLine": 270,
+        "startChar": 16,
+        "endLine": 270,
+        "endChar": 21
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f9f65112_4cf06075",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-30T17:04:47Z",
+      "side": 1,
+      "message": "suggestion: scaled_ten_k",
+      "range": {
+        "startLine": 273,
+        "startChar": 45,
+        "endLine": 273,
+        "endChar": 52
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67f58adf_5b6b47db",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-30T17:04:47Z",
+      "side": 1,
+      "message": "percent_scaled_10_k maybe?",
+      "range": {
+        "startLine": 276,
+        "startChar": 23,
+        "endLine": 276,
+        "endChar": 30
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48ffca85_b955921e",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-30T17:04:47Z",
+      "side": 1,
+      "message": "Based on the description it seems you want to know the # of devices that have a certain event buffer capacity (which will basically be equivalent to the # of devices with a build containing an updated buffer capacity)? What\u0027s the intent of picking UNIQUE_DEVICE_NUMERIC_STATS over say UNIQUE_DEVICE_COUNTS?",
+      "range": {
+        "startLine": 305,
+        "startChar": 19,
+        "endLine": 305,
+        "endChar": 46
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c687884b_d1f598de",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-30T17:04:47Z",
+      "side": 1,
+      "message": "Asking for context for myself :-)\n\nAIUI power broker is records different events in a fixed size buffer and the concern is whether events are being rolled out from the buffer? And to check this the goal is log the duration covered by the buffer to understand if it needs to be larger?",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
