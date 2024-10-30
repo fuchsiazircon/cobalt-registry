@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d827f552_8d339b2f",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 267,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-30T20:38:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "6987b921_066bdcc3",
+      "range": {
+        "startLine": 267,
+        "startChar": 45,
+        "endLine": 267,
+        "endChar": 54
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "58b0f0c7_533b6310",
@@ -70,6 +94,54 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "becd0068_07b233e3",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-30T20:38:28Z",
+      "side": 1,
+      "message": "Yes, I was working this out just the other day. With today\u0027s PB inspect VMO size (2.25 MB), 1 per cent is 23 KB, 1 per k is 2.3 KB, and 1 per ten k is 235 b of reporting precision. I figured 235 bytes is precise enough, and will still be useful enough even if VMO is increased to say 10 MB. But 2.3 KB of precision seemed too hazy.",
+      "parentUuid": "3e4a62c3_eef138d2",
+      "range": {
+        "startLine": 270,
+        "startChar": 16,
+        "endLine": 270,
+        "endChar": 21
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "afae9dc5_a0c44162",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 270,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-30T20:38:28Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "58b0f0c7_533b6310",
+      "range": {
+        "startLine": 270,
+        "startChar": 63,
+        "endLine": 270,
+        "endChar": 64
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f9f65112_4cf06075",
@@ -93,6 +165,47 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "650331bd_fcad3002",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-30T20:38:28Z",
+      "side": 1,
+      "message": "Would like to keep it if that\u0027s okay, for consistency from data sources.",
+      "parentUuid": "f9f65112_4cf06075",
+      "range": {
+        "startLine": 273,
+        "startChar": 45,
+        "endLine": 273,
+        "endChar": 52
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58961924_2057731f",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-30T20:38:28Z",
+      "side": 1,
+      "message": "s/pertenk/per_ten_k/\nper cphoenix suggestion",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "67f58adf_5b6b47db",
@@ -106,6 +219,30 @@
       "writtenOn": "2024-10-30T17:04:47Z",
       "side": 1,
       "message": "percent_scaled_10_k maybe?",
+      "range": {
+        "startLine": 276,
+        "startChar": 23,
+        "endLine": 276,
+        "endChar": 30
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "875facda_abbe46cc",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 276,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-30T20:38:28Z",
+      "side": 1,
+      "message": "An alternate word is \"permyriad\" but most people probably haven\u0027t encountered it. I for one haven\u0027t studied my Ancient Greek (μυριάς) to know \"myriad\" specifically means \"ten thousand\" in addition to \"countless many\"! There\u0027s no official SI terminology, but \"per ten k\" is the emoji codename for the \"0/000\" symbol, and during earlier code review, \"per ten k\" seemed to get across the idea better than \"permyriad\".",
+      "parentUuid": "67f58adf_5b6b47db",
       "range": {
         "startLine": 276,
         "startChar": 23,
@@ -139,6 +276,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "daa1a1da_7fe4d72c",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-30T20:38:28Z",
+      "side": 1,
+      "message": "Reading the commentary for UNIQUE_DEVICE_COUNTS, its input type is OCCURRENCE and here we\u0027re reporting types of INTEGER, and UNIQUE_DEVICE_NUMERIC_STATS seemed equipped to handle that type ... that\u0027s really where I started.",
+      "parentUuid": "48ffca85_b955921e",
+      "range": {
+        "startLine": 305,
+        "startChar": 19,
+        "endLine": 305,
+        "endChar": 46
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c687884b_d1f598de",
@@ -152,6 +313,24 @@
       "writtenOn": "2024-10-30T17:04:47Z",
       "side": 1,
       "message": "Asking for context for myself :-)\n\nAIUI power broker is records different events in a fixed size buffer and the concern is whether events are being rolled out from the buffer? And to check this the goal is log the duration covered by the buffer to understand if it needs to be larger?",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f732599a_2263d898",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-30T20:38:28Z",
+      "side": 1,
+      "message": "Yeah events are definitely getting rolled out from the buffer. Yesterday I saw the buffer can cover ~10 minutes of history, but changes in usage of Power Framework can significantly increase the number of events logged into the buffer, which would decrease its usable history. This happened not long ago, when the buffer was 512 events - it was okay in May but by September we were losing data in a test where the suspend happened only ~2 minutes ago. The idea is to be transparent about how much usable history each device\u0027s buffer is giving us. If it dips a lot, that\u0027s a signal to increase the buffer, and maybe a larger engineering signal that we need to re-engineer the storage format for better space efficiency.",
+      "parentUuid": "c687884b_d1f598de",
       "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
