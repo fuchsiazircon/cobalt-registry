@@ -206,6 +206,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bd95c1f7_1ff5e860",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-31T20:19:03Z",
+      "side": 1,
+      "message": "Ack",
+      "parentUuid": "650331bd_fcad3002",
+      "range": {
+        "startLine": 273,
+        "startChar": 45,
+        "endLine": 273,
+        "endChar": 52
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "67f58adf_5b6b47db",
@@ -302,6 +326,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f5ab5421_890385cc",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-31T20:19:03Z",
+      "side": 1,
+      "message": "Ah sorry, was thinking of UNIQUE_DEVICE_HISTOGRAMS where you\u0027d get a histograms where the bucket label is the range of min values and the bucket count is the # of devices with a min in that range.\n\nFeel free to resolve this if NUMERIC_STATS are still what you\u0027re looking for :-)",
+      "parentUuid": "daa1a1da_7fe4d72c",
+      "range": {
+        "startLine": 305,
+        "startChar": 19,
+        "endLine": 305,
+        "endChar": 46
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c687884b_d1f598de",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
@@ -331,6 +379,24 @@
       "side": 1,
       "message": "Yeah events are definitely getting rolled out from the buffer. Yesterday I saw the buffer can cover ~10 minutes of history, but changes in usage of Power Framework can significantly increase the number of events logged into the buffer, which would decrease its usable history. This happened not long ago, when the buffer was 512 events - it was okay in May but by September we were losing data in a test where the suspend happened only ~2 minutes ago. The idea is to be transparent about how much usable history each device\u0027s buffer is giving us. If it dips a lot, that\u0027s a signal to increase the buffer, and maybe a larger engineering signal that we need to re-engineer the storage format for better space efficiency.",
       "parentUuid": "c687884b_d1f598de",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0c8bdf3b_c20ad94e",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-31T20:19:03Z",
+      "side": 1,
+      "message": "Thanks for clarifying, I recommend clarifying when this is measured, e.g. on each event or on each event when the buffer is at capacity, in the comment.",
+      "parentUuid": "f732599a_2263d898",
       "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
