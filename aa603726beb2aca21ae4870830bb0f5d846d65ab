@@ -350,6 +350,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "f666bdf6_9631b76b",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-31T20:24:37Z",
+      "side": 1,
+      "message": "Ohh nice. That might actually fit better, I\u0027ll read up again, hold on.",
+      "parentUuid": "f5ab5421_890385cc",
+      "range": {
+        "startLine": 305,
+        "startChar": 19,
+        "endLine": 305,
+        "endChar": 46
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c687884b_d1f598de",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 1
@@ -397,6 +421,24 @@
       "side": 1,
       "message": "Thanks for clarifying, I recommend clarifying when this is measured, e.g. on each event or on each event when the buffer is at capacity, in the comment.",
       "parentUuid": "f732599a_2263d898",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af88dbe7_6dabe1a1",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-10-31T20:24:37Z",
+      "side": 1,
+      "message": "It\u0027s a lazy node, so measurement happens on the act of inspect sampling. I\u0027ll add a line.",
+      "parentUuid": "0c8bdf3b_c20ad94e",
       "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
