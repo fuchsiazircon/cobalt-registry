@@ -441,6 +441,24 @@
       "parentUuid": "0c8bdf3b_c20ad94e",
       "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c20c2ae_b7e181fd",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-10-31T20:28:40Z",
+      "side": 1,
+      "message": "Will data be reported if the buffer isn\u0027t at capacity? IIUC a sequence of a few events over a short period when the buffer is empty would look bad from a duration perspective, but is actually fine because adding events will only ever increase the buffer\u0027s duration as opposed to potentially shrinking it.",
+      "parentUuid": "af88dbe7_6dabe1a1",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
