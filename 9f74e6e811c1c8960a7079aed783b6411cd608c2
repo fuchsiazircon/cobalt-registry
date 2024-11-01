@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33e2de7c_cd3b4a4b",
+        "filename": "fuchsia/fuchsia_system_metrics/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 10,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-11-01T23:52:36Z",
+      "side": 1,
+      "message": "when the device is unsuspended",
+      "range": {
+        "startLine": 10,
+        "startChar": 15,
+        "endLine": 10,
+        "endChar": 73
+      },
+      "revId": "9f74e6e811c1c8960a7079aed783b6411cd608c2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
