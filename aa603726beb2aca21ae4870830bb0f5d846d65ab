@@ -519,6 +519,24 @@
       "parentUuid": "2d836fd3_fb0c8202",
       "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "392200fa_30b87a24",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-11-01T17:11:10Z",
+      "side": 1,
+      "message": "\u003e I could add another Inspect field, \"at_capacity_history_duration_ns\" that gives \"infinity\" (say, u64::max) below capacity, and matches the value of \"history_duration_ns\" when at capacity. Would that work?\n\nIt would! Alternatively you could omit at_capacity_history_duration_ns when not at capacity, but regardless both approaches are same sides of the same coin that are the best approach.",
+      "parentUuid": "5daa77c3_71f69720",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "93ec9992_b788a426",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 308,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-11-01T17:11:10Z",
+      "side": 1,
+      "message": "nit: remove `local_aggregation`, it\u0027s not a ReportDefinition field",
+      "revId": "ca76425dbc9f18b23e7b6a282eca2e331a7b491a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b251328_423dc2b6",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 317,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-11-01T17:11:10Z",
+      "side": 1,
+      "message": "Calling out that with `SELECT_LAST` that decreasing the buffer capacity across versions could result in a the old versions capacity being reported in the day of an update.\n\n`REPORT_ALL` would mitigate this with the caveat that a device could contribute data to multiple system profiles and the total device count can\u0027t be computed from this report, only the count of devices on each version.",
+      "range": {
+        "startLine": 317,
+        "startChar": 32,
+        "endLine": 317,
+        "endChar": 43
+      },
+      "revId": "ca76425dbc9f18b23e7b6a282eca2e331a7b491a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
