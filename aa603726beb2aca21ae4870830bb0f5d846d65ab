@@ -372,6 +372,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "bcf891ed_70b5629d",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 305,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-11-01T05:07:37Z",
+      "side": 1,
+      "message": "Let\u0027s try the histogram gadget.",
+      "parentUuid": "f666bdf6_9631b76b",
+      "range": {
+        "startLine": 305,
+        "startChar": 19,
+        "endLine": 305,
+        "endChar": 46
+      },
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c687884b_d1f598de",
@@ -456,6 +480,24 @@
       "writtenOn": "2024-10-31T20:28:40Z",
       "side": 1,
       "message": "Will data be reported if the buffer isn\u0027t at capacity? IIUC a sequence of a few events over a short period when the buffer is empty would look bad from a duration perspective, but is actually fine because adding events will only ever increase the buffer\u0027s duration as opposed to potentially shrinking it.",
+      "parentUuid": "af88dbe7_6dabe1a1",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d836fd3_fb0c8202",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-11-01T05:07:37Z",
+      "side": 1,
+      "message": "Done",
       "parentUuid": "af88dbe7_6dabe1a1",
       "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
