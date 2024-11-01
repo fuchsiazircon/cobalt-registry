@@ -501,6 +501,24 @@
       "parentUuid": "af88dbe7_6dabe1a1",
       "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5daa77c3_71f69720",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-11-01T05:24:17Z",
+      "side": 1,
+      "message": "Oh, realized I missed your latest comment. That\u0027s an interesting point! We\u0027ll see below-capacity only early after boot. After that, it\u0027ll quickly reach capacity and start dropping the earliest events. But I think you\u0027re saying, if a boot event happened during the 1-day window, and the sampler happened to see a very early point in time where the duration was quite short, it\u0027ll just report that number against any other sample during the window due to the MIN_PROCEDURE directive. And that would work against our intent.\n\nA custom Cobalt client can massage away any rough edges. But Sampler is quite nice to use, let\u0027s see if we still can. The \"history_duration_ns\" field is useful in its own right, to quickly scan and see how long we\u0027ve measured. But I could add another Inspect field, \"at_capacity_history_duration_ns\" that gives \"infinity\" (say, u64::max) below capacity, and matches the value of \"history_duration_ns\" when at capacity. Would that work?",
+      "parentUuid": "2d836fd3_fb0c8202",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
