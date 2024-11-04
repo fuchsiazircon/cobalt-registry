@@ -7,7 +7,9 @@ metric_definitions:
 #####################################################################
 # fuchsia_up_ping
 #
-# Periodically, we log one or more of the following events:
+# Periodically when the device is unsuspended, we log one or more of the
+# following events:
+#
 # - Up, if the device is up at all
 # - UpOneMinute, if the device has been up for at least one minute
 # - UpTenMInutes, if the device has been up for at lest ten minutes
@@ -17,6 +19,9 @@ metric_definitions:
 # It is not the case, for example, that UpOneMinute is only logged once
 # when the device has been up for one minute. The intention is that this
 # metric be used with local daily aggregation.
+#
+# The duration logged is in terms of the boot timeline, which includes time
+# during suspension.
 #####################################################################
 - id: 101
   metric_name: fuchsia_up_ping_migrated
@@ -185,9 +190,12 @@ metric_definitions:
 #####################################################################
 # fuchsia_uptime
 #
-# Once per hour, we check the time since the system metrics daemon
+# Once per monotonic hour, we check the time since the system metrics daemon
 # started, and send the uptime in hours (rounded down to the nearest
 # hour from the true uptime).
+#
+# The duration logged is in terms of the boot timeline, which includes time
+# during suspension.
 #####################################################################
 - id: 106
   metric_name: fuchsia_uptime_migrated
@@ -307,8 +315,12 @@ metric_definitions:
 ################################################################################
 # Active Time
 #
-# Every 15 minutes we report the number of seconds the device has been active since the last log.
-# This will allow us to understand the daily active usage of our devices.
+# Every 15 monotonic minutes we report the number of seconds the device has been
+# active since the last log. This will allow us to understand the daily active
+# usage of our devices.
+#
+# The duration logged is in terms of the boot timeline, which includes time
+# during suspension.
 ################################################################################
 - id: 114
   metric_name: active_time
