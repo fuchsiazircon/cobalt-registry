@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3cb4cdcd_78ce67f8",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 328,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2024-11-05T15:01:33Z",
+      "side": 1,
+      "message": "suggestion: with it\u0027s at capacity",
+      "range": {
+        "startLine": 328,
+        "startChar": 35,
+        "endLine": 328,
+        "endChar": 36
+      },
+      "revId": "130a2a98f9d02ef6df7c5e293999699e37c95a6a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
