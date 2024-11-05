@@ -555,6 +555,24 @@
       "parentUuid": "392200fa_30b87a24",
       "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33debbab_3c02b2b9",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 320,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2024-11-05T02:03:51Z",
+      "side": 1,
+      "message": "fxr/1151036 has the codez\nfxr/1147252 uses the codez",
+      "parentUuid": "ceb75a30_4ab2031d",
+      "revId": "aa603726beb2aca21ae4870830bb0f5d846d65ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
