@@ -3081,6 +3081,65 @@ metric_definitions:
             step_size: 1
       <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
 
+################################################################################
+# Power state at suspend time
+#
+# Logs the power setting for the PHYs at suspend time, to analyze whether
+# devices are entering suspension with undesired power settings.This metric
+# assumes there's either only a single PHY, or that they all share the same
+# power level.
+################################################################################
+- id: 4068
+  metric_name: power_level_at_suspend
+  metric_dimensions:
+    - dimension: power_level
+      event_codes:
+        0: Unknown
+        1: Disconnected
+        2: SuspendMode
+        3: PowerSaveMode
+        4: HighPerformanceMode
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 50
+          step_size: 5
+
+################################################################################
+# Ambiguous demand for power level
+#
+# Logged when a policy layer makes an ambiguous or unserviceable demand for a
+# power level.
+################################################################################
+- id: 4069
+  metric_name: unclear_power_level_demand
+  metric_dimensions:
+    - dimension: reason
+      event_codes:
+        0: Unknown
+        1: PowerSaveRequestedWhileSuspendModeEnabled
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_count
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - id: 2
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 101
+          step_size: 1
+
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
 ##################################################
