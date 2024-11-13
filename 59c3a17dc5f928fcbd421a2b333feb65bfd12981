@@ -22,6 +22,30 @@
       },
       "revId": "59c3a17dc5f928fcbd421a2b333feb65bfd12981",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a101332d_fca18f5b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1800,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-11-13T14:48:48Z",
+      "side": 1,
+      "message": "\u003e And then for the reports, define/use reports under occurrence_metric_template\n\nI don\u0027t think we want to define these reports in occurrence_metric_template, because: \n\n- `detailed_occurrence_metric_template__default_report_11` and `21`: these are 1d/7d unique device counts with AT_LEAST_ONCE aggregation, which are a subset of the info available from `occurrence_metric_template__report_device_[daily/weekly]_occurrence_histograms`. Therefore, I wouldn\u0027t want to define them within `occurrence_metric_template_` -- I think they\u0027re effectively obsolete, but in this CL I don\u0027t want to change any of the existing reports\n- `detailed_occurrence_metric_template__default_report_13` and `23`: 1d/7d unique device counts with MOST_COMMON aggregation. I think this aggregation is fairly niche and not that useful, and I don\u0027t think we should encourage its use by defining it in `occurrence_metric_template_`. But I don\u0027t want to remove this report in this CL\n\nFor `detailed_occurrence_metric_template__default_report_1`: you\u0027re right that this is the same as `occurrence_metric_template__report_fleetwide_occurrence_counts`, but if I keep the other 4 `detailed_` I think it makes sense to keep this one too. \n\nWDYT?",
+      "parentUuid": "2adbfece_b9132fd4",
+      "range": {
+        "startLine": 1788,
+        "startChar": 0,
+        "endLine": 1800,
+        "endChar": 0
+      },
+      "revId": "59c3a17dc5f928fcbd421a2b333feb65bfd12981",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
