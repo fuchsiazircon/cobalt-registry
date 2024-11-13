@@ -46,6 +46,30 @@
       },
       "revId": "6783af86a7e5057fff29f4d71e2442d403dbb4fa",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6f895578_fb1bd327",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3114,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-11-13T21:06:08Z",
+      "side": 1,
+      "message": "Could you add a comment that this metric is for quantifying how often suspension happens at \"unexpected\" power level.",
+      "parentUuid": "2b253d0d_1f0eebf5",
+      "range": {
+        "startLine": 3106,
+        "startChar": 0,
+        "endLine": 3114,
+        "endChar": 0
+      },
+      "revId": "6783af86a7e5057fff29f4d71e2442d403dbb4fa",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
