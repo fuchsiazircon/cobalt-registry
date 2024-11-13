@@ -22,6 +22,30 @@
       },
       "revId": "6783af86a7e5057fff29f4d71e2442d403dbb4fa",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b253d0d_1f0eebf5",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3114,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-11-13T15:02:33Z",
+      "side": 1,
+      "message": "This report is to check how often device go into suspend with an \"unexpected\" power level. On this product, we expect that devices always are in `PsModeUltraLowPower` when suspension happens. If they are not, that is a bug that we can raise to the higher layer teams",
+      "parentUuid": "ba2bfc1b_ca62fd70",
+      "range": {
+        "startLine": 3106,
+        "startChar": 0,
+        "endLine": 3114,
+        "endChar": 0
+      },
+      "revId": "6783af86a7e5057fff29f4d71e2442d403dbb4fa",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
