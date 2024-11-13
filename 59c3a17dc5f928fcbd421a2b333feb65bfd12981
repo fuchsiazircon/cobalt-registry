@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2adbfece_b9132fd4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1800,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-11-13T01:09:09Z",
+      "side": 1,
+      "message": "To avoid mixing templates, could you use the `occurrence_metric_template__metric_portion` instead (even if it\u0027s the same)? And then for the reports, define/use reports under `occurrence_metric_template`.",
+      "range": {
+        "startLine": 1788,
+        "startChar": 0,
+        "endLine": 1800,
+        "endChar": 0
+      },
+      "revId": "59c3a17dc5f928fcbd421a2b333feb65bfd12981",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
