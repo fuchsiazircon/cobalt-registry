@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "15ecb3af_a52fb845",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 749,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-11-13T21:32:07Z",
+      "side": 1,
+      "message": "Could you add a comment here that:\n1. This template is obsolete\n2. New metrics should use `occurrence_metric_template`\n3. The reports under this template are compatible with `occurrence_metric_template`. However, only existing metrics that already had these reports should use them.",
+      "revId": "f57c0dd7e3e86536e05548832c6709e0c4619950",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b7873134_82eda46a",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1788,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-11-13T21:32:07Z",
+      "side": 1,
+      "message": "Use `*occurrence_metric_template__metric_portion` instead (here and other places in this CL)",
+      "revId": "f57c0dd7e3e86536e05548832c6709e0c4619950",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

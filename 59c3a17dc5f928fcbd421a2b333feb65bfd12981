@@ -46,6 +46,30 @@
       },
       "revId": "59c3a17dc5f928fcbd421a2b333feb65bfd12981",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "18a823e7_f5e6e4cb",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1800,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2024-11-13T21:32:07Z",
+      "side": 1,
+      "message": "I think it\u0027s okay to define these reports as part of the `occurrence_metric_template`, as the template is intended to define the superset of reports that we can use.\n\nNevertheless, your current CL is much cleaner. The intention of restricting templates from being mixed is to make it easier to review CLs. In that spirit, it\u0027s likely sufficient to add a comment at the template definition to say that `detailed_occurrence_metric_template` and `occurrence_metric_template` definitions are compatible with each other.\n\nI have added comments at the places I would like to see changes. I\u0027ll resolve this thread, but if you don\u0027t agree with the approach, you can reopen this one.",
+      "parentUuid": "a101332d_fca18f5b",
+      "range": {
+        "startLine": 1788,
+        "startChar": 0,
+        "endLine": 1800,
+        "endChar": 0
+      },
+      "revId": "59c3a17dc5f928fcbd421a2b333feb65bfd12981",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
