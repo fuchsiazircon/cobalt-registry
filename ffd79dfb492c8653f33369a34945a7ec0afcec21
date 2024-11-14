@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "98672e28_3f3f0457",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2024-11-14T20:49:59Z",
+      "side": 1,
+      "message": "this is a case \"I wish we could see the final proto to make sure we got the yaml anchors right\" :-)",
+      "revId": "ffd79dfb492c8653f33369a34945a7ec0afcec21",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
