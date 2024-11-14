@@ -738,6 +738,12 @@ metric_definitions:
   reports:
     - *device_one_daily_occurrence_metric_template__default_report_2
 
+
+# OBSOLETE. Prefer occurrence_metric_template__metric_portion for new metrics,
+# which provides fleetwide histograms. However, it doesn't provide a
+# SELECT_MOST_COMMON aggregation, because we've generally found it to be
+# only useful in a small number of very specific cases.
+#
 # Setup for occurrence metrics with one or more dimensions, that produce not
 # just FLEETWISE_OCCURRENCE_COUNTS report but also various device counts
 # reports. Device counts reports are generated with the permutation of:
@@ -747,6 +753,7 @@ metric_definitions:
 # This template may be used with metric dimensions.
 - id: 910
   metric_name: detailed_occurrence_metric_template
+  # OBSOLETE, see above.
   <<: &detailed_occurrence_metric_template
     <<: &detailed_occurrence_metric_template__metric_portion
       metric_type: OCCURRENCE
@@ -754,6 +761,9 @@ metric_definitions:
       <<: *ga_release_metadata
     deleted_report_ids: [10, 12, 20, 22]
     reports:
+      # OBSOLETE, see above. These reports should only be used for existing
+      # metrics. If needed, they are compatible with and can be used
+      # alongside the reports in occurrence_metric_template.
       - &detailed_occurrence_metric_template__default_report_1
         id: 1
         report_name: fleetwide_occurrence_counts
@@ -1770,11 +1780,8 @@ metric_definitions:
 # Disconnect breakdown by reason code
 #
 # Whenever client sees a disconnect, log the reason code and its source.
-#
-# Replacement for metric 400, but logged in Policy instead of wlanstack.
 ################################################################################
-- <<: *detailed_occurrence_metric_template
-  id: 4005
+- id: 4005
   metric_name: disconnect_breakdown_by_reason_code
   metric_dimensions:
     - &disconnect_reasons_dim
@@ -1788,6 +1795,35 @@ metric_definitions:
         0: user
         1: mlme
         2: ap
+  <<: *occurrence_metric_template__metric_portion
+  # This metric was previously defined using the
+  # `detailed_occurrence_metric_template`, however we now wish to add histograms
+  # using the more recent `occurrence_metric_template`. Therefore, elements of
+  # both are mixed for this metric.
+  deleted_report_ids: [10, 12, 20, 22]
+  reports:
+    - *detailed_occurrence_metric_template__default_report_1
+    - *detailed_occurrence_metric_template__default_report_11
+    - *detailed_occurrence_metric_template__default_report_13
+    - *detailed_occurrence_metric_template__default_report_21
+    - *detailed_occurrence_metric_template__default_report_23
+    # Above this are the existing detailed_occurrence_metric_template reports,
+    # and below are reports that use occurrence_metric_template.
+    - id: 50
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        &exponential_base2plus1_0_to_1025_int_buckets
+          exponential:
+            floor: 0
+            initial_step: 1
+            step_multiplier: 2
+            num_buckets: 10
+    - id: 51
+      report_name: device_weekly_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
 
 ################################################################################
 # Disconnect breakdown by primary channel
@@ -1830,13 +1866,36 @@ metric_definitions:
 #
 # When a client makes a connection attempt, log the status code.
 ################################################################################
-- <<: *detailed_occurrence_metric_template
-  id: 4008
+- id: 4008
   metric_name: connect_attempt_breakdown_by_status_code
   metric_dimensions:
     - &status_code_dim
       dimension: status_code
       max_event_code: 1000
+  <<: *occurrence_metric_template__metric_portion
+  # This metric was previously defined using the
+  # `detailed_occurrence_metric_template`, however we now wish to add histograms
+  # using the more recent `occurrence_metric_template`. Therefore, elements of
+  # both are mixed for this metric.
+  deleted_report_ids: [10, 12, 20, 22]
+  reports:
+    - *detailed_occurrence_metric_template__default_report_1
+    - *detailed_occurrence_metric_template__default_report_11
+    - *detailed_occurrence_metric_template__default_report_13
+    - *detailed_occurrence_metric_template__default_report_21
+    - *detailed_occurrence_metric_template__default_report_23
+    # Above this are the existing detailed_occurrence_metric_template reports,
+    # and below are reports that use occurrence_metric_template.
+    - id: 50
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
+    - id: 51
+      report_name: device_weekly_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
 
 ################################################################################
 # Connect attempt on normal device breakdown by status code
@@ -1845,11 +1904,34 @@ metric_definitions:
 # does, log all the status code of all the connection attempts it has made
 # that day.
 ################################################################################
-- <<: *detailed_occurrence_metric_template
-  id: 4009
+- id: 4009
   metric_name: connect_attempt_on_normal_device_breakdown_by_status_code
   metric_dimensions:
     - *status_code_dim
+  <<: *occurrence_metric_template__metric_portion
+  # This metric was previously defined using the
+  # `detailed_occurrence_metric_template`, however we now wish to add histograms
+  # using the more recent `occurrence_metric_template`. Therefore, elements of
+  # both are mixed for this metric.
+  deleted_report_ids: [10, 12, 20, 22]
+  reports:
+    - *detailed_occurrence_metric_template__default_report_1
+    - *detailed_occurrence_metric_template__default_report_11
+    - *detailed_occurrence_metric_template__default_report_13
+    - *detailed_occurrence_metric_template__default_report_21
+    - *detailed_occurrence_metric_template__default_report_23
+    # Above this are the existing detailed_occurrence_metric_template reports,
+    # and below are reports that use occurrence_metric_template.
+    - id: 50
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
+    - id: 51
+      report_name: device_weekly_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
 
 ################################################################################
 # Connect attempt on bad device breakdown by status code
@@ -1858,11 +1940,34 @@ metric_definitions:
 # does, log all the status code of all the connection attempts it has made
 # that day.
 ################################################################################
-- <<: *detailed_occurrence_metric_template
-  id: 4010
+- id: 4010
   metric_name: connect_attempt_on_bad_device_breakdown_by_status_code
   metric_dimensions:
     - *status_code_dim
+  <<: *occurrence_metric_template__metric_portion
+  # This metric was previously defined using the
+  # `detailed_occurrence_metric_template`, however we now wish to add histograms
+  # using the more recent `occurrence_metric_template`. Therefore, elements of
+  # both are mixed for this metric.
+  deleted_report_ids: [10, 12, 20, 22]
+  reports:
+    - *detailed_occurrence_metric_template__default_report_1
+    - *detailed_occurrence_metric_template__default_report_11
+    - *detailed_occurrence_metric_template__default_report_13
+    - *detailed_occurrence_metric_template__default_report_21
+    - *detailed_occurrence_metric_template__default_report_23
+    # Above this are the existing detailed_occurrence_metric_template reports,
+    # and below are reports that use occurrence_metric_template.
+    - id: 50
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
+    - id: 51
+      report_name: device_weekly_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+      int_buckets:
+        *exponential_base2plus1_0_to_1025_int_buckets
 
 ################################################################################
 # Successful connect breakdown by user wait time
@@ -3281,12 +3386,7 @@ metric_definitions:
       report_name: device_daily_occurrence_histogram
       <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
       int_buckets:
-        &exponential_base2plus1_0_to_1025_int_buckets
-          exponential:
-            floor: 0
-            initial_step: 1
-            step_multiplier: 2
-            num_buckets: 10
+        *exponential_base2plus1_0_to_1025_int_buckets
 
 ################################################################################
 # Unique device histogram of manual FIDL connect requests that occur shortly
