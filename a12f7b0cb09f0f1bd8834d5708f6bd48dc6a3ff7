@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b51f53b5_622d584b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63134
+      },
+      "writtenOn": "2024-11-14T18:43:59Z",
+      "side": 1,
+      "message": "Seems good to me but adding Alex for a more trustworthy review 😊",
+      "revId": "a12f7b0cb09f0f1bd8834d5708f6bd48dc6a3ff7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8ce28c5c_900f31fb",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 3119,
+      "author": {
+        "id": 63134
+      },
+      "writtenOn": "2024-11-14T18:43:59Z",
+      "side": 1,
+      "message": "`Logged when a`?",
+      "range": {
+        "startLine": 3119,
+        "startChar": 2,
+        "endLine": 3119,
+        "endChar": 10
+      },
+      "revId": "a12f7b0cb09f0f1bd8834d5708f6bd48dc6a3ff7",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
