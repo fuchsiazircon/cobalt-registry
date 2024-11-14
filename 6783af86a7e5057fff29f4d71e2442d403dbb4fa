@@ -70,6 +70,30 @@
       },
       "revId": "6783af86a7e5057fff29f4d71e2442d403dbb4fa",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9356978e_4632b88d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3114,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-11-14T16:54:21Z",
+      "side": 1,
+      "message": "Done. Note that I\u0027ve also changed the level to match the levels in code at http://fxrev.dev/1137358\n\nAdding Thomas as owner in addition to Kiet for WLAN.",
+      "parentUuid": "6f895578_fb1bd327",
+      "range": {
+        "startLine": 3106,
+        "startChar": 0,
+        "endLine": 3114,
+        "endChar": 0
+      },
+      "revId": "6783af86a7e5057fff29f4d71e2442d403dbb4fa",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
