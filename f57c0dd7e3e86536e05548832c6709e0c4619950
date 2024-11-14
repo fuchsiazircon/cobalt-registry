@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2d5c86eb_30ad63ae",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 749,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-11-14T16:52:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "15ecb3af_a52fb845",
+      "revId": "f57c0dd7e3e86536e05548832c6709e0c4619950",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "b7873134_82eda46a",
@@ -31,6 +49,24 @@
       "writtenOn": "2024-11-13T21:32:07Z",
       "side": 1,
       "message": "Use `*occurrence_metric_template__metric_portion` instead (here and other places in this CL)",
+      "revId": "f57c0dd7e3e86536e05548832c6709e0c4619950",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cf5c62e0_0ad973ff",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 1788,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-11-14T16:52:04Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "b7873134_82eda46a",
       "revId": "f57c0dd7e3e86536e05548832c6709e0c4619950",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
