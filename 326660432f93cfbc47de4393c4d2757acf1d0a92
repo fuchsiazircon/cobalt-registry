@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4027a2a1_cb8a2264",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2024-11-14T16:52:31Z",
+      "side": 1,
+      "message": "Adding Francois as owner in addition to Kiet for WLAN",
+      "revId": "326660432f93cfbc47de4393c4d2757acf1d0a92",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
