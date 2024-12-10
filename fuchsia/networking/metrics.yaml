@@ -668,6 +668,40 @@ metric_definitions:
           step_multiplier: 2
 
 ###############################################################################
+# conntrack_num_entries
+#
+# The current number of connections currently being tracked by conntrack.
+###############################################################################
+- id: 43
+  metric_name: conntrack_num_entries
+  metric_type: INTEGER
+  metric_units_other: "entries"
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2025/03/01"
+  metric_dimensions:
+    - dimension: ip_version
+      event_codes:
+        4: ipv4
+        6: ipv6
+  reports:
+    - report_name: per_device_histograms_1day
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 16
+          initial_step: 10
+          step_multiplier: 2
+
+###############################################################################
 # netstack migration metrics
 #
 # These metrics are extracted by sampler config from the stack migration
