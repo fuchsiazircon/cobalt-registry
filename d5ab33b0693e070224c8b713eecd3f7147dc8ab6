@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f6cca139_2c13bb99",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 212,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2025-01-06T21:42:22Z",
+      "side": 1,
+      "message": "fwiw I feel like the TODO ends up being less helpful than without it. it\u0027s good that we are tracking somewhere \"let\u0027s clean up everything related to the migration\", but here the comment is going to be there for a couple of years and it makes reading the list of reasons harder imo. I wouldn\u0027t have it.",
+      "range": {
+        "startLine": 211,
+        "startChar": 0,
+        "endLine": 212,
+        "endChar": 38
+      },
+      "revId": "d5ab33b0693e070224c8b713eecd3f7147dc8ab6",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
