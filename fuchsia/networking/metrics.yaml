@@ -32,7 +32,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -46,7 +46,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -71,14 +71,14 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: sockets_created_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -103,14 +103,14 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: sockets_destroyed_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -137,7 +137,7 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -164,7 +164,7 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -191,7 +191,7 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -218,7 +218,7 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -255,7 +255,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -269,7 +269,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -295,14 +295,14 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: tcp_connections_closed_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -328,14 +328,14 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: tcp_connections_reset_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -361,14 +361,14 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: tcp_connections_timed_out_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -403,7 +403,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: dhcp_v6_configuration_7_day_actives
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
@@ -411,7 +411,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_7_DAYS
       local_aggregation_procedure: AT_LEAST_ONCE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
 ###############################################################################
 # available_dynamic_ipv6_address_config
@@ -438,13 +438,13 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: available_dynamic_ipv6_address_config_7_day_actives
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_7_DAYS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
 
 ###############################################################################
@@ -526,7 +526,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 1
@@ -559,7 +559,7 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -593,7 +593,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -626,7 +626,7 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -659,7 +659,7 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -693,7 +693,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       int_buckets:
         exponential:
           floor: 0
@@ -734,7 +734,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_FIRST
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
 ###############################################################################
 # stack_migration_automated_setting
@@ -762,7 +762,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_FIRST
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
 ###############################################################################
 # stack_migration_current_boot
@@ -789,7 +789,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: SELECT_FIRST
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,23,24,25,27]

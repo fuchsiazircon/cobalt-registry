@@ -59,13 +59,13 @@ metric_definitions:
           step_multiplier: 2
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: device_stats
       id: 2
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: fleet_histogram
       id: 3
       report_type: HOURLY_VALUE_HISTOGRAMS
@@ -77,12 +77,12 @@ metric_definitions:
           initial_step: 1
           step_multiplier: 2
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: fleet_stats
       id: 4
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/10/23"
@@ -114,7 +114,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: device_histogram
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -127,13 +127,13 @@ metric_definitions:
           step_multiplier: 2
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: device_stats
       id: 3
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: fleet_histogram
       id: 4
       report_type: HOURLY_VALUE_HISTOGRAMS
@@ -145,12 +145,12 @@ metric_definitions:
           initial_step: 1
           step_multiplier: 2
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: fleet_stats
       id: 5
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/10/23"
@@ -194,7 +194,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/10/23"

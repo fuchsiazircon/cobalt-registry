@@ -58,7 +58,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
   meta_data:
     max_release_stage: GA
@@ -84,7 +84,7 @@ metric_definitions:
           floor: 0
           num_buckets: 50       # Up to 5 seconds
           step_size: 100000     # 100ms
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
   meta_data:
     max_release_stage: GA
@@ -110,7 +110,7 @@ metric_definitions:
           floor: 0
           num_buckets: 20       # Up to 1 hour
           step_size: 300000000  # 5 minutes
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
   meta_data:
     max_release_stage: GA
@@ -156,7 +156,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
   meta_data:
     max_release_stage: GA
@@ -184,7 +184,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_MEANS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
   meta_data:
     max_release_stage: GA
@@ -236,7 +236,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: per_device_counts
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -250,13 +250,13 @@ metric_definitions:
           num_buckets: 32
           initial_step: 1
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: per_device_statistics
       id: 3
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
   meta_data:
     max_release_stage: GA
