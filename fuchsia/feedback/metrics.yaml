@@ -208,6 +208,7 @@ metric_definitions:
         17: RetrySystemUpdate
         18: ZbiSwap
         19: RootJobTermination
+        20: NetstackMigration
   reports:
       #####################################################################
       # histogram
