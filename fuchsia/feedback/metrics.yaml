@@ -208,6 +208,9 @@ metric_definitions:
         17: RetrySystemUpdate
         18: ZbiSwap
         19: RootJobTermination
+        # TODO(https://fxbug.dev/42081574): Remove this reason once Netstack2 is
+        # fully migrated to Netstack3.
+        20: NetstackMigration
   reports:
       #####################################################################
       # histogram
