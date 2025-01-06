@@ -33,7 +33,7 @@ metric_definitions:
     - report_name: thermal_limit_result_count
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       privacy_mechanism: DE_IDENTIFICATION
     - report_name: thermal_limit_result_unique_devices_1_day
       id: 2
@@ -86,7 +86,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/03/22"

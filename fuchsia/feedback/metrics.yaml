@@ -34,7 +34,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/10/01"
@@ -85,7 +85,7 @@ metric_definitions:
           floor: 1
           num_buckets: 64
           step_size: 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/10/01"
@@ -124,7 +124,7 @@ metric_definitions:
       id: 1
       report_type: FLEETWIDE_OCCURRENCE_COUNTS
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/10/01"
@@ -168,7 +168,7 @@ metric_definitions:
           floor: 0
           num_buckets: 120
           step_size: 1000000 # 1 second
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/10/01"
@@ -225,7 +225,7 @@ metric_definitions:
           num_buckets: 25
           initial_step: 60000000 # 1 minute
           step_multiplier: 2
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/10/01"
@@ -264,28 +264,28 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: PERCENTILE_N
       local_aggregation_procedure_percentile_n: 10
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: stats_25
       id: 2
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: PERCENTILE_N
       local_aggregation_procedure_percentile_n: 25
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: stats_75
       id: 3
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: PERCENTILE_N
       local_aggregation_procedure_percentile_n: 75
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: stats_90
       id: 4
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: PERCENTILE_N
       local_aggregation_procedure_percentile_n: 90
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/10/01"
@@ -324,28 +324,28 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: PERCENTILE_N
       local_aggregation_procedure_percentile_n: 10
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: stats_25
       id: 2
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: PERCENTILE_N
       local_aggregation_procedure_percentile_n: 25
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: stats_75
       id: 3
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: PERCENTILE_N
       local_aggregation_procedure_percentile_n: 75
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: stats_90
       id: 4
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: PERCENTILE_N
       local_aggregation_procedure_percentile_n: 90
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/10/01"
@@ -376,7 +376,7 @@ metric_definitions:
       report_type: HOURLY_VALUE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_procedure: MIN_PROCEDURE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/10/01"
