@@ -36,7 +36,7 @@ metric_definitions:
           num_buckets: 1000  # max: 100MB
         sparse_output: true
       local_aggregation_period: 1
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/07/01"
@@ -119,7 +119,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: REPORT_ALL
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/07/01"
@@ -141,7 +141,7 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
@@ -164,7 +164,7 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   deleted_report_ids: [1]
   meta_data:
     max_release_stage: GA
@@ -210,7 +210,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: REPORT_ALL
-      system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
+      system_profile_field: [ BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION ]
     - report_name: "unique_device_histogram_500KB_buckets"
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -224,7 +224,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: REPORT_ALL
-      system_profile_field: [ BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL ]
+      system_profile_field: [ BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION ]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/07/01"
@@ -273,7 +273,7 @@ metric_definitions:
           step_size: 2000  # 2K
           num_buckets: 20  # max: 40K
       local_aggregation_period: WINDOW_1_DAY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: unique_device_count
       id: 2
       report_type: UNIQUE_DEVICE_COUNTS
@@ -325,7 +325,7 @@ metric_definitions:
           step_size: 5
           num_buckets: 25
       local_aggregation_period: WINDOW_1_DAY
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
   # Deleted report IDs that must not be reused.
   deleted_report_ids: [1]
@@ -359,7 +359,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - id: 2
       report_name: per_device_histogram
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -375,7 +375,7 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/07/01"
@@ -400,7 +400,7 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - id: 2
       report_name: per_device_histogram
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -414,7 +414,7 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, SYSTEM_VERSION, CHANNEL]
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/07/01"
