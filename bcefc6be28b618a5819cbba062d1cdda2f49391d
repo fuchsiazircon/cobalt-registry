@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "be202f51_092c8851",
+        "filename": "fuchsia/feedback/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 214,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-01-09T18:25:54Z",
+      "side": 1,
+      "message": "UnexpectedReasonGraceful",
+      "range": {
+        "startLine": 214,
+        "startChar": 12,
+        "endLine": 214,
+        "endChar": 38
+      },
+      "revId": "bcefc6be28b618a5819cbba062d1cdda2f49391d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
