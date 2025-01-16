@@ -82,9 +82,6 @@ customers:
     - project_name:    memory
       project_id:      3509424520 # legacy long project_id
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
-    - project_name:    modular
-      project_id:      2165403525 # legacy long project_id
-      project_contact: fuchsia-cobalt-dashboard-owners@google.com
     - project_name:    networking
       project_id:      1
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
@@ -141,4 +138,4 @@ customers:
       project_contact: fuchsia-cobalt-dashboard-owners@google.com
 
   # Deleted project IDs that must not be reused.
-  deleted_project_ids: [11,100,101,102,103,104,105,106,107,108,109,1672220376]
+  deleted_project_ids: [11,100,101,102,103,104,105,106,107,108,109,1672220376, 2165403525]
