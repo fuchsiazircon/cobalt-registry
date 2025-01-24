@@ -75,7 +75,7 @@ metric_definitions:
         4: ZSTDSeekable
         5: ZSTDChunked
   reports:
-    ############################################################################
+    ###########################################################################
     # A per-device histogram report.
     ############################################################################
     - report_name: compression_per_device_histogram
@@ -1308,7 +1308,32 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2025/06/01"
 
-# Next ID: 9008
+################################################################################
+# Oldest on-disk version
+#
+# The component string field tracks the version in one of two formats:
+#   * `${major}/${oldest_rev}` for Blobfs, Minfs
+#   * `${major}.${minor}` for Fxfs
+# A dimension is used to track the real storage sub-component.  The enumeration of possible version
+# number combinations is tracked by versions.txt. This metric is incremented upon every mount.
+################################################################################
+- id: 9008
+  metric_name: oldest_version
+  metric_type: STRING
+  string_candidate_file: fuchsia/local_storage/versions.txt
+  metric_semantics: [USAGE_COUNTING]
+  reports:
+    - report_name: oldest_version_counts
+      id: 1
+      report_type: STRING_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      string_buffer_max: 10
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/05"
+
+# Next ID: 9009
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,51,52,53,54,55,56,57,58,59,60,68,69,2000,2001,2002,2004,2005,3000,4000,4002,4004,4006,9000,9001,9002]
