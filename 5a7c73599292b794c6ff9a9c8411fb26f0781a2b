@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fef37169_7510f882",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3140,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2025-01-31T16:52:46Z",
+      "side": 0,
+      "message": "for this metric and the one below it, these YAML anchors were (identical) redefinitions from above, so this reuses the existing ones. Note that the `occurrence_metric_template__report_device_*_occurence_histograms` are included as part of the `recovery_*_occurrence_histograms` template",
+      "range": {
+        "startLine": 3133,
+        "startChar": 0,
+        "endLine": 3140,
+        "endChar": 80
+      },
+      "revId": "5a7c73599292b794c6ff9a9c8411fb26f0781a2b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

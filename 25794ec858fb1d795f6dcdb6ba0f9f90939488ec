@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "b3aea677_6c9777c4",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2312,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2025-01-31T16:52:46Z",
+      "side": 1,
+      "message": "this metric and the one below it are `INTEGER_HISTOGRAM` rather than `INTEGER`, so I didn\u0027t use the `integer_metric_template__`s for them",
+      "range": {
+        "startLine": 2309,
+        "startChar": 0,
+        "endLine": 2312,
+        "endChar": 57
+      },
+      "revId": "25794ec858fb1d795f6dcdb6ba0f9f90939488ec",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
