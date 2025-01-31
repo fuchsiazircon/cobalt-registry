@@ -2189,25 +2189,16 @@ metric_definitions:
 ################################################################################
 - id: 4026
   metric_name: policy_proactive_roaming_scan_counts
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  <<: *occurrence_metric_template__metric_portion
   reports:
     - id: 1
-      # Use this name if there is only one such report for the metric.
-      <<: &default_device_daily_occurrence_histograms_report_name
-        report_name: device_daily_occurrence_histograms
-      <<: &device_daily_histograms_report
-        report_type: UNIQUE_DEVICE_HISTOGRAMS
-        system_profile_selection: SELECT_LAST
-        local_aggregation_period: WINDOW_1_DAY
-        privacy_mechanism: DE_IDENTIFICATION
-        system_profile_field: *default_system_profile_field
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
       int_buckets:
         linear:
           floor: 0
           num_buckets: 150
           step_size: 1
-  <<: *ga_release_metadata
 
 ################################################################################
 # Roaming proactive network switches per day
@@ -2218,19 +2209,17 @@ metric_definitions:
 - id: 4027
   metric_name: network_roaming_disconnect_counts
   <<: &disconnect_counts_metric
-    metric_type: OCCURRENCE
-    metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+    <<: *occurrence_metric_template__metric_portion
     deleted_report_ids: [1]
     reports:
-      - id: 2
-        <<: *default_device_daily_occurrence_histograms_report_name
-        <<: *device_daily_histograms_report
-        int_buckets:
-          linear:
-            floor: 0
-            num_buckets: 150
-            step_size: 1
-    <<: *ga_release_metadata
+    - id: 2
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 150
+          step_size: 1
 
 ################################################################################
 # Non-roaming disconnects per day
@@ -2263,23 +2252,17 @@ metric_definitions:
 - id: 4030
   metric_name: connected_duration_before_roaming_disconnect
   <<: &connected_duration_before_disconnect_metric
-    metric_type: INTEGER
     metric_units: MINUTES
-    metric_semantics: [NETWORK_COMMUNICATION]
+    <<: *integer_metric_template__metric_portion
     reports:
       - id: 1
-        <<: &default_fleetwide_histograms_report_name
-          report_name: fleetwide_histograms
-        <<: &fleetwide_histograms_report
-          report_type: FLEETWIDE_HISTOGRAMS
-          privacy_mechanism: DE_IDENTIFICATION
-          system_profile_field: *default_system_profile_field
+        report_name: fleetwide_histograms
+        <<: *integer_metric_template__report_fleetwide_histograms
         int_buckets:
           linear:
             floor: 0
             num_buckets: 360
             step_size: 1
-    <<: *ga_release_metadata
 
 ################################################################################
 # Connection uptime before non-roam disconnect
@@ -2323,8 +2306,10 @@ metric_definitions:
       step_size: 1
   reports:
     - id: 1
-      <<: *default_fleetwide_histograms_report_name
-      <<: *fleetwide_histograms_report
+      report_name: fleetwide_histograms
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
   <<: *ga_release_metadata
 
 ################################################################################
@@ -2347,8 +2332,10 @@ metric_definitions:
       step_size: 1
   reports:
     - id: 1
-      <<: *default_fleetwide_histograms_report_name
-      <<: *fleetwide_histograms_report
+      report_name: fleetwide_histograms
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
   <<: *ga_release_metadata
 
 ################################################################################
@@ -2360,19 +2347,17 @@ metric_definitions:
 ################################################################################
 - id: 4035
   metric_name: roaming_reconnect_duration
-  metric_type: INTEGER
   metric_units: MICROSECONDS
-  metric_semantics: [NETWORK_COMMUNICATION]
+  <<: *integer_metric_template__metric_portion
   reports:
     - id: 1
-      <<: *default_fleetwide_histograms_report_name
-      <<: *fleetwide_histograms_report
+      report_name: fleetwide_histograms
+      <<: *integer_metric_template__report_fleetwide_histograms
       int_buckets:
         linear:
           floor: 0
           num_buckets: 600
           step_size: 100000
-  <<: *ga_release_metadata
 
 ################################################################################
 # Non roaming reconnect time
@@ -2385,19 +2370,17 @@ metric_definitions:
 ################################################################################
 - id: 4036
   metric_name: non_roaming_reconnect_duration
-  metric_type: INTEGER
   metric_units: MICROSECONDS
-  metric_semantics: [NETWORK_COMMUNICATION]
+  <<: *integer_metric_template__metric_portion
   reports:
     - id: 1
-      <<: *default_fleetwide_histograms_report_name
-      <<: *fleetwide_histograms_report
+      report_name: fleetwide_histograms
+      <<: *integer_metric_template__report_fleetwide_histograms
       int_buckets:
         linear:
           floor: 0
           num_buckets: 600
           step_size: 100000
-  <<: *ga_release_metadata
 
 ################################################################################
 # Disconnect breakdown by channel band
@@ -2843,12 +2826,12 @@ metric_definitions:
     - id: 2
       <<: &recovery_daily_occurrence_histograms
         report_name: device_daily_occurrence_histograms
+        <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
         int_buckets:
           linear:
             floor: 0
             num_buckets: 101
             step_size: 1
-        <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
     - id: 3
       <<: &recovery_weekly_occurrence_histograms
         report_name: device_weekly_occurrence_histograms
@@ -3043,8 +3026,7 @@ metric_definitions:
 ################################################################################
 - id: 4063
   metric_name: roam_scans_by_roam_reason
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  <<: *occurrence_metric_template__metric_portion
   metric_dimensions:
     - &roam_reason_dimension
         dimension: reason
@@ -3054,21 +3036,13 @@ metric_definitions:
         # Add more event codes for new roam reasons as features are added.
   reports:
     - id: 1
-      # Use this name if there is only one such report for the metric.
-      <<: &default_device_daily_occurrence_histograms_report_name
-        report_name: device_daily_occurrence_histograms
-      <<: &device_daily_histograms_report
-        report_type: UNIQUE_DEVICE_HISTOGRAMS
-        system_profile_selection: SELECT_LAST
-        local_aggregation_period: WINDOW_1_DAY
-        privacy_mechanism: DE_IDENTIFICATION
-        system_profile_field: *default_system_profile_field
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
       int_buckets:
         linear:
           floor: 0
           num_buckets: 150
           step_size: 1
-  <<: *ga_release_metadata
 
 ################################################################################
 # Roaming attempts per day by roam reason
@@ -3078,20 +3052,18 @@ metric_definitions:
 ################################################################################
 - id: 4064
   metric_name: roam_attempts_by_roam_reason
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  <<: *occurrence_metric_template__metric_portion
   metric_dimensions:
     - *roam_reason_dimension
   reports:
     - id: 1
-      <<: *default_device_daily_occurrence_histograms_report_name
-      <<: *device_daily_histograms_report
+      report_name: device_daily_occurrence_histograms
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
       int_buckets:
         linear:
           floor: 0
           num_buckets: 150
           step_size: 1
-  <<: *ga_release_metadata
 
 ################################################################################
 # Roam success rate by roam reason
@@ -3130,23 +3102,9 @@ metric_definitions:
       report_name: fleetwide_occurrence_count
       <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
     - id: 2
-      <<: &recovery_daily_occurrence_histograms
-        report_name: device_daily_occurrence_histograms
-        int_buckets:
-          linear:
-            floor: 0
-            num_buckets: 101
-            step_size: 1
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      <<: *recovery_daily_occurrence_histograms
     - id: 3
-      <<: &recovery_weekly_occurrence_histograms
-        report_name: device_weekly_occurrence_histograms
-        int_buckets:
-          linear:
-            floor: 0
-            num_buckets: 101
-            step_size: 1
-      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+      <<: *recovery_weekly_occurrence_histograms
 
 ################################################################################
 # Accounts for the outcomes of recovery on the ability to control SMEs.
@@ -3168,23 +3126,9 @@ metric_definitions:
       report_name: fleetwide_occurrence_count
       <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
     - id: 2
-      <<: &recovery_daily_occurrence_histograms
-        report_name: device_daily_occurrence_histograms
-        int_buckets:
-          linear:
-            floor: 0
-            num_buckets: 101
-            step_size: 1
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      <<: *recovery_daily_occurrence_histograms
     - id: 3
-      <<: &recovery_weekly_occurrence_histograms
-        report_name: device_weekly_occurrence_histograms
-        int_buckets:
-          linear:
-            floor: 0
-            num_buckets: 101
-            step_size: 1
-      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+      <<: *recovery_weekly_occurrence_histograms
 
 ################################################################################
 # Power state at suspend time
