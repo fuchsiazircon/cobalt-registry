@@ -1167,12 +1167,14 @@ metric_definitions:
       experiment_id: *ps_exp_ids
 
 ################################################################################
-# Total number of roaming disconnects
+# Total number of roam disconnects.
 #
-# Whenever a client has disconnected from an AP to roam, log the occurrence.
+# Whenever a client has disconnected from an AP as a consequence of a roam attempt,
+# log the occurrence. This occurs on roam success or failure when the original
+# association could not be maintained.
 ################################################################################
 - id: 1008
-  metric_name: total_roaming_disconnect_count
+  metric_name: total_roam_disconnect_count
   <<: *occurrence_metric_template__metric_portion
   reports:
     - id: 1
@@ -1191,7 +1193,7 @@ metric_definitions:
 # and exclude manual user interactions.
 ################################################################################
 - id: 1009
-  metric_name: total_non_roaming_disconnect_count
+  metric_name: total_non_roam_disconnect_count
   <<: *occurrence_metric_template__metric_portion
   reports:
     - id: 1
@@ -1554,15 +1556,14 @@ metric_definitions:
           step_size: 1000  # Each bucket is 10%
 
 ################################################################################
-# Roaming disconnect per day connected
+# Policy roam disconnect per day connected
 #
-# Every day, before the end of the day UTC time, log the roaming disconnect per
-# day connected ratio for that day (# of roaming disconnects / time connected
-# in day). Roaming disconnects happen when the device decides to proactively
-# leave to join another network.
+# Every day, before the end of the day UTC time, log the number of policy-initiated
+# roam disconnects / time connected in day. Roam disconnects occur on roam success
+# or failure when the original association could not be maintained.
 ################################################################################
 - id: 2008
-  metric_name: roaming_disconnect_per_day_connected
+  metric_name: policy_roam_disconnect_count_per_day_connected
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
   deleted_report_ids: [1, 101]
   reports:
@@ -1606,7 +1607,7 @@ metric_definitions:
 # roaming disconnects.
 ################################################################################
 - id: 2009
-  metric_name: non_roaming_disconnect_per_day_connected
+  metric_name: non_roam_disconnect_per_day_connected
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
   deleted_report_ids: [1, 101]
   reports:
@@ -2182,13 +2183,13 @@ metric_definitions:
         5: AtLeast30Seconds
 
 ################################################################################
-# Roaming scans per day
+# Policy roam scans per day
 #
-# Log when policy decides to perform a scan to look for networks to roam to.
+# Log when policy decides to perform a scan to look for a BSS to roam to.
 # Report how many of these scans devices do each day.
 ################################################################################
 - id: 4026
-  metric_name: policy_proactive_roaming_scan_counts
+  metric_name: policy_roam_scan_count
   <<: *occurrence_metric_template__metric_portion
   reports:
     - id: 1
@@ -2201,13 +2202,14 @@ metric_definitions:
           step_size: 1
 
 ################################################################################
-# Roaming proactive network switches per day
+# Policy roam disconnect count per day
 #
-# Log when a device decides to leave the current AP and attempt to connect to
-# another one. Report how many times each device does this each day.
+# Log when a device leaves a BSS as a consequence of a policy-initiated roam
+# attempt. This occurs on roam success or roam failure when the original
+# association could not be maintained.
 ################################################################################
 - id: 4027
-  metric_name: network_roaming_disconnect_counts
+  metric_name: policy_roam_disconnect_count
   <<: &disconnect_counts_metric
     <<: *occurrence_metric_template__metric_portion
     deleted_report_ids: [1]
@@ -2229,7 +2231,7 @@ metric_definitions:
 # to a new one.
 ################################################################################
 - id: 4028
-  metric_name: network_non_roaming_disconnect_counts
+  metric_name: non_roam_disconnect_counts
   <<: *disconnect_counts_metric
 
 ################################################################################
@@ -2243,14 +2245,14 @@ metric_definitions:
   <<: *disconnect_counts_metric
 
 ################################################################################
-# Connection uptime before roam
+# Connection uptime before policy roam attempt
 #
-# When a decision to roam happens, log how long the current connection has been
+# When a decision to policy-initated roam happens, log how long the current connection has been
 # up. The unit for the metric is in minutes. The range of recorded time is
 # 0 - 6 hours.
 ################################################################################
 - id: 4030
-  metric_name: connected_duration_before_roaming_disconnect
+  metric_name: policy_roam_connected_duration_before_roam_attempt
   <<: &connected_duration_before_disconnect_metric
     metric_units: MINUTES
     <<: *integer_metric_template__metric_portion
@@ -2272,7 +2274,7 @@ metric_definitions:
 # the ones used for roam connected durations in order to compare the two.
 ################################################################################
 - id: 4031
-  metric_name: connected_duration_before_non_roaming_disconnect
+  metric_name: connected_duration_before_non_roam_disconnect
   <<: *connected_duration_before_disconnect_metric
 
 ################################################################################
@@ -2339,14 +2341,14 @@ metric_definitions:
   <<: *ga_release_metadata
 
 ################################################################################
-# Roaming reconnect time
+# Policy roam reconnect duration
 #
-# Log how long it takes to reconnect to the new network after disconnecting
-# from the previous network when roaming. The time is logged in microseconds,
-# up to 60 seconds with .1 second histogram buckets.
+# Log how long it takes to reconnect to the new BSS after disconnecting from
+# the previous BSS when executing a policy-initiated roam. The time is logged in
+# microseconds up to 60 seconds with .1 second histogram buckets.
 ################################################################################
 - id: 4035
-  metric_name: roaming_reconnect_duration
+  metric_name: policy_roam_reconnect_duration
   metric_units: MICROSECONDS
   <<: *integer_metric_template__metric_portion
   reports:
@@ -2369,7 +2371,7 @@ metric_definitions:
 # second histogram buckets.
 ################################################################################
 - id: 4036
-  metric_name: non_roaming_reconnect_duration
+  metric_name: non_roam_reconnect_duration
   metric_units: MICROSECONDS
   <<: *integer_metric_template__metric_portion
   reports:
@@ -2458,14 +2460,15 @@ metric_definitions:
           step_size: 1
 
 ################################################################################
-# Percent good roams
+# Percent good policy-initiated roams
 #
-# Once a day, if the device has roamed at all log what percent of roams that
-# happen on the device result in a good network connection. A good connection
-# is considered one that we wouldn't roam away from soon after connecting.
+# Once a day, if the device has has any policy-initiated roams,  log what percent
+# of roams that happened on the device resulted in a good network connection. A
+# good connection is considered one that we wouldn't roam away from soon after
+# connecting.
 ################################################################################
 - id: 4042
-  metric_name: percent_good_roams
+  metric_name: policy_roam_percent_good_decision
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
   deleted_report_ids: [1]
   reports:
@@ -2482,11 +2485,10 @@ metric_definitions:
 ################################################################################
 # Percent good roams out of 5+
 #
-# Once a day, if the device has roamed at least 5 times, log what percent of
-# roams that happen on the device result in a good network connection.
+# Same as above, but only if the device has roamed at least 5 times that day.
 ################################################################################
 - id: 4043
-  metric_name: percent_good_roams_at_least_five_roams
+  metric_name: policy_roam_percent_good_decision_at_least_five
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
   deleted_report_ids: [1]
   reports:
@@ -2502,16 +2504,16 @@ metric_definitions:
 
 
 ################################################################################
-# Roam to insufficient network
+# Policy roam to insufficient BSS
 #
-# When a roam happens to a network that has an issue soon after connecting, log
-# an occurrence. The issues correspond to reasons that WLAN would roam away
-# from a network, such as bad or worsening signal or insufficient network speed,
-# plus whether there was a non-user, non-roaming disconnect soon after
-# connecting.
+# When a policy-initiated roam happens to a BSS that has an issue soon
+# after connecting, log an occurrence. The issues correspond to reasons that
+# WLAN would roam away from a BSS, such as bad or worsening signal or
+# insufficient network speed, plus whether there was a non-user, non-roaming
+# disconnect soon after connecting.
 ################################################################################
 - id: 4044
-  metric_name: roam_to_insufficent_network_issue_counts
+  metric_name: policy_roam_to_insufficent_count
   <<: *occurrence_metric_template__metric_portion
   metric_dimensions:
     - dimension: has_insufficient_signal
@@ -3018,14 +3020,14 @@ metric_definitions:
       <<: *recovery_weekly_occurrence_histograms
 
 ################################################################################
-# Roaming scans per day by roam reason
+# Policy roam scans per day by roam reason
 #
-# Log when policy decides to perform a scan to look for networks to roam, broken
+# Log when policy decides to perform a scan to look for a BSS to roam, broken
 # down by roam reason. More roam reason event codes may be added as new roam
 # triggers are added.
 ################################################################################
 - id: 4063
-  metric_name: roam_scans_by_roam_reason
+  metric_name: policy_roam_scan_count_by_roam_reason
   <<: *occurrence_metric_template__metric_portion
   metric_dimensions:
     - &roam_reason_dimension
@@ -3045,13 +3047,13 @@ metric_definitions:
           step_size: 1
 
 ################################################################################
-# Roaming attempts per day by roam reason
+# Policy roam attempt per day by roam reason
 #
 # Log when policy decides to attempt a roam, broken down by roam reason. More
 # roam reason event codes may be added as new roam triggers are added.
 ################################################################################
 - id: 4064
-  metric_name: roam_attempts_by_roam_reason
+  metric_name: policy_roam_attempt_count_by_roam_reason
   <<: *occurrence_metric_template__metric_portion
   metric_dimensions:
     - *roam_reason_dimension
@@ -3066,11 +3068,11 @@ metric_definitions:
           step_size: 1
 
 ################################################################################
-# Roam success rate by roam reason
+# Policy roam success rate by roam reason
 ################################################################################
 - <<: *device_log_local_ratio_once_daily_monitoring_metric_template
   id: 4065
-  metric_name: daily_roam_success_rate_by_roam_reason
+  metric_name: policy_roam_success_rate_by_roam_reason
   metric_dimensions:
     - *roam_reason_dimension
 
@@ -3972,7 +3974,7 @@ metric_definitions:
 #   device will log +20dBm delta.
 ################################################################################
 - id: 6310
-  metric_name: roam_transition_rssi_delta_by_roam_reason
+  metric_name: policy_roam_transition_rssi_delta_by_roam_reason
   metric_units: METRIC_UNITS_OTHER
   metric_units_other: "dBm"
   <<: *integer_metric_template__metric_portion
@@ -3997,7 +3999,7 @@ metric_definitions:
 #   * (average RSSI over 30 seconds before roam) - (RSSI at roam time)
 ################################################################################
 - id: 6311
-  metric_name: average_rssi_delta_pre_roam_by_roam_reason
+  metric_name: policy_roam_avg_rssi_delta_pre_roam_by_roam_reason
   metric_units: METRIC_UNITS_OTHER
   metric_units_other: "dBm"
   <<: *integer_metric_template__metric_portion
@@ -4028,7 +4030,7 @@ metric_definitions:
 #   * (average RSSI over 30 seconds after connect) - (RSSI at roam connect time)
 ################################################################################
 - id: 6312
-  metric_name: average_rssi_delta_after_roam_by_roam_reason
+  metric_name: policy_roam_avg_rssi_delta_post_roam_by_roam_reason
   metric_units: METRIC_UNITS_OTHER
   metric_units_other: "dBm"
   <<: *integer_metric_template__metric_portion
@@ -4047,11 +4049,11 @@ metric_definitions:
       int_buckets: *dbm_delta_int_buckets
 
 ################################################################################
-# Fleetwide count of roam attempts, broken down by several dimensions so we can
-# observe correlations.
+# Fleetwide count of policy-initiated roam attempts, broken down by several
+# dimensions so we can observe correlations.
 ################################################################################
 - id: 6313
-  metric_name: roam_attempt_count
+  metric_name: policy_roam_attempt_count_detailed
   <<: *occurrence_metric_template__metric_portion
   metric_dimensions:
     - *roam_reason_dimension
