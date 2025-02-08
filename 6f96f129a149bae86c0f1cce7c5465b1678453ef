@@ -16,6 +16,23 @@
       "message": "Adding reviewers here, but -2 until https://fxrev.dev/1200501 merges with the temporary consts. Thanks!",
       "revId": "6f96f129a149bae86c0f1cce7c5465b1678453ef",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a42c8244_9a7b3006",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2025-02-08T00:47:27Z",
+      "side": 1,
+      "message": "FWIW I\u0027d probably do separately \"rename the metrics\", \"add new metrics\" and \"add new dimensions to existing metrics\".\n\nre: metrics renaming - have you tracked down all the scripts and dashboards that will need to be updated?",
+      "revId": "6f96f129a149bae86c0f1cce7c5465b1678453ef",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
