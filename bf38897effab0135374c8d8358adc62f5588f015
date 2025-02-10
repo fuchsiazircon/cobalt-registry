@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d82f7fd7_29bc59b0",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3240,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2025-02-10T22:14:31Z",
+      "side": 1,
+      "message": "that seems weird for a new metric no?",
+      "range": {
+        "startLine": 3240,
+        "startChar": 0,
+        "endLine": 3240,
+        "endChar": 27
+      },
+      "revId": "bf38897effab0135374c8d8358adc62f5588f015",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
