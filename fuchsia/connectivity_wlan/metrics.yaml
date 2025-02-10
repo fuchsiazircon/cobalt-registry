@@ -564,16 +564,9 @@ metric_definitions:
 - id: 901
   metric_name: fleetwide_total_time_quality_metric_template__custom
   <<: *fleetwide_total_time_quality_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - *fleetwide_total_time_quality_metric_template__default_report_1
-    - id: 101
-      report_name: fleetwide_hourly_local_sum__exp
-      experiment_id: [12345678, 87654321]
-      <<: &fleetwide_total_time_quality_metric_template__report_1_with_exp
-        report_type: HOURLY_VALUE_NUMERIC_STATS
-        local_aggregation_procedure: SUM_PROCEDURE
-        privacy_mechanism: DE_IDENTIFICATION
-        system_profile_field: &default_system_profile_field_with_exp [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION, EXPERIMENT_IDS]
     - id: 102
       report_name: device_daily_total_histogram
       int_buckets:
@@ -618,7 +611,7 @@ metric_definitions:
 - id: 905
   metric_name: device_local_ratio_monitoring_metric_template__custom
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - id: 100
       report_name: device_daily_max_histograms
@@ -634,15 +627,6 @@ metric_definitions:
         local_aggregation_procedure: MAX_PROCEDURE
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
-    - id: 102
-      report_name: device_daily_local_avg_stats_system_ver__exp
-      experiment_id: [12345678, 87654321]
-      <<: &device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-        report_type: UNIQUE_DEVICE_NUMERIC_STATS
-        local_aggregation_period: WINDOW_1_DAY
-        local_aggregation_procedure: MEAN
-        privacy_mechanism: DE_IDENTIFICATION
-        system_profile_field: *default_system_profile_field_with_exp
 
 # Setup for metrics that count the number of devices where an event has
 # occurred or a feature has been used at least once, or the device itself
@@ -676,35 +660,6 @@ metric_definitions:
         local_aggregation_procedure: AT_LEAST_ONCE
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
-
-# Example of how to use above metric's smaller anchors together.
-# This is also a placeholder where additional compatible reports can be defined
-# and reused.
-- id: 907
-  metric_name: device_counts_metric_template__custom
-  <<: *device_counts_metric_template__metric_portion
-  deleted_report_ids: [1]
-  reports:
-    - id: 102
-      report_name: device_daily_counts_at_least_once_system_ver__exp
-      experiment_id: [12345678, 87654321]
-      <<: &device_counts_metric_template__report_2_with_exp
-        report_type: UNIQUE_DEVICE_COUNTS
-        system_profile_selection: SELECT_LAST
-        local_aggregation_period: WINDOW_1_DAY
-        local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_mechanism: DE_IDENTIFICATION
-        system_profile_field: *default_system_profile_field_with_exp
-    - id: 104
-      report_name: device_weekly_counts_at_least_once_system_ver__exp
-      experiment_id: [12345678, 87654321]
-      <<: &device_counts_metric_template__report_4_with_exp
-        report_type: UNIQUE_DEVICE_COUNTS
-        system_profile_selection: SELECT_LAST
-        local_aggregation_period: WINDOW_7_DAYS
-        local_aggregation_procedure: AT_LEAST_ONCE
-        privacy_mechanism: DE_IDENTIFICATION
-        system_profile_field: *default_system_profile_field_with_exp
 
 # Setup for metrics where a device computes a ratio per day and log an
 # occurrence with that ratio as the dimension. Only daily reports can
@@ -891,6 +846,7 @@ metric_definitions:
     metric_type: OCCURRENCE
     metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
     <<: *ga_release_metadata
+  deleted_report_ids: [102]
   reports:
     - report_name: fleetwide_occurrence_counts
       id: 100
@@ -911,13 +867,6 @@ metric_definitions:
         local_aggregation_period: WINDOW_1_DAY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
-    - report_name: fleetwide_occurrence_counts__ps_exp
-      id: 102
-      experiment_id: [12345678, 87654321]
-      <<: &occurrence_metric_template__report_fleetwide_occurrence_counts_with_exp
-        report_type: FLEETWIDE_OCCURRENCE_COUNTS
-        privacy_mechanism: DE_IDENTIFICATION
-        system_profile_field: *default_system_profile_field_with_exp
     - report_name: device_weekly_occurrence_histograms
       id: 103
       int_buckets:
@@ -1032,12 +981,9 @@ metric_definitions:
 - id: 1000
   metric_name: total_wlan_uptime_near_saved_network
   <<: *fleetwide_total_time_quality_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - *fleetwide_total_time_quality_metric_template__default_report_1
-    - <<: *fleetwide_total_time_quality_metric_template__report_1_with_exp
-      id: 101
-      report_name: fleetwide_hourly_local_sum__ps_exp
-      experiment_id: &ps_exp_ids [49331091, 49331092, 49331142, 49331143, 49331144]
 
 ################################################################################
 # Total amount of time that the client is connected
@@ -1052,12 +998,9 @@ metric_definitions:
 - id: 1001
   metric_name: total_connected_uptime
   <<: *fleetwide_total_time_quality_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - *fleetwide_total_time_quality_metric_template__default_report_1
-    - <<: *fleetwide_total_time_quality_metric_template__report_1_with_exp
-      id: 101
-      report_name: fleetwide_hourly_local_sum__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *fleetwide_total_time_quality_metric_template__report_device_daily_total_histogram
       id: 102
       report_name: device_daily_total_histogram
@@ -1077,14 +1020,11 @@ metric_definitions:
 - id: 1002
   metric_name: total_disconnect_count
   <<: *occurrence_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - id: 1
       report_name: fleetwide_occurrence_counts
       <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
-    - id: 101
-      report_name: fleetwide_occurrence_counts__ps_exp
-      experiment_id: *ps_exp_ids
-      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts_with_exp
 
 ################################################################################
 # Time with high RX packet drop
@@ -1095,12 +1035,9 @@ metric_definitions:
 - id: 1003
   metric_name: total_time_with_high_rx_packet_drop
   <<: *fleetwide_total_time_quality_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - *fleetwide_total_time_quality_metric_template__default_report_1
-    - <<: *fleetwide_total_time_quality_metric_template__report_1_with_exp
-      id: 101
-      report_name: fleetwide_hourly_local_sum__ps_exp
-      experiment_id: *ps_exp_ids
 
 ################################################################################
 # Time with high TX packet drop
@@ -1111,12 +1048,9 @@ metric_definitions:
 - id: 1004
   metric_name: total_time_with_high_tx_packet_drop
   <<: *fleetwide_total_time_quality_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - *fleetwide_total_time_quality_metric_template__default_report_1
-    - <<: *fleetwide_total_time_quality_metric_template__report_1_with_exp
-      id: 101
-      report_name: fleetwide_hourly_local_sum__ps_exp
-      experiment_id: *ps_exp_ids
 
 ################################################################################
 # Time with no RX
@@ -1127,12 +1061,9 @@ metric_definitions:
 - id: 1005
   metric_name: total_time_with_no_rx
   <<: *fleetwide_total_time_quality_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - *fleetwide_total_time_quality_metric_template__default_report_1
-    - <<: *fleetwide_total_time_quality_metric_template__report_1_with_exp
-      id: 101
-      report_name: fleetwide_hourly_local_sum__ps_exp
-      experiment_id: *ps_exp_ids
 
 ################################################################################
 # Time with very high RX packet drop
@@ -1143,12 +1074,9 @@ metric_definitions:
 - id: 1006
   metric_name: total_time_with_very_high_rx_packet_drop
   <<: *fleetwide_total_time_quality_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - *fleetwide_total_time_quality_metric_template__default_report_1
-    - <<: *fleetwide_total_time_quality_metric_template__report_1_with_exp
-      id: 101
-      report_name: fleetwide_hourly_local_sum__ps_exp
-      experiment_id: *ps_exp_ids
 
 ################################################################################
 # Time with very high TX packet drop
@@ -1159,12 +1087,9 @@ metric_definitions:
 - id: 1007
   metric_name: total_time_with_very_high_tx_packet_drop
   <<: *fleetwide_total_time_quality_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - *fleetwide_total_time_quality_metric_template__default_report_1
-    - <<: *fleetwide_total_time_quality_metric_template__report_1_with_exp
-      id: 101
-      report_name: fleetwide_hourly_local_sum__ps_exp
-      experiment_id: *ps_exp_ids
 
 ################################################################################
 # Total number of roaming disconnects
@@ -1174,14 +1099,11 @@ metric_definitions:
 - id: 1008
   metric_name: total_roaming_disconnect_count
   <<: *occurrence_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - id: 1
       report_name: fleetwide_occurrence_counts
       <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
-    - id: 101
-      report_name: fleetwide_occurrence_counts__ps_exp
-      experiment_id: *ps_exp_ids
-      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts_with_exp
 
 ################################################################################
 # Total number of non-roaming disconnects
@@ -1193,14 +1115,11 @@ metric_definitions:
 - id: 1009
   metric_name: total_non_roaming_disconnect_count
   <<: *occurrence_metric_template__metric_portion
+  deleted_report_ids: [101]
   reports:
     - id: 1
       report_name: fleetwide_occurrence_counts
       <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
-    - id: 101
-      report_name: fleetwide_occurrence_counts__ps_exp
-      experiment_id: *ps_exp_ids
-      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts_with_exp
 
 #############################
 ### 2XXX - Monitoring metrics
@@ -1215,13 +1134,9 @@ metric_definitions:
 - id: 2000
   metric_name: connected_uptime_ratio
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
     - id: 103
       report_name: device_daily_max_histograms__part_1
       <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
@@ -1264,7 +1179,7 @@ metric_definitions:
 - id: 2001
   metric_name: disconnect_per_day_connected
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
     # TODO(https://fxbug.dev/42078362): Remove this report once replaced by the newer histogram reports
@@ -1276,10 +1191,6 @@ metric_definitions:
           floor: 0
           num_buckets: 150
           step_size: 1000  # Each bucket is 0.1 ratio
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
       id: 103
       report_name: device_daily_max_histograms__part_1
@@ -1314,13 +1225,9 @@ metric_definitions:
 - id: 2002
   metric_name: time_ratio_with_high_rx_packet_drop
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
     - id: 103
       report_name: device_daily_max_histograms__part_1
       <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
@@ -1363,13 +1270,9 @@ metric_definitions:
 - id: 2003
   metric_name: time_ratio_with_high_tx_packet_drop
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
     - id: 103
       report_name: device_daily_max_histograms__part_1
       <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
@@ -1412,7 +1315,7 @@ metric_definitions:
 - id: 2004
   metric_name: time_ratio_with_no_rx
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
     - id: 100
@@ -1424,10 +1327,6 @@ metric_definitions:
           initial_step: 1  # 0.01%
           step_multiplier: 2
           num_buckets: 15  # Last bucket: [2^13*0.01%, 2^14*0.01%) = [81.92%, 163.84%)
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
 
 ################################################################################
 # Connection success rate
@@ -1437,7 +1336,7 @@ metric_definitions:
 - id: 2005
   metric_name: connection_success_rate
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
@@ -1448,10 +1347,6 @@ metric_definitions:
           floor: 0
           num_buckets: 101
           step_size: 100  # Each bucket is 1%
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
 
 ################################################################################
 # Time ratio with very high RX packet drop
@@ -1463,13 +1358,9 @@ metric_definitions:
 - id: 2006
   metric_name: time_ratio_with_very_high_rx_packet_drop
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
     - id: 103
       report_name: device_daily_max_histograms__part_1
       <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
@@ -1513,13 +1404,9 @@ metric_definitions:
 - id: 2007
   metric_name: time_ratio_with_very_high_tx_packet_drop
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
     - id: 103
       report_name: device_daily_max_histograms__part_1
       <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
@@ -1564,13 +1451,9 @@ metric_definitions:
 - id: 2008
   metric_name: roaming_disconnect_per_day_connected
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
       id: 103
       report_name: device_daily_max_histograms__part_1
@@ -1608,13 +1491,9 @@ metric_definitions:
 - id: 2009
   metric_name: non_roaming_disconnect_per_day_connected
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
       id: 103
       report_name: device_daily_max_histograms__part_1
@@ -1649,7 +1528,7 @@ metric_definitions:
 - id: 2010
   metric_name: disconnect_per_day_connected_7d
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
-  deleted_report_ids: [1, 101]
+  deleted_report_ids: [1, 101, 102]
   reports:
     - *device_log_local_ratio_once_daily_monitoring_metric_template__default_report_2
     # TODO(https://fxbug.dev/42078362): Remove this report once replaced by the newer histogram reports
@@ -1661,10 +1540,6 @@ metric_definitions:
           floor: 0
           num_buckets: 150
           step_size: 1000  # Each bucket is 0.1 ratio
-    - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_2_with_exp
-      id: 102
-      report_name: device_daily_local_avg_stats_system_ver__ps_exp
-      experiment_id: *ps_exp_ids
     - <<: *device_log_local_ratio_once_daily_monitoring_metric_template__report_device_daily_max_histograms
       id: 103
       report_name: device_daily_max_histograms__part_1
@@ -4125,6 +4000,6 @@ deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,
                      300,301,302,303,304,305,306,307,308,
                      310,311,312,313,314,315,316,317,318,319,320,
                      400,401,
-                     902,903,914,915,
+                     902,903,907,914,915,
                      3000,3001,3002,3003,3004,3005,3006,3007,3008,3009,3010,
                      4000,4001,4002,4016,4017,5010]
