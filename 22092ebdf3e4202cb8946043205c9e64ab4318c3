@@ -22,6 +22,30 @@
       },
       "revId": "22092ebdf3e4202cb8946043205c9e64ab4318c3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "59fccf23_87e8e848",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2263,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2025-02-10T22:39:37Z",
+      "side": 1,
+      "message": "Ah, I didn\u0027t see the recomenndation to leave 0 as \"ReasonUnknown\" when implementing these.\n\nBut fortunately, none of these modified metrics, nor any of the metrics that use this roam reason dimension, are logged at all yet. So this should allow me to change event code 0 to \"ReasonUnknown\" without affecting any existing data.\n\nLMK if you think a different option is preferred.",
+      "parentUuid": "f3b8e83d_a210f2b1",
+      "range": {
+        "startLine": 2258,
+        "startChar": 0,
+        "endLine": 2263,
+        "endChar": 32
+      },
+      "revId": "22092ebdf3e4202cb8946043205c9e64ab4318c3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
