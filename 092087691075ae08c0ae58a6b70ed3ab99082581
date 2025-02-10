@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7071e968_0914b1f0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45462
+      },
+      "writtenOn": "2025-02-10T20:16:23Z",
+      "side": 1,
+      "message": "https://fxrev.dev/1200501 has rolled, this is now safe to merge.",
+      "revId": "092087691075ae08c0ae58a6b70ed3ab99082581",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
