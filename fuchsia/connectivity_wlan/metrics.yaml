@@ -2255,6 +2255,13 @@ metric_definitions:
   metric_name: policy_roam_connected_duration_before_roam_attempt
   <<: &connected_duration_before_disconnect_metric
     metric_units: MINUTES
+    metric_dimensions:
+      - &roam_reason_dimension
+          dimension: reason
+          event_codes:
+            0: ReasonUnknown
+            1: RssiBelowThreshold
+            2: SnrBelowThreshold
     <<: *integer_metric_template__metric_portion
     reports:
       - id: 1
@@ -2470,6 +2477,8 @@ metric_definitions:
 - id: 4042
   metric_name: policy_roam_percent_good_decision
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  metric_dimensions:
+    - *roam_reason_dimension
   deleted_report_ids: [1]
   reports:
     - id: 101
@@ -2490,6 +2499,8 @@ metric_definitions:
 - id: 4043
   metric_name: policy_roam_percent_good_decision_at_least_five
   <<: *device_log_local_ratio_once_daily_monitoring_metric_template__metric_portion
+  metric_dimensions:
+    - *roam_reason_dimension
   deleted_report_ids: [1]
   reports:
     - id: 101
@@ -2516,6 +2527,7 @@ metric_definitions:
   metric_name: policy_roam_to_insufficent_count
   <<: *occurrence_metric_template__metric_portion
   metric_dimensions:
+    - *roam_reason_dimension
     - dimension: has_insufficient_signal
       event_codes: &yes_no
         0: "Yes"
@@ -3030,12 +3042,7 @@ metric_definitions:
   metric_name: policy_roam_scan_count_by_roam_reason
   <<: *occurrence_metric_template__metric_portion
   metric_dimensions:
-    - &roam_reason_dimension
-        dimension: reason
-        event_codes:
-          0: RssiBelowThreshold
-          1: SnrBelowThreshold
-        # Add more event codes for new roam reasons as features are added.
+    - *roam_reason_dimension
   reports:
     - id: 1
       report_name: device_daily_occurrence_histograms
