@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f3b8e83d_a210f2b1",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 2263,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2025-02-10T22:13:49Z",
+      "side": 1,
+      "message": "given that this is an existing metric, there are devices out there uploading data with the old format. if this change goes in, the server will start populating with 0 the dimension that\u0027s not set by these devices.\n\ngiven that 0 is a \"real\" value (RssiBelowThreshold) and not a \"ReasonUnknown\" (which is the recommendation for the default zero value), is this expected? That devices without the change will appear as using RssiBelowThreshold as the reason?\n\nSee \"Zero-value Dimension Event Codes\" in user guide.",
+      "range": {
+        "startLine": 2258,
+        "startChar": 0,
+        "endLine": 2263,
+        "endChar": 32
+      },
+      "revId": "22092ebdf3e4202cb8946043205c9e64ab4318c3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
