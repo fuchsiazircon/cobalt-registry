@@ -791,5 +791,52 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
+###############################################################################
+# stack_migration_rollback_state
+#
+# The state of the devices migration to Netstack3.
+###############################################################################
+- id: 503
+  metric_name: stack_migration_state
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING, NETWORK_COMMUNICATION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/02/01"
+  metric_dimensions:
+    - dimension: migration_state
+      event_codes:
+        # The migration to NS3 has not started:
+        # current_boot=NS2, automated=NS2.
+        1: not_started
+        # The migration to NS3 is scheduled:
+        # current_boot=NS2, automated=NS3.
+        2: scheduled
+        # The migration to NS3 is in progress:
+        # current_boot=NS3, automated=NS3, failed_healthchecks < MAX_ATTEMPTS
+        3: in progress
+        # the migration to NS3 has succeeded:
+        # current_boot=NS3, automated=NS3, successful_healthchecks >= 1
+        4: success
+        # The migration to NS3 has failed:
+        # current_boot=NS3, automated=NS3, failed_healthchecks >= MAX_ATTEMPTS
+        5: failed
+        # The migration to NS3 is canceled:
+        # current_boot=NS3, automated=NS2
+        6: canceled
+        # The migration to NS3 has failed, and the device is now forcably
+        # rolled back to NS2:
+        # current_boot=NS2, automated=NS3
+        7: rolled_back
+  reports:
+    - report_name: num_devices
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_FIRST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,16,17,18,19,20,21,23,24,25,27]
