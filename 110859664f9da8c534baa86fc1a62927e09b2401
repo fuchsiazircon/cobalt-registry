@@ -175,6 +175,30 @@
       },
       "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7a7c8f0b_5f71ceff",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 32184
+      },
+      "writtenOn": "2025-02-11T22:29:44Z",
+      "side": 1,
+      "message": "Yeah that looks fine to me, I would double check that we can actually query specific event codes and/or their union.\n\nFor example, if I get a lot of `in_progress, failed` or `in_progress, success` etc does that bucket only as the union or can it be bucketed independently?\n\nCould be worth a check with the cobalt people, otherwise lgtm.",
+      "parentUuid": "7eef7ba0_6893f753",
+      "range": {
+        "startLine": 836,
+        "startChar": 0,
+        "endLine": 837,
+        "endChar": 47
+      },
+      "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
