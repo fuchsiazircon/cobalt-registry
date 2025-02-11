@@ -22,6 +22,30 @@
       },
       "revId": "11c0efd142ae3ea8e86139ea69dbb2639718aa5f",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ee1bcc96_4fa8f30f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 682,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-02-11T18:15:22Z",
+      "side": 0,
+      "message": "Yea, should be fine to delete this, as we no longer favor the pattern where metrics are defined with default reports (and hence anchors for custom reports have to be defined in a separate metric like this one)",
+      "parentUuid": "5c5c3fa5_0d264790",
+      "range": {
+        "startLine": 680,
+        "startChar": 0,
+        "endLine": 682,
+        "endChar": 13
+      },
+      "revId": "11c0efd142ae3ea8e86139ea69dbb2639718aa5f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
