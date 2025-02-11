@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f26806b_f4662a73",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 778,
+      "author": {
+        "id": 62799
+      },
+      "writtenOn": "2025-02-11T21:28:36Z",
+      "side": 1,
+      "message": "Yea, I suppose March 1st is right around the corner. I\u0027ll do that in a parent CL.",
+      "parentUuid": "e16ae0f0_b69219b1",
+      "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "645aac74_87820641",
@@ -31,6 +49,24 @@
       "writtenOn": "2025-02-11T16:56:42Z",
       "side": 1,
       "message": "bad copy paste?",
+      "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "246f656d_2787d907",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 797,
+      "author": {
+        "id": 62799
+      },
+      "writtenOn": "2025-02-11T21:28:36Z",
+      "side": 1,
+      "message": "Yep, thanks.",
+      "parentUuid": "645aac74_87820641",
       "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -52,6 +88,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3aeda120_41c2e17d",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 805,
+      "author": {
+        "id": 62799
+      },
+      "writtenOn": "2025-02-11T21:28:36Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f0b6e9da_a643af75",
+      "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f08a3415_b3cc790e",
@@ -65,6 +119,30 @@
       "writtenOn": "2025-02-11T16:56:42Z",
       "side": 1,
       "message": "This is aggregated locally and the first one in the window is that thing that is pushed to the server.\n\nI don\u0027t think this aggregation is what you want for the migration state at all given the granularity of the event codes you have above.\n\nAgrgegation for the current version is way more aggressive because, well, it doesn\u0027t change that often.",
+      "range": {
+        "startLine": 836,
+        "startChar": 0,
+        "endLine": 837,
+        "endChar": 47
+      },
+      "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7eef7ba0_6893f753",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 62799
+      },
+      "writtenOn": "2025-02-11T21:28:36Z",
+      "side": 1,
+      "message": "Good point. What do you think about using the [AT_LEAST_ONCE](https://fuchsia.googlesource.com/cobalt/+/refs/heads/main/src/registry/report_definition.proto#95) aggregation? \n\nAIUI, that means for each day we\u0027d get a list of event codes, and the corresponding number of devices that published that event code at least once. \n\nSo in the happy case with a population of size N, we might see:\n* DAY 1: not_started: N\n* DAY 2: scheduled: N\n* DAY 3: in_progress: N, success: N,\n* DAY 4: success: N,\n\nDay 3 is the interesting case, because each device was in multiple states.\n\nOf all the aggregation methods, I think this is the most informative for us. We should be able to see what\u0027s going on in aggregate by seeing how the numbers change for a given event code. \n\nWDYT?",
+      "parentUuid": "f08a3415_b3cc790e",
       "range": {
         "startLine": 836,
         "startChar": 0,
