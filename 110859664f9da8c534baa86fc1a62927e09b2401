@@ -151,6 +151,30 @@
       },
       "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8df613e8_222266fa",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 66174
+      },
+      "writtenOn": "2025-02-11T22:25:16Z",
+      "side": 1,
+      "message": "I think `AT_LEAST_ONCE` seems reasonable, given the options available.  It would be great to have a full trace, but it doesn\u0027t look like that\u0027s possible.  Things would certainly be a little weird in day 3 of your example, but it seems like it should be relatively clear what\u0027s happening (especially when taken over a couple days)",
+      "parentUuid": "7eef7ba0_6893f753",
+      "range": {
+        "startLine": 836,
+        "startChar": 0,
+        "endLine": 837,
+        "endChar": 47
+      },
+      "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
