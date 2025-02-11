@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c5c3fa5_0d264790",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 682,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2025-02-11T16:20:51Z",
+      "side": 0,
+      "message": "I think it\u0027s fine to delete this (rather than replace the contents with non-experiment-related content), since there are other examples available in this file for people to learn from\n\n@kiettran@google.com do you agree? Leaving the +2 to you to confirm",
+      "range": {
+        "startLine": 680,
+        "startChar": 0,
+        "endLine": 682,
+        "endChar": 13
+      },
+      "revId": "11c0efd142ae3ea8e86139ea69dbb2639718aa5f",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
