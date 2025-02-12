@@ -16,6 +16,29 @@
       "message": "Francois, I\u0027m adding you for cobalt owners. Feel free to add a different reviewer instead if you prefer.",
       "revId": "66f8916923d6f0254df41f442e2d079fa9b6f417",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c69f5d6e_5c425e0b",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 827,
+      "author": {
+        "id": 29352
+      },
+      "writtenOn": "2025-02-12T17:11:28Z",
+      "side": 1,
+      "message": "spurious",
+      "range": {
+        "startLine": 827,
+        "startChar": 58,
+        "endLine": 827,
+        "endChar": 60
+      },
+      "revId": "66f8916923d6f0254df41f442e2d079fa9b6f417",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
