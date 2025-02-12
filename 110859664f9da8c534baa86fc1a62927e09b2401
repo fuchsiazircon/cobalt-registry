@@ -199,6 +199,30 @@
       },
       "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dc257f68_2974daa5",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 837,
+      "author": {
+        "id": 62799
+      },
+      "writtenOn": "2025-02-12T15:23:11Z",
+      "side": 1,
+      "message": "We\u0027ll only be able to query the specific event codes, not their union. IMO that\u0027s fine. Here\u0027s the relevant bit from the documentation: \n\n```\nFor each system_profile SP and each event_vector EV, produces the count\nof the number of unique devices with system profile SP for which EV\n“is accepted” during the aggregation period\n... \n AT_LEAST_ONCE. In this case EV is accepted if EV was logged at least once\n during the aggregation period.\n```",
+      "parentUuid": "7a7c8f0b_5f71ceff",
+      "range": {
+        "startLine": 836,
+        "startChar": 0,
+        "endLine": 837,
+        "endChar": 47
+      },
+      "revId": "110859664f9da8c534baa86fc1a62927e09b2401",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

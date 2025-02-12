@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c859c7d_c3257292",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 62799
+      },
+      "writtenOn": "2025-02-12T15:23:11Z",
+      "side": 1,
+      "message": "Francois, I\u0027m adding you for cobalt owners. Feel free to add a different reviewer instead if you prefer.",
+      "revId": "66f8916923d6f0254df41f442e2d079fa9b6f417",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
