@@ -39,7 +39,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 
 #####################################################################
@@ -75,7 +75,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 
 
@@ -121,7 +121,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 
 #####################################################################
@@ -152,7 +152,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # a2dp_stream_duration_in_seconds
@@ -214,7 +214,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # bt_host_adapter_event
@@ -282,7 +282,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # bt_host_peer_bonding_event
@@ -327,7 +327,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # bt_host_peer_connection_event
@@ -379,7 +379,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 
 #####################################################################
@@ -400,7 +400,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # avrcp_connections
@@ -440,7 +440,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # avrcp_errors
@@ -465,7 +465,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # avrcp_remote_peer_capabilities
@@ -494,7 +494,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # avrcp_distinct_remote_peer_capabilities
@@ -516,7 +516,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # paired_devices_total
@@ -545,7 +545,7 @@ metric_definitions:
           step_size: 1
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 ###################################################################
 # bt_host_le_peer_disconnection_event
@@ -589,7 +589,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 ########################################################################
 # bt_host_bredr_peer_disconnection_event
@@ -634,7 +634,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 ########################################################################
 # a2dp_remote_peer_capabilities
@@ -664,7 +664,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # avdtp_delay_report_in_nanoseconds
@@ -706,7 +706,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # avrcp_target_distinct_peer_player_capabilities
@@ -747,7 +747,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # fastpair_provider_pairing_status
@@ -796,7 +796,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # fastpair_provider_peer_request
@@ -853,7 +853,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 #####################################################################
 # fastpair_provider_pairing_time_seconds
@@ -892,7 +892,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/01"
+    expiration_date: "2025/07/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,107]
