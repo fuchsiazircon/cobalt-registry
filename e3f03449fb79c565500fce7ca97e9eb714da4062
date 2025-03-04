@@ -33,6 +33,23 @@
       "message": "Anivia - thanks for the review. Are you also able to give a +1 for privacy approval?",
       "revId": "e3f03449fb79c565500fce7ca97e9eb714da4062",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6e5fc1b0_431ab669",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2025-03-04T14:25:13Z",
+      "side": 1,
+      "message": "Adding you, Francois, because I am not sure who can give a privacy-approval.",
+      "revId": "e3f03449fb79c565500fce7ca97e9eb714da4062",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
