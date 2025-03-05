@@ -218,6 +218,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: file_system_cache_miss_histograms_privacy
       id: 8
@@ -240,6 +241,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     #####################################################################
     # file_system_cache_miss_stats
@@ -415,6 +417,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: update_duration_device_histograms_privacy
       id: 8
@@ -439,6 +442,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
 
   # Deleted report IDs that must not be reused.
@@ -494,6 +498,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1000
           step_multiplier: 2
+          step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: game_frame_rate_histograms_privacy
       id: 7
@@ -517,6 +522,7 @@ metric_definitions:
           num_buckets: 5
           initial_step: 1000
           step_multiplier: 4
+          step_multiplier_float: 4.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     #####################################################################
     # game_frame_rate_histograms_linear_constant_width
@@ -647,6 +653,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1000
           step_multiplier: 2
+          step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: application_memory_histograms_privacy
       id: 7
@@ -670,6 +677,7 @@ metric_definitions:
           num_buckets: 4
           initial_step: 1000
           step_multiplier: 4
+          step_multiplier_float: 4.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
     # application_memory_histograms_linear_constant_width
@@ -838,6 +846,7 @@ metric_definitions:
       num_buckets: 20
       initial_step: 100
       step_multiplier: 2
+      step_multiplier_float: 2.0
   reports:
     #####################################################################
     # bandwidth_usage_histograms

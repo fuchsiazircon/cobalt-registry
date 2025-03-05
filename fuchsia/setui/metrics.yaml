@@ -124,6 +124,7 @@ metric_definitions:
           num_buckets: 10
           # The power to which the step increases by.
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -210,6 +211,7 @@ metric_definitions:
           num_buckets: 8
           # The power to which the step increases by.
           step_multiplier: 4
+          step_multiplier_float: 4.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
@@ -255,6 +257,7 @@ metric_definitions:
           num_buckets: 14
           # The power to which the step increases by.
           step_multiplier: 2
+          step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA

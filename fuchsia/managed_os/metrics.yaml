@@ -60,6 +60,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
       privacy_mechanism: DE_IDENTIFICATION
   meta_data:
@@ -106,6 +107,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       report_type: FLEETWIDE_HISTOGRAMS
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
@@ -180,6 +182,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     #####################################################################
@@ -261,6 +264,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -346,6 +350,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
@@ -436,6 +441,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -474,6 +480,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -511,6 +518,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -553,6 +561,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
