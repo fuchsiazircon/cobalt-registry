@@ -125,6 +125,7 @@ metric_definitions:
       num_buckets: 15
       initial_step: 10000
       step_multiplier: 2
+      step_multiplier_float: 2.0
   metric_dimensions:
     - dimension: "source"
       event_codes:
@@ -303,6 +304,7 @@ metric_definitions:
       num_buckets: 10
       initial_step: 10
       step_multiplier: 2
+      step_multiplier_float: 2.0
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -338,6 +340,7 @@ metric_definitions:
       num_buckets: 10
       initial_step: 10
       step_multiplier: 2
+      step_multiplier_float: 2.0
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -371,6 +374,7 @@ metric_definitions:
       num_buckets: 10
       initial_step: 10
       step_multiplier: 2
+      step_multiplier_float: 2.0
   reports:
     ############################################################################
     # A fleet-wide histogram report
@@ -419,6 +423,7 @@ metric_definitions:
       floor: 0
       initial_step: 5
       step_multiplier: 2
+      step_multiplier_float: 2.0
       num_buckets: 16
   reports:
     ############################################################################
@@ -484,6 +489,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -544,6 +550,7 @@ metric_definitions:
       num_buckets: 9
       initial_step: 1
       step_multiplier: 2
+      step_multiplier_float: 2.0
   reports:
     ############################################################################
     # A fleet-wide histogram of the number of attempts required to read.
@@ -586,6 +593,7 @@ metric_definitions:
           num_buckets: 18
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: SELECT_LAST
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
@@ -622,6 +630,7 @@ metric_definitions:
           num_buckets: 9
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: SELECT_LAST
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
@@ -667,6 +676,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: SELECT_LAST
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
@@ -998,6 +1008,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -1193,6 +1204,7 @@ metric_definitions:
           num_buckets: 10
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -1233,6 +1245,7 @@ metric_definitions:
           num_buckets: 18
           initial_step: 1
           step_multiplier: 2
+          step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: SELECT_LAST
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]

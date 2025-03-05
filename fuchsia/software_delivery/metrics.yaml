@@ -151,6 +151,7 @@ metric_definitions:
           num_buckets: 30
           initial_step: 1000
           step_multiplier: 2
+          step_multiplier_float: 2.0
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
@@ -274,6 +275,7 @@ metric_definitions:
           num_buckets: 30
           initial_step: 1000
           step_multiplier: 2
+          step_multiplier_float: 2.0
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
@@ -521,6 +523,7 @@ metric_definitions:
           num_buckets: 30
           initial_step: 1000
           step_multiplier: 2
+          step_multiplier_float: 2.0
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
@@ -773,6 +776,7 @@ metric_definitions:
           num_buckets: 20
           initial_step: 10000
           step_multiplier: 2
+          step_multiplier_float: 2.0
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
