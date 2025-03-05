@@ -39,6 +39,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+          step_multiplier_float: 2.0
     - report_name: socket_count_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -53,6 +54,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ###############################################################################
 # sockets_created
@@ -85,6 +87,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ################################################################################
 # sockets_destroyed
@@ -117,6 +120,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ################################################################################
 # packets_sent
@@ -144,6 +148,7 @@ metric_definitions:
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ################################################################################
 # packets_received
@@ -171,6 +176,7 @@ metric_definitions:
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ################################################################################
 # bytes_sent
@@ -198,6 +204,7 @@ metric_definitions:
           num_buckets: 16
           initial_step: 100
           step_multiplier: 10
+          step_multiplier_float: 10.0
 
 ################################################################################
 # bytes_received
@@ -225,6 +232,7 @@ metric_definitions:
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ################################################################################
 # tcp_connections_established_total
@@ -262,6 +270,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+          step_multiplier_float: 2.0
     - report_name: tcp_connections_established_total_per_device_max
       id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
@@ -276,6 +285,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ################################################################################
 # tcp_connections_closed
@@ -309,6 +319,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ################################################################################
 # tcp_connections_reset
@@ -342,6 +353,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ################################################################################
 # tcp_connections_timed_out
@@ -375,6 +387,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 25
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ###############################################################################
 # dhcp_v6_configuration
@@ -533,6 +546,7 @@ metric_definitions:
           num_buckets: 8
           initial_step: 4
           step_multiplier: 4
+          step_multiplier_float: 4.0
 
 ###############################################################################
 # need_more_fragments
@@ -566,6 +580,7 @@ metric_definitions:
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ###############################################################################
 # conntrack_num_connections
@@ -600,6 +615,7 @@ metric_definitions:
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ###############################################################################
 # conntrack_table_limit_hits
@@ -633,6 +649,7 @@ metric_definitions:
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ###############################################################################
 # conntrack_table_limit_drops
@@ -666,6 +683,7 @@ metric_definitions:
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ###############################################################################
 # conntrack_num_entries
@@ -700,6 +718,7 @@ metric_definitions:
           num_buckets: 16
           initial_step: 10
           step_multiplier: 2
+          step_multiplier_float: 2.0
 
 ###############################################################################
 # netstack migration metrics
