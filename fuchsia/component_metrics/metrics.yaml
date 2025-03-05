@@ -105,6 +105,7 @@ metric_definitions:
       num_buckets: 12
       initial_step: 3
       step_multiplier: 2
+      step_multiplier_float: 2.0
   reports:
     - id: 1
       report_name: fleetwide_histogram
