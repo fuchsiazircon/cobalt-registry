@@ -217,7 +217,6 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: file_system_cache_miss_histograms_privacy
@@ -240,7 +239,6 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     #####################################################################
@@ -416,7 +414,6 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: update_duration_device_histograms_privacy
@@ -441,7 +438,6 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: device_histograms_with_impossible_bucket
@@ -535,7 +531,6 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           initial_step: 1000
-          step_multiplier: 2
           step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: game_frame_rate_histograms_privacy
@@ -559,7 +554,6 @@ metric_definitions:
           floor: 0
           num_buckets: 5
           initial_step: 1000
-          step_multiplier: 4
           step_multiplier_float: 4.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     #####################################################################
@@ -690,7 +684,6 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           initial_step: 1000
-          step_multiplier: 2
           step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     - report_name: application_memory_histograms_privacy
@@ -714,7 +707,6 @@ metric_definitions:
           floor: 0
           num_buckets: 4
           initial_step: 1000
-          step_multiplier: 4
           step_multiplier_float: 4.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
     #####################################################################
@@ -883,7 +875,6 @@ metric_definitions:
       floor: 0
       num_buckets: 20
       initial_step: 100
-      step_multiplier: 2
       step_multiplier_float: 2.0
   reports:
     #####################################################################

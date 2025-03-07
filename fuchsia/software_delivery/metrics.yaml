@@ -150,7 +150,6 @@ metric_definitions:
           floor: 0
           num_buckets: 30
           initial_step: 1000
-          step_multiplier: 2
           step_multiplier_float: 2.0
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
@@ -274,7 +273,6 @@ metric_definitions:
           floor: 0
           num_buckets: 30
           initial_step: 1000
-          step_multiplier: 2
           step_multiplier_float: 2.0
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -522,7 +520,6 @@ metric_definitions:
           floor: 0
           num_buckets: 30
           initial_step: 1000
-          step_multiplier: 2
           step_multiplier_float: 2.0
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
@@ -778,7 +775,6 @@ metric_definitions:
           floor: 0
           num_buckets: 20
           initial_step: 10000
-          step_multiplier: 2
           step_multiplier_float: 2.0
       local_aggregation_procedure: MAX_PROCEDURE
       local_aggregation_period: WINDOW_1_DAY
