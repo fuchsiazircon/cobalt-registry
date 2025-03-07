@@ -210,7 +210,6 @@ metric_definitions:
           floor: 0
           num_buckets: 17 # 2^17 > 1 day in seconds
           initial_step: 2
-          step_multiplier: 2
           step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -277,7 +276,6 @@ metric_definitions:
           floor: 0
           num_buckets: 23
           initial_step: 2
-          step_multiplier: 2
           step_multiplier_float: 2.0
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
@@ -792,7 +790,6 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
@@ -850,7 +847,6 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
