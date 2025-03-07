@@ -33,7 +33,6 @@ metric_definitions:
           floor: 1
           num_buckets: 7
           initial_step: 2
-          step_multiplier: 3
           step_multiplier_float: 3.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: histogram_daily
