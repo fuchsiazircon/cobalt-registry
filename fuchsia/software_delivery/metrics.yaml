@@ -760,6 +760,7 @@ metric_definitions:
         0: success
         1: failure_blobfs
         2: failure_netstack
+        3: failure_health_check
   reports:
     #####################################################################
     # ota_verification_duration_histogram2
@@ -786,7 +787,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2024/06/09"
-
 #####################################################################
 # OTA Verification Failure
 #
