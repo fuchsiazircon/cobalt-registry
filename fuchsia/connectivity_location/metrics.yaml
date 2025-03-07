@@ -76,7 +76,6 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           initial_step: 10
-          step_multiplier: 2
           step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
@@ -112,7 +111,6 @@ metric_definitions:
           floor: 0
           num_buckets: 30
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:

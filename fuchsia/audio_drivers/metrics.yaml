@@ -36,7 +36,6 @@ metric_definitions:
           floor: 1
           num_buckets: 5
           initial_step: 60
-          step_multiplier: 60
           step_multiplier_float: 60.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: histogram_daily
@@ -76,7 +75,6 @@ metric_definitions:
           floor: 30
           num_buckets: 5
           initial_step: 60
-          step_multiplier: 60
           step_multiplier_float: 60.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: histogram_daily
@@ -116,7 +114,6 @@ metric_definitions:
           floor: 1
           num_buckets: 5
           initial_step: 60
-          step_multiplier: 60
           step_multiplier_float: 60.0
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
     - report_name: histogram_daily

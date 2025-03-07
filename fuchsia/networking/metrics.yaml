@@ -38,7 +38,6 @@ metric_definitions:
           floor: 0
           num_buckets: 8
           initial_step: 25
-          step_multiplier: 2
           step_multiplier_float: 2.0
     - report_name: socket_count_per_device_max
       id: 2
@@ -53,7 +52,6 @@ metric_definitions:
           floor: 0
           num_buckets: 8
           initial_step: 25
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ###############################################################################
@@ -86,7 +84,6 @@ metric_definitions:
           floor: 0
           num_buckets: 8
           initial_step: 25
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ################################################################################
@@ -119,7 +116,6 @@ metric_definitions:
           floor: 0
           num_buckets: 8
           initial_step: 25
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ################################################################################
@@ -147,7 +143,6 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 10
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ################################################################################
@@ -175,7 +170,6 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 10
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ################################################################################
@@ -203,7 +197,6 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 100
-          step_multiplier: 10
           step_multiplier_float: 10.0
 
 ################################################################################
@@ -231,7 +224,6 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 10
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ################################################################################
@@ -269,7 +261,6 @@ metric_definitions:
           floor: 0
           num_buckets: 8
           initial_step: 25
-          step_multiplier: 2
           step_multiplier_float: 2.0
     - report_name: tcp_connections_established_total_per_device_max
       id: 2
@@ -284,7 +275,6 @@ metric_definitions:
           floor: 0
           num_buckets: 8
           initial_step: 25
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ################################################################################
@@ -318,7 +308,6 @@ metric_definitions:
           floor: 0
           num_buckets: 8
           initial_step: 25
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ################################################################################
@@ -352,7 +341,6 @@ metric_definitions:
           floor: 0
           num_buckets: 8
           initial_step: 25
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ################################################################################
@@ -386,7 +374,6 @@ metric_definitions:
           floor: 0
           num_buckets: 8
           initial_step: 25
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ###############################################################################
@@ -545,7 +532,6 @@ metric_definitions:
           floor: 1
           num_buckets: 8
           initial_step: 4
-          step_multiplier: 4
           step_multiplier_float: 4.0
 
 ###############################################################################
@@ -579,7 +565,6 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 10
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ###############################################################################
@@ -614,7 +599,6 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 10
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ###############################################################################
@@ -648,7 +632,6 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 10
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ###############################################################################
@@ -682,7 +665,6 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 10
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ###############################################################################
@@ -717,7 +699,6 @@ metric_definitions:
           floor: 0
           num_buckets: 16
           initial_step: 10
-          step_multiplier: 2
           step_multiplier_float: 2.0
 
 ###############################################################################

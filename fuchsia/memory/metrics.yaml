@@ -291,7 +291,6 @@ metric_definitions:
           floor: 0
           num_buckets: 32
           initial_step: 4096
-          step_multiplier: 2
           step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
