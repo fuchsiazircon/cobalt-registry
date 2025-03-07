@@ -56,7 +56,6 @@ metric_definitions:
           floor: 0
           num_buckets: 48
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
@@ -76,7 +75,6 @@ metric_definitions:
           floor: 0
           num_buckets: 63
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
@@ -126,7 +124,6 @@ metric_definitions:
           floor: 0
           num_buckets: 12
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
@@ -146,7 +143,6 @@ metric_definitions:
           floor: 0
           num_buckets: 12
           initial_step: 1
-          step_multiplier: 2
           step_multiplier_float: 2.0
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
@@ -192,7 +188,6 @@ metric_definitions:
       floor: 0
       num_buckets: 28
       initial_step: 1
-      step_multiplier: 2
       step_multiplier_float: 2.0
   reports:
     - report_name: fleet_histogram
