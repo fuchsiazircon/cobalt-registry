@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ce0d9443_61ae450a",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 763,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2025-03-10T09:16:13Z",
+      "side": 1,
+      "message": "maybe \"failure_health_check\"",
+      "range": {
+        "startLine": 763,
+        "startChar": 11,
+        "endLine": 763,
+        "endChar": 18
+      },
+      "revId": "776e3e91bc5f0c6b9719af79cab0289e83deff2d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}

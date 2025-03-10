@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36a44a68_fadce982",
+        "filename": "fuchsia/software_delivery/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 801,
+      "author": {
+        "id": 36543
+      },
+      "writtenOn": "2025-03-10T09:16:13Z",
+      "side": 0,
+      "message": "i think we can leave this metric in and change how the error is handled in `put_metadata_in_happy_state` slightly so that we can differentiate between verify and fidl errors",
+      "range": {
+        "startLine": 801,
+        "startChar": 6,
+        "endLine": 801,
+        "endChar": 9
+      },
+      "revId": "b0449e715e538db457131b1bffa24f18223ee44b",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
