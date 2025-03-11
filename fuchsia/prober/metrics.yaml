@@ -754,6 +754,51 @@ metric_definitions:
       # Max is exponential bucket max of 1023000, times 3600.
       max_value: 3682800000
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    #####################################################################
+    # floating_point_exponential_histograms
+    #
+    # This is a fictional report used for the development of Cobalt 1.1.
+    # For each registered application and each type of memory, we
+    # report a histogram of memory usage across all logged events for
+    # this metric in the fleet.
+    #
+    # The first histogram bucket has a width of 1000 bytes, and the width
+    # increases by 10% with each subsequent bucket.
+    #####################################################################
+    - report_name: floating_point_exponential_histograms
+      id: 10
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_mechanism: DE_IDENTIFICATION
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 10
+          initial_step: 1000
+          step_multiplier_float: 1.1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: floating_point_exponential_histograms_privacy
+      id: 11
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
+      reporting_threshold: 1
+      shuffled_dp:
+        epsilon: 10
+        delta: 1e-6
+        # setting it to 1 to all tests and demo reports to always bypass Shuffler
+        # thresholding.
+        reporting_threshold: 1
+        poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
+      num_index_points: 10
+      # Max is one logged value per second.
+      max_count: 3600
+      int_buckets:
+        exponential:
+          floor: 0
+          num_buckets: 4
+          initial_step: 1000
+          step_multiplier_float: 1.1
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   deleted_report_ids: [4,5,6]
   meta_data:
     max_release_stage: DEBUG
@@ -1005,6 +1050,70 @@ metric_definitions:
       local_aggregation_procedure: SUM_PROCEDURE
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   deleted_report_ids: [2]
+  meta_data:
+    max_release_stage: DEBUG
+    expiration_date: "2025/06/01"
+
+#####################################################################
+# data_usage
+#
+# This is a fictional metric used for the development of Cobalt 1.1.
+# Each hour, we log the foreground/background state of each
+# application and a histogram bucket index corresponding to that
+# application's total data usage in KB over the last hour.
+#
+# Data usage includes all transmitted and received data by the application.
+# It provides a measure of the application's overall network consumption.
+#####################################################################
+- id: 23
+  metric_name: data_usage
+  metric_type: INTEGER_HISTOGRAM
+  metric_semantics: [NETWORK_COMMUNICATION]
+  metric_units_other: "KB/hour"
+  metric_dimensions:
+    - dimension: application_state
+      event_codes:
+        0: Foreground
+        1: Background
+    - dimension: application_name
+      event_codes: *application_names
+  int_buckets:
+    exponential:
+      floor: 0
+      num_buckets: 20
+      initial_step: 100
+      step_multiplier_float: 1.1
+  reports:
+    #####################################################################
+    # fleetwide_histogram
+    #
+    # This is a fictional report used for the development of Cobalt 1.1.
+    # For each registered application name and each application state,
+    # we report a histogram of the hourly total data usage over all logged
+    # events in the fleet.
+    #####################################################################
+    - report_name: fleetwide_histograms
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
+    - report_name: fleetwide_histograms_privacy
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_mechanism: SHUFFLED_DIFFERENTIAL_PRIVACY
+      reporting_threshold: 1
+      shuffled_dp:
+        epsilon: 10
+        delta: 1e-6
+        # setting it to 1 to all tests and demo reports to always bypass Shuffler
+        # thresholding.
+        reporting_threshold: 1
+        poisson_mean: 0.00160138
+        skip_poisson_mean_validation_test_only: true
+      num_index_points: 10
+      max_count: 3600
+      event_vector_buffer_max: 5
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
     expiration_date: "2025/06/01"
