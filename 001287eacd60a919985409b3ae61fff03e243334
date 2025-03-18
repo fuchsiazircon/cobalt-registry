@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a0dfbdb2_fa1d1520",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 5
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-03-18T22:03:11Z",
+      "side": 1,
+      "message": "nit: space before \"Add\"",
+      "range": {
+        "startLine": 7,
+        "startChar": 19,
+        "endLine": 7,
+        "endChar": 22
+      },
+      "revId": "001287eacd60a919985409b3ae61fff03e243334",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c8190f8f_85930187",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 790,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-03-18T22:03:11Z",
+      "side": 1,
+      "message": "For my context, how was this poisson mean picked?",
+      "range": {
+        "startLine": 790,
+        "startChar": 22,
+        "endLine": 790,
+        "endChar": 32
+      },
+      "revId": "001287eacd60a919985409b3ae61fff03e243334",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a8d85b40_792a9937",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 1111,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-03-18T22:03:11Z",
+      "side": 1,
+      "message": "Same comment as above",
+      "range": {
+        "startLine": 1111,
+        "startChar": 21,
+        "endLine": 1111,
+        "endChar": 32
+      },
+      "revId": "001287eacd60a919985409b3ae61fff03e243334",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
