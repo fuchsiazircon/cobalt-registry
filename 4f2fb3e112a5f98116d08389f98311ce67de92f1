@@ -48,6 +48,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "dcbb7d43_228c25f5",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 758,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-03-21T19:12:17Z",
+      "side": 1,
+      "message": "Discussed offline. The main reason of avoid the repetition in metric \u0026 report name is becuase the report table name will be a concatenation of them. Fixed with shortened report name.",
+      "parentUuid": "46a70282_bf56ce14",
+      "range": {
+        "startLine": 758,
+        "startChar": 6,
+        "endLine": 758,
+        "endChar": 25
+      },
+      "revId": "4f2fb3e112a5f98116d08389f98311ce67de92f1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "81b27124_bb15feae",
@@ -118,6 +142,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb685eb7_2f03cbbf",
+        "filename": "fuchsia/prober/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 1095,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-03-21T19:12:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3df297cb_f5e33290",
+      "range": {
+        "startLine": 1095,
+        "startChar": 19,
+        "endLine": 1095,
+        "endChar": 29
+      },
+      "revId": "4f2fb3e112a5f98116d08389f98311ce67de92f1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "57037e0d_98132cae",
@@ -131,6 +179,24 @@
       "writtenOn": "2025-03-19T17:17:04Z",
       "side": 1,
       "message": "FYI same comments as the other file b/c they\u0027re copies :-)",
+      "revId": "4f2fb3e112a5f98116d08389f98311ce67de92f1",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea89a480_45ae1d8f",
+        "filename": "fuchsia/test_app2/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 757,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-03-21T19:12:17Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "57037e0d_98132cae",
       "revId": "4f2fb3e112a5f98116d08389f98311ce67de92f1",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
