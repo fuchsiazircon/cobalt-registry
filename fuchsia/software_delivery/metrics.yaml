@@ -761,6 +761,8 @@ metric_definitions:
         1: failure_blobfs
         2: failure_netstack
         3: failure_health_check
+        4: failure_timeout
+        5: failure_internal
   reports:
     #####################################################################
     # ota_verification_duration_histogram2
@@ -813,6 +815,7 @@ metric_definitions:
         1: verify
         2: fidl
         3: timeout
+        4: internal
   reports:
     #####################################################################
     # per_device_linear_histogram
