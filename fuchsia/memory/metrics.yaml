@@ -351,5 +351,48 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/07/01"
 
+################################################################################
+# System memory stalls
+#
+# Memory monitor 2 logs the difference between the last and current stall value
+# once per hour of runtime
+################################################################################
+- id: 106
+  metric_name: memory_stalls_per_hour
+  metric_type: INTEGER
+  metric_semantics: [LATENCY]
+  metric_units: MILLISECONDS
+  metric_dimensions:
+    - dimension: stall_type
+      event_codes:
+        1: Full
+        2: Some
+  reports:
+    - report_name: fleetwide_histogram_half_seconds
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0  # First bucket is [0, 500 ms]
+          num_buckets: 60  # Last bucket is [30s, +infinity]
+          step_size: 500 # 500 ms
+        sparse_output: true
+    - report_name: fleetwide_histogram_minutes
+      id: 2
+      report_type: FLEETWIDE_HISTOGRAMS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+      int_buckets:
+        linear:
+          floor: 0  # First bucket is [0, 60 s]
+          num_buckets: 59  # Last bucket is [59m, +infinity]
+          step_size: 60000 # 60 s in ms
+        sparse_output: true
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/04/01"
+
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5]
