@@ -259,6 +259,19 @@ metric_definitions:
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: per_device_daily_histogram_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 4096 # 4 KB, Page size
+          num_buckets: 1024 # up to 4 MB
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_selection: REPORT_ALL
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     expiration_date: "2025/11/05"
     max_release_stage: GA
@@ -284,6 +297,19 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: per_device_daily_histogram_max
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 100
+          num_buckets: 100
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_selection: REPORT_ALL
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     expiration_date: "2025/11/05"
@@ -338,6 +364,37 @@ metric_definitions:
       report_type: UNIQUE_DEVICE_NUMERIC_STATS
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MIN_PROCEDURE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    expiration_date: "2025/11/05"
+    max_release_stage: GA
+
+################################################################################
+# Power Broker Inspect, power event history duration
+#
+# Over 1 day, the minimum wall clock period captured by Power Broker's Inspect.
+# If it gets smaller, we will fail to capture earlier events of interest.
+# Measurement happens on Inspect sampling, a lazy node is inflated with the
+# device's current history duration when Inspect event buffer is at capacity.
+################################################################################
+- id: 11
+  metric_name: power_broker_inspect_event_history_duration_seconds
+  metric_type: INTEGER
+  metric_units: SECONDS
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: per_device_daily_histogram_min
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MIN_PROCEDURE
+      system_profile_selection: REPORT_ALL
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 300 # 5min in s = 5 * 60
+          num_buckets: 288 # up to 24hrs.
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
