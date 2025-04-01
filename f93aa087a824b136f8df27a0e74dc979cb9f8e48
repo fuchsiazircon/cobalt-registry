@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b53dcfbf_e2da3d48",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63794
+      },
+      "writtenOn": "2025-04-01T17:19:07Z",
+      "side": 1,
+      "message": "Hey, FYI privacy-approval is also required to submit the change. This change does not affect privacy tho.",
+      "revId": "f93aa087a824b136f8df27a0e74dc979cb9f8e48",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
