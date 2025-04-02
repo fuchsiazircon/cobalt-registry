@@ -1,0 +1,67 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "faf2a2c3_ed832fac",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-02T23:21:41Z",
+      "side": 1,
+      "message": "Missed the system profile selection policy, I don\u0027t expect any comments after thsi",
+      "revId": "932ba3f4c5f4bac2ae3d406cd96aabf0b2276fa8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e184bdff_5c27b4f2",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-02T23:21:41Z",
+      "side": 1,
+      "message": "`REPORT_ALL` to have not have data from version N possibly be reported with version N+1. Plus it stays consistent with UNIQUE_DEVICE_NUMERIC_STATS and power_broker_inspect_event_history_duration_seconds",
+      "range": {
+        "startLine": 273,
+        "startChar": 32,
+        "endLine": 273,
+        "endChar": 43
+      },
+      "revId": "932ba3f4c5f4bac2ae3d406cd96aabf0b2276fa8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3226b19d_4ff7ca15",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-02T23:21:41Z",
+      "side": 1,
+      "message": "`REPORT_ALL` to have not have data from version N possibly be reported with version N+1. Plus it stays consistent with UNIQUE_DEVICE_NUMERIC_STATS and power_broker_inspect_event_history_duration_seconds",
+      "range": {
+        "startLine": 312,
+        "startChar": 32,
+        "endLine": 312,
+        "endChar": 43
+      },
+      "revId": "932ba3f4c5f4bac2ae3d406cd96aabf0b2276fa8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
