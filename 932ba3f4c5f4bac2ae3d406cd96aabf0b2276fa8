@@ -18,6 +18,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "70df7a19_82513625",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2025-04-02T23:56:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "faf2a2c3_ed832fac",
+      "revId": "932ba3f4c5f4bac2ae3d406cd96aabf0b2276fa8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e184bdff_5c27b4f2",
@@ -41,6 +59,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e83a4ee_98b8e346",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 273,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2025-04-02T23:56:40Z",
+      "side": 1,
+      "message": "Whoops! I think I copy pasted and forgot to change this. Indeed I intended this to be REPORT_ALL.",
+      "parentUuid": "e184bdff_5c27b4f2",
+      "range": {
+        "startLine": 273,
+        "startChar": 32,
+        "endLine": 273,
+        "endChar": 43
+      },
+      "revId": "932ba3f4c5f4bac2ae3d406cd96aabf0b2276fa8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "3226b19d_4ff7ca15",
@@ -54,6 +96,30 @@
       "writtenOn": "2025-04-02T23:21:41Z",
       "side": 1,
       "message": "`REPORT_ALL` to have not have data from version N possibly be reported with version N+1. Plus it stays consistent with UNIQUE_DEVICE_NUMERIC_STATS and power_broker_inspect_event_history_duration_seconds",
+      "range": {
+        "startLine": 312,
+        "startChar": 32,
+        "endLine": 312,
+        "endChar": 43
+      },
+      "revId": "932ba3f4c5f4bac2ae3d406cd96aabf0b2276fa8",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "6b3c70c5_67c17b70",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 5
+      },
+      "lineNbr": 312,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2025-04-02T23:56:40Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3226b19d_4ff7ca15",
       "range": {
         "startLine": 312,
         "startChar": 32,
