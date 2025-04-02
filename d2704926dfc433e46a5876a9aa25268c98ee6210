@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "255aa6c3_e85c934f",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2025-04-02T21:45:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "0fbde319_7eab6996",
+      "range": {
+        "startLine": 382,
+        "startChar": 50,
+        "endLine": 382,
+        "endChar": 58
+      },
+      "revId": "d2704926dfc433e46a5876a9aa25268c98ee6210",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "90e0ef77_aebe99ac",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-04-02T19:06:33Z",
       "side": 1,
       "message": "288? Each bucket being 300 seconds with means we only need 288 for 24 hours. I tested with go/tq-cobalt-buckets (LMK if the link doesn\u0027t work).",
+      "range": {
+        "startLine": 397,
+        "startChar": 23,
+        "endLine": 397,
+        "endChar": 28
+      },
+      "revId": "d2704926dfc433e46a5876a9aa25268c98ee6210",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2df9102b_9f7c53af",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2025-04-02T21:45:15Z",
+      "side": 1,
+      "message": "Whoops not sure what calculation I did here...",
+      "parentUuid": "90e0ef77_aebe99ac",
       "range": {
         "startLine": 397,
         "startChar": 23,
