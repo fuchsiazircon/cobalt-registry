@@ -1,0 +1,61 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "931a0f28_f7507e1d",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 269,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-02T17:30:07Z",
+      "side": 1,
+      "message": "0, otherwise the first bucket is (-inf, 4096)",
+      "range": {
+        "startLine": 269,
+        "startChar": 17,
+        "endLine": 269,
+        "endChar": 21
+      },
+      "revId": "2e0c16618d975db7821fdd83f4e620597d2e926a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0a75486d_66612e8e",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 356,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-02T17:30:07Z",
+      "side": 1,
+      "message": "A soft migration off of 10 is best since this change has to roll into fuchsia.",
+      "revId": "2e0c16618d975db7821fdd83f4e620597d2e926a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "612e2567_5f23899a",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 369,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-02T17:30:07Z",
+      "side": 1,
+      "message": "30 min buckets come across as wide if the target is 1 hour. Like we could halve the duration from 20 mins to 10 mins and be none the wiser. Or not know if a drop from 1hr - 1.5hr to 30min - 1 hr is going from 1hr 1 min to 31 min or 1hr 1min to 59 min",
+      "revId": "2e0c16618d975db7821fdd83f4e620597d2e926a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
