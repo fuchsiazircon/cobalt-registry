@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6670f75f_b3658bda",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 371,
+      "author": {
+        "id": 5390
+      },
+      "writtenOn": "2025-04-02T16:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9f0e8eb9_5b48cddb",
+      "range": {
+        "startLine": 371,
+        "startChar": 39,
+        "endLine": 371,
+        "endChar": 44
+      },
+      "revId": "0304634d8c614e2e6bf47a6779064b85a50b99cf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "4cc908e4_6f18cbfb",
@@ -37,6 +61,30 @@
       "writtenOn": "2025-04-02T00:18:05Z",
       "side": 1,
       "message": "FYI with a floor of 500 the first bucket is (-inf, 500). It\u0027s easier just to add 1 to number buckets and use a floor of 0 if that\u0027s what you\u0027d like a true [0, 500 ms]. And it might be worth it with since we\u0027re logging a difference in two numbers, even if it\u0027s never expected to be negative",
+      "range": {
+        "startLine": 378,
+        "startChar": 41,
+        "endLine": 378,
+        "endChar": 42
+      },
+      "revId": "0304634d8c614e2e6bf47a6779064b85a50b99cf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "13ef5009_5bf0e187",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 378,
+      "author": {
+        "id": 5390
+      },
+      "writtenOn": "2025-04-02T16:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "4cc908e4_6f18cbfb",
       "range": {
         "startLine": 378,
         "startChar": 41,
@@ -70,6 +118,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab14ff9d_c4a6635e",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 5390
+      },
+      "writtenOn": "2025-04-02T16:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "99dae569_beb25d80",
+      "range": {
+        "startLine": 382,
+        "startChar": 38,
+        "endLine": 382,
+        "endChar": 43
+      },
+      "revId": "0304634d8c614e2e6bf47a6779064b85a50b99cf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d87256bb_22f34ccb",
@@ -83,6 +155,30 @@
       "writtenOn": "2025-04-02T00:18:05Z",
       "side": 1,
       "message": "Same comment above",
+      "range": {
+        "startLine": 389,
+        "startChar": 42,
+        "endLine": 389,
+        "endChar": 51
+      },
+      "revId": "0304634d8c614e2e6bf47a6779064b85a50b99cf",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f1ba4c9b_3c146c8d",
+        "filename": "fuchsia/memory/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 389,
+      "author": {
+        "id": 5390
+      },
+      "writtenOn": "2025-04-02T16:39:12Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "d87256bb_22f34ccb",
       "range": {
         "startLine": 389,
         "startChar": 42,
