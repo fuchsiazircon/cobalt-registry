@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0fbde319_7eab6996",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 382,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-02T19:06:33Z",
+      "side": 1,
+      "message": "`duration_secs` to clarify the units. And it\u0027s failing presubmit b/c there are two metrics with the name `power_broker_inspect_event_history_duration`",
+      "range": {
+        "startLine": 382,
+        "startChar": 50,
+        "endLine": 382,
+        "endChar": 58
+      },
+      "revId": "d2704926dfc433e46a5876a9aa25268c98ee6210",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "90e0ef77_aebe99ac",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 397,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-02T19:06:33Z",
+      "side": 1,
+      "message": "288? Each bucket being 300 seconds with means we only need 288 for 24 hours. I tested with go/tq-cobalt-buckets (LMK if the link doesn\u0027t work).",
+      "range": {
+        "startLine": 397,
+        "startChar": 23,
+        "endLine": 397,
+        "endChar": 28
+      },
+      "revId": "d2704926dfc433e46a5876a9aa25268c98ee6210",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
