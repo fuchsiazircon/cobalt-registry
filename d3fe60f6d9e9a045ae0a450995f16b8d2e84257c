@@ -16,6 +16,24 @@
       "message": "We should just need a new report if all that\u0027s needed is new buckets. That said, if anything else needs to change, e.g. metric_name, a new metric should be used.",
       "revId": "d3fe60f6d9e9a045ae0a450995f16b8d2e84257c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "82d6704e_cbf437da",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:17:14Z",
+      "side": 1,
+      "message": "Ohhh, like, I can move this to under \"id: 9\" with reports: id: 2, right? I\u0027ll re-upload.",
+      "parentUuid": "df74fe1b_b84ee658",
+      "revId": "d3fe60f6d9e9a045ae0a450995f16b8d2e84257c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
