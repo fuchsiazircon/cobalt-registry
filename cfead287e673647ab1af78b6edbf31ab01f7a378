@@ -16,6 +16,24 @@
       "message": "Hey, can you confirm whether all these reports are still being actively used?",
       "revId": "cfead287e673647ab1af78b6edbf31ab01f7a378",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "70a03753_de8e8992",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19094
+      },
+      "writtenOn": "2025-04-07T18:55:11Z",
+      "side": 1,
+      "message": "Yes, we still actively use them.",
+      "parentUuid": "5175c46e_37b95cd8",
+      "revId": "cfead287e673647ab1af78b6edbf31ab01f7a378",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
