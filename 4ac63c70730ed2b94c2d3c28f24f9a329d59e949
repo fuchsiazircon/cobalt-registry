@@ -155,6 +155,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "0a908615_bfd7558b",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:56:51Z",
+      "side": 1,
+      "message": "s/differences of/differences less than/",
+      "parentUuid": "e64dd3c2_2fd57bb8",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "39020b6d_667e68ce",
