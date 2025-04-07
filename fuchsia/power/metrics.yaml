@@ -316,10 +316,10 @@ metric_definitions:
     max_release_stage: GA
 
 ################################################################################
-# Power Broker Inspect, capacity of power event buffer
+# Power Broker Inspect, capacity of power event buffer (DEPRECATED)
 #
-# Over 1 day, the maximum buffer capacity observed in Power Broker's Inspect.
-# If we roll out a capacity increase, we want to observe its propagation.
+# The histogram bucket is mis-specified to count bytes.
+# Deprecating in favor of power_broker_inspect_event_buffer_capacity_v2.
 ################################################################################
 - id: 9
   metric_name: power_broker_inspect_event_buffer_capacity
@@ -338,6 +338,36 @@ metric_definitions:
           floor: 1048576    # 1 MB
           step_size: 262144 # 256 KB, Inspect's default vmo size
           num_buckets: 100  # 25 MB of dynamic range, 1 MB - 26 MB
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_selection: SELECT_LAST
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    expiration_date: "2025/11/05"
+    max_release_stage: GA
+
+################################################################################
+# Power Broker Inspect, capacity of power event buffer
+#
+# Over 1 day, the maximum buffer capacity observed in Power Broker's Inspect.
+# If we roll out a capacity increase, we want to observe its propagation.
+################################################################################
+- id: 12
+  metric_name: power_broker_inspect_event_buffer_capacity_v2
+  metric_type: INTEGER
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "count"
+  metric_semantics: [DATA_SIZE]
+  reports:
+    - report_name: per_device_daily_min
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets:
+        linear:
+          floor: 0
+          step_size: 256    # Reasonable granularity of buffer sizing.
+          num_buckets: 1024 # Dynamic range is 0 - 262,144 events.
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: SELECT_LAST
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
