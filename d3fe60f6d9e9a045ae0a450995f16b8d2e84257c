@@ -34,6 +34,24 @@
       "parentUuid": "df74fe1b_b84ee658",
       "revId": "d3fe60f6d9e9a045ae0a450995f16b8d2e84257c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb7f19f7_8f13f46a",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-07T22:18:18Z",
+      "side": 1,
+      "message": "Yep! And if you want to get rid of the old report just delete it and add 1 to the deleted_report_ids",
+      "parentUuid": "82d6704e_cbf437da",
+      "revId": "d3fe60f6d9e9a045ae0a450995f16b8d2e84257c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
