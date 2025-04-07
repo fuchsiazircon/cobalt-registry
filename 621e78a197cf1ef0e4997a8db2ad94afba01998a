@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d63c92a6_ecd83678",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 322,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2025-04-07T20:52:17Z",
+      "side": 1,
+      "message": "As soon as we start ingesting data I think we can remove this one here.",
+      "revId": "621e78a197cf1ef0e4997a8db2ad94afba01998a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "e2295d56_0713d1cd",
