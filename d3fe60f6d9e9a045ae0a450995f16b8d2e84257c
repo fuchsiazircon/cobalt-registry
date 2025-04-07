@@ -52,6 +52,24 @@
       "parentUuid": "82d6704e_cbf437da",
       "revId": "d3fe60f6d9e9a045ae0a450995f16b8d2e84257c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c299e93a_406d1da1",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:26:02Z",
+      "side": 1,
+      "message": "Very ergonomic! PTAL\n\nIt looks like we can keep the Sampler config as-is, since a metric must be pulling all report structures defined under it?\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:src/diagnostics/config/sampler/power_metrics_recorder.json5;l\u003d231?q\u003dpower_metrics_recorder.json5\u0026ss\u003dfuchsia%2Ffuchsia",
+      "parentUuid": "fb7f19f7_8f13f46a",
+      "revId": "d3fe60f6d9e9a045ae0a450995f16b8d2e84257c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
