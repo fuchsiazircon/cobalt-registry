@@ -137,6 +137,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e64dd3c2_2fd57bb8",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:56:07Z",
+      "side": 1,
+      "message": "Thank you both. Mostly the intention is to discriminate between old and new buffer capacity at times of finer tuning. In an earlier CL, I was seeing how close I could get to 2 MB, and my 16k capacity was overflowing the benchmark runs, so I reduced it by amounts like 128, and 192, and 256, to gauge what would work. But this is sort of saying \"let\u0027s not sweat out differences of 256\", which I\u0027m okay with.",
+      "parentUuid": "fdd44596_a9748b9e",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "39020b6d_667e68ce",
