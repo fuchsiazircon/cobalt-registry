@@ -85,6 +85,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fca64188_f01330e9",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:46:22Z",
+      "side": 1,
+      "message": "8k current capacity, yes. Hmm, I could make step_size smaller, say 128, and double num_buckets. Do we pay a granular-description cost for finer-grained measurements?",
+      "parentUuid": "62254742_ae5e0d9a",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "39020b6d_667e68ce",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 3
