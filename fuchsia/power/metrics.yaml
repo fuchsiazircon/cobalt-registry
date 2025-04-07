@@ -328,19 +328,20 @@ metric_definitions:
   metric_units_other: "count"
   metric_semantics: [DATA_SIZE]
   reports:
-    - report_name: per_device_daily_min
-      id: 1
+    - report_name: per_device_daily_max
+      id: 2
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       local_aggregation_period: WINDOW_1_DAY
       local_aggregation_procedure: MAX_PROCEDURE
       int_buckets:
         linear:
-          floor: 1048576    # 1 MB
-          step_size: 262144 # 256 KB, Inspect's default vmo size
-          num_buckets: 100  # 25 MB of dynamic range, 1 MB - 26 MB
+          floor: 0
+          step_size: 256    # Reasonable granularity of buffer sizing.
+          num_buckets: 1024 # Dynamic range is 0 - 262,144 events.
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_selection: SELECT_LAST
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  deleted_report_ids: [1]   # Do not reuse within this Metric.
   meta_data:
     expiration_date: "2025/11/05"
     max_release_stage: GA
