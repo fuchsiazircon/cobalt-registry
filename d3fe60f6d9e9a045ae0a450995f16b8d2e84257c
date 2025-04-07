@@ -70,6 +70,24 @@
       "parentUuid": "fb7f19f7_8f13f46a",
       "revId": "d3fe60f6d9e9a045ae0a450995f16b8d2e84257c",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1d7e8329_e4092556",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 355,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2025-04-07T22:27:25Z",
+      "side": 1,
+      "message": "Yeah. Sampler shouldn\u0027t need any changes. Thanks Jaeheon!",
+      "parentUuid": "c299e93a_406d1da1",
+      "revId": "d3fe60f6d9e9a045ae0a450995f16b8d2e84257c",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
