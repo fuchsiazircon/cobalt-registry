@@ -84,6 +84,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0eddf45f_95e03da0",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-07T22:32:39Z",
+      "side": 1,
+      "message": "I\u0027d say report_id: 3. Extending the buckets would lead to old devices sending [256K, inf) and new devices sending the new buckets",
+      "parentUuid": "39020b6d_667e68ce",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "eff8817f_8093ba01",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 3
