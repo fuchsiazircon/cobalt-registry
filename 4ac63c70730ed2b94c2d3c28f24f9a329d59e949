@@ -67,6 +67,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "62254742_ae5e0d9a",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-07T22:40:46Z",
+      "side": 1,
+      "message": "qq: the 8k refers to the current capacity right? Asking b/c 256 increments seems a little small, but I don\u0027t have too much context here :-)",
+      "parentUuid": "e380bee3_061404a1",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "39020b6d_667e68ce",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 3
