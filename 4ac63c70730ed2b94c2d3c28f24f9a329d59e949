@@ -24,6 +24,64 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "9e71e0e7_0f6f23c6",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 331,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:30:57Z",
+      "side": 1,
+      "message": "Oof. I think the name was wrong anyway. Thank you!",
+      "parentUuid": "8ae355cc_14fd9573",
+      "range": {
+        "startLine": 331,
+        "startChar": 19,
+        "endLine": 331,
+        "endChar": 39
+      },
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e380bee3_061404a1",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:30:57Z",
+      "side": 1,
+      "message": "@miguelfrde@google.com 8k -\u003e 256k seems \"big enough\", right?",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "39020b6d_667e68ce",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:30:57Z",
+      "side": 1,
+      "message": "@pankhurst@google.com QQ If we later decided we wanted to describe up to 512k events, instead of 256k, is it as simple as replacing num_buckets with 2048, or do we need to go mint report_id: 3 to do that?",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eff8817f_8093ba01",
@@ -37,6 +95,24 @@
       "writtenOn": "2025-04-07T22:28:18Z",
       "side": 1,
       "message": "Not needed? A metric w/o reports means no data",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd1d3f20_3db16c74",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 353,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:30:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eff8817f_8093ba01",
       "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
