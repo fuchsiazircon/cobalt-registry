@@ -103,6 +103,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "fdd44596_a9748b9e",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 339,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-07T22:49:14Z",
+      "side": 1,
+      "message": "Oh sorry, I meant the opposite, making the step size bigger and decreasing the number of buckets, e.g 256 buckets that are 1024 wide.\n\n\u003e Do we pay a granular-description cost for finer-grained measurements?\n\nNothing explicit, but more buckets are less private in general. Though for this metric in particular it\u0027s probably less of a concern.",
+      "parentUuid": "fca64188_f01330e9",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "39020b6d_667e68ce",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 3
