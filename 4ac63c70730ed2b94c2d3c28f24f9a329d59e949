@@ -100,6 +100,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "3321198d_351ecf88",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 340,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-07T22:37:20Z",
+      "side": 1,
+      "message": "Okay. My guess is this \"[256k,inf)\" reporting applies only to those devices that manage to saturate the old range. But it\u0027s so easy to just mint an updated report anyway.",
+      "parentUuid": "0eddf45f_95e03da0",
+      "revId": "4ac63c70730ed2b94c2d3c28f24f9a329d59e949",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "eff8817f_8093ba01",
