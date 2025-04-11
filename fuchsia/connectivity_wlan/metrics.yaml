@@ -398,6 +398,7 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2025/08/09"
 
+# TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove this metric
 - id: 331
   metric_name: client_connections_enabled_duration_migrated
   metric_type: INTEGER
@@ -880,6 +881,13 @@ metric_definitions:
         local_aggregation_period: WINDOW_7_DAYS
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
+    - report_name: device_daily_stats
+      id: 104
+      <<: &occurrence_metric_template__report_device_daily_stats
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
 
 ###############################################################################
 # integer_metric_template
@@ -963,6 +971,108 @@ metric_definitions:
         local_aggregation_period: WINDOW_1_DAY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
+    - report_name: device_daily_median_stats
+      id: 105
+      <<: &integer_metric_template__report_device_daily_median_stats
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: MEDIAN
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
+    - report_name: device_daily_sum_histogram
+      id: 106
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 10
+          step_size: 1
+      <<: &integer_metric_template__report_device_daily_sum_histograms
+        report_type: UNIQUE_DEVICE_HISTOGRAMS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_procedure: SUM_PROCEDURE
+        local_aggregation_period: WINDOW_1_DAY
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
+    - report_name: device_daily_sum_stats
+      id: 107
+      <<: &integer_metric_template__report_device_daily_sum_stats
+        report_type: UNIQUE_DEVICE_NUMERIC_STATS
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: SUM_PROCEDURE
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
+
+###############################################################################
+# metric_template_for_histogram_bucket_anchors
+#
+# Metric template to hold YAML anchors for histogram buckets
+###############################################################################
+- id: 920
+  metric_name: metric_template_for_histogram_bucket_anchors
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  <<: *ga_release_metadata
+  reports:
+    - report_name: histogram_10k_contrast
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          # Histogram setup used to compute percentile with error rate <4.8%
+          # (because `step_multiplier_float` is 1.1)
+          # See go/fuchsia-wlan:cobalt-fr-mergeable-percentile for error rate
+          # computation.
+          # 10k contrast means that `max_value / min_value` roughly equals 10k.
+          # This is usually good enough for most occurrence metrics
+          <<: &step_multiplier_1dot1_10k_contrast
+            step_multiplier_float: 1.1
+            num_buckets: 98
+        sparse_output: true
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: histogram_100k_contrast
+      id: 2
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          # Histogram setup used to compute percentile with error rate <= 4.8%
+          # (because `step_multiplier_float` is 1.1)
+          # 100k contrast means that `max_value / min_value` roughly equals 100k
+          # This is intended for high-frequency occurrence, long local-aggregation period
+          # (weekly), or some integer metrics
+          <<: &step_multiplier_1dot1_100k_contrast
+            step_multiplier_float: 1.1
+            num_buckets: 122
+        sparse_output: true
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: histogram_1mil_contrast
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          # Histogram setup used to compute percentile with error rate <= 4.8%
+          # (because `step_multiplier_float` is 1.1)
+          # 1mil contrast means that `max_value / min_value` roughly equals 1mil
+          # This is intended for integer metrics that have a large range of values.
+          <<: &step_multiplier_1dot1_1mil_contrast
+            step_multiplier_float: 1.1
+            num_buckets: 146
+        sparse_output: true
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
 
 ##########################
 ### 1XXX - Quality metrics
@@ -1025,6 +1135,28 @@ metric_definitions:
     - id: 1
       report_name: fleetwide_occurrence_counts
       <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - report_name: device_daily_stats
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 3
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+    - report_name: device_weekly_occurrence_histograms
+      id: 4
+      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_100k_contrast
+        sparse_output: true
+
 
 ################################################################################
 # Time with high RX packet drop
@@ -2310,6 +2442,7 @@ metric_definitions:
   metric_name: client_connections_stop_and_start
   <<: *occurrence_metric_template__metric_portion
   reports:
+    # TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove report 1
     - id: 1
       report_name: device_daily_occurrence_histograms
       <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
@@ -2318,6 +2451,19 @@ metric_definitions:
           floor: 0
           num_buckets: 10
           step_size: 1
+    - report_name: device_daily_stats
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms_2
+      id: 3
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
 
 ################################################################################
 # WLAN manual network change counts
@@ -2444,6 +2590,7 @@ metric_definitions:
   metric_name: interface_creation_failure
   <<: *occurrence_metric_template__metric_portion
   reports:
+    # TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove report 1
     - id: 1
       report_name: device_daily_occurrence_histograms
       <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
@@ -2452,6 +2599,18 @@ metric_definitions:
           floor: 0
           num_buckets: 51
           step_size: 1
+    - report_name: device_daily_stats
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms_2
+      id: 3
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
 
 ################################################################################
 # Device attempts to destroy an interface and fails
@@ -2467,6 +2626,7 @@ metric_definitions:
   metric_name: interface_destruction_failure
   <<: *occurrence_metric_template__metric_portion
   reports:
+    # TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove report 1
     - id: 1
       report_name: device_daily_occurrence_histograms
       <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
@@ -2475,6 +2635,18 @@ metric_definitions:
           floor: 0
           num_buckets: 51
           step_size: 1
+    - report_name: device_daily_stats
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms_2
+      id: 3
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
 
 ################################################################################
 # Access point fails to start
@@ -2512,6 +2684,7 @@ metric_definitions:
   metric_name: client_scan_failure
   <<: *occurrence_metric_template__metric_portion
   reports:
+    # TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove report 1
     - id: 1
       report_name: device_daily_occurrence_histograms
       <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
@@ -2520,6 +2693,18 @@ metric_definitions:
           floor: 0
           num_buckets: 501
           step_size: 1
+    - report_name: device_daily_stats
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms_2
+      id: 3
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
 
 ################################################################################
 # Aborted client scan
@@ -2532,6 +2717,7 @@ metric_definitions:
   metric_name: aborted_scan
   <<: *occurrence_metric_template__metric_portion
   reports:
+    # TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove report 1
     - id: 1
       report_name: device_daily_occurrence_histograms
       <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
@@ -2540,6 +2726,18 @@ metric_definitions:
           floor: 0
           num_buckets: 501
           step_size: 1
+    - report_name: device_daily_stats
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms_2
+      id: 3
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
 
 ################################################################################
 # Empty scan results
@@ -2556,6 +2754,7 @@ metric_definitions:
   metric_name: empty_scan_results
   <<: *occurrence_metric_template__metric_portion
   reports:
+    # TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove report 1
     - id: 1
       report_name: device_daily_occurrence_histograms
       <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
@@ -2564,6 +2763,18 @@ metric_definitions:
           floor: 0
           num_buckets: 501
           step_size: 1
+    - report_name: device_daily_stats
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms_2
+      id: 3
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
 
 ################################################################################
 # Connection failures
@@ -4044,6 +4255,492 @@ metric_definitions:
           step_size: 1
 
 
+##############################
+### 7XXX - 2024 Metrics Refresh Monitoring Metrics
+##############################
+
+################################################################################
+# Successive connect attempt failures
+#
+# WLAN telemetry increments the count whenever there's a connection attempt failure (in SME).
+# It logs the count to Cobalt + reset count when one of these things happen:
+# - Connection attempt succeeded – If no failure happened before success, log a 0 in this case.
+# - X amount of time has passed since the last failure (e.g. 2 minutes)
+# - Device is suspended
+################################################################################
+- id: 7000
+  metric_name: successive_connect_attempt_failures
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "count"
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_fleetwide_histograms
+    - report_name: device_daily_sum_stats
+      id: 2
+      <<: *integer_metric_template__report_device_daily_sum_stats
+    - report_name: device_daily_sum_histogram
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_device_daily_sum_histograms
+
+################################################################################
+# Disconnect occurrence for mobile device
+#
+# When there's a disconnect, log a count if the disconnect is AP-initiated or
+# MLME-intiated with reason code other than MLME_LINK_FAILED. This metric
+# excludes disconnects that may not be useful to monitor for mobile devices.
+#
+# This contains a subset of the count in `total_disconnect_count`
+################################################################################
+- id: 7001
+  metric_name: disconnect_occurrence_for_mobile_device
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+    - report_name: device_weekly_occurrence_histograms
+      id: 3
+      <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_100k_contrast
+        sparse_output: true
+
+################################################################################
+# Connected duration on disconnect
+#
+# When there's a disconnect, log the milliseconds that the client has
+# been connected to the AP. The duration is in boot time.
+################################################################################
+- id: 7002
+  metric_name: connected_duration_on_disconnect
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1000
+          <<: *step_multiplier_1dot1_1mil_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_fleetwide_histograms
+    - report_name: device_daily_median_stats
+      id: 2
+      <<: *integer_metric_template__report_device_daily_median_stats
+    - report_name: device_daily_median_histogram
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1000
+          <<: *step_multiplier_1dot1_1mil_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_device_daily_median_histograms
+
+################################################################################
+# Downtime post disconnect
+#
+# Duration in milliseconds (boot time) between a disconnect until one of these
+# things happen:
+# - Connection attempt succeeds
+# - X amount of time has passed without a connection attempt made
+#   (e.g. 10 minutes)
+# - Device is suspended
+################################################################################
+- id: 7003
+  metric_name: downtime_post_disconnect
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1000
+          <<: *step_multiplier_1dot1_100k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_fleetwide_histograms
+    - report_name: device_daily_median_stats
+      id: 2
+      <<: *integer_metric_template__report_device_daily_median_stats
+    - report_name: device_daily_median_histogram
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1000
+          <<: *step_multiplier_1dot1_100k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_device_daily_median_histograms
+
+################################################################################
+# Bad RX rate
+#
+# Every 10 seconds, WLAN telemetry queries for counters from the driver,
+# diff those counters, and compute
+# `bad_rx_rate = rx_unicast_drop / rx_unicast_total`, where `rx_unicast_drop`
+# and `rx_unicast_total` are the counters from the driver.
+#
+# The `bad_rx_rate` is logged in TenThousandth unit. For example, if it's 0.1
+# (meaning 10%), then the integer 1000 would be logged to Cobalt.
+#
+# Only continuous 10 seconds time frames (i.e. without suspension) are
+# considered.
+################################################################################
+- id: 7004
+  metric_name: bad_rx_rate
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "TenThousandth"
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_fleetwide_histograms
+    - report_name: device_daily_median_stats
+      id: 2
+      <<: *integer_metric_template__report_device_daily_median_stats
+    - report_name: device_daily_median_histogram
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_device_daily_median_histograms
+
+################################################################################
+# Bad TX rate
+#
+# Every 10 seconds, WLAN telemetry queries for counters from the driver,
+# diff those counters, and compute `bad_tx_rate = tx_drop / tx_total`,
+# where `tx_drop` and `tx_total` are the counters from the driver.
+#
+# The `bad_tx_rate` is logged in TenThousandth unit. For example, if it's 0.1
+# (meaning 10%), then the integer 1000 would be logged to Cobalt
+#
+# Only continuous 10 seconds time frames (i.e. without suspension) are
+# considered.
+################################################################################
+- id: 7005
+  metric_name: bad_tx_rate
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "TenThousandth"
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_fleetwide_histograms
+    - report_name: device_daily_median_stats
+      id: 2
+      <<: *integer_metric_template__report_device_daily_median_stats
+    - report_name: device_daily_median_histogram
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_device_daily_median_histograms
+
+################################################################################
+# RX unicast packets
+#
+# Every 10 seconds, WLAN telemetry queries for counters from the driver,
+# diff those counters, and log the counter `rx_unicast_total`.
+#
+# Only continuous 10 seconds time frames (i.e. without suspension) are
+# considered.
+################################################################################
+- id: 7006
+  metric_name: rx_unicast_packets
+  metric_units: METRIC_UNITS_OTHER
+  metric_units_other: "packets"
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_100k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_fleetwide_histograms
+    - report_name: device_daily_median_stats
+      id: 2
+      <<: *integer_metric_template__report_device_daily_median_stats
+    - report_name: device_daily_median_histogram
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_100k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_device_daily_median_histograms
+
+################################################################################
+# Scan occurrence
+#
+# Whenever a scan is requested, log an occurrence.
+################################################################################
+- id: 7007
+  metric_name: scan_occurrence
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+################################################################################
+# Scan occurrence on battery
+#
+# Whenever a scan is requested while the device is on battery, log an
+# occurrence.
+################################################################################
+- id: 7008
+  metric_name: scan_occurrence_on_battery
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+################################################################################
+# Recovery occurrence 2
+#
+# Count of the number of times that a recovery intervention was taken.
+#
+# This is a simplified version of `recovery_occurrence`, specifically tailored
+# for monitoring.
+################################################################################
+- id: 7009
+  metric_name: recovery_occurrence_2
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+################################################################################
+# SME operation timeout 2
+#
+# All WLAN operations are expected to complete in a timely manner.  This metric
+# logs instances when operations do not complete.
+#
+# This is a simplified version of `sme_operation_timeout`, specifically tailored
+# for monitoring.
+################################################################################
+- id: 7010
+  metric_name: sme_operation_timeout_2
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+################################################################################
+# Scan fulfillment time
+#
+# Duration between when a scan is requested and when it completes,
+# in milliseconds.
+################################################################################
+- id: 7011
+  metric_name: scan_fulfillment_time
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 100
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_fleetwide_histograms
+    - report_name: device_daily_sum_stats
+      id: 2
+      <<: *integer_metric_template__report_device_daily_sum_stats
+    - report_name: device_daily_sum_histogram
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 100
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_device_daily_sum_histograms
+
+################################################################################
+# Client connection enabled occurrence
+#
+# Log whenever the client connection is requested to be enabled.
+#
+# If the policy layer is Android, then this is logged whenever `IWifi::start`
+# is called.
+################################################################################
+- id: 7012
+  metric_name: client_connection_enabled_occurrence
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+################################################################################
+# Client connection enabled duration
+#
+# When the client connection is disabled from an enabled state, log how long
+# it was enabled for, in milliseconds.
+################################################################################
+- id: 7013
+  metric_name: client_connection_enabled_duration
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1000
+          <<: *step_multiplier_1dot1_1mil_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_fleetwide_histograms
+    - report_name: device_daily_sum_stats
+      id: 2
+      <<: *integer_metric_template__report_device_daily_sum_stats
+    - report_name: device_daily_sum_histogram
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1000
+          <<: *step_multiplier_1dot1_1mil_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_device_daily_sum_histograms
+
+################################################################################
+# Client connection enabled duration on battery
+#
+# When the client connection is disabled while still on battery, or when
+# the device goes off battery while the client connection is enabled, log
+# how long the client connection was enabled for on battery.
+################################################################################
+- id: 7014
+  metric_name: client_connection_enabled_duration_on_battery
+  metric_units: MILLISECONDS
+  <<: *integer_metric_template__metric_portion
+  reports:
+    - report_name: fleetwide_histogram
+      id: 1
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1000
+          <<: *step_multiplier_1dot1_1mil_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_fleetwide_histograms
+    - report_name: device_daily_sum_stats
+      id: 2
+      <<: *integer_metric_template__report_device_daily_sum_stats
+    - report_name: device_daily_sum_histogram
+      id: 3
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1000
+          <<: *step_multiplier_1dot1_1mil_contrast
+        sparse_output: true
+      <<: *integer_metric_template__report_device_daily_sum_histograms
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,
