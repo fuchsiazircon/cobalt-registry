@@ -24,6 +24,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "29802c70_3701c993",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1079,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-04-14T21:16:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "23fde7c8_3e10f695",
+      "range": {
+        "startLine": 1077,
+        "startChar": 0,
+        "endLine": 1079,
+        "endChar": 27
+      },
+      "revId": "e65396edbe9924c35df9c6419d97c5e5a4ca6ca3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "fa3702a6_881b5aaf",
@@ -47,6 +71,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "2ec61bd7_c990112b",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1090,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-04-14T21:16:56Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "fa3702a6_881b5aaf",
+      "range": {
+        "startLine": 1088,
+        "startChar": 0,
+        "endLine": 1090,
+        "endChar": 28
+      },
+      "revId": "e65396edbe9924c35df9c6419d97c5e5a4ca6ca3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "7ceb65e5_ee69e78e",
@@ -60,6 +108,30 @@
       "writtenOn": "2025-04-14T15:21:31Z",
       "side": 1,
       "message": "nit: do we want this comment?",
+      "range": {
+        "startLine": 4618,
+        "startChar": 0,
+        "endLine": 4618,
+        "endChar": 18
+      },
+      "revId": "e65396edbe9924c35df9c6419d97c5e5a4ca6ca3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "25e40811_1c19e752",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4618,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-04-14T21:16:56Z",
+      "side": 1,
+      "message": "I left this comment because I was thinking of removing this metric all together. Removed in latest patchset.",
+      "parentUuid": "7ceb65e5_ee69e78e",
       "range": {
         "startLine": 4618,
         "startChar": 0,
