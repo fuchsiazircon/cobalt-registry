@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "23fde7c8_3e10f695",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1079,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2025-04-14T15:21:31Z",
+      "side": 1,
+      "message": "nit: could we put this up into the template section?",
+      "range": {
+        "startLine": 1077,
+        "startChar": 0,
+        "endLine": 1079,
+        "endChar": 27
+      },
+      "revId": "e65396edbe9924c35df9c6419d97c5e5a4ca6ca3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fa3702a6_881b5aaf",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 1090,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2025-04-14T15:21:31Z",
+      "side": 1,
+      "message": "nit: same",
+      "range": {
+        "startLine": 1088,
+        "startChar": 0,
+        "endLine": 1090,
+        "endChar": 28
+      },
+      "revId": "e65396edbe9924c35df9c6419d97c5e5a4ca6ca3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7ceb65e5_ee69e78e",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4618,
+      "author": {
+        "id": 46992
+      },
+      "writtenOn": "2025-04-14T15:21:31Z",
+      "side": 1,
+      "message": "nit: do we want this comment?",
+      "range": {
+        "startLine": 4618,
+        "startChar": 0,
+        "endLine": 4618,
+        "endChar": 18
+      },
+      "revId": "e65396edbe9924c35df9c6419d97c5e5a4ca6ca3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
