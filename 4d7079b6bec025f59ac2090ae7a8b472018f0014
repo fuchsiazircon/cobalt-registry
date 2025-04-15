@@ -91,6 +91,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a96aadd2_d788f0a3",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-15T21:43:29Z",
+      "side": 1,
+      "message": "Thank you. With numeric-stats, I can plot trends pretty accurately, which I find useful for now. If it\u0027s not a significant cost, I\u0027d like to keep it, to be in sync with what we track for Power Broker. And later, trim them all uniformly, once we have our dashboards closer to a final state. WDYT?",
+      "parentUuid": "ff86c5dd_48339687",
+      "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a5b6c185_e872c215",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 2
