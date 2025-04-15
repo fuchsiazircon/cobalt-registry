@@ -3455,6 +3455,24 @@ metric_definitions:
   id: 5012
   metric_name: connect_to_likely_hidden_network
 
+################################################################################
+# Number of devices
+#
+# Every day, log an occurrence on the device.
+#
+# The resulting report is the number of devices that submit telemetry to
+# Cobalt. This way, we know how big of a population we are monitoring.
+# Another use case for this metric is to help compute the 0-count buckets of
+# the UNIQUE_DEVICE_HISTOGRAMS reports of other OCCURRENCE metrics, as those
+# buckets never get poopulated.
+#
+# On devices where WiFi is the only mean for connectivity, this is
+# effectively the same as the `number_of_connected_devices` metric.
+################################################################################
+- <<: *device_counts_metric_template
+  id: 5013
+  metric_name: number_of_devices
+
 ##############################
 ### 6XXX - Connection Selection And Roaming Metrics
 ##############################
