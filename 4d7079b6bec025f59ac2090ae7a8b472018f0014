@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "ff86c5dd_48339687",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-15T16:59:28Z",
+      "side": 1,
+      "message": "It\u0027s similar b/c it gives the rough distribution, though not exact percentiles. The really hard part about `UNIQUE_DEVICE_NUMERIC_STATS` is you can\u0027t combines values to get something meaningful, e.g. the p90 on Apr 15 and the p90 on Apr 16 can\u0027t be combined to the p90 on Apr 15 and Apr 16.",
+      "parentUuid": "9bd96971_d958f07a",
+      "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a5b6c185_e872c215",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 2
@@ -120,6 +138,24 @@
       "side": 1,
       "message": "+1 to what jaeheon said.\n\nI\u0027d just add that this really depends. For example in the case of power broker I think we\u0027ll be observing a 30% utilization or so atm even in a device running for a long time. If we increase the size of the event buffer then we\u0027ll observe that number go up. I\u0027d expect SAG to be similar. So it really depends on the way the component is writing inspect, we may not observe this going to 100% ever.",
       "parentUuid": "a5b6c185_e872c215",
+      "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5b551ce_092ee4e0",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-15T16:59:28Z",
+      "side": 1,
+      "message": "Ack, thanks for clarifying!",
+      "parentUuid": "f6be37d8_a2423758",
       "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
