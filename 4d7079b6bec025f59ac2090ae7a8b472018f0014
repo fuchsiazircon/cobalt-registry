@@ -55,6 +55,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "9bd96971_d958f07a",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-15T16:38:27Z",
+      "side": 1,
+      "message": "I was unsure. I guess unique-device-histogram gives at least the same data as unique-device-numeric-stats?",
+      "parentUuid": "86477116_69c12358",
+      "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "a5b6c185_e872c215",
         "filename": "fuchsia/power/metrics.yaml",
         "patchSetId": 2
@@ -66,6 +84,24 @@
       "writtenOn": "2025-04-15T16:33:28Z",
       "side": 1,
       "message": "Do we expect capacity to be eventually be reached if a device is up long enough? Just realized this would skew metrics towards 100% if so and devices aren\u0027t rebooting often.",
+      "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5e2d464d_daa38311",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 23215
+      },
+      "writtenOn": "2025-04-15T16:38:27Z",
+      "side": 1,
+      "message": "We would intentionally cap the buffer to not overflow the VMO. On long running systems, if the buffer is sized to take advantage of the VMO\u0027s spare space, we would see it hover in the high 90\u0027s, and that\u0027s WAI. But sometimes underlying changes can increase space usage unintentionally, and this metric would let us see that. (It has happened before ...)",
+      "parentUuid": "a5b6c185_e872c215",
       "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
