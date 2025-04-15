@@ -16,6 +16,23 @@
       "message": "PTAL",
       "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5fc7989e_e9e0441c",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2025-04-15T16:17:08Z",
+      "side": 1,
+      "message": "Do we need both reports or is it enough to have the histograms ?",
+      "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
