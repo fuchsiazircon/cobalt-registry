@@ -104,6 +104,24 @@
       "parentUuid": "a5b6c185_e872c215",
       "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f6be37d8_a2423758",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 452,
+      "author": {
+        "id": 20278
+      },
+      "writtenOn": "2025-04-15T16:39:30Z",
+      "side": 1,
+      "message": "+1 to what jaeheon said.\n\nI\u0027d just add that this really depends. For example in the case of power broker I think we\u0027ll be observing a 30% utilization or so atm even in a device running for a long time. If we increase the size of the event buffer then we\u0027ll observe that number go up. I\u0027d expect SAG to be similar. So it really depends on the way the component is writing inspect, we may not observe this going to 100% ever.",
+      "parentUuid": "a5b6c185_e872c215",
+      "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
