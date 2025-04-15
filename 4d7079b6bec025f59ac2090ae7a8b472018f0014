@@ -107,6 +107,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b3b68e93_25a0b206",
+        "filename": "fuchsia/power/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 424,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-15T23:10:10Z",
+      "side": 1,
+      "message": "Sounds good! Am curious to hear more about what you\u0027re trying to accomplish elsewhere, but won\u0027t block this CL landing.",
+      "parentUuid": "a96aadd2_d788f0a3",
+      "revId": "4d7079b6bec025f59ac2090ae7a8b472018f0014",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a5b6c185_e872c215",
