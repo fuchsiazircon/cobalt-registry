@@ -1,0 +1,90 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2e6ec4e_217ece3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-16T23:38:08Z",
+      "side": 1,
+      "message": "fuchsia_system_metrics already counts the number of devices, if you haven\u0027t explored that yet\n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt_config/fuchsia/fuchsia_system_metrics/metrics.yaml;l\u003d54;drc\u003dad7b5d68571462c1417f328b542ab7719f79a694",
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "df336b52_1bf48398",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3461,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-16T23:38:08Z",
+      "side": 1,
+      "message": "Curious about y\u0027all\u0027s setup: when will y\u0027all be logging to this metric?",
+      "range": {
+        "startLine": 3461,
+        "startChar": 2,
+        "endLine": 3461,
+        "endChar": 45
+      },
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "573027da_4342737d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3467,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-16T23:38:08Z",
+      "side": 1,
+      "message": "populated",
+      "range": {
+        "startLine": 3467,
+        "startChar": 20,
+        "endLine": 3467,
+        "endChar": 30
+      },
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5c1e2a4c_852b7697",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3472,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-16T23:38:08Z",
+      "side": 1,
+      "message": "Double checking my understanding, this includes the metric and reports from the template?\n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt_config/fuchsia/connectivity_wlan/metrics.yaml;l\u003d638;drc\u003d806039bab15488070b2c81887c28e8de6e839785",
+      "range": {
+        "startLine": 3472,
+        "startChar": 7,
+        "endLine": 3472,
+        "endChar": 36
+      },
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
