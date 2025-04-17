@@ -20,6 +20,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "768b5ad5_ef97f6ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-04-17T20:50:23Z",
+      "side": 1,
+      "message": "If I\u0027m understanding correctly, what I have here is essentially equivalent to `fuchsia_up_ping_migrated` with the `Up` dimension and reports `fuchsia_unique_device_up_counts` and `fuchsia_7_day_actives`, correct?\n\nIf that\u0027s the case, we won\u0027t need the metric here, but we\u0027ll need permission to read those tables for the Borg user `tq-wlan-plx-jobs`, which runs our Plx workflows.",
+      "parentUuid": "a2e6ec4e_217ece3b",
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "df336b52_1bf48398",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
@@ -31,6 +49,30 @@
       "writtenOn": "2025-04-16T23:38:08Z",
       "side": 1,
       "message": "Curious about y\u0027all\u0027s setup: when will y\u0027all be logging to this metric?",
+      "range": {
+        "startLine": 3461,
+        "startChar": 2,
+        "endLine": 3461,
+        "endChar": 45
+      },
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ff310bfb_3291204c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3461,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-04-17T20:50:23Z",
+      "side": 1,
+      "message": "I was thinking on startup, and then once a day after.",
+      "parentUuid": "df336b52_1bf48398",
       "range": {
         "startLine": 3461,
         "startChar": 2,
@@ -77,6 +119,30 @@
       "writtenOn": "2025-04-16T23:38:08Z",
       "side": 1,
       "message": "Double checking my understanding, this includes the metric and reports from the template?\n\nhttps://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt_config/fuchsia/connectivity_wlan/metrics.yaml;l\u003d638;drc\u003d806039bab15488070b2c81887c28e8de6e839785",
+      "range": {
+        "startLine": 3472,
+        "startChar": 7,
+        "endLine": 3472,
+        "endChar": 36
+      },
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f82b185_655507d6",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3472,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-04-17T20:50:23Z",
+      "side": 1,
+      "message": "Yes.\n\nWith `device_counts_metric_template`, the `metric_type`, `metric_semantics`, `meta_data`, and `reports` are automatically included, so we just have to specify `id` and `metric_name`. Now that I look at it again, `deleted_report_ids: [1, 3]` would also be included, which is not correct here as it\u0027s a new metric.\n\nIf `device_counts_metric_template__metric_portion` were used, then only `metric_type`, `metric_semantics`, and `meta_data`, would be included, so `id`, `metric_name`, and `reports` would have to be defined.\n\nWe used to define templates/anchors with default reports, but have moved away from that pattern in favor of pairing `*_template__metric_portion` and `*_template__report_*` anchors (see templates with metric_id 918 and 919). The main template that we still use default reports on is `device_counts_metric_template`.",
+      "parentUuid": "5c1e2a4c_852b7697",
       "range": {
         "startLine": 3472,
         "startChar": 7,
