@@ -54,6 +54,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1685274f_0aeed241",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-04-18T18:55:00Z",
+      "side": 1,
+      "message": "Yea, I think it should work. I sent out cl/749101416 to add the permission.",
+      "parentUuid": "e981ca54_e9f64f9f",
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "df336b52_1bf48398",
