@@ -38,6 +38,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e981ca54_e9f64f9f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-18T01:29:10Z",
+      "side": 1,
+      "message": "Adding the permissions should be fine AIUI. The one thing to double check is the metric and reports align with what y\u0027all want w.r.t things like time zone policies and system profile selection policies. From what I\u0027ve seen it should be the, but bringing it up as a precaution.",
+      "parentUuid": "768b5ad5_ef97f6ea",
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "df336b52_1bf48398",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 1
@@ -73,6 +91,30 @@
       "side": 1,
       "message": "I was thinking on startup, and then once a day after.",
       "parentUuid": "df336b52_1bf48398",
+      "range": {
+        "startLine": 3461,
+        "startChar": 2,
+        "endLine": 3461,
+        "endChar": 45
+      },
+      "revId": "7e43d9fc0278cb38ba7a07096497cfae4b92c53a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "79c0da21_ec1b3910",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 3461,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-04-18T01:29:10Z",
+      "side": 1,
+      "message": "Ack, thanks!",
+      "parentUuid": "ff310bfb_3291204c",
       "range": {
         "startLine": 3461,
         "startChar": 2,
