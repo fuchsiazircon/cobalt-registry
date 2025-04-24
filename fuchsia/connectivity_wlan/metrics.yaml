@@ -4367,12 +4367,8 @@ metric_definitions:
 ################################################################################
 # Downtime post disconnect
 #
-# Duration in milliseconds (boot time) between a disconnect until one of these
-# things happen:
-# - Connection attempt succeeds
-# - X amount of time has passed without a connection attempt made
-#   (e.g. 10 minutes)
-# - Device is suspended
+# Monotonic duration in milliseconds between a disconnect until a connection
+# attempt succeeds.
 ################################################################################
 - id: 7003
   metric_name: downtime_post_disconnect
