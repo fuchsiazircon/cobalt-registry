@@ -88,4 +88,4 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/01"
