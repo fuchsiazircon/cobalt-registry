@@ -44,7 +44,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Compression format
@@ -96,7 +96,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Page fault latency
@@ -159,7 +159,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # On-disk version
@@ -193,7 +193,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 #####################################################################
 # Total inodes
@@ -223,7 +223,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 #####################################################################
 # Files in use
@@ -251,7 +251,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 
 #####################################################################
@@ -280,7 +280,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Extents per file fragmentation
@@ -314,7 +314,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # In use block fragmentation
@@ -349,7 +349,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Free fragments.
@@ -382,7 +382,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 
 ################################################################################
@@ -431,7 +431,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 
 # Next ID: 71
@@ -488,7 +488,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Nand bit flips corrected by ECC per call.
@@ -520,7 +520,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Repeated read attempts to nand before a successful read, or giving up.
@@ -555,7 +555,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Number of failed read attempts to the nand.
@@ -591,7 +591,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Number of failed reads where we exhausted all attempts
@@ -627,7 +627,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Number of bad blocks found on a device
@@ -672,7 +672,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Intermittent failures reading the last page in a map block
@@ -712,7 +712,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # FTL: Block Operation Events
@@ -763,7 +763,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/05/23"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # FTL: NAND Operation Events
@@ -823,7 +823,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/05/23"
+    expiration_date: "2026/05/04"
 
 # Next ID: 2014
 
@@ -859,7 +859,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 # Next ID: 3002
 
@@ -892,7 +892,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Data Bytes Allocated
@@ -918,7 +918,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Inodes Used
@@ -943,7 +943,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Inodes Allocated
@@ -968,7 +968,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 
 ################################################################################
@@ -1002,7 +1002,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 # Next ID: 4009
 
@@ -1036,7 +1036,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 # Same as above, but as a percentage of the total disk size (integer, 0-100)
 - id: 8001
@@ -1054,7 +1054,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Bytes Borrowed
@@ -1080,7 +1080,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Journal Size
@@ -1106,7 +1106,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 # Same as above, but as a percentage of the total disk size (integer, 0-100).
 - id: 8004
@@ -1124,7 +1124,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 # Next ID: 8005
 
@@ -1163,7 +1163,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Recovered Out-Of-Space Events
@@ -1197,7 +1197,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Minfs to Fxfs migration Events
@@ -1238,7 +1238,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/04/05"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Allocation size histogram.
@@ -1270,7 +1270,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/05/04"
 
 ################################################################################
 # Allocator rebuild trigger histogram.
@@ -1306,7 +1306,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/05/04"
 
 # Next ID: 9008
 
