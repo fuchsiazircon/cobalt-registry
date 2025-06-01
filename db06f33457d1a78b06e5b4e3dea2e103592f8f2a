@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "60b6b6a3_6e9fceee",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 33577
+      },
+      "writtenOn": "2025-06-01T17:45:43Z",
+      "side": 1,
+      "message": "Before I send this to OWNERS, can you confirm that this is the right way to do this? It\u0027s my first time extending a metric.",
+      "revId": "db06f33457d1a78b06e5b4e3dea2e103592f8f2a",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
