@@ -62,7 +62,7 @@ metric_definitions:
   deleted_report_ids: [2]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # error_occurred_components
@@ -146,7 +146,7 @@ metric_definitions:
   deleted_report_ids: [2,4]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # file_system_cache_misses_new
@@ -274,7 +274,7 @@ metric_definitions:
   deleted_report_ids: [4,5,6]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # features_active_new
@@ -334,7 +334,7 @@ metric_definitions:
   deleted_report_ids: [2]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # update_duration_new
@@ -484,7 +484,7 @@ metric_definitions:
 
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # game_frame_rate_new
@@ -634,7 +634,7 @@ metric_definitions:
   deleted_report_ids: [4,5,6]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # application_memory_new
@@ -787,7 +787,7 @@ metric_definitions:
   deleted_report_ids: [4,5,6,10,11]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # power_usage_new
@@ -848,7 +848,7 @@ metric_definitions:
   deleted_report_ids: [2]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # bandwidth_usage_new
@@ -910,7 +910,7 @@ metric_definitions:
   deleted_report_ids: [2]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # connection_attempts_new
@@ -971,7 +971,7 @@ metric_definitions:
   deleted_report_ids: [2]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # streaming_time_new
@@ -1036,7 +1036,7 @@ metric_definitions:
   deleted_report_ids: [2]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 #####################################################################
 # data_usage_with_impossible_bucket
@@ -1100,7 +1100,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME]
   meta_data:
     max_release_stage: DEBUG
-    expiration_date: "2025/06/01"
+    expiration_date: "2026/06/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,23]
