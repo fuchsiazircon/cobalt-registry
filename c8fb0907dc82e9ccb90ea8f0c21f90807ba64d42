@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2b8b3587_c93ac60c",
+        "filename": "fuchsia/local_storage/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 834,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-06-23T21:39:42Z",
+      "side": 1,
+      "message": "Just to make sure I understand -- FTL is counting in memory the number of blocks it things is work out when they\u0027re accessed and that\u0027s why there\u0027s a reset on reboot?",
+      "range": {
+        "startLine": 834,
+        "startChar": 22,
+        "endLine": 834,
+        "endChar": 53
+      },
+      "revId": "c8fb0907dc82e9ccb90ea8f0c21f90807ba64d42",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
