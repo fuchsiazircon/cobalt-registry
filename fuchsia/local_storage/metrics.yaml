@@ -651,6 +651,7 @@ metric_definitions:
        0: Unknown
        1: INITIAL
        2: RUNNING
+       3: TOTAL
   reports:
     ############################################################################
     # A daily histogram of bad block information per device.
@@ -825,7 +826,81 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2026/05/04"
 
-# Next ID: 2014
+################################################################################
+# NAND worn out blocks
+#
+# The current number of blocks that the FTL believes may be worn out, because
+# data was written to a block and sees a high level of bitflips when that data
+# data was read back. This metric is reset on reboot.
+#
+# Sampling Frequency: 1 sample per 10 minutes.
+################################################################################
+- id: 2014
+  metric_name: ftl_worn_blocks
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: "blocks"
+  reports:
+    ############################################################################
+    # A daily histogram of worn blocks per device.
+    ############################################################################
+    - report_name: bad_blocks_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets:
+        exponential:
+          # 0, 1, 2, 4, 8... 32, 64
+          floor: 0
+          num_buckets: 8
+          initial_step: 1
+          step_multiplier_float: 2.0
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_selection: SELECT_LAST
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/06/24"
+
+################################################################################
+# NAND projected bad blocks
+#
+# The number of bad blocks that the system would have if it marked bad all the
+# blocks that it detected as worn out.
+#
+# Sampling Frequency: 1 sample per 10 minutes.
+################################################################################
+- id: 2015
+  metric_name: ftl_projected_bad_blocks
+  metric_type: INTEGER
+  metric_semantics: [USAGE_COUNTING]
+  metric_units_other: "blocks"
+  reports:
+    ############################################################################
+    # A daily histogram of projected bad blocks per device.
+    ############################################################################
+    - report_name: projected_bad_blocks_histogram
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets:
+        linear:
+          # 1, 6, 11, 16..., 36, 41
+          # An unusual way to count, but the max value we should ever see is 41,
+          # and the number devices reporting that value is of great interest.
+          floor: 1
+          num_buckets: 9
+          step_size: 5
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_selection: SELECT_LAST
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/06/24"
+
+# Next ID: 2016
 
 ################################################################################
 
