@@ -53,7 +53,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/22"
+    expiration_date: "2026/07/02"
 
 
 #####################################################################
@@ -89,7 +89,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/03/22"
+    expiration_date: "2026/07/02"
 
 ################################################################################
 # min_power_consumption
@@ -127,7 +127,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/23"
+    expiration_date: "2026/07/02"
 ################################################################################
 # max_power_consumption
 #
@@ -164,7 +164,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/23"
+    expiration_date: "2026/07/02"
 ################################################################################
 # avg_power_consumption
 #
@@ -201,7 +201,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/23"
+    expiration_date: "2026/07/02"
 ################################################################################
 # median_power_consumption
 #
@@ -238,7 +238,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/23"
+    expiration_date: "2026/07/02"
 
 ################################################################################
 # Power Broker Inspect VMO, used bytes
@@ -273,7 +273,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
-    expiration_date: "2025/11/05"
+    expiration_date: "2026/07/02"
     max_release_stage: GA
 
 ################################################################################
@@ -312,7 +312,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
-    expiration_date: "2025/11/05"
+    expiration_date: "2026/07/02"
     max_release_stage: GA
 
 ################################################################################
@@ -343,7 +343,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   deleted_report_ids: [1]   # Do not reuse within this Metric.
   meta_data:
-    expiration_date: "2025/11/05"
+    expiration_date: "2026/07/02"
     max_release_stage: GA
 
 ################################################################################
@@ -374,7 +374,7 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
-    expiration_date: "2025/11/05"
+    expiration_date: "2026/07/02"
     max_release_stage: GA
 
 ################################################################################
@@ -410,7 +410,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
-    expiration_date: "2025/11/05"
+    expiration_date: "2026/07/02"
     max_release_stage: GA
 
 ################################################################################
@@ -452,7 +452,7 @@ metric_definitions:
       system_profile_selection: REPORT_ALL
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
-    expiration_date: "2025/11/05"
+    expiration_date: "2026/07/02"
     max_release_stage: GA
 
 ################################################################################
@@ -483,7 +483,7 @@ metric_definitions:
       system_profile_selection: SELECT_LAST
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
-    expiration_date: "2025/11/05"
+    expiration_date: "2026/07/02"
     max_release_stage: GA
 
 ################################################################################
@@ -515,7 +515,7 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
-    expiration_date: "2025/11/05"
+    expiration_date: "2026/07/02"
     max_release_stage: GA
 
 # Deleted metric IDs that must not be reused.
