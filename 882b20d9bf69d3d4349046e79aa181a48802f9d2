@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "73e729b6_3a090ce4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-07-07T18:07:30Z",
+      "side": 1,
+      "message": "Will you add \"Privacy-Approval\" +1?",
+      "revId": "882b20d9bf69d3d4349046e79aa181a48802f9d2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
