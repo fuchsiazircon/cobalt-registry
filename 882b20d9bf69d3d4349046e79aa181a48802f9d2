@@ -16,6 +16,24 @@
       "message": "Will you add \"Privacy-Approval\" +1?",
       "revId": "882b20d9bf69d3d4349046e79aa181a48802f9d2",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4738c1c5_efbc082d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-07-08T21:33:25Z",
+      "side": 1,
+      "message": "Friendly ping that this is outstanding",
+      "parentUuid": "73e729b6_3a090ce4",
+      "revId": "882b20d9bf69d3d4349046e79aa181a48802f9d2",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
