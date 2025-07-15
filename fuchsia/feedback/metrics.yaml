@@ -213,6 +213,7 @@ metric_definitions:
         20: NetstackMigration
         21: UnexpectedReasonGraceful
         22: AndroidUnexpectedReason
+        23: DeveloperRequest
   reports:
       #####################################################################
       # histogram
