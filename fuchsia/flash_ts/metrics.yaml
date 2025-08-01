@@ -35,7 +35,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/07/07"
+    expiration_date: "2026/08/01"
 
 #####################################################################
 # cache_read_migrated
@@ -70,7 +70,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/07/07"
+    expiration_date: "2026/08/01"
 
 #####################################################################
 # cache_write_migrated
@@ -102,7 +102,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/07/07"
+    expiration_date: "2026/08/01"
 
 #####################################################################
 # parse_error_migrated
@@ -144,7 +144,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/07/07"
+    expiration_date: "2026/08/01"
 
 #####################################################################
 # parse_warning_migrated
@@ -177,7 +177,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/07/07"
+    expiration_date: "2026/08/01"
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5]
