@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "49fb8bdf_4cfd4fc4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63134
+      },
+      "writtenOn": "2025-08-06T22:51:58Z",
+      "side": 1,
+      "message": "Not sure why rubber stamper isn\u0027t working.",
+      "revId": "a9c3cbefef8175b59ce1481dce8037799de7daa5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
