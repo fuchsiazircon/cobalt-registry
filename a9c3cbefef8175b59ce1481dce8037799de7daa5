@@ -16,6 +16,23 @@
       "message": "Not sure why rubber stamper isn\u0027t working.",
       "revId": "a9c3cbefef8175b59ce1481dce8037799de7daa5",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "02d32e5d_14acca18",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63134
+      },
+      "writtenOn": "2025-08-06T22:53:16Z",
+      "side": 1,
+      "message": "Oh, ha you still need privacy +1 for reverts!",
+      "revId": "a9c3cbefef8175b59ce1481dce8037799de7daa5",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
