@@ -91,7 +91,7 @@ metric_definitions:
         71: "Netsvc"
         72: "Storage"
         73: "Fxblob"
-        74: "MemFS"
+        74: "Code74"
         75: "Code75"
         76: "[Addl]ZramCompressedBytes"
   reports:
