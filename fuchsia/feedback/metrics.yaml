@@ -214,6 +214,8 @@ metric_definitions:
         21: UnexpectedReasonGraceful
         22: AndroidUnexpectedReason
         23: DeveloperRequest
+        24: AndroidCriticalProcessFailure
+        25: AndroidRescueParty
   reports:
       #####################################################################
       # histogram
