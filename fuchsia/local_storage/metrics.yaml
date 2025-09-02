@@ -1383,7 +1383,36 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2026/05/04"
 
-# Next ID: 9008
+################################################################################
+# Blobfs migrating away from the legacy padded format will have an intermediate
+# state where blobs can be in different merkle layouts within the same partition.
+# This will allow seeing that number of blobs in each state so that during
+# the following release the blobs can be seen to be overwritten into the correct
+# state.
+################################################################################
+- id: 9008
+  metric_name: merkle_layout
+  metric_type: INTEGER
+  metric_dimensions:
+    - dimension: "layout"
+      event_codes:
+        0: Compact
+        1: Padded
+  metric_units_other: "files"
+  metric_semantics: [MEMORY_USAGE]
+  reports:
+    - report_name: files_in_layout
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_procedure: MAX_PROCEDURE
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/02"
+
+# Next ID: 9009
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,51,52,53,54,55,56,57,58,59,60,68,69,2000,2001,2002,2004,2005,3000,4000,4002,4004,4006,9000,9001,9002]
