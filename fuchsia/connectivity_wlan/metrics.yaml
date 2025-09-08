@@ -45,7 +45,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 - id: 322
   metric_name: saved_network_in_scan_result_migrated
@@ -85,7 +85,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 - id: 323
   metric_name: saved_networks_migrated
@@ -124,7 +124,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 - id: 324
   metric_name: saved_configurations_for_saved_network_migrated
@@ -164,7 +164,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 - id: 325
   metric_name: last_scan_age_when_scan_requested_migrated
@@ -184,7 +184,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 - id: 326
   metric_name: active_scan_requested_for_network_selection_migrated
@@ -233,7 +233,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 - id: 327
   metric_name: saved_network_in_scan_result_with_active_scan_migrated
@@ -283,7 +283,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 - id: 329
   metric_name: policy_connection_attempt_migrated
@@ -346,7 +346,7 @@ metric_definitions:
           num_buckets: 10
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 - id: 330
   metric_name: policy_disconnection_migrated
@@ -396,7 +396,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 # TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove this metric
 - id: 331
@@ -421,7 +421,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 - id: 332
   metric_name: access_point_enabled_duration_migrated
@@ -445,7 +445,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 ################################################################################
 # Count the occurrence of all firmware recoveries in brmcfmac driver.
@@ -467,7 +467,7 @@ metric_definitions:
   <<: &ga_release_metadata
     meta_data:
       max_release_stage: GA
-      expiration_date: "2025/08/09"
+      expiration_date: "2026/09/08"
 
 ################################################################################
 # Count the occurrence of successful firmware recoveries in brmcfmac driver.
@@ -531,7 +531,7 @@ metric_definitions:
       system_profile_field: *default_system_profile_field
   meta_data:
     max_release_stage: GA
-    expiration_date: "2025/08/09"
+    expiration_date: "2026/09/08"
 
 ##############################
 ### 9XX - Template definitions
@@ -2162,34 +2162,6 @@ metric_definitions:
         6: MoreThan40
 
 ################################################################################
-# Successful connect per OUI
-#
-# On connect success, log the OUI.
-################################################################################
-- id: 4024
-  metric_name: successful_connect_per_oui
-  string_candidate_file: fuchsia/connectivity_wlan/ouis.txt
-  <<: *fleetwide_string_counts_metric_template
-
-################################################################################
-# Reconnect breakdown by duration
-#
-# On reconnect, log an occurrence, with breakdown on how long the reconnect
-# takes.
-################################################################################
-- <<: *detailed_occurrence_metric_template
-  id: 4025
-  metric_name: reconnect_breakdown_by_duration
-  metric_dimensions:
-    - dimension: reconnect_duration
-      event_codes:
-        1: LessThan100Milliseconds
-        2: LessThan1Second
-        3: LessThan5Seconds
-        4: LessThan30Seconds
-        5: AtLeast30Seconds
-
-################################################################################
 # Policy roam scans per day
 #
 # Log when policy decides to perform a scan to look for a BSS to roam to.
@@ -2463,29 +2435,6 @@ metric_definitions:
           initial_step: 1
           <<: *step_multiplier_1dot1_10k_contrast
         sparse_output: true
-
-
-################################################################################
-# WLAN manual network change counts
-#
-# Whenever already has a client connection and a user manually connects to a
-# different network, log an occurrence. Switching to another network manually
-# may indicate that the user thought something was wrong with the previous
-# network or new network is better and WLAN should have proactively switched to
-# that network.
-################################################################################
-- id: 4041
-  metric_name: manual_network_change
-  <<: *occurrence_metric_template__metric_portion
-  reports:
-    - id: 1
-      report_name: device_daily_occurrence_histograms
-      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 10
-          step_size: 1
 
 ################################################################################
 # Percent good policy-initiated roams
@@ -4753,4 +4702,4 @@ deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,
                      400,401,
                      902,903,907,914,915,
                      3000,3001,3002,3003,3004,3005,3006,3007,3008,3009,3010,
-                     4000,4001,4002,4016,4017,5010]
+                     4000,4001,4002,4016,4017,4024,4025,4041,5010]
