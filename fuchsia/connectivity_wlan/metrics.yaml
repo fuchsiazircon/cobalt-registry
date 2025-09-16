@@ -888,6 +888,15 @@ metric_definitions:
         local_aggregation_period: WINDOW_1_DAY
         privacy_mechanism: DE_IDENTIFICATION
         system_profile_field: *default_system_profile_field
+    - report_name: device_daily_counts
+      id: 105
+      <<: &occurrence_metric_template__report_device_daily_counts
+        report_type: UNIQUE_DEVICE_COUNTS
+        system_profile_selection: SELECT_LAST
+        local_aggregation_period: WINDOW_1_DAY
+        local_aggregation_procedure: AT_LEAST_ONCE
+        privacy_mechanism: DE_IDENTIFICATION
+        system_profile_field: *default_system_profile_field
 
 ###############################################################################
 # integer_metric_template
@@ -3282,6 +3291,30 @@ metric_definitions:
           num_buckets: 150
           step_size: 1
 
+################################################################################
+# SAR setting requests broken down by Tx power scenario.
+################################################################################
+- id: 4073
+  metric_name: set_sar_scenario_breakdown_by_scenario
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: scenario
+      event_codes:
+        1: DEFAULT
+        2: VOICE_CALL
+        3: HEAD_CELL_OFF
+        4: HEAD_CELL_ON
+        5: BODY_CELL_OFF
+        6: BODY_CELL_ON
+        7: BODY_BT_ACTIVE
+  reports:
+    - report_name: fleetwide_occurrence_counts
+      id: 1
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - report_name: device_daily_counts
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_counts
+
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
 ##################################################
@@ -4709,6 +4742,48 @@ metric_definitions:
     - report_name: device_weekly_occurrence_histograms
       id: 3
       <<: *occurrence_metric_template__report_device_weekly_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+################################################################################
+# Daily SAR setting requests
+#
+# Logs the number of times per day that the Tx power scenario is set.
+################################################################################
+- id: 7016
+  metric_name: set_sar_scenario_occurrence
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+################################################################################
+# Daily attempts to reset SAR configuration.
+################################################################################
+- id: 7017
+  metric_name: sar_scenario_reset
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
       int_buckets:
         exponential:
           floor: 0
