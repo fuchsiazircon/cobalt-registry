@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9d7dd9ed_51ddaf2c",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1742,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-09-16T17:35:23Z",
+      "side": 1,
+      "message": "Could you put this in the 7XXX section instead?",
+      "revId": "28c3409569a03d69763f90839d8048f2c76b4fae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c2125453_625e50cd",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 1749,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-09-16T17:35:23Z",
+      "side": 1,
+      "message": "I believe for counting the total number of occurrences, the `device_daily_stats` report should already be sufficient in this case.",
+      "range": {
+        "startLine": 1746,
+        "startChar": 0,
+        "endLine": 1749,
+        "endChar": 0
+      },
+      "revId": "28c3409569a03d69763f90839d8048f2c76b4fae",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
