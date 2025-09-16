@@ -3282,6 +3282,80 @@ metric_definitions:
           num_buckets: 150
           step_size: 1
 
+################################################################################
+# Daily SAR setting requests
+#
+# Logs the number of times per day that the Tx power scenario is set.
+################################################################################
+- id: 4073
+  metric_name: set_sar_scenario_occurrence
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+################################################################################
+# SAR setting requests broken down by Tx power scenario.
+################################################################################
+- id: 4074
+  metric_name: set_sar_scenario_breakdown_by_scenario
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - dimension: scenario
+      event_codes:
+        1: SAR_OFF
+        2: HEAD_NORMAL
+        3: HEAD_CELL_OFF
+        4: GRIP_NORMAL
+        5: GRIP_CELL_OFF
+        6: BT_NORMAL
+        7: BT_CELL_OFF
+        8: HOTSPOT_NORMAL
+        9: HOTSPOT_CELL_OFF
+  reports:
+    - report_name: fleetwide_occurrence_counts
+      id: 1
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
+    - report_name: device_daily_counts
+      id: 2
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 101
+          step_size: 1
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+
+################################################################################
+# Daily attempts to reset SAR configuration.
+################################################################################
+- id: 4075
+  metric_name: sar_scenario_reset
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+
 ##################################################
 ### 5XXX - Statistics metrics (Usage distribution)
 ##################################################
