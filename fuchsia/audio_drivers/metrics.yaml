@@ -9,7 +9,7 @@
 metric_definitions:
 
 ################################################################################
-# Next Metric ID: 5
+# Next Metric ID: 17
 ################################################################################
 
 ################################################################################
@@ -129,7 +129,6 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/11/02"
 
-
 ################################################################################
 # reset_count
 #
@@ -168,3 +167,417 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2023/11/02"
 
+################################################################################
+# bluetooth_hfp_outgoing_dropped_transfer_count
+#
+# The number of dropped audio data tranfers.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 5
+  metric_name: bluetooth_hfp_outgoing_dropped_transfer_count
+  metric_units_other: "audio_data_tranfer_count"
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      # (-inf, 1) [1, 3) [3, 7) [7, 19) [19, 55) [55, 163) [163, 487) [487, 1459) [1459, inf)
+      int_buckets: &error_count_buckets
+        exponential:
+          floor: 1
+          num_buckets: 7
+          initial_step: 2
+          step_multiplier_float: 3.0
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *error_count_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_task_overrun_count
+#
+# The number of audio data tranfer tasks that overran.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 6
+  metric_name: bluetooth_hfp_outgoing_task_overrun_count
+  metric_units_other: "audio_data_tranfer_count"
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *error_count_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *error_count_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_task_underrun_count
+#
+# The number of audio data tranfer tasks that underran.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 7
+  metric_name: bluetooth_hfp_outgoing_task_underrun_count
+  metric_units_other: "audio_data_tranfer_count"
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *error_count_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *error_count_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_worst_overrun_frames
+#
+# The highest number of frames that overran during an audio data tranfer task.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 8
+  metric_name: bluetooth_hfp_outgoing_worst_overrun_frames
+  metric_units_other: "audio_frames"
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *error_count_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *error_count_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_worst_underrun_frames
+#
+# The highest number of frames that underran during an audio data tranfer task.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 9
+  metric_name: bluetooth_hfp_outgoing_worst_underrun_frames
+  metric_units_other: "audio_frames"
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *error_count_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *error_count_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_max_cpu_time
+#
+# The longest duration spent on CPU during an audio data tranfer task.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 10
+  metric_name: bluetooth_hfp_outgoing_max_cpu_time
+  metric_units: MICROSECONDS
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      # (-inf, 0) [0, 25) [25, 125) [125, 625) [625, 3125) [3125, 15625) [15625, 78125)
+      # [78125, 390625) [390625, inf)
+      int_buckets: &exp_duration_buckets
+        exponential:
+          floor: 0
+          num_buckets: 7
+          initial_step: 25
+          step_multiplier_float: 5.0
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *exp_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_max_kernel_lock_contention_time
+#
+# The longest duration spent on kernel lock contention during an audio data tranfer task.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 11
+  metric_name: bluetooth_hfp_outgoing_max_kernel_lock_contention_time
+  metric_units: MICROSECONDS
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *exp_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *exp_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_max_page_fault_time
+#
+# The longest duration spent on page faults during an audio data tranfer task.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 12
+  metric_name: bluetooth_hfp_outgoing_max_page_fault_time
+  metric_units: MICROSECONDS
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *exp_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *exp_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_max_queue_time
+#
+# The longest duration spent on queuing during an audio data tranfer task.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 13
+  metric_name: bluetooth_hfp_outgoing_max_queue_time
+  metric_units: MICROSECONDS
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *exp_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *exp_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_max_wall_time
+#
+# The longest wall time for an audio data tranfer task.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 14
+  metric_name: bluetooth_hfp_outgoing_max_wall_time
+  metric_units: MICROSECONDS
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *exp_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *exp_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_max_start_to_start
+#
+# The longest time between starting an audio data tranfer task to starting the next.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 15
+  metric_name: bluetooth_hfp_outgoing_max_start_to_start
+  metric_units: MICROSECONDS
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      # (-inf, 9700) [9700, 9800) [9800, 9900) [9900, 10000) [10000, 10100) [10100, 10200)
+      # [10200, 10300) [10300, 10400) [10400, inf)
+      int_buckets: &linear_duration_buckets
+        linear:
+          floor: 9700
+          num_buckets: 7
+          step_size: 100
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *linear_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
+
+################################################################################
+# bluetooth_hfp_outgoing_max_end_to_end
+#
+# The longest time between ending an audio data tranfer task to ending the next.
+# Logged by a device driver via Inspect library.
+################################################################################
+- id: 16
+  metric_name: bluetooth_hfp_outgoing_max_end_to_end
+  metric_units: MICROSECONDS
+  metric_type: INTEGER
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: histogram
+      id: 1
+      report_type: HOURLY_VALUE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *linear_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: histogram_daily
+      id: 2
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      local_aggregation_procedure: MAX_PROCEDURE
+      int_buckets: *linear_duration_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/18"
