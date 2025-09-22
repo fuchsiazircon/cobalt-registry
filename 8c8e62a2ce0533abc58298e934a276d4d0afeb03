@@ -51,6 +51,24 @@
       "parentUuid": "661abe18_74118f73",
       "revId": "8c8e62a2ce0533abc58298e934a276d4d0afeb03",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ab17d7a6_14505523",
+        "filename": "fuchsia/audio_drivers/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 63379
+      },
+      "writtenOn": "2025-09-22T23:10:37Z",
+      "side": 1,
+      "message": "Thanks for catching this. I\u0027ve introduced `exp_duration_buckets` for the non point-to-point durations, and `linear_duration_buckets` for the point-to-point durations.",
+      "parentUuid": "257047ac_44007006",
+      "revId": "8c8e62a2ce0533abc58298e934a276d4d0afeb03",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
