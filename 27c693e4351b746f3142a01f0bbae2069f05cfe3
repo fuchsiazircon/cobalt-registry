@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8cd1aeec_803825e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2025-09-22T23:31:28Z",
+      "side": 1,
+      "message": "lgtm for cobalt. +enoharemaien for privacy review",
+      "revId": "27c693e4351b746f3142a01f0bbae2069f05cfe3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
