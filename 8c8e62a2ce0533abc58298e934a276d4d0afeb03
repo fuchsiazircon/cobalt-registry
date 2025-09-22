@@ -33,6 +33,24 @@
       "message": "I\u0027m not familiar with how long bluetooth spends on data transfers (and all the following metric events), but just wanted to double check that these buckets will be good enough for this metric. 1459 microseconds for the largest bucket seems kind of small for a maximum.  Same for the following metrics that all track time rather than event count.",
       "revId": "8c8e62a2ce0533abc58298e934a276d4d0afeb03",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "257047ac_44007006",
+        "filename": "fuchsia/audio_drivers/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 359,
+      "author": {
+        "id": 17690
+      },
+      "writtenOn": "2025-09-22T22:55:04Z",
+      "side": 1,
+      "message": "That\u0027s a fair point -- seems like we would want values up to (and perhaps beyond) 3000 microseconds, since our Scheduler Profile is 2ms out of every 5ms, so we _could_ theoretically have an entirely valid `queued_us` of 3000, but we would definitely want to know about anything larger.",
+      "parentUuid": "661abe18_74118f73",
+      "revId": "8c8e62a2ce0533abc58298e934a276d4d0afeb03",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
