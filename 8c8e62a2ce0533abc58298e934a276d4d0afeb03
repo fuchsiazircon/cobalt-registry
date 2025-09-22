@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "696405d2_3571cbba",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 17690
+      },
+      "writtenOn": "2025-09-22T19:25:27Z",
+      "side": 1,
+      "message": "I left comments in fxr/1372207 with suggestions for tweaking these metrics, but that can absolutely be _**in the future,** not now._",
+      "revId": "8c8e62a2ce0533abc58298e934a276d4d0afeb03",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
