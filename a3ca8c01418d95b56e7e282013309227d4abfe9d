@@ -40,6 +40,30 @@
       ],
       "revId": "a3ca8c01418d95b56e7e282013309227d4abfe9d",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "40a86f5f_501bae49",
+        "filename": "fuchsia/audio_drivers/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 534,
+      "author": {
+        "id": 63379
+      },
+      "writtenOn": "2025-09-22T23:23:52Z",
+      "side": 1,
+      "message": "Yup, I think this caused the presubmit to fail. Fixed. Sorry about that!",
+      "parentUuid": "ea7997bb_e41ffdf2",
+      "range": {
+        "startLine": 534,
+        "startChar": 8,
+        "endLine": 534,
+        "endChar": 19
+      },
+      "revId": "a3ca8c01418d95b56e7e282013309227d4abfe9d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
