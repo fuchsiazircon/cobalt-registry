@@ -1,0 +1,107 @@
+# Copyright 2025 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+################################################################################
+# Cobalt Project: usb
+################################################################################
+
+metric_definitions:
+
+################################################################################
+# Next Metric ID: 5
+################################################################################
+
+#####################################################################
+# disconnects
+#
+# Count of the number of times the usb core sees disconnect events
+#####################################################################
+- id: 1
+  metric_name: disconnects
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: occurences_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      # (-inf, 1) [1, 3) [3, 7) [7, 19) [19, 55) [55, 163) [163, 487) [487, 1459) [1459, inf)
+      int_buckets: &usb_event_buckets
+        exponential:
+          floor: 1
+          num_buckets: 7
+          initial_step: 2
+          step_multiplier_float: 3.0
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
+
+#####################################################################
+# erratic_errors
+#
+# Count of the number of times the usb core reports the erratic_errors event
+#####################################################################
+- id: 2
+  metric_name: erratic_errors
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: occurences_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      int_buckets: *usb_event_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
+
+#####################################################################
+# suspends
+#
+# Count of the number of times the usb core generates suspend events
+#####################################################################
+- id: 3
+  metric_name: suspends
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: occurences_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      int_buckets: *usb_event_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
+
+#####################################################################
+# resets
+#
+# Count of the number of times the usb core generates reset events
+#####################################################################
+- id: 4
+  metric_name: resets
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: occurences_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      int_buckets: *usb_event_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
