@@ -1,0 +1,112 @@
+# Copyright 2025 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+################################################################################
+# Cobalt Project: usb
+################################################################################
+
+metric_definitions:
+
+################################################################################
+# Next Metric ID: 5
+################################################################################
+
+#####################################################################
+# disconnects
+#
+# Count of the number of times the usb core sees disconnect events
+# Logged to Cobalt by Sampler hourly
+#####################################################################
+- id: 1
+  metric_name: disconnects
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: occurences_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      # (-inf, 0) [0, 1) [1, 2) [2, 4) [4, 8) [8, 16) [16, 32) [32, 64)
+      # [64, 128) [128, 256) [256, inf)
+      int_buckets: &usb_event_buckets
+        exponential:
+          floor: 0
+          num_buckets: 9
+          initial_step: 1
+          step_multiplier_float: 2.0
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
+
+#####################################################################
+# erratic_errors
+#
+# Count of the number of times the usb core reports the erratic_errors event
+# Logged to Cobalt by Sampler hourly
+#####################################################################
+- id: 2
+  metric_name: erratic_errors
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: occurences_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      int_buckets: *usb_event_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
+
+#####################################################################
+# suspends
+#
+# Count of the number of times the usb core generates suspend events
+# Logged to Cobalt by Sampler hourly
+#####################################################################
+- id: 3
+  metric_name: suspends
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: occurences_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      int_buckets: *usb_event_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
+
+#####################################################################
+# resets
+#
+# Count of the number of times the usb core generates reset events
+# Logged to Cobalt by Sampler hourly
+#####################################################################
+- id: 4
+  metric_name: resets
+  metric_type: OCCURRENCE
+  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
+  reports:
+    - report_name: occurences_per_device
+      id: 1
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: REPORT_ALL
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      int_buckets: *usb_event_buckets
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
