@@ -1,0 +1,98 @@
+# Copyright 2025 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+################################################################################
+# Cobalt Project: usb
+################################################################################
+
+metric_definitions:
+
+################################################################################
+# Next Metric ID: 5
+################################################################################
+
+- id: 1
+  metric_name: usb_disconnects
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: disconnects
+      event_codes:
+        0: Disconnect
+      max_event_code: 0
+  
+  reports:
+    - report_name: usb_driver_disconnects
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
+
+- id: 2
+  metric_name: usb_erratic_errors
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+
+  metric_dimensions:
+    - dimension: erratic_errors
+      event_codes:
+        0: Erratic Errors
+      max_event_code: 0
+
+  reports:
+    - report_name: usb_driver_erratic_errors
+      id: 2
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
+
+- id: 3
+  metric_name: usb_suspends
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: suspends
+      event_codes:
+        0: Suspend
+      max_event_code: 0
+
+  reports:
+    - report_name: usb_driver_suspends
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
+
+- id: 4
+  metric_name: usb_resets
+  metric_type: OCCURRENCE
+  metric_semantics: [USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: resets
+      event_codes:
+        0: Reset
+      max_event_code: 0
+
+  reports:
+    - report_name: usb_driver_resets
+      id: 4
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/01/03"
