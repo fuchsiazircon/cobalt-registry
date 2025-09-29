@@ -69,6 +69,149 @@
       "parentUuid": "d2ae71e5_445d1637",
       "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9332e87c_39af9fa0",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-29T23:01:19Z",
+      "side": 1,
+      "message": "Will you add a block static what this metric tracks and when it\u0027s logged, along the lines what\u0027s done in https://cs.opensource.google/fuchsia/fuchsia/+/main:third_party/cobalt_config/fuchsia/feedback/metrics.yaml;l\u003d13;drc\u003d932ca991898f14a7a36f18cd1d252e4aa5a5661c\n\nFor this metric and others too",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "379e461a_f77524e9",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-29T23:01:19Z",
+      "side": 1,
+      "message": "Is the \"usb_\" prefix redundant? For context, Cobalt will generate tables lile `$PROJECT_NAME.$METRIC_NAME.$REPORT_NAME`, e.g. `usb.usb_disconnects. occurrences_per_device`",
+      "range": {
+        "startLine": 16,
+        "startChar": 15,
+        "endLine": 16,
+        "endChar": 19
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "33a76460_855a9d23",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-29T23:01:19Z",
+      "side": 1,
+      "message": "\"histogram\" is pretty generic and there are other histogram report types. What about something like \"occurrences_per_device\"",
+      "range": {
+        "startLine": 20,
+        "startChar": 19,
+        "endLine": 20,
+        "endChar": 28
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "652be48a_f8823be7",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-29T23:01:19Z",
+      "side": 1,
+      "message": "A \"SELECT_LAST\" system profile selection policy effectively means the Fuchsia version when the last event was logged to Cobalt will be used for that day\u0027s events. And if a device updates from version N to N+1 during the day it will send all events as having occurred on version N+1. For example, if during one day 5 events occur on version N and 1 event occurs on version N+1 the value reported by the device will be (version N+1, 6)",
+      "range": {
+        "startLine": 23,
+        "startChar": 32,
+        "endLine": 23,
+        "endChar": 43
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a099fc3_9419dcc5",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-29T23:01:19Z",
+      "side": 1,
+      "message": "Mainly just curious how you decided to use these buckets since they\u0027re somewhat non-standard",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "206bf87b_7d406632",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-29T23:01:19Z",
+      "side": 1,
+      "message": "nit: whitespace isn\u0027t needed here. here and everywhere else",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3101fe5_5e681248",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-29T23:01:19Z",
+      "side": 1,
+      "message": "This is fairly soon, are you planning on deleting these metrics in Q1?",
+      "range": {
+        "startLine": 37,
+        "startChar": 22,
+        "endLine": 37,
+        "endChar": 32
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
