@@ -105,6 +105,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "449801dc_4a80c707",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 15,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-29T23:44:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9332e87c_39af9fa0",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "379e461a_f77524e9",
@@ -130,6 +148,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "b70da7d7_bee56f88",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-29T23:44:20Z",
+      "side": 1,
+      "message": "Yes it was. I removed the \"usb_\" prefix.",
+      "parentUuid": "379e461a_f77524e9",
+      "range": {
+        "startLine": 16,
+        "startChar": 15,
+        "endLine": 16,
+        "endChar": 19
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "33a76460_855a9d23",
         "filename": "fuchsia/usb/metrics.yaml",
         "patchSetId": 2
@@ -141,6 +183,30 @@
       "writtenOn": "2025-09-29T23:01:19Z",
       "side": 1,
       "message": "\"histogram\" is pretty generic and there are other histogram report types. What about something like \"occurrences_per_device\"",
+      "range": {
+        "startLine": 20,
+        "startChar": 19,
+        "endLine": 20,
+        "endChar": 28
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e25489aa_8bbd1183",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 20,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-29T23:44:20Z",
+      "side": 1,
+      "message": "Thank you for the suggestion!\nI made the change for all four metrics herein.",
+      "parentUuid": "33a76460_855a9d23",
       "range": {
         "startLine": 20,
         "startChar": 19,
@@ -176,6 +242,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "65e3959b_ae73b174",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-29T23:44:20Z",
+      "side": 1,
+      "message": "This is good to know.\n\nI defaulted to SELECT_LAST as it was both the suggested default when I had yet to include it and the value used in samples I looked at.\n\nIt seems like SELECT_FIRST has the same type of problem, but in the other direction and will be (version N, 6) in your example.\n\nSELECT_LAST seems marginally better here, as unexpected changes in event frequencies will be associated with the newer version and expected changes can be known to take a day to correctly show up.\n\nAny further guidance here would be appreciated.",
+      "parentUuid": "652be48a_f8823be7",
+      "range": {
+        "startLine": 23,
+        "startChar": 32,
+        "endLine": 23,
+        "endChar": 43
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8a099fc3_9419dcc5",
         "filename": "fuchsia/usb/metrics.yaml",
         "patchSetId": 2
@@ -187,6 +277,24 @@
       "writtenOn": "2025-09-29T23:01:19Z",
       "side": 1,
       "message": "Mainly just curious how you decided to use these buckets since they\u0027re somewhat non-standard",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c22deb21_4d6adeac",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-29T23:44:20Z",
+      "side": 1,
+      "message": "I found these definitions in a sample. I don\u0027t know what the actual data from my metrics will look like yet, so I figured I try these and tune them in a subsequent update if needed.\n\nIs there a more typical set of buckets to use as a starting point?",
+      "parentUuid": "8a099fc3_9419dcc5",
       "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -208,6 +316,24 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "27413479_5766bcaa",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-29T23:44:20Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "206bf87b_7d406632",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a3101fe5_5e681248",
@@ -221,6 +347,30 @@
       "writtenOn": "2025-09-29T23:01:19Z",
       "side": 1,
       "message": "This is fairly soon, are you planning on deleting these metrics in Q1?",
+      "range": {
+        "startLine": 37,
+        "startChar": 22,
+        "endLine": 37,
+        "endChar": 32
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dadc790b_cbbc977e",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-29T23:44:20Z",
+      "side": 1,
+      "message": "I\u0027m planning on a more comprehensive metric design in Q4 of this year.\nThis current set of metrics is primarily intended as a proof of concept and pipe cleaner for getting metrics from the USB stack into Cobalt and a dashboard.\n\nThe USB stack hasn\u0027t had instrumentation before. We wanted to plumb through a small set using current best practices to work out the process and resolve any sticking points, then move on to a more complete design.\n\nIn light of this, I set the expiration for the start of next year as a reminder to ensure that they stop taking up resources if not used in the long run.",
+      "parentUuid": "a3101fe5_5e681248",
       "range": {
         "startLine": 37,
         "startChar": 22,
