@@ -33,6 +33,24 @@
       "message": "John, will you get someone from your team to review too? The Cobalt team will help with ensuring the metrics make sense and are good from a privacy perspective, but we have limited knowledge of the USB stack",
       "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d2ae71e5_445d1637",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-29T22:42:49Z",
+      "side": 1,
+      "message": "Definitely! I\u0027ll add them now.\nSorry for the initial oversight.",
+      "parentUuid": "40d994f8_6c447a70",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
