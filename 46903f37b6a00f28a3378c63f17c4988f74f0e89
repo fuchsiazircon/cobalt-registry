@@ -71,6 +71,23 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b5b5b5c5_2f87a53b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31854
+      },
+      "writtenOn": "2025-09-29T23:18:51Z",
+      "side": 1,
+      "message": "I\u0027ll leave it up to folks more familiar with cobalt to grant final approval.",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "9332e87c_39af9fa0",
