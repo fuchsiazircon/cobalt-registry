@@ -26,6 +26,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "e6278a9c_e370f40d",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4746,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2025-09-30T23:17:31Z",
+      "side": 1,
+      "message": "Let me know!",
+      "parentUuid": "0b0e005e_a9379166",
+      "range": {
+        "startLine": 4744,
+        "startChar": 0,
+        "endLine": 4746,
+        "endChar": 0
+      },
+      "revId": "8af422e8cfd2d39bb93a323b4b8d39f18bd44ceb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c1591454_363c9638",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 3
@@ -78,6 +102,48 @@
           ]
         }
       ],
+      "revId": "8af422e8cfd2d39bb93a323b4b8d39f18bd44ceb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "eb74a402_a7fe9934",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4768,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2025-09-30T23:17:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "c1591454_363c9638",
+      "revId": "8af422e8cfd2d39bb93a323b4b8d39f18bd44ceb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b4a45ab8_c9f842d7",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4768,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2025-09-30T23:17:31Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "eccc5178_82c47699",
+      "range": {
+        "startLine": 4763,
+        "startChar": 0,
+        "endLine": 4768,
+        "endChar": 0
+      },
       "revId": "8af422e8cfd2d39bb93a323b4b8d39f18bd44ceb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
