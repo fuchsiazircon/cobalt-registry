@@ -22,6 +22,30 @@
       },
       "revId": "6f84252f6b941e8a2096f79a6b0283cf6c0c9fef",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c3435122_476bb99e",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 6
+      },
+      "lineNbr": 32,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-30T05:21:55Z",
+      "side": 1,
+      "message": "Good catch!\nThis is fixed in Patchset 7.",
+      "parentUuid": "f6609c53_cd0bf8ae",
+      "range": {
+        "startLine": 32,
+        "startChar": 47,
+        "endLine": 32,
+        "endChar": 48
+      },
+      "revId": "6f84252f6b941e8a2096f79a6b0283cf6c0c9fef",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
