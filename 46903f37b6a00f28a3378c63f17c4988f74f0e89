@@ -336,6 +336,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "06426631_a0c44ad1",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-30T17:42:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "3c268a09_c3d6a6ea",
+      "range": {
+        "startLine": 23,
+        "startChar": 32,
+        "endLine": 23,
+        "endChar": 43
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "8a099fc3_9419dcc5",
@@ -403,6 +427,24 @@
       "side": 1,
       "message": "Thank you for the suggestion.\nI updated the code to use that sequence.\n\nTwo differences that seemed necessary:\n1. initial_step needed to be 1. Using zero threw an error.\n2. step_multiplier needed to be step_multiplier_float to avoid an unknown field error.",
       "parentUuid": "6e252db3_c58efa19",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c279e6c_8789a521",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-30T17:42:18Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "84d0a74f_66a7bc7c",
       "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
