@@ -1,0 +1,39 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9af5349e_b01f4c2e",
+        "filename": "projects.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 31860
+      },
+      "writtenOn": "2025-09-30T01:10:49Z",
+      "side": 1,
+      "message": "When adding a new project, make sure to also create the corresponding metadata entry in go/tq-cobalt-metadata first",
+      "fixSuggestions": [
+        {
+          "fixId": "40aa4aa1_36dae00a",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "projects.yaml",
+              "range": {
+                "startLine": 30,
+                "startChar": 0,
+                "endLine": 30,
+                "endChar": 0
+              },
+              "replacement": "  # When adding a new project, make sure to also create the corresponding metadata entry in go/tq-cobalt-metadata first\n"
+            }
+          ]
+        }
+      ],
+      "revId": "793da512df75ddbec78579295697f9ef77253d1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
