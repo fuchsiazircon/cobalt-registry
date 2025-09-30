@@ -34,6 +34,24 @@
       ],
       "revId": "793da512df75ddbec78579295697f9ef77253d1e",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d14f0b5e_1158a994",
+        "filename": "projects.yaml",
+        "patchSetId": 4
+      },
+      "lineNbr": 141,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-30T03:00:07Z",
+      "side": 1,
+      "message": "Thank you, Steve!\nI wasn\u0027t sure which needed to be done first.\nApologies for overlooking any documentation on this.\n\nThe required metadata entry change has been submitted for review.\nI\u0027ll be sure to avoid submitting this CL before that is complete.",
+      "parentUuid": "9af5349e_b01f4c2e",
+      "revId": "793da512df75ddbec78579295697f9ef77253d1e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }

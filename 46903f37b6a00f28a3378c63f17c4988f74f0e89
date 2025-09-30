@@ -314,6 +314,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3c268a09_c3d6a6ea",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-30T03:00:07Z",
+      "side": 1,
+      "message": "That sounds like a better option! I\u0027ve changed the system_profile_selections to REPORT_ALL.",
+      "parentUuid": "d3daf1cc_5e2aab25",
+      "range": {
+        "startLine": 23,
+        "startChar": 32,
+        "endLine": 23,
+        "endChar": 43
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8a099fc3_9419dcc5",
         "filename": "fuchsia/usb/metrics.yaml",
         "patchSetId": 2
@@ -361,6 +385,24 @@
       "side": 1,
       "message": "Thanks for the context. Exponential buckets like below could be simpler conceptually and easier to work with since they\u0027re more granular, e.g. maybe a set of linear buckets could work in the future.\n\nBut w/o a priori knowledge it\u0027s hard :-)\n\n```\nfloor: 0\nnum_buckets: 9\ninitial_step: 0\nstep_multiplier: 2\n\n(-infinity, 0) [0, 1) [1, 2) [2, 4) [4, 8) [8, 16) [16, 32) [32, 64) [64, 128) [128, 256) [256, +infinity)\n```",
       "parentUuid": "c22deb21_4d6adeac",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84d0a74f_66a7bc7c",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 46230
+      },
+      "writtenOn": "2025-09-30T03:00:07Z",
+      "side": 1,
+      "message": "Thank you for the suggestion.\nI updated the code to use that sequence.\n\nTwo differences that seemed necessary:\n1. initial_step needed to be 1. Using zero threw an error.\n2. step_multiplier needed to be step_multiplier_float to avoid an unknown field error.",
+      "parentUuid": "6e252db3_c58efa19",
       "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
