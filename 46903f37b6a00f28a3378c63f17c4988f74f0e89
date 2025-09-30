@@ -170,6 +170,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fd0e34a5_1b8dd639",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 16,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-30T00:52:57Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "b70da7d7_bee56f88",
+      "range": {
+        "startLine": 16,
+        "startChar": 15,
+        "endLine": 16,
+        "endChar": 19
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "33a76460_855a9d23",
@@ -266,6 +290,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d3daf1cc_5e2aab25",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 23,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-30T00:52:57Z",
+      "side": 1,
+      "message": "`REPORT_ALL` will report both versions. The caveat is a device will be counted multiple times if it experiences events for both versions and the sum of histogram buckets for a day won\u0027t be the total number of devices.",
+      "parentUuid": "65e3959b_ae73b174",
+      "range": {
+        "startLine": 23,
+        "startChar": 32,
+        "endLine": 23,
+        "endChar": 43
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "8a099fc3_9419dcc5",
         "filename": "fuchsia/usb/metrics.yaml",
         "patchSetId": 2
@@ -295,6 +343,24 @@
       "side": 1,
       "message": "I found these definitions in a sample. I don\u0027t know what the actual data from my metrics will look like yet, so I figured I try these and tune them in a subsequent update if needed.\n\nIs there a more typical set of buckets to use as a starting point?",
       "parentUuid": "8a099fc3_9419dcc5",
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6e252db3_c58efa19",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 27,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-30T00:52:57Z",
+      "side": 1,
+      "message": "Thanks for the context. Exponential buckets like below could be simpler conceptually and easier to work with since they\u0027re more granular, e.g. maybe a set of linear buckets could work in the future.\n\nBut w/o a priori knowledge it\u0027s hard :-)\n\n```\nfloor: 0\nnum_buckets: 9\ninitial_step: 0\nstep_multiplier: 2\n\n(-infinity, 0) [0, 1) [1, 2) [2, 4) [4, 8) [8, 16) [16, 32) [32, 64) [64, 128) [128, 256) [256, +infinity)\n```",
+      "parentUuid": "c22deb21_4d6adeac",
       "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
@@ -371,6 +437,30 @@
       "side": 1,
       "message": "I\u0027m planning on a more comprehensive metric design in Q4 of this year.\nThis current set of metrics is primarily intended as a proof of concept and pipe cleaner for getting metrics from the USB stack into Cobalt and a dashboard.\n\nThe USB stack hasn\u0027t had instrumentation before. We wanted to plumb through a small set using current best practices to work out the process and resolve any sticking points, then move on to a more complete design.\n\nIn light of this, I set the expiration for the start of next year as a reminder to ensure that they stop taking up resources if not used in the long run.",
       "parentUuid": "a3101fe5_5e681248",
+      "range": {
+        "startLine": 37,
+        "startChar": 22,
+        "endLine": 37,
+        "endChar": 32
+      },
+      "revId": "46903f37b6a00f28a3378c63f17c4988f74f0e89",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c211e2fa_839eec3e",
+        "filename": "fuchsia/usb/metrics.yaml",
+        "patchSetId": 2
+      },
+      "lineNbr": 37,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-09-30T00:52:57Z",
+      "side": 1,
+      "message": "Ack, appreciate the explanation",
+      "parentUuid": "dadc790b_cbbc977e",
       "range": {
         "startLine": 37,
         "startChar": 22,
