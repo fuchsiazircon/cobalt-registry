@@ -22,6 +22,30 @@
       },
       "revId": "6688edcc2199b07e5fc29c04ad6ba6f1d5b4fa28",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3cff1c86_94a43275",
+        "filename": "fuchsia/networking/metrics.yaml",
+        "patchSetId": 1
+      },
+      "lineNbr": 832,
+      "author": {
+        "id": 62799
+      },
+      "writtenOn": "2025-09-30T19:50:22Z",
+      "side": 1,
+      "message": "Oh right. Sorry! I\u0027ll link to the bug instead.",
+      "parentUuid": "bba4972f_af169486",
+      "range": {
+        "startLine": 832,
+        "startChar": 30,
+        "endLine": 832,
+        "endChar": 52
+      },
+      "revId": "6688edcc2199b07e5fc29c04ad6ba6f1d5b4fa28",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
