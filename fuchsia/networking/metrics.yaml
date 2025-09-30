@@ -828,6 +828,9 @@ metric_definitions:
         # rolled back to NS2:
         # current_boot=NS2, automated=NS3
         7: rolled_back
+        # The migration to NS3 failed several times and has been abandoned until
+        # the next epoch (see https://fxbug.dev/445977954).
+        8: abandoned
   reports:
     - report_name: num_devices
       id: 1
