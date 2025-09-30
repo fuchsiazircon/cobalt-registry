@@ -1,0 +1,85 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0b0e005e_a9379166",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4746,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-09-30T18:25:27Z",
+      "side": 1,
+      "message": "Hmm, I\u0027m thinking where we should place monitoring support metrics, whether they should live here, in 4XXX, or a new 8XXX category.",
+      "range": {
+        "startLine": 4744,
+        "startChar": 0,
+        "endLine": 4746,
+        "endChar": 0
+      },
+      "revId": "8af422e8cfd2d39bb93a323b4b8d39f18bd44ceb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c1591454_363c9638",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4768,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-09-30T18:25:27Z",
+      "side": 1,
+      "message": "Could you create this anchor under `occurrence_metric_template` first?",
+      "revId": "8af422e8cfd2d39bb93a323b4b8d39f18bd44ceb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "eccc5178_82c47699",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4768,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-09-30T18:25:27Z",
+      "side": 1,
+      "message": "No buckets for UNIQUE_DEVICE_COUNTS report",
+      "range": {
+        "startLine": 4763,
+        "startChar": 0,
+        "endLine": 4768,
+        "endChar": 0
+      },
+      "fixSuggestions": [
+        {
+          "fixId": "92f0981a_58050685",
+          "description": "prompt_to_edit API",
+          "replacements": [
+            {
+              "path": "fuchsia/connectivity_wlan/metrics.yaml",
+              "range": {
+                "startLine": 4763,
+                "startChar": 0,
+                "endLine": 4768,
+                "endChar": 0
+              },
+              "replacement": ""
+            }
+          ]
+        }
+      ],
+      "revId": "8af422e8cfd2d39bb93a323b4b8d39f18bd44ceb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
