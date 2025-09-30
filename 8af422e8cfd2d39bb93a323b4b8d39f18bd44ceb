@@ -50,6 +50,30 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "8b6f27e0_74f60e02",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4746,
+      "author": {
+        "id": 31163
+      },
+      "writtenOn": "2025-09-30T23:29:08Z",
+      "side": 1,
+      "message": "Hmm, let\u0027s just put this one in 4XXX. A lot of occurrence metrics we classify as monitoring support are already in there anyway. The other two should still be in 7XXX.",
+      "parentUuid": "e6278a9c_e370f40d",
+      "range": {
+        "startLine": 4744,
+        "startChar": 0,
+        "endLine": 4746,
+        "endChar": 0
+      },
+      "revId": "8af422e8cfd2d39bb93a323b4b8d39f18bd44ceb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "c1591454_363c9638",
         "filename": "fuchsia/connectivity_wlan/metrics.yaml",
         "patchSetId": 3
