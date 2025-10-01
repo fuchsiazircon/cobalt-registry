@@ -120,6 +120,30 @@
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "afb82ba4_2241c98f",
+        "filename": "fuchsia/connectivity_wlan/metrics.yaml",
+        "patchSetId": 3
+      },
+      "lineNbr": 4746,
+      "author": {
+        "id": 34631
+      },
+      "writtenOn": "2025-10-01T00:01:19Z",
+      "side": 1,
+      "message": "🤦‍♂️ sorry about that.  Thanks for the catch.  I think I have it right this time.",
+      "parentUuid": "b001ff50_46cb8bfb",
+      "range": {
+        "startLine": 4744,
+        "startChar": 0,
+        "endLine": 4746,
+        "endChar": 0
+      },
+      "revId": "8af422e8cfd2d39bb93a323b4b8d39f18bd44ceb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c1591454_363c9638",
