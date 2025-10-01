@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a3b3cd30_7687e842",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-10-01T21:07:16Z",
+      "side": 1,
+      "message": "Will you add Privacy-Approval +1 too?",
+      "revId": "b8f1eb078b31848ec83abd6831e21776d9785fd3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
