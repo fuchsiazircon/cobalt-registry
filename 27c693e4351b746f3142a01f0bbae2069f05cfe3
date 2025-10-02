@@ -34,6 +34,24 @@
       "parentUuid": "8cd1aeec_803825e2",
       "revId": "27c693e4351b746f3142a01f0bbae2069f05cfe3",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ee7b4db1_e1a72405",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 63379
+      },
+      "writtenOn": "2025-10-02T22:35:28Z",
+      "side": 1,
+      "message": "Thanks for the +2.\n\nJust noting here that this CL still requires an explicit `Privacy-Approval` for submission.",
+      "parentUuid": "606c0cce_d133c914",
+      "revId": "27c693e4351b746f3142a01f0bbae2069f05cfe3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
