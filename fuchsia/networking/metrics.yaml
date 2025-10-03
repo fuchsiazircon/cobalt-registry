@@ -572,6 +572,7 @@ metric_definitions:
 #
 # The current number of connections currently being tracked by conntrack.
 ###############################################################################
+# TODO(https://fxbug.dev/449154844): Remove once it's no longer receiving data.
 - id: 40
   metric_name: conntrack_num_connections
   metric_type: INTEGER
