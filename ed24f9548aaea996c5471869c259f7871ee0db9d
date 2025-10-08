@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "24e0ed6d_fe6829d2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 48959
+      },
+      "writtenOn": "2025-10-08T19:05:54Z",
+      "side": 1,
+      "message": "LGTM in terms of what we want for WLAN metrics.",
+      "revId": "ed24f9548aaea996c5471869c259f7871ee0db9d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
