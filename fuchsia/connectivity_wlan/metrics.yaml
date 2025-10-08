@@ -4792,7 +4792,8 @@ metric_definitions:
         sparse_output: true
 
 ################################################################################
-# Log whenever telemetry fails to retrieve iface stats.
+# Log whenever telemetry fails to retrieve iface stats due to timeout or
+# the response is an error.
 ################################################################################
 - id: 7018
   metric_name: get_iface_stats_failure
@@ -4810,6 +4811,47 @@ metric_definitions:
           initial_step: 1
           <<: *step_multiplier_1dot1_10k_contrast
         sparse_output: true
+
+################################################################################
+# Log whenever telemetry times out waiting for a response from get_iface_stats.
+################################################################################
+- id: 7019
+  metric_name: get_iface_stats_timeout
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
+################################################################################
+# Log whenever get_iface_stats returns an error in the response.
+################################################################################
+- id: 7020
+  metric_name: get_iface_stats_error_in_response
+  <<: *occurrence_metric_template__metric_portion
+  reports:
+    - report_name: device_daily_stats
+      id: 1
+      <<: *occurrence_metric_template__report_device_daily_stats
+    - report_name: device_daily_occurrence_histograms
+      id: 2
+      <<: *occurrence_metric_template__report_device_daily_occurrence_histograms
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          <<: *step_multiplier_1dot1_10k_contrast
+        sparse_output: true
+
 
 # Deleted metric IDs that must not be reused.
 deleted_metric_ids: [2,3,4,5,6,7,8,9,10,11,12,13,14,15,
