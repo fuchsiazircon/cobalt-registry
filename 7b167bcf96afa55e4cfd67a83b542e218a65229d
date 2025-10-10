@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "36eed805_62cf4f22",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-10-10T20:45:35Z",
+      "side": 1,
+      "message": "The Bluetooth metrics file follows the style / formatting of other metrics.yaml files. Let\u0027s not make changes",
+      "revId": "7b167bcf96afa55e4cfd67a83b542e218a65229d",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
