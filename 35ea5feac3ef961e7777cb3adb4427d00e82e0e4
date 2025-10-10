@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0592f385_2c12bea1",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 6
+      },
+      "lineNbr": 17,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-10-10T17:31:38Z",
+      "side": 1,
+      "message": "nit: using bullet points to make this more readable\n\n```\nThe following metrics are not used and can be deleted:\n* fastpair_provider_pairing_status\n* fastpair_provider_peer_request\n* fastpair_provider_pairing_time_seconds\n* paired_devices_total\n* avrcp_channel_errors\n* avrcp_new_peers\n* avrcp_connections\n* avrcp_distinct_remote_peer_capabilities\n```",
+      "range": {
+        "startLine": 9,
+        "startChar": 0,
+        "endLine": 17,
+        "endChar": 39
+      },
+      "revId": "35ea5feac3ef961e7777cb3adb4427d00e82e0e4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "68ba51e9_28d24be3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-10-10T17:31:38Z",
+      "side": 1,
+      "message": "Will approve after Ani and Josh approve",
+      "revId": "35ea5feac3ef961e7777cb3adb4427d00e82e0e4",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
