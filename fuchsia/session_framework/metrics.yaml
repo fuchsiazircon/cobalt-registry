@@ -43,40 +43,5 @@ metric_definitions:
     max_release_stage: GA
     expiration_date: "2022/01/07"
 
-#########################################################################################
-# element_launch_time
-#
-# The element launch time is the time it takes a session to create and bind to
-# a child element component. Each time an element is launched, we log its launch time in
-# microseconds together with the launch's success status and the URL of the element.
-#########################################################################################
-- id: 102
-  metric_name: element_launch_time_migrated
-  metric_type: INTEGER
-  metric_dimensions:
-    # What was the status of the launch?
-    - dimension: status
-      event_codes:
-        0: Success
-        1: Failure
-      max_event_code: 50
-  metric_units: MICROSECONDS
-  metric_semantics: [LATENCY]
-  reports:
-    #########################################################################################
-    # element_launch_time_stats
-    #
-    # Statistics of the launch time of each element, across all launches
-    # of that element, for each day.
-    #########################################################################################
-    - report_name: element_launch_time_stats
-      id: 1
-      report_type: FLEETWIDE_MEANS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2022/01/07"
-
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2]
+deleted_metric_ids: [1,2,102]
