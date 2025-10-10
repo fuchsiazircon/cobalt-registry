@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ed4a2305_be9d4065",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 8412
+      },
+      "writtenOn": "2025-10-10T19:34:44Z",
+      "side": 1,
+      "message": "+1 for the paired_devices_total. Ani should confirm for fastpair and avrcp stats.",
+      "revId": "003fc5d48b6261617d1d77429a04fd176115451e",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
