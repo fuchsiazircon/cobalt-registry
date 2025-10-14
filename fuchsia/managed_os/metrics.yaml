@@ -481,43 +481,6 @@ metric_definitions:
     expiration_date: "2024/06/02"
 
 #####################################################################
-# failed_boot_attempts_migrated
-#
-# Number of time an update failed to boot into new version.
-# Logged when we are running the new version after reboot or when
-# we have reverted to the old version.
-#####################################################################
-- id: 109
-  metric_name: failed_boot_attempts_migrated
-  metric_type: INTEGER
-  metric_semantics: [USAGE_COUNTING]
-  metric_units_other: "attempts"
-  metric_dimensions:
-    - dimension: Result
-      event_codes:
-        0: Success
-  reports:
-    #####################################################################
-    # failed_boot_attempts_histogram
-    #
-    # Exponential histogram starting from 1 to 1024.
-    #####################################################################
-    - report_name: failed_boot_attempts_histogram
-      id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets:
-        exponential:
-          floor: 0
-          num_buckets: 10
-          initial_step: 1
-          step_multiplier_float: 2.0
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2024/06/02"
-
-#####################################################################
 # update_check_failure_count_migrated
 #
 # Why an update check failed (network, omaha, proxy, etc).
@@ -564,62 +527,6 @@ metric_definitions:
     #####################################################################
     - report_name: per_device_linear_histogram
       id: 2
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: SELECT_LAST
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 64
-          step_size: 1
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2024/06/02"
-
-#####################################################################
-# update_check_performed_migrated
-#
-# Records that an update check was performed and the disposition of
-# that check.
-# Logged when an update check is completed, regardless of
-# disposition.
-#####################################################################
-- id: 111
-  metric_name: update_check_performed_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: CheckResult
-      event_codes:
-        0: Success
-        1: Failed
-    - dimension: Initiator
-      event_codes:
-        0: Unreported
-        1: ScheduledTask
-        2: OnDemand
-    - dimension: Availability
-      event_codes:
-        0: Unreported
-        1: UpdateAvailable
-        2: NoUpdateAvailable
-    - dimension: UpdateResult
-      event_codes:
-        0: Unreported
-        1: None
-        2: Success
-        3: Failed
-  reports:
-    #####################################################################
-    # per_device_linear_histogram
-    #
-    # Linear histogram of the number of update checks performed per
-    # device per day.
-    #####################################################################
-    - report_name: per_device_linear_histogram
-      id: 1
       report_type: UNIQUE_DEVICE_HISTOGRAMS
       system_profile_selection: SELECT_LAST
       int_buckets:
@@ -813,4 +720,4 @@ metric_definitions:
     expiration_date: "2024/06/02"
 
 # Deleted metric IDs that must not be reused.
-deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+deleted_metric_ids: [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,109,111]
