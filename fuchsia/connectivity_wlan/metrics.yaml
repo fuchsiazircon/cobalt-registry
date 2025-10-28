@@ -4175,6 +4175,10 @@ metric_definitions:
 ################################################################################
 # Fleetwide count of policy-initiated roam attempts, broken down by several
 # dimensions so we can observe correlations.
+#
+# DEPRECATED: The dfs_channel_transition dimension was not accurate. The metric
+# policy_roam_attempt_count_detailed_2 should be used to replace this metric.
+# This replacement should include updating dashboards that consume this metric.
 ################################################################################
 - id: 6313
   metric_name: policy_roam_attempt_count_detailed
@@ -4236,6 +4240,35 @@ metric_definitions:
           num_buckets: 129
           step_size: 1
 
+################################################################################
+# Fleetwide count of policy-initiated roam attempts, broken down by several
+# dimensions so we can observe correlations.
+################################################################################
+- id: 6315
+  metric_name: policy_roam_attempt_count_detailed_2
+  <<: *occurrence_metric_template__metric_portion
+  metric_dimensions:
+    - *roam_reason_dimension
+    - dimension: was_roam_successful
+      event_codes:
+        1: "Yes"
+        2: "No"
+    - dimension: ghz_band_transition
+      event_codes:
+        1: From2gTo2g
+        2: From2gTo5g
+        3: From2gTo6g
+        4: From5gTo2g
+        5: From5gTo5g
+        6: From5gTo6g
+        7: From6gTo2g
+        8: From6gTo5g
+        9: From6gTo6g
+
+  reports:
+    - id: 1
+      report_name: fleetwide_occurrence_counts
+      <<: *occurrence_metric_template__report_fleetwide_occurrence_counts
 
 ##############################
 ### 7XXX - 2024 Metrics Refresh Monitoring Metrics
