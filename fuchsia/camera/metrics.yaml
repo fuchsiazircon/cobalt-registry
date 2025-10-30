@@ -60,135 +60,11 @@ metric_definitions:
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2025/01/03"
-
-- id: 2
-  metric_name: camera_open_latency_per_stream
-  metric_type: INTEGER
-  metric_units: MICROSECONDS
-  metric_semantics: [LATENCY]
-
-  metric_dimensions:
-    - dimension: stream_type
-      event_codes: *stream_types
-
-  reports:
-    - report_name: camera_stream_open_latency_histograms
-      id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
-      privacy_mechanism: DE_IDENTIFICATION
-      int_buckets: &latency_histogram_buckets
-        linear:
-          floor: 0
-          num_buckets: 50       # Up to 5 seconds
-          step_size: 100000     # 100ms
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
 
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/01/03"
 
-- id: 3
-  metric_name: camera_duration_per_stream
-  metric_type: INTEGER
-  metric_units: MICROSECONDS
-  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
-
-  metric_dimensions:
-    - dimension: stream_type
-      event_codes: *stream_types
-
-  reports:
-    - report_name: camera_stream_duration_histograms
-      id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
-      privacy_mechanism: DE_IDENTIFICATION
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 20       # Up to 1 hour
-          step_size: 300000000  # 5 minutes
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2025/01/03"
-
-- id: 4
-  metric_name: camera_stream_close_error
-  metric_type: OCCURRENCE
-  metric_semantics: [METRIC_SEMANTICS_UNSPECIFIED]
-
-  metric_dimensions:
-    - dimension: stream_type
-      event_codes: *stream_types
-
-    - dimension: error_code
-      event_codes:
-        # Internal failures
-        1: INTERNAL
-        2: NOT_SUPPORTED
-        3: NO_RESOURCES
-        4: NO_MEMORY
-        # Parameter errors
-        10: INVALID_ARGS
-        11: BAD_HANDLE
-        14: OUT_OF_RANGE
-        15: BUFFER_TOO_SMALL
-        # Precondition or state errors
-        20: BAD_STATE
-        21: TIMED_OUT
-        24: PEER_CLOSED
-        25: NOT_FOUND
-        26: ALREADY_EXISTS
-        28: UNAVAILABLE
-        # Permission check errors
-        30: ACCESS_DENIED
-        # I/O errors
-        40: IO
-        # Flow control
-        60: STOP
-
-  reports:
-    - report_name: camera_stream_close_error_stat
-      id: 1
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2025/01/03"
-
-- id: 5
-  metric_name: camera_stream_memory_bandwidth_in_kbytes
-  metric_type: INTEGER
-  metric_units: KILOBYTES
-  metric_semantics: [MEMORY_USAGE]
-
-  metric_dimensions:
-    - dimension: stream_type
-      event_codes: *stream_types
-
-    - dimension: channels
-      event_codes:
-        1: CPU
-        2: ISP
-        3: GPU
-        4: GE2D
-
-  reports:
-    - report_name: camera_stream_average_memory_bandwidth
-      id: 1
-      report_type: FLEETWIDE_MEANS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2025/01/03"
 
 ################################################################################
 # camera_failure_frequency
@@ -261,3 +137,6 @@ metric_definitions:
   meta_data:
     max_release_stage: GA
     expiration_date: "2025/01/03"
+
+# Deleted metric IDs that must not be reused.
+deleted_metric_ids: [2, 3, 4, 5]
