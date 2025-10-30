@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67ad2134_2d68ad70",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 45625
+      },
+      "writtenOn": "2025-10-30T21:51:39Z",
+      "side": 1,
+      "message": "LGTM to me with the Camera team\u0027s approval",
+      "revId": "bffd54c4df33cafefe1c40da767da4598274e145",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
