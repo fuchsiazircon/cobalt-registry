@@ -16,6 +16,24 @@
       "message": "LGTM to me with the Camera team\u0027s approval",
       "revId": "bffd54c4df33cafefe1c40da767da4598274e145",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "1c0c8d9b_27149660",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3582653
+      },
+      "writtenOn": "2025-10-31T20:49:47Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "67ad2134_2d68ad70",
+      "revId": "bffd54c4df33cafefe1c40da767da4598274e145",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
