@@ -16,6 +16,24 @@
       "message": "LGTM with the Recovery team\u0027s LGTM",
       "revId": "92b66cb088a274d1c6b82da41fa2de1be7b03277",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4c5b1154_55fedc26",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3582653
+      },
+      "writtenOn": "2025-11-08T01:00:59Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "34da6701_de8e96aa",
+      "revId": "92b66cb088a274d1c6b82da41fa2de1be7b03277",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
