@@ -6,533 +6,7 @@
 # Cobalt Project: connectivity_wlan
 ################################################################################
 
-metric_definitions:
-- id: 321
-  metric_name: scan_results_received_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: saved_networks_count
-      event_codes:
-        0: Zero
-        1: One
-        2: TwoToFour
-        3: FiveToTwenty
-        4: TwentyOneToForty
-        5: FortyOneOrMore
-      max_event_code: 5
-  reports:
-    ############################################################################
-    # We report the number of unique devices on which each "count of saved
-    # network in scan results" was observed during rolling windows of 1 and 7
-    # days.
-    ############################################################################
-    - report_name: saved_networks_in_scan_results_unique_devices_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: &default_system_profile_field [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
-    - report_name: saved_networks_in_scan_results_unique_devices_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-- id: 322
-  metric_name: saved_network_in_scan_result_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: bss_count
-      event_codes:
-        0: Zero
-        1: One
-        2: TwoToFour
-        3: FiveToTen
-        4: ElevenToTwenty
-        5: TwentyOneOrMore
-      max_event_code: 5
-  reports:
-    ############################################################################
-    # We report the number of unique devices on which each "count of bss per
-    # saved network in scan results" was observed during rolling windows of 1 and
-    # 7 days.
-    ############################################################################
-    - report_name: bss_per_saved_network_in_scan_result_unique_devices_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: bss_per_saved_network_in_scan_result_unique_devices_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-- id: 323
-  metric_name: saved_networks_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: saved_networks
-      event_codes:
-        0: Zero
-        1: One
-        2: TwoToFour
-        3: FiveToForty
-        4: FortyToFiveHundred
-        5: FiveHundredAndOneOrMore
-      max_event_code: 5
-  reports:
-    ############################################################################
-    # We report the number of unique devices on which each "count of saved
-    # networks" was observed during rolling windows of 1 and 7 days.
-    ############################################################################
-    - report_name: saved_networks_on_device_unique_devices_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: saved_networks_on_device_unique_devices_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-- id: 324
-  metric_name: saved_configurations_for_saved_network_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: saved_configurations
-      event_codes:
-        0: Zero
-        1: One
-        2: TwoToFour
-        3: FiveToForty
-        4: FortyToFiveHundred
-        5: FiveHundredAndOneOrMore
-      max_event_code: 5
-  reports:
-    ############################################################################
-    # We report the number of unique devices on which each "count of
-    # configurations per saved network" was observed during rolling windows of
-    # 1 and 7 days.
-    ############################################################################
-    - report_name: saved_configurations_per_saved_network_unique_devices_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: saved_configurations_per_saved_network_unique_devices_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-- id: 325
-  metric_name: last_scan_age_when_scan_requested_migrated
-  metric_type: INTEGER
-  metric_units: MICROSECONDS
-  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
-  reports:
-    - report_name: last_scan_age_when_scan_requested_histogram
-      id: 1
-      report_type: FLEETWIDE_HISTOGRAMS
-      int_buckets:
-        linear:
-          floor: 0
-          num_buckets: 60  # combined with the step size, 5 minutes of buckets
-          step_size: 5000000  # 5 seconds in microsends
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-- id: 326
-  metric_name: active_scan_requested_for_network_selection_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: active_scan_ssids_requested
-      event_codes:
-        0: Zero
-        1: One
-        2: TwoToFour
-        3: FiveToTen
-        4: ElevenToTwenty
-        5: TwentyOneToFifty
-        6: FiftyOneToOneHundred
-        7: OneHundredAndOneOrMore
-      max_event_code: 7
-  reports:
-    ############################################################################
-    # We report the number of unique devices on which attempted an active scan
-    # to find a saved network during rolling windows of 1 and 7 days.
-    ############################################################################
-    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    ############################################################################
-    # We report the total number of active scan attempts to find a saved network.
-    ############################################################################
-    - report_name: active_scan_requested_for_network_selection_ssid_count
-      id: 3
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-- id: 327
-  metric_name: saved_network_in_scan_result_with_active_scan_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: active_scan_ssids_observed
-      event_codes:
-        0: Zero
-        1: One
-        2: TwoToFour
-        3: FiveToTen
-        4: ElevenToTwenty
-        5: TwentyOneToFifty
-        6: FiftyOneToOneHundred
-        7: OneHundredAndOneOrMore
-      max_event_code: 7
-  reports:
-    ############################################################################
-    # We report the number of unique devices on which used an active scan to
-    # find a saved network during rolling windows of 1 and 7 days.
-    ############################################################################
-    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    ############################################################################
-    # We report the total number of active scan successes in finding a saved
-    # network.
-    ############################################################################
-    - report_name: active_scan_results_for_network_selection_ssid_count
-      id: 3
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-- id: 329
-  metric_name: policy_connection_attempt_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: reason
-      event_codes:
-        0: RetryAfterDisconnectDetected
-        1: RetryAfterFailedConnectAttempt
-        2: FidlConnectRequest
-        3: ProactiveNetworkSwitch
-        4: RegulatoryChangeReconnect
-        5: IdleInterfaceAutoconnect
-        6: NewSavedNetworkAutoconnect
-      max_event_code: 6
-  reports:
-    ############################################################################
-    # We report the number of unique devices which had each connection reason
-    ############################################################################
-    - report_name: policy_connection_reasons_unique_devices_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: policy_connection_reasons_unique_devices_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    ############################################################################
-    # We report the total number of connection reasons
-    ############################################################################
-    - report_name: policy_connection_reasons_count
-      id: 3
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    ############################################################################
-    # Unique device histogram of connect reasons per day
-    ############################################################################
-    - report_name: device_daily_occurrence_histogram
-      id: 4
-      report_type: UNIQUE_DEVICE_HISTOGRAMS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-      int_buckets:
-        exponential:
-          floor: 0
-          initial_step: 1
-          step_multiplier_float: 2.0
-          num_buckets: 10
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-- id: 330
-  metric_name: policy_disconnection_migrated
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: reason
-      event_codes:
-        0: Unknown
-        1: FailedToConnect
-        2: FidlConnectRequest
-        3: FidlStopClientConnectionsRequest
-        4: ProactiveNetworkSwitch
-        5: DisconnectDetectedFromSme
-        6: RegulatoryRegionChange
-        7: Startup
-        8: NetworkUnsaved
-        9: NetworkConfigUpdated
-      max_event_code: 9
-  reports:
-    ############################################################################
-    # We report the number of unique devices which had each disconnection reason
-    ############################################################################
-    - report_name: policy_disconnection_reasons_unique_devices_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: policy_disconnection_reasons_unique_devices_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    ############################################################################
-    # We report the total number of disconnection reasons
-    ############################################################################
-    - report_name: policy_disconnection_reasons_count
-      id: 3
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-# TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove this metric
-- id: 331
-  metric_name: client_connections_enabled_duration_migrated
-  metric_type: INTEGER
-  metric_units: MICROSECONDS
-  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
-  reports:
-    - report_name: client_connections_enabled_duration_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MEAN
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: client_connections_enabled_duration_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: MEAN
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-- id: 332
-  metric_name: access_point_enabled_duration_migrated
-  metric_type: INTEGER
-  metric_units: MICROSECONDS
-  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
-  reports:
-    - report_name: access_point_enabled_duration_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: MEAN
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: access_point_enabled_duration_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_NUMERIC_STATS
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: MEAN
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
-################################################################################
-# Count the occurrence of all firmware recoveries in brmcfmac driver.
-################################################################################
-- id: 339
-  metric_name: brcmfmac_firmware_recovery_attempt_occurrence
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION]
-  reports:
-    - report_name: brcmfmac_firmware_recovery_attempt_count
-      id: 1
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  # Use a single anchor so every metric shares the same expiration date
-  # When updating the expiration date, perform a review of all the metrics (formal
-  # or informal). Consult go/tq-wlan-metrics-maintenance for a list of all the
-  # metric categories to faciliate this review.
-  <<: &ga_release_metadata
-    meta_data:
-      max_release_stage: GA
-      expiration_date: "2026/09/08"
-
-################################################################################
-# Count the occurrence of successful firmware recoveries in brmcfmac driver.
-################################################################################
-- id: 340
-  metric_name: brcmfmac_firmware_recovery_occurrence
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION]
-  reports:
-    - report_name: brcmfmac_firmware_recovery_total_count
-      id: 1
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  <<: *ga_release_metadata
-
-- id: 341
-  metric_name: active_scan_requested_for_policy_api
-  metric_type: OCCURRENCE
-  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
-  metric_dimensions:
-    - dimension: active_scan_ssids_requested
-      event_codes:
-        0: Zero
-        1: One
-        2: TwoToFour
-        3: FiveToTen
-        4: ElevenToTwenty
-        5: TwentyOneToFifty
-        6: FiftyOneToOneHundred
-        7: OneHundredAndOneOrMore
-      max_event_code: 7
-  reports:
-    ############################################################################
-    # We report the number of unique devices which attempted an active scan
-    # to find a saved network during rolling windows of 1 and 7 days.
-    ############################################################################
-    - report_name: active_scan_ssids_requested_for_policy_api_unique_devices_1_day
-      id: 1
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_1_DAY
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    - report_name: active_scan_ssids_requested_for_policy_api_unique_devices_7_days
-      id: 2
-      report_type: UNIQUE_DEVICE_COUNTS
-      system_profile_selection: SELECT_LAST
-      local_aggregation_period: WINDOW_7_DAYS
-      local_aggregation_procedure: AT_LEAST_ONCE
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-    ############################################################################
-    # We report the total number of active scan attempts to find a saved network.
-    ############################################################################
-    - report_name: active_scan_ssids_requested_for_policy_api_counts
-      id: 3
-      report_type: FLEETWIDE_OCCURRENCE_COUNTS
-      privacy_mechanism: DE_IDENTIFICATION
-      system_profile_field: *default_system_profile_field
-  meta_data:
-    max_release_stage: GA
-    expiration_date: "2026/09/08"
-
+template_definitions:
 ##############################
 ### 9XX - Template definitions
 ##############################
@@ -1082,6 +556,533 @@ metric_definitions:
       local_aggregation_period: WINDOW_1_DAY
       privacy_mechanism: DE_IDENTIFICATION
       system_profile_field: *default_system_profile_field
+
+metric_definitions:
+- id: 321
+  metric_name: scan_results_received_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: saved_networks_count
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTwenty
+        4: TwentyOneToForty
+        5: FortyOneOrMore
+      max_event_code: 5
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of saved
+    # network in scan results" was observed during rolling windows of 1 and 7
+    # days.
+    ############################################################################
+    - report_name: saved_networks_in_scan_results_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: &default_system_profile_field [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+    - report_name: saved_networks_in_scan_results_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+- id: 322
+  metric_name: saved_network_in_scan_result_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: bss_count
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTen
+        4: ElevenToTwenty
+        5: TwentyOneOrMore
+      max_event_code: 5
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of bss per
+    # saved network in scan results" was observed during rolling windows of 1 and
+    # 7 days.
+    ############################################################################
+    - report_name: bss_per_saved_network_in_scan_result_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: bss_per_saved_network_in_scan_result_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+- id: 323
+  metric_name: saved_networks_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: saved_networks
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToForty
+        4: FortyToFiveHundred
+        5: FiveHundredAndOneOrMore
+      max_event_code: 5
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of saved
+    # networks" was observed during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: saved_networks_on_device_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: saved_networks_on_device_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+- id: 324
+  metric_name: saved_configurations_for_saved_network_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: saved_configurations
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToForty
+        4: FortyToFiveHundred
+        5: FiveHundredAndOneOrMore
+      max_event_code: 5
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which each "count of
+    # configurations per saved network" was observed during rolling windows of
+    # 1 and 7 days.
+    ############################################################################
+    - report_name: saved_configurations_per_saved_network_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: saved_configurations_per_saved_network_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+- id: 325
+  metric_name: last_scan_age_when_scan_requested_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports:
+    - report_name: last_scan_age_when_scan_requested_histogram
+      id: 1
+      report_type: FLEETWIDE_HISTOGRAMS
+      int_buckets:
+        linear:
+          floor: 0
+          num_buckets: 60  # combined with the step size, 5 minutes of buckets
+          step_size: 5000000  # 5 seconds in microsends
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+- id: 326
+  metric_name: active_scan_requested_for_network_selection_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: active_scan_ssids_requested
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTen
+        4: ElevenToTwenty
+        5: TwentyOneToFifty
+        6: FiftyOneToOneHundred
+        7: OneHundredAndOneOrMore
+      max_event_code: 7
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which attempted an active scan
+    # to find a saved network during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    ############################################################################
+    # We report the total number of active scan attempts to find a saved network.
+    ############################################################################
+    - report_name: active_scan_requested_for_network_selection_ssid_count
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+- id: 327
+  metric_name: saved_network_in_scan_result_with_active_scan_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: active_scan_ssids_observed
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTen
+        4: ElevenToTwenty
+        5: TwentyOneToFifty
+        6: FiftyOneToOneHundred
+        7: OneHundredAndOneOrMore
+      max_event_code: 7
+  reports:
+    ############################################################################
+    # We report the number of unique devices on which used an active scan to
+    # find a saved network during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: bss_per_saved_network_in_active_scan_result_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    ############################################################################
+    # We report the total number of active scan successes in finding a saved
+    # network.
+    ############################################################################
+    - report_name: active_scan_results_for_network_selection_ssid_count
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+- id: 329
+  metric_name: policy_connection_attempt_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: reason
+      event_codes:
+        0: RetryAfterDisconnectDetected
+        1: RetryAfterFailedConnectAttempt
+        2: FidlConnectRequest
+        3: ProactiveNetworkSwitch
+        4: RegulatoryChangeReconnect
+        5: IdleInterfaceAutoconnect
+        6: NewSavedNetworkAutoconnect
+      max_event_code: 6
+  reports:
+    ############################################################################
+    # We report the number of unique devices which had each connection reason
+    ############################################################################
+    - report_name: policy_connection_reasons_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: policy_connection_reasons_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    ############################################################################
+    # We report the total number of connection reasons
+    ############################################################################
+    - report_name: policy_connection_reasons_count
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    ############################################################################
+    # Unique device histogram of connect reasons per day
+    ############################################################################
+    - report_name: device_daily_occurrence_histogram
+      id: 4
+      report_type: UNIQUE_DEVICE_HISTOGRAMS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+      int_buckets:
+        exponential:
+          floor: 0
+          initial_step: 1
+          step_multiplier_float: 2.0
+          num_buckets: 10
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+- id: 330
+  metric_name: policy_disconnection_migrated
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: reason
+      event_codes:
+        0: Unknown
+        1: FailedToConnect
+        2: FidlConnectRequest
+        3: FidlStopClientConnectionsRequest
+        4: ProactiveNetworkSwitch
+        5: DisconnectDetectedFromSme
+        6: RegulatoryRegionChange
+        7: Startup
+        8: NetworkUnsaved
+        9: NetworkConfigUpdated
+      max_event_code: 9
+  reports:
+    ############################################################################
+    # We report the number of unique devices which had each disconnection reason
+    ############################################################################
+    - report_name: policy_disconnection_reasons_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: policy_disconnection_reasons_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    ############################################################################
+    # We report the total number of disconnection reasons
+    ############################################################################
+    - report_name: policy_disconnection_reasons_count
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+# TODO(https://fxbug.dev/410061083): Metrics refresh. Deprecate and remove this metric
+- id: 331
+  metric_name: client_connections_enabled_duration_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports:
+    - report_name: client_connections_enabled_duration_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: client_connections_enabled_duration_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: MEAN
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+- id: 332
+  metric_name: access_point_enabled_duration_migrated
+  metric_type: INTEGER
+  metric_units: MICROSECONDS
+  metric_semantics: [NETWORK_COMMUNICATION, LATENCY]
+  reports:
+    - report_name: access_point_enabled_duration_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: MEAN
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: access_point_enabled_duration_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_NUMERIC_STATS
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: MEAN
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
+
+################################################################################
+# Count the occurrence of all firmware recoveries in brmcfmac driver.
+################################################################################
+- id: 339
+  metric_name: brcmfmac_firmware_recovery_attempt_occurrence
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: brcmfmac_firmware_recovery_attempt_count
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  # Use a single anchor so every metric shares the same expiration date
+  # When updating the expiration date, perform a review of all the metrics (formal
+  # or informal). Consult go/tq-wlan-metrics-maintenance for a list of all the
+  # metric categories to faciliate this review.
+  <<: &ga_release_metadata
+    meta_data:
+      max_release_stage: GA
+      expiration_date: "2026/09/08"
+
+################################################################################
+# Count the occurrence of successful firmware recoveries in brmcfmac driver.
+################################################################################
+- id: 340
+  metric_name: brcmfmac_firmware_recovery_occurrence
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION]
+  reports:
+    - report_name: brcmfmac_firmware_recovery_total_count
+      id: 1
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  <<: *ga_release_metadata
+
+- id: 341
+  metric_name: active_scan_requested_for_policy_api
+  metric_type: OCCURRENCE
+  metric_semantics: [NETWORK_COMMUNICATION, USAGE_COUNTING]
+  metric_dimensions:
+    - dimension: active_scan_ssids_requested
+      event_codes:
+        0: Zero
+        1: One
+        2: TwoToFour
+        3: FiveToTen
+        4: ElevenToTwenty
+        5: TwentyOneToFifty
+        6: FiftyOneToOneHundred
+        7: OneHundredAndOneOrMore
+      max_event_code: 7
+  reports:
+    ############################################################################
+    # We report the number of unique devices which attempted an active scan
+    # to find a saved network during rolling windows of 1 and 7 days.
+    ############################################################################
+    - report_name: active_scan_ssids_requested_for_policy_api_unique_devices_1_day
+      id: 1
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_1_DAY
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    - report_name: active_scan_ssids_requested_for_policy_api_unique_devices_7_days
+      id: 2
+      report_type: UNIQUE_DEVICE_COUNTS
+      system_profile_selection: SELECT_LAST
+      local_aggregation_period: WINDOW_7_DAYS
+      local_aggregation_procedure: AT_LEAST_ONCE
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+    ############################################################################
+    # We report the total number of active scan attempts to find a saved network.
+    ############################################################################
+    - report_name: active_scan_ssids_requested_for_policy_api_counts
+      id: 3
+      report_type: FLEETWIDE_OCCURRENCE_COUNTS
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: *default_system_profile_field
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/09/08"
 
 ##########################
 ### 1XXX - Quality metrics
