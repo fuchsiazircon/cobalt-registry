@@ -50,7 +50,7 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2026/01/09"
+    expiration_date: "2026/11/24"
 
 #####################################################################
 # ambient_request_period
@@ -80,4 +80,32 @@ metric_definitions:
       system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
   meta_data:
     max_release_stage: GA
-    expiration_date: "2026/01/09"
+    expiration_date: "2026/11/24"
+
+#####################################################################
+# client_op_events
+#
+# Client ops received.
+#
+# We log each time a client op is received by the device.
+#####################################################################
+- id: 3
+  metric_name: client_op_events
+  metric_type: STRING
+  metric_semantics: [USAGE_COUNTING]
+  string_candidate_file: fuchsia/assistant_ui/client_op_events.txt
+  reports:
+    #####################################################################
+    # client_op_usage
+    #
+    # How often client ops are seen across the fleet.
+    #####################################################################
+    - report_name: client_op_usage
+      id: 1
+      report_type:  STRING_COUNTS
+      string_buffer_max: 100
+      privacy_mechanism: DE_IDENTIFICATION
+      system_profile_field: [BOARD_NAME, PRODUCT_NAME, CHANNEL, SYSTEM_VERSION]
+  meta_data:
+    max_release_stage: GA
+    expiration_date: "2026/11/24"
