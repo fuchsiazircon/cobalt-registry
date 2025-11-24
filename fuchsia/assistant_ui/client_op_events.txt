@@ -1,0 +1,4 @@
+# WARNING: The source of this file is not in this repository.
+#
+# This file is kept only as a placeholder to remind readers of the
+# authoritative location.
